@@ -1,0 +1,112 @@
+{
+    "name": "熏香祭坛",
+    "icon": "bloodmagic:incensealtar",
+    "category": "bloodmagic:utility",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)熏香祭坛$()是多方块结构，可强化你在$(l:bloodmagic:altar/blood_altar)血之祭坛$()的自我献祭效果。立于祭坛附近时，该结构将根据区域$(thing)宁和值$()抚慰灵魂，大幅提升$(blood)生命源质$()获取量。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:incense_altar"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "基础的一阶$(item)熏香祭坛$()仅需放置本体(建议搭建3x3平台，后续有用)。置身祭坛5格范围内时，祭坛顶部将喷涌火焰粒子并转化你的$(l:bloodmagic:altar/blood_altar#knife)献祭之刃$()。当刀刃发光时，在$(l:bloodmagic:altar/blood_altar)血之祭坛$()旁长按右键释放，可一次性献祭90%生命值。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/utility/incense_altar1.png"
+            ],
+            "title": "基础布局",
+            "border": true,
+            "text": "基础布局展示路径方块前的3x3实体方块平台。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "更甚者，基于区域$(thing)宁和值$()总量，注入$(l:bloodmagic:altar/blood_altar)血之祭坛$()的$(blood)生命源质$()将获得加成。使用$(l:bloodmagic:alchemy_array/sigil/divination)卜测符记$()或$(l:bloodmagic:alchemy_array/sigil/seer)先知符记$()悬停查看$(item)熏香祭坛$()，可显示当前宁和总值(上值)与献祭加成百分比(下值)。实际获取生命源质 = 基础值 × (1 + 加成值/100)。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/utility/incense_altar2.png"
+            ],
+            "title": "熏香界面",
+            "border": true,
+            "text": "默认位于左上角的熏香界面，显示+20%自我献祭加成。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "「但韦伊，如何提升加成？」当然靠增强周边$(thing)宁和值$()！...这么说可能太笼统。$(br2)需从$(item)熏香祭坛$()向外铺设路径:以3x3实体平台为基点，向四方延伸三格宽的道路，使用$(item)木质路径$()等$(item)路径方块$()构筑。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:path/path_wood",
+            "recipe2": "bloodmagic:path/path_woodtile"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:path/path_stone",
+            "recipe2": "bloodmagic:path/path_stonetile"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:path/path_wornstone",
+            "recipe2": "bloodmagic:path/path_wornstonetile"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:path/path_obsidian",
+            "recipe2": "bloodmagic:path/path_obsidiantile"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每条新的路径方块"环"遵循以下规则:$(li)同一环上的所有路径方块必须处于相同Y轴高度。$(li)下一环路径方块的高度差不得超过上一环的5个方块。$(li)与路径环同高度或高出两格内的方块均计入$(thing)宁静值$()总量——图中玻璃方块标示的即是此类区域。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/utility/incense_altar.png"
+            ],
+            "title": "香坛",
+            "border": true,
+            "text": "具有不同路径朝向的香坛。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "此外:$(li)各类路径方块的有效范围有限:木质路径仅能延伸3环，石质路径5环，风化石质路径7环，黑曜石路径可达9环。$(bn2) 显然并非所有方块都能贡献$(thing)宁静值$()。随便摆些圆石可不行！我们需要作物、泥土，甚至...岩浆？"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "贡献$(thing)宁静值$()的方块分为多类(不分先后):植物、作物、树木、土质、水源、火焰、岩浆。$(item)香坛$()会扫描其路径范围内的所有方块，分类统计各类型$(thing)宁静值$()总量，最终通过取每类$(thing)宁静值$()的平方根后求和得出总值。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "这意味着后期布局中，多样化的$(thing)宁静值$()类型收益最佳。当前版本贡献$(thing)宁静值$()的方块包括:岩浆、水源(含含水方块)、生命精华、下界岩、泥土、耕地、马铃薯、胡萝卜、小麦、地狱疣、甜菜根、树叶、原木、火焰及草方块(后续版本及其他模组可能新增)。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/utility/incense_altar3.png"
+            ],
+            "title": "香坛布局",
+            "border": true,
+            "text": "包含多层结构的后期香坛布局。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当然，您可自由设计坡度(需符合前文所述规则)。$(br2) 需注意:$(thing)宁静加成$()受香坛规模(即所用路径等级)限制，上限如下:$(li)无路径:20% $(li)木质路径:60% $(li)石质路径:120% $(li)风化石质路径:200% $(li)黑曜石路径:300%"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/utility/incense_altar4.png"
+            ],
+            "title": "香坛布局",
+            "border": true,
+            "text": "简易版$(item)香坛$()布局(可混合使用不同路径方块)。"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "海苔制作",
+    "icon": "sushigocrafting:nori_sheets",
+    "category": "sushigocrafting:getting_started",
+    "sortnum": 2,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "获取紫菜片需先在海洋找到海带，制成干海带块。$(br2)用活塞将干海带块(以掉落物形式)压在铁块之间即可制成紫菜片。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "sushigocrafting:textures/gui/book/nori.png"
+            ],
+            "title": "活塞压制法",
+            "text": ""
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Discord",
+    "icon": "allthemodium:vibranium_block",
+    "category": "allthemodium:links",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "link",
+            "url": "https://discord.gg/K5FBPYa",
+            "link_text": "Discord Invite",
+            "text": "我们的Discord有每个模组包的聊天室，用于寻求帮助和一般讨论。"
+        }
+    ]
+}

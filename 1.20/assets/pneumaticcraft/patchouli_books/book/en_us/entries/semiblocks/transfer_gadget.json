@@ -1,0 +1,25 @@
+{
+    "name": "传输装置",
+    "icon": "pneumaticcraft:transfer_gadget",
+    "category": "pneumaticcraft:semiblocks",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)传输装置/$是一种基础的物品/流体传输设备。可被放置于两个容器或储罐$(italic)之间/$进行转移操作。推荐放置方式:先放置第一个容器，用$(item)传输装置/$右击该方块侧面，再放置第二个容器。"
+        },
+        {
+            "type": "text",
+            "text": "传输装置会显示两种颜色:$(li)$(6)橙色/$ - 输出模式$(li)$(9)蓝色/$ - 输入模式。$(p)$(6)输出模式/$会从所在容器/储罐抽取内容物至相邻方块，$(9)输入模式/$则执行相反操作。传输速率为每2秒1个物品或100mB流体。"
+        },
+        {
+            "type": "text",
+            "text": "空手或持$(l:tools/logistics_configurator)物流配置器/$$(thing)右击/$可切换输入/输出模式。$(thing)潜行+右击/$(或左键敲击)可移除$(item)传输装置/$。$(p)因低速传输特性和廉价配方，特别适合游戏初期空间受限时的物品/流体传输。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成传输装置",
+            "recipe": "pneumaticcraft:transfer_gadget"
+        }
+    ]
+}

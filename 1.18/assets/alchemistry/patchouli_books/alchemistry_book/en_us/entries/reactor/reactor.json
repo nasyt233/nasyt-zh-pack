@@ -1,0 +1,43 @@
+{
+    "name": "反应堆概览",
+    "icon": "alchemistry:reactor_casing",
+    "category": "alchemistry:reactor_category",
+    "sortnum": 0,
+    "priority": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "裂变与聚变反应堆是通过物质操控生成所需元素的核心设施。它们是结构复杂的多方块机器，启动需满足多项条件。$(br2)每个反应堆必须包含下列组件:$(li)反应堆外壳$(li)反应堆玻璃$(li)反应堆控制器$(li)反应堆核心$(li)能量输入口$(li)物品输入口$(li)物品输出口"
+        },
+        {
+            "type": "crafting",
+            "title": "反应堆外壳",
+            "recipe": "alchemistry:reactor_casing",
+            "text": "反应堆外壳构成反应堆的主体结构。其坚固特性可承受元素分裂与聚合产生的巨大压力。建造单个反应堆需大量此类组件。"
+        },
+        {
+            "type": "spotlight",
+            "title": "反应堆玻璃",
+            "item": "alchemistry:reactor_glass",
+            "text": "反应堆玻璃可供观察内部运作状态。铅衬设计理论上能阻隔辐射——或许有效。该组件需在合成机中制造，具体配方请查阅JEI。"
+        },
+        {
+            "type": "crafting",
+            "title": "反应堆能量",
+            "recipe": "alchemistry:reactor_energy",
+            "text": "反应堆需消耗巨量能源——$(bold)极大$()功率。此接口可连接能源导管，建议选用符合承压规格的线缆。"
+        },
+        {
+            "type": "crafting",
+            "title": "反应堆输入口",
+            "recipe": "alchemistry:reactor_input",
+            "text": "虽然能手动投放元素材料，但这有何乐趣？通过物品管道连接实现反应堆自动化运作。"
+        },
+        {
+            "type": "crafting",
+            "title": "反应堆输出口",
+            "recipe": "alchemistry:reactor_output",
+            "text": "功能与输入口相同，仅物料流向为反向。"
+        }
+    ]
+}

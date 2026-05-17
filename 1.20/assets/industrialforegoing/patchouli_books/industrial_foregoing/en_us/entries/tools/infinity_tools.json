@@ -1,0 +1,25 @@
+{
+    "name": "无限工具",
+    "icon": "industrialforegoing:infinity_drill",
+    "category": "industrialforegoing:tools",
+    "sortnum": 2,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "无限工具遵循简单原则:能量越强，性能越优。提升等级可能赋予特殊效果。内部储存$(l:biofuel)生物燃料$()时，使用将消耗燃料而非能量，从而提升效率。$(br2)$(6)潜行+右键$()可打开工具GUI。"
+        },
+        {
+            "type": "text",
+            "text": "在工具GUI中禁用$(6)充能$()即可停止自动充能。$(br2)共分7阶:$(li)粗糙$(li)普通$(li)罕见$(li)稀有$(li)史诗$(li)传说$(li)神器$(br2)所有工具均会将掉落物传送至玩家处。"
+        },
+        {
+            "type": "text",
+            "text": "成为Patreon赞助者可获取特殊$(6)闪耀版$()工具，获得视觉奖励！"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/infinity_drill"
+        }
+    ]
+}

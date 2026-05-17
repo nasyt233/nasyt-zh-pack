@@ -1,0 +1,21 @@
+{
+    "name": "菌丝反应器",
+    "icon": "industrialforegoing:mycelial_reactor",
+    "category": "industrialforegoing:generators",
+    "sortnum": 2,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "利用$(6)菌丝网络$()(一个包含活体真菌菌丝植被的亚空间领域)，该反应器能检测其他$(6)菌丝发电机$()并产生巨量FE能量。$(br2)要实现此功能，需要每类发电机至少有一个实例同时运行。"
+        },
+        {
+            "type": "text",
+            "text": "未来或许能通过该网络发现新技术。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/mycelial_reactor"
+        }
+    ]
+}

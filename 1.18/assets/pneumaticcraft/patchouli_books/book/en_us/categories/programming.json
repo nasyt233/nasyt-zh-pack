@@ -1,0 +1,6 @@
+{
+    "name": "无人机编程",
+    "description": "关于$(l:tools/drone)无人机/$编程的完整指南，包含教程和编程控件参考手册。",
+    "icon": "pneumaticcraft:programmer",
+    "sortnum": 10
+}

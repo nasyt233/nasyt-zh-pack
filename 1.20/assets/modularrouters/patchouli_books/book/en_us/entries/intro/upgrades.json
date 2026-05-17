@@ -1,0 +1,11 @@
+{
+    "name": "升级",
+    "icon": "modularrouters:speed_upgrade",
+    "category": "modularrouters:intro",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)升级/$以各种方式提升$(l:intro/modular_router)模块化路由器/$的功能。有8种不同的升级类型，每个模块化路由器中有5个升级槽位。$(p)你可以在一个升级槽位中放入多个升级，但每种类型的升级插入数量有限制；有关此限制的更多信息，请参阅各个升级页面或升级物品的工具提示。"
+        }
+    ]
+}

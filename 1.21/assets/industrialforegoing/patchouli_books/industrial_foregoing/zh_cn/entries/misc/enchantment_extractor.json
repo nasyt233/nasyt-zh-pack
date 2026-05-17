@@ -1,0 +1,17 @@
+{
+  "name": "附魔提取机",
+  "icon": "industrialforegoing:enchantment_extractor",
+  "category": "industrialforegoing:misc",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "这台机器在提供一本书时，可以从物品中提取魔咒。$(br2)它有两种工作方式：将魔咒提取到书中，或提取魔咒并将其转化为 $(l:agr_husb/essence)精华液$()。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:enchantment_extractor"
+    }
+  ]
+}

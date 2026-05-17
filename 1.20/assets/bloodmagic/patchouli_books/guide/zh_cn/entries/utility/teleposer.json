@@ -1,0 +1,41 @@
+{
+  "name": "传输机",
+  "icon": "bloodmagic:teleposerfocus",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)传输机$()可实现一种$(fire)红石控制$()的传送方式。只需合成一个$(item)传送核心$()（见背页），将其绑定到目标传输机，再把它放入另一台传输机中，然后对放有核心的传输机施加红石信号即可。位于两台传输机上方指定区域内的任何东西——方块、物品、实体、玩家——都会被互换。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:teleposer",
+      "text": "不过，没有什么是免费的；通过传输机传送方块或实体时，每穿过两格距离，每个都会消耗 $(blood)1 LP$()，每个方块/实体最多消耗 $(blood)1,000 LP$()，总计最多消耗 $(blood)10,000 LP$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "传送核心",
+      "recipe": "bloodmagic:altar/teleposer_focus",
+      "text": "基础的 $(item)传输机焦点$() 会交换两个传输机上方 1x1x1 方块区域内的任何东西。"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "强化凝魔",
+      "recipe": "bloodmagic:altar/enhanced_teleposer_focus",
+      "text": "$(item)强化转位器核心$()会交换位于两个转位器正上方、以中心为基准的 3x3x3 方块区域内的任何物体。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:enhanced_teleposer_focus",
+      "text": "$(item)[强化]传送核心$()会交换以两个传送器正上方为中心的 5x5x5 方块区域内的任何东西。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "传输机可以单向连接（这样一来，给出口传输机一个红石信号也不会有任何作用），也可以双向连接（即每台传输机内都放有一个与另一台传输机相连的聚焦，这样从任意一端收到红石信号时，你都会在两者之间来回传送），甚至还可以串联——A 到 B，到 C，再回到 A。从穿梭基地各处的电梯系统，到复杂的地下迷宫，尽情发挥吧！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你在让传输机工作时遇到困难，请确保它正被 $(thing)强红石信号激活$()。这意味着，把红石块放在它旁边并不能为它供能——你需要将红石粉或朝着传输机侧面指向的中继器接到它上面，或者直接把拉杆或按钮安装在它上面。毕竟，生命精华不是免费的，所以传输机的设计就是为了尽量减少意外误触。有关强红石信号与弱红石信号的更多信息，请参阅 $(l:https://minecraft.fandom.com/wiki/Redstone_mechanics?oldid=2127827#Powered_vs._activated)Minecraft Wiki。$()"
+    }
+  ]
+}

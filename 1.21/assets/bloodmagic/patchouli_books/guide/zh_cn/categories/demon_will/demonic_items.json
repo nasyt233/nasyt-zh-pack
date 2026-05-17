@@ -1,0 +1,6 @@
+{
+  "name": "恶魔武器部件",
+  "description": "恶魔意志能为初出茅庐的血魔法师解锁许多强大的工具，既有实用的，也有致命的。",
+  "icon": "bloodmagic:soulsword",
+  "parent": "bloodmagic:demon_will"
+}

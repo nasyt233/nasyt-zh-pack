@@ -1,0 +1,16 @@
+{
+  "name": "去辐射剂",
+  "icon": "nuclearcraft:radaway",
+  "category": "nuclearcraft:items",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "radaway",
+      "type": "items/2",
+      "header": "去辐射剂",
+      "item1": "nuclearcraft:radaway",
+      "item2": "nuclearcraft:radaway_slow",
+      "text": "$(item)辐射宁$()及其较慢的对应版本 $(item)缓效辐射宁$()，会以固定速率清除使用者体内的辐射值。标准辐射宁的生效速度比缓效辐射宁更快，但持续时间没有那么长。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "配方包",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:package",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)配方包/$由$(l:core/packager)打包机/$制造，并可在一组$(l:core/unpackager)解包机/$中拆包。$(p)你可以通过$(thing)$(k:sneak) + $(k:use)/$$(item)配方包/$来手动拆包。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:package",
+      "link_recipe": true
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "&mod:jei,!mod:emi",
+      "title": "JEI 整合",
+      "text": "你可以在$(item)配方包/$上按下$(thing)$(k:jei.showUses)/$来显示其内容，以及这组封包要制作的目标。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

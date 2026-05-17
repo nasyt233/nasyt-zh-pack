@@ -1,0 +1,40 @@
+{
+    "name": "乙醇",
+    "icon": "pneumaticcraft:ethanol_bucket",
+    "category": "pneumaticcraft:renewables",
+    "advancement": "pneumaticcraft:yeast_culture",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)乙醇/$可在$(l:manufacturing/thermopneumatic_processing_plant)热力化工厂/$中利用$(l:renewables/yeast_culture)酵母培养物/$与$(thing)糖/$合成，是制备$(l:renewables/biodiesel)生物柴油/$的原料成分之一。"
+        },
+        {
+            "type": "text",
+            "text": "该过程对温度敏感:需将热力化工厂温度维持在30°C至60°C之间。$(p)在温暖生态区域操作较为简便，寒冷地区则需额外控温——需注意环境温度随挖掘深度增加而上升，因此在温带生态区域选择较低Y坐标高度进行生产可能更为适宜。"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_sugar"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_melon"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_potato"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_poisonous_potato"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_apple"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/ethanol_from_sweet_berries"
+        }
+    ]
+}

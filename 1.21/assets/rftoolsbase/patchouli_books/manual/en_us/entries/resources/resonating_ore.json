@@ -1,0 +1,12 @@
+{
+    "name": "共鸣矿石",
+    "icon": "deepresonance:resonating_ore_stone",
+    "category": "rftoolsbase:category_deepresonance_resources",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "共鸣矿石掉落共鸣水晶。"
+        }
+    ]
+}

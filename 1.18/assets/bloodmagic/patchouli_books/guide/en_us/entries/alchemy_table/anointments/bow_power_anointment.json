@@ -1,0 +1,37 @@
+{
+    "name": "铁尖",
+    "icon": "bloodmagic:bow_power_anointment",
+    "category": "bloodmagic:alchemy_table/anointments",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Iron Tip",
+            "recipe": "bloodmagic:alchemytable/bow_power_anointment",
+            "text": "增加发射箭矢的伤害25%。也与原版附魔叠加。$(br2)有效物品:弓、弩。$(br2)应用:重击 I (256次)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Iron Tip L",
+            "recipe": "bloodmagic:alchemytable/bow_power_anointment_l",
+            "text": "此升级版附魔持续时间延长四倍。$(br2)适用:重击 I(1024次射击)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Iron Tip II",
+            "recipe": "bloodmagic:alchemytable/bow_power_anointment_2",
+            "text": "此升级版附魔改为增加50%伤害。$(br2)适用:重击 II(256次射击)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Iron Tip XL",
+            "recipe": "bloodmagic:alchemytable/bow_power_anointment_xl",
+            "text": "此升级版附魔持续时间延长十六倍。$(br2)适用:重击 I(4096次射击)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Iron Tip III",
+            "recipe": "bloodmagic:alchemytable/bow_power_anointment_3",
+            "text": "此升级版附魔改为增加75%伤害。$(br2)适用:重击 III(256次射击)"
+        }
+    ]
+}

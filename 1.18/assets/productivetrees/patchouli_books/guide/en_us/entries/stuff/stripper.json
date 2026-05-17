@@ -1,0 +1,17 @@
+{
+    "name": "原木剥皮机",
+    "icon": "productivetrees:stripper",
+    "category": "productivetrees:stuff",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivetrees:stripper",
+            "text": "剥离原木表皮使其裸露。操作需配备斧类工具。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivetrees:stripper",
+            "text": ""
+        }
+    ]
+}

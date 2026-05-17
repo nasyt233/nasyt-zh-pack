@@ -1,0 +1,22 @@
+{
+    "name": "涡流炮",
+    "icon": "pneumaticcraft:vortex_cannon[pneumaticcraft:air=30000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)涡流炮/$是能发射$(thing)旋风/$的武器:这种高速旋转的气流摩擦极小且能保持稳定。$(p)可用于向目标喷射气流:击退敌人、驱赶动物、吹落植物叶片，或清除实体。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:vortex_cannon",
+            "text": "$(item)涡流炮/$内部压力越高，对目标的冲击力越强，射程也越远。$(p)注意:发射的旋风可能将使用者卷入，这可用于快速移动。但需警惕:旋风不提供坠落伤害保护！"
+        },
+        {
+            "type": "crafting",
+            "text": "合成涡流炮",
+            "recipe": "pneumaticcraft:vortex_cannon"
+        }
+    ]
+}

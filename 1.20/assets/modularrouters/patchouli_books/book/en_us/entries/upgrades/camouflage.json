@@ -1,0 +1,15 @@
+{
+    "name": "伪装升级",
+    "category": "modularrouters:upgrades",
+    "icon": "modularrouters:camouflage_upgrade",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此升级可将路由器伪装成其他方块。持升级模块$(thing)潜行+右键点击/$目标方块即可记录伪装形态。装入路由器后，路由器将呈现被记录方块的外观。$(p)注:手持$(thing)模块化路由器/$可高亮显示附近伪装的同类设备。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:camouflage_upgrade"
+        }
+    ]
+}

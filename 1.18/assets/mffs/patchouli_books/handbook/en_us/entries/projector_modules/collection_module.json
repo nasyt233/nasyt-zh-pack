@@ -1,0 +1,18 @@
+{
+    "name": "收集模块",
+    "icon": "mffs:collection_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:collection_module",
+            "link_recipe": true,
+            "text": "置于$(l:mffs:machines/projector)力场发射器$()物品栏时，配合$(l:mffs:projector_modules/disintegration_module)$(5)解构模块$()可将被破坏方块的掉落物自动吸入发射器周边容器。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:collection_module",
+            "text": "$(5)收集模块$()合成配方"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "name": "allthemodium_book",
+    "landing_text": "本书将为您提供关于全钍矿模组和ATM模组包的信息。",
+    "subtitle": 1,
+    "show_progress": false,
+    "dont_generate_book": false,
+    "macros": {},
+    "use_resource_pack": true
+}

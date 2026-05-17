@@ -1,0 +1,31 @@
+{
+    "name": "燃料棒",
+    "icon": "bigreactors:reinforced_reactorfuelrod",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorfuelrod",
+            "link_recipe": true,
+            "title": "燃料棒",
+            "text": "燃料棒以水平或垂直长列形式置于反应堆内部，作为反应物(燃料、废料或混合物)的容器。反应堆运行时燃料棒受辐照产生热量，可转化为能量或用于汽化冷却剂。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每列首根燃料棒必须紧邻$(l:bigreactors/part-casing)外壳方块$(/l)，末根燃料棒后必须接续$(l:bigreactors/part-controlrod)控制棒$(/l)。燃料棒列可垂直(沿Y轴)或水平(沿X/Z轴)排列，但禁止混用方向。因此所有控制棒必须置于反应堆同一侧表面。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/fuelrod_ingots_yellorium",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/fuelrod_ingots_yellorium"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 是$(br)$(l)有效位置:$() 反应堆内部$(br)$(l)变体:$() 全部$(br)$(l)图形界面:$() 无"
+        }
+    ]
+}

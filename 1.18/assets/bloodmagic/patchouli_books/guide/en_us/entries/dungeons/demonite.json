@@ -1,0 +1,45 @@
+{
+    "name": "恶魔石",
+    "icon": "bloodmagic:dungeon_ore",
+    "category": "bloodmagic:dungeons",
+    "extra_recipe_mappings": {
+        "bloodmagic:dungeon_ore": 0,
+        "bloodmagic:rawdemonite": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)恶魔石矿石$()仅存于$(thing)地牢$()中，更确切地说是在$(thing)矿坑$()内。需在迷宫结构中寻获$(item)工头钥匙$()，用以解锁$(thing)空间诡异$()方可进入。该矿石可制作$(item)地狱锻造锭$()或$(item)地狱锻造砂$()。$(br2)使用精准采集挖掘可直接获取矿石，否则将掉落$(item)粗恶魔石$()。"
+        },
+        {
+            "type": "patchouli:smelting",
+            "heading": "Hellforged Ingot",
+            "recipe": "bloodmagic:smelting/ingot_from_demonite",
+            "recipe2": "bloodmagic:smelting/ingot_from_raw_hellforged",
+            "recipe3": "bloodmagic:smelting/ingot_hellforged"
+        },
+        {
+            "type": "patchouli:smelting",
+            "heading": "Hellforged Ingot",
+            "recipe": "bloodmagic:smelting/ingot_hellforged"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_arc",
+            "a.heading": "Hellforged Sand",
+            "a.recipe": "bloodmagic:arc/dustsfrom_gravel_hellforged",
+            "b.recipe": "bloodmagic:arc/dustsfrom_ore_hellforged",
+            "c.recipe": "bloodmagic:arc/dustsfrom_raw_hellforged"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_arc",
+            "a.heading": "Demonite Processing",
+            "a.recipe": "bloodmagic:arc/fragmentshellforged",
+            "b.recipe": "bloodmagic:arc/gravelshellforged"
+        },
+        {
+            "type": "patchouli:crafting",
+            "heading": "Hellforged Block",
+            "recipe": "bloodmagic:hellforged_block"
+        }
+    ]
+}

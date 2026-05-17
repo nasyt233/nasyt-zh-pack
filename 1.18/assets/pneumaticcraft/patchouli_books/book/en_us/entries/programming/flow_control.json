@@ -1,0 +1,25 @@
+{
+    "name": "流程控制",
+    "icon": "pneumaticcraft:textures/progwidgets/jump_piece.png",
+    "category": "pneumaticcraft:programming",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "当部署$(l:tools/drone)无人机/$时，它将立即开始执行存储的程序。执行流程如下:$(li)程序$(italic)始终/$从$(l:programming/start)起始组件/$开始执行，且该组件只能存在一个。$(li)流程通常$(italic)向下/$推进，即流向当前组件底部连接的组件。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)组件会执行其指定操作，直到判定$(italic)完成/$——'完成'的定义因组件而异，详见各组件说明页。$(li)当当前组件底部无连接组件时，执行将返回$(l:programming/start)起始组件/$。$(p)以上是基础流程。但存在少数特殊情况，后续将详细说明..."
+        },
+        {
+            "type": "text",
+            "title": "流程控制组件",
+            "text": "$(li)$(l:programming/label)标签组件/$作为程序跳转点。$(li)$(l:programming/jump)跳转组件/$会立即无条件跳转至匹配的$(thing)标签/$组件。$(li)$(l:programming/conditions)条件组件/$可根据检测结果触发跳转。$(li)高级组件$(l:programming/for_each_item)遍历物品/$与$(l:programming/for_each_coordinate)遍历坐标/$会针对输入列表重复跳转至$(thing)标签/$。"
+        },
+        {
+            "type": "text",
+            "text": "另有特殊组件影响流程控制:$(li)$(l:programming/standby)待机组件/$使无人机'休眠'，直至其他组件有任务执行。$(li)$(l:programming/suicide)自毁组件/$会将$(thing)无人机/$以物品形式掉落，立即终止程序执行。"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "name": "方块访问限制模块",
+    "icon": "mffs:block_access_module",
+    "category": "mffs:interdiction_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:block_access_module",
+            "link_recipe": true,
+            "text": "$(5)方块访问限制模块$()是$(l:mffs:machines/interdiction_matrix)拦截矩阵$()的可选组件。它使矩阵能够阻止玩家右键点击方块并打开其GUI界面。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:block_access_module",
+            "text": "合成$(5)方块访问限制模块$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "操作指南",
+            "text": "若未授权玩家尝试右键点击位于$(l:mffs:machines/interdiction_matrix)禁止矩阵$()作用范围内(且装配了$(5)方块访问模块$())的方块或机器，将被禁止打开其图形用户界面。符合预期的是，作用区域外的方块或机器可正常使用。"
+        }
+    ]
+}

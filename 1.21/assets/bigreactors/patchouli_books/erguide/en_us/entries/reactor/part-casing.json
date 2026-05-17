@@ -1,0 +1,27 @@
+{
+    "name": "外壳",
+    "icon": "bigreactors:reinforced_reactorcasing",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorcasing",
+            "link_recipe": true,
+            "title": "外壳",
+            "text": "外壳方块是反应堆的基础构件。$(br2)搭建反应堆框架必须使用外壳方块，其亦用于合成其他部件。若您不喜玻璃材质，亦可用外壳方块填充反应堆表面。$(br2)您将需要大量合成此类方块。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/casing",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/casing"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需性:$() 框架搭建必备$(br)$(l)有效位置:$() 任意位置$(br)$(l)变体类型:$() 全部$(br)$(l)图形界面:$() 无"
+        }
+    ]
+}

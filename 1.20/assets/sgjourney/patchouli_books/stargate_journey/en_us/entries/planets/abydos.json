@@ -1,0 +1,12 @@
+{
+    "name": "阿比多斯",
+    "icon": "minecraft:sand",
+    "sortnum": 1,
+    "category": "sgjourney:planets",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "拉神统治下的沙漠星球。"
+        }
+    ]
+}

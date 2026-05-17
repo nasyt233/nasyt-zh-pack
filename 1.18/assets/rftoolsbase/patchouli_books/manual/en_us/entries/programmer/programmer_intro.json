@@ -1,0 +1,12 @@
+{
+    "name": "编程入门",
+    "icon": "rftoolscontrol:programmer",
+    "category": "rftoolsbase:category_rftoolscontrol_programmer",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "介绍... @todo"
+        }
+    ]
+}

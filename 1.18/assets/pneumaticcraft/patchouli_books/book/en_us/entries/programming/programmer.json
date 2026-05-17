@@ -1,0 +1,84 @@
+{
+    "name": "编程器",
+    "icon": "pneumaticcraft:programmer",
+    "category": "pneumaticcraft:programming",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)编程器/$ 是一种用于编程 $(l:tools/drone)无人机/$ 的机器，使用一个可视化编程系统，其中 $(l:programming/puzzle_pieces)拼图块/$ 在编程GUI中组装。$(thing)编程器/$ 不需要 $(l:base_concepts/pressure)压力/$ 来操作。$(thing)编程/$ 类别的其余部分有更多关于如何编写无人机程序的信息。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成编程器",
+            "recipe": "pneumaticcraft:programmer"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/programmer_gui.png"
+            ],
+            "text": "$(italic)编程器GUI:有关每个部分的信息，请参见后续页面/$"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)1. 主编程区域/$$(p)此区域是构建实际程序的地方。部件从 $(thing)部件托盘(区域2)/$ 拖拽到这里，并“吸附“在一起形成程序。$(p)您可以使用鼠标滚轮或右侧的滚动条放大和缩小编程区域。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)2. 部件托盘/$$(p)此区域存放用于构建程序的部件。托盘内实际部件数量多于显示数量；可通过托盘下方箭头按钮翻页，或使用$(thing)空格键/$/$(thing)Tab键/$展开托盘以显示全部部件。$(p)展开状态下，托盘上方将显示文本框，可输入筛选字符串搜索特定部件。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)3. 无人机插槽/$$(p)将待编程的$(l:tools/drone)无人机/$(或$(l:components/network_components)网络存储器/API/$)置于此处。准备编程时，点击$(thing)⟶/$按钮写入程序。左侧文本框可为无人机命名(可选)。成功时将听到提示音。$(p)亦可使用$(thing)⟵/$按钮从无人机(或网络存储器/API)导入程序。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)4. 难度选择/$$(p)这些单选按钮控制托盘内可用的编程部件类型，同时启用/禁用部分高级功能(如$(l:programming/coordinate_operator)变量/$)。$(p)$(bold)5. 玩家物品栏/$$(p)您的个人物品栏；若持有$(l:tools/gps_tool)GPS工具/$或$(l:tools/gps_area_tool)GPS区域工具/$，可点击$(l:programming/area)区域/$或$(l:programming/coordinate)坐标/$部件将其配置参数传输至对应部件。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)6. 导航与显示选项/$$(p)这些按钮功能如下:$(li)跳转至程序的$(l:programming/start)起始/$部件$(li)跳转至最后放置的部件$(li)切换显示部件的额外信息$(li)切换显示$(l:programming/jump)跳转/$与$(l:programming/label)标签/$部件间的连接线"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)7. 杂项按钮/$$(p)界面左侧按钮功能依次为:$(li)$(thing)撤销/$最近20次操作$(li)$(thing)重做/$已撤销操作$(li)$(thing)导入/导出/$程序为JSON文件至$(l:https://pastebin.com)pastebin.com/$(Pastebin登录可选)$(li)$(thing)删除/$整个程序(可撤销)$(li)$(thing)转换/$程序为$(thing)相对坐标/$(详见$(l:programming/programmer#convert_relative)此页面/$)"
+        },
+        {
+            "type": "text",
+            "anchor": "ids",
+            "title": "编程部件ID",
+            "text": "若通过$(thing)F3+H/$启用扩展提示信息，您会注意到每个编程部件的提示末尾均包含内部部件ID。此功能主要适用于通过$(l:machines/drone_interface)无人机接口/$进行编程——该接口的$(thing)setAction()/$Lua方法需调用这些ID($(thing)pneumaticcraft:/$前缀可省略)作为参数。"
+        },
+        {
+            "type": "text",
+            "title": "程序共享",
+            "text": "如果你想与其他玩家分享你的程序，你有几个选项:$(li)你可以使用 $(thing)粘贴板/$ 按钮将你的程序导出到 $(l:https://pastebin.com)粘贴板网站/$$(li)$(thing)粘贴板/$ 图形用户界面还允许将程序写入剪贴板以进行复制和粘贴$(li)你可以将你的程序保存到一个 $(l:tools/drone)无人机/$ 或 $(l:components/network_components)网络存储/网络API/$ 并将该物品给予你服务器上的其他玩家。"
+        },
+        {
+            "type": "text",
+            "anchor": "convert_relative",
+            "title": "转换为相对坐标",
+            "text": "假设你设计了一个运行自动化农场的程序，你想分享它。不同世界的玩家他们的农场位于不同的坐标，因此他们必须更改每一个 $(l:programming/area)区域/$ 部件；真麻烦。$(p)$(thing)转换为相对坐标/$ 按钮使这变得更容易；它还提供工具提示，指示你需要做什么来转换你的程序。"
+        },
+        {
+            "type": "text",
+            "anchor": "convert_relative",
+            "title": "转换为相对坐标(续)",
+            "text": "你需要添加一个固定的 $(l:programming/coordinate_operator)坐标操作符/$ 部件，以及一个包含 $(thing)基准位置/$(例如输入箱子的位置)的 $(l:programming/coordinate)坐标/$ 部件。然后它将你程序中使用的任何绝对位置(区域或坐标)转换为相对于该基准位置的坐标。$(p)现在，你的程序用户只需调整一个坐标就能使用你的程序！"
+        },
+        {
+            "type": "text",
+            "flag": "mod:jei",
+            "anchor": "jei",
+            "title": "JEI集成",
+            "text": "如果安装了JEI，当你在编程器图形用户界面打开时打开JEI配方显示，你会注意到一个'+'(移动物品)按钮。点击它会为配方中的每个输入物品添加 $(l:programming/item_filter)物品过滤器/$ 部件。如果你在编程区域有一个 $(l:programming/crafting)合成/$ 部件且没有附加物品过滤器，物品过滤器将被添加到合成部件以快速轻松地设置配方。否则，它们将被添加到编程区域的左上角一行。"
+        },
+        {
+            "type": "text",
+            "flag": "mod:jei",
+            "title": "JEI集成(续)",
+            "text": "默认情况下，只为每个独特的物品类型添加一个物品过滤器(例如，对于 $(item)石台阶/$ 配方，只会创建一个 $(item)石头/$ 过滤器，而不是三个)。记住，部件可以通过中键点击并拖动来复制。如果你想为配方中的每个物品添加一个物品过滤器，包括重复的，在点击JEI中的'+'按钮时按住Shift键。"
+        }
+    ]
+}

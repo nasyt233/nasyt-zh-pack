@@ -1,0 +1,17 @@
+{
+    "name": "银河系DHD",
+    "icon": "sgjourney:milky_way_dhd",
+    "sortnum": 3,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "银河系DHD",
+            "type": "patchouli:crafting",
+            "recipe": "sgjourney:milky_way_dhd"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "银河系DHD可同时使用普通水晶与高级水晶。"
+        }
+    ]
+}

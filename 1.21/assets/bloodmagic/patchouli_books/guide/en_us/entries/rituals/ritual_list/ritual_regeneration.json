@@ -1,0 +1,33 @@
+{
+    "name": "再生仪式",
+    "icon": "minecraft:golden_apple",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "再生仪式",
+            "multiblock_id": "bloodmagic:regeneration",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式测定杖[暮色]$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "regeneration"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "regeneration",
+            "page_type": "corrosive"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "regeneration",
+            "page_type": "heal"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "regeneration",
+            "page_type": "vampire",
+            "text": "需$(corrosive)腐蚀意志$()。"
+        }
+    ]
+}

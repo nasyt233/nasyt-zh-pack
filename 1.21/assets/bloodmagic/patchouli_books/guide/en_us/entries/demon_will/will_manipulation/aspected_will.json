@@ -1,0 +1,55 @@
+{
+    "name": "恶魔意志方面",
+    "icon": "bloodmagic:vengefulcrystal",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "extra_recipe_mappings": {
+        "bloodmagic:steadfastdemoncrystal": 2,
+        "bloodmagic:corrosivedemoncrystal": 2,
+        "bloodmagic:destructivedemoncrystal": 2,
+        "bloodmagic:vengefuldemoncrystal": 2,
+        "bloodmagic:steadfastcrystal": 2,
+        "bloodmagic:corrosivecrystal": 2,
+        "bloodmagic:destructivecrystal": 2,
+        "bloodmagic:vengefulcrystal": 2,
+        "bloodmagic:basemonstersoul_vengeful": 2,
+        "bloodmagic:basemonstersoul_corrosive": 2,
+        "bloodmagic:basemonstersoul_steadfast": 2,
+        "bloodmagic:basemonstersoul_destructive": 2
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "将 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$() 释放到大气中绝对是个绝妙的主意。它不仅被证明在增强 $(item)仪式$() 方面非常有用，你还成功将其凝结成一个 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)水晶簇$()，并想知道接下来该关注什么。$(br2)这些 $(item)水晶$() 对你来说感觉有些...冲突。某个 $(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)仪式$() 可能有助于将它们引导成更纯净的形式..."
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/demon_will/will_splitting.png"
+            ],
+            "title": "意志方面",
+            "border": true,
+            "text": "$(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)多面水晶共鸣$() 仪式在行动中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "现在我们有了四种全新风味的 $(item)结晶意志$()！在 $(water)水符文$() 上我们有 $(steadfast)坚定意志$()，在 $(air)空气符文$() 上我们得到 $(destructive)破坏意志$()，在 $(fire)火符文$() 上来了 $(vengeful)复仇意志$()，在 $(earth)土符文$() 上我们找到 $(corrosive)腐蚀意志$()。$(br2)这些各种新类型的意志可以在 $(item)恶魔熔炉$() 中燃烧，就像原始意志一样，然后可以输入到各种仪式中，产生巨大而迷人的效果。"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "sentient_aspects",
+            "text": "然而，它们也会改变你的 $(item)感知工具$() 的行为，使其更强大。$(br) $(li)$(raw)原始意志$():增加伤害。 $(corrosive)$(li)腐蚀意志$():攻击有几率对敌人施加中毒或凋零效果，否则与 $(raw)原始$() 相同。 $(vengeful)$(li)复仇意志$():增加伤害，但不如 $(raw)原始$() 多。增加攻击速度。给予移动速度增益，随意志量增加而增强。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(steadfast)$(li)坚定意志$():增加伤害(但不如$(raw)原始$()多)，并在击杀后获得吸收效果。 $(destructive)$(li)毁灭意志$():增加伤害比其他意志类型更多，但降低攻击速度。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "你可能在想:“我到底怎样才能让这个意志变成可用形式？“嗯，答案很简单。只需将一个空的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()放入与$(item)恶魔坩埚$()在同一区块的$(l:bloodmagic:demon_will/will_manipulation/soul_forge)地狱火熔炉$()中，然后用所需属性的意志水晶喂养恶魔坩埚。你的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()将充满那种意志属性。你可以通过手持它们时按下[$(k:use)]来改变你的$(raw)感知工具$()使用的意志类型。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "注意，你的$(item)感知工具$()将采用你物品栏中数量最多的$(raw)意志$()属性。如果你在一个$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()中携带10个$(corrosive)腐蚀意志$()，在另一个中携带1，000个$(raw)原始意志$()，那么你的剑将保持$(raw)原始$()。 $(br2)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)地狱火熔炉$()可以接受任何种类的$(raw)意志$()用于制作，所以不用担心需要在不同的$(item)酒石宝石$()之间处理多种意志类型。"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "糖渍坚果",
+    "icon": "croptopia:candied_nuts",
+    "category": "croptopia:desserts",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:candied_nuts",
+            "text": "糖渍坚果配方"
+        }
+    ]
+}

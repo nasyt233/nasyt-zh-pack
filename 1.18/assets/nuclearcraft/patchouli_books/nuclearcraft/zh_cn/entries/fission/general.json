@@ -1,0 +1,213 @@
+{
+  "name": "基本信息",
+  "icon": "nuclearcraft:fission_reactor_casing",
+  "category": "nuclearcraft:fission",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "$(thing)裂变反应堆$()通过裂变燃料的自持核裂变反应产生热量。这些热量最终会转化为电力。发电方式可以从沸腾模式切换为电力模式。"
+    },
+    {
+      "anchor": "reactor_modes",
+      "type": "text",
+      "text": "$(thing)裂变反应堆$()可在 2 种模式下运行：产能模式和沸腾模式。产能模式意味着反应堆会直接产生能量。而在沸腾模式下，它会利用产生的热量来沸腾冷却液。使用 $(item)反应堆端口$()输入/输出冷却液。"
+    },
+    {
+      "anchor": "casing",
+      "type": "blocks/2",
+      "header": "反应堆外壳",
+      "block1": "nuclearcraft:fission_reactor_casing",
+      "block2": "nuclearcraft:fission_reactor_glass",
+      "text": "反应堆的内部组件必须位于一个长方体内。反应堆的棱边必须由 $(thing)反应堆外壳$() 构成，而反应堆的墙面则可以使用 $(thing)反应堆玻璃$()、反应堆外壳，或两者混合。"
+    },
+    {
+      "anchor": "controller",
+      "type": "blocks/1",
+      "header": "反应堆控制器",
+      "block": "nuclearcraft:fission_reactor_controller",
+      "text": "没有控制器，反应堆多方块结构将无法成型。它的 GUI 会显示反应堆的信息，例如相关组件统计数据的平均值。"
+    },
+    {
+      "anchor": "port",
+      "type": "blocks/1",
+      "header": "反应堆端口",
+      "block": "nuclearcraft:fission_reactor_port",
+      "text": "用于将物品、流体和能量输入反应堆或从反应堆输出的反应堆端口。该端口可配置为输入或输出物品、流体和能量。该端口还可用于红石控制和计算机。"
+    },
+    {
+      "anchor": "fuel_cell",
+      "header": "燃料单元",
+      "type": "blocks/1",
+      "block": "nuclearcraft:fission_reactor_solid_fuel_cell",
+      "text": "燃料单元用于将燃料的产热转化为用于沸腾或直接产能。每个燃料单元都会倍增燃料消耗速度。"
+    },
+    {
+      "anchor": "moderator",
+      "header": "慢化剂",
+      "type": "blocks/2",
+      "block1": "nuclearcraft:graphite_block",
+      "block2": "nuclearcraft:beryllium_block",
+      "text": "$(thing)慢化剂$()可以将由 $(l:fission/general#fuel_cell)燃料单元$() 产生的高能中子减速为能在其他燃料组件中引发更多裂变的中子。慢化剂必须放置在燃料单元旁边。你可以通过输入到 $(item)反应堆端口$() 的红石信号来调整慢化等级"
+    },
+    {
+      "anchor": "moderator_bonus",
+      "header": "管理员放置",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "M": "nuclearcraft:graphite_block",
+          "C": "nuclearcraft:fission_reactor_solid_fuel_cell"
+        },
+        "pattern": [
+          [
+            " 0 ",
+            "CMC",
+            "   "
+          ]
+        ],
+        "symmetrical": true,
+        "visualize": false
+      },
+      "text": "将多个燃料单元放置在同一个减速方块旁边，可以获得额外的效率加成。效率和热量加成"
+    },
+    {
+      "anchor": "heatsink",
+      "type": "blocks/2",
+      "block1": "nuclearcraft:lapis_heat_sink,nuclearcraft:aluminum_heat_sink,nuclearcraft:arsenic_heat_sink,nuclearcraft:boron_heat_sink,nuclearcraft:carobbiite_heat_sink,nuclearcraft:copper_heat_sink,nuclearcraft:cryotheum_heat_sink,nuclearcraft:diamond_heat_sink,nuclearcraft:emerald_heat_sink,nuclearcraft:end_stone_heat_sink,nuclearcraft:enderium_heat_sink,nuclearcraft:fluorite_heat_sink,nuclearcraft:glowstone_heat_sink,nuclearcraft:gold_heat_sink,nuclearcraft:iron_heat_sink,nuclearcraft:lead_heat_sink,nuclearcraft:liquid_helium_heat_sink,nuclearcraft:liquid_nitrogen_heat_sink,nuclearcraft:lithium_heat_sink,nuclearcraft:magnesium_heat_sink,nuclearcraft:manganese_heat_sink,nuclearcraft:nether_brick_heat_sink,nuclearcraft:netherite_heat_sink,nuclearcraft:obsidian_heat_sink,nuclearcraft:prismarine_heat_sink,nuclearcraft:purpur_heat_sink,nuclearcraft:quartz_heat_sink,nuclearcraft:redstone_heat_sink,nuclearcraft:silver_heat_sink,nuclearcraft:slime_heat_sink,nuclearcraft:tin_heat_sink,nuclearcraft:villiaumite_heat_sink,nuclearcraft:water_heat_sink",
+      "header": "散热片",
+      "text": "$(thing)散热片$()用于设计反应堆时平衡反应堆的 $(thing)净热量$()。设计者应以 0HU/t 的净热量为目标，以实现完全稳定的反应堆。每种散热片都必须遵循特定的设计规则。"
+    },
+    {
+      "type": "text",
+      "text": "散热片用于从反应堆中移除热量。当燃料单元处于活跃状态时，它产生的热量等于其基础热量产出乘以 $(thing)热量乘数$()。燃料单元的热量乘数由慢化剂列的数量决定。因此，拥有一列慢化剂的燃料单元将具有 100% 的热效率，而拥有两列慢化剂的燃料单元将具有 200% 的热效率。"
+    },
+    {
+      "anchor": "heat_sink_validation",
+      "header": "散热片验证",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "P": "nuclearcraft:prismarine_heat_sink",
+          "W": "nuclearcraft:water_heat_sink",
+          "C": "nuclearcraft:fission_reactor_solid_fuel_cell",
+          "M": "nuclearcraft:graphite_block"
+        },
+        "pattern": [
+          [
+            "C0 ",
+            "M  ",
+            "WP "
+          ]
+        ],
+        "visualize": false,
+        "symmetrical": true
+      },
+      "text": "如果某个反应堆部件的放置规则要求放置非燃料单元方块，例如需要另一个散热片，那么这个散热片也必须按照其放置规则来放置。并且最终，这条连接链必须连接到燃料单元。"
+    },
+    {
+      "anchor": "irradiator",
+      "header": "辐照器",
+      "type": "blocks/2",
+      "block1": "nuclearcraft:fission_reactor_irradiation_chamber",
+      "block2": "nuclearcraft:irradiator",
+      "text": "当放置在一条$(l:fission/general#moderator)慢化剂$()线的末端时，$(thing)辐照器$()会利用辐射通量来转化中子辐射室中的物品。辐照速度取决于反应堆中辐照线的数量。"
+    },
+    {
+      "anchor": "irradiator_line",
+      "header": "辐照线",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "M": "nuclearcraft:graphite_block",
+          "C": "nuclearcraft:fission_reactor_solid_fuel_cell",
+          "I": "nuclearcraft:fission_reactor_irradiation_chamber"
+        },
+        "pattern": [
+          [
+            " 0 ",
+            "IMC",
+            "   "
+          ]
+        ],
+        "symmetrical": true,
+        "visualize": false
+      },
+      "text": "每个辐照器最多可建立 6 条辐照线路。每条线路都会提高辐照速度。"
+    },
+    {
+      "anchor": "simple_reactor",
+      "header": "简易反应堆",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "W": "nuclearcraft:fission_reactor_casing",
+          "G": "nuclearcraft:fission_reactor_glass",
+          "M": "nuclearcraft:graphite_block",
+          "C": "nuclearcraft:fission_reactor_solid_fuel_cell",
+          "I": "nuclearcraft:fission_reactor_irradiation_chamber",
+          "N": "nuclearcraft:fission_reactor_controller[facing=west]",
+          "P": "nuclearcraft:fission_reactor_port[facing=east]",
+          "H": "nuclearcraft:water_heat_sink",
+          "S": "nuclearcraft:prismarine_heat_sink",
+          "K": "nuclearcraft:glowstone_heat_sink",
+          "E": "nuclearcraft:enderium_heat_sink",
+          "R": "nuclearcraft:irradiator"
+        },
+        "pattern": [
+          [
+            "WWWWW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WWWWW"
+          ],
+          [
+            "WGGGW",
+            "GE EG",
+            "G I G",
+            "GE EG",
+            "WGGGW"
+          ],
+          [
+            "WGGGW",
+            "GSKSG",
+            "GKMKG",
+            "GSKSG",
+            "WGGGW"
+          ],
+          [
+            "WGNGW",
+            "GHMHG",
+            "RMCMG",
+            "GHMHG",
+            "WGPGW"
+          ],
+          [
+            "WWWWW",
+            "WWWWW",
+            "WWWWW",
+            "WWWWW",
+            "WWWWW"
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "symmetrical": true
+      },
+      "text": "这是一个简单的反应堆设计。它有 1 个燃料单元、1 条辐照线。这是一个很好的反应堆入门设计。这个反应堆最适合使用的燃料是 HEU-235。"
+    },
+    {
+      "anchor": "planner",
+      "type": "text",
+      "header": "设计考量",
+      "text": "在设计反应堆时，建议使用$(l:https://github.com/ThizThizzyDizzy/nc-reactor-generator/releases)反应堆模拟器$()。反应堆模拟器可以协助你设计反应堆，提供有关设计规则、热量控制和预计输出的反馈。"
+    }
+  ]
+}

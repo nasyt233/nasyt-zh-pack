@@ -1,0 +1,12 @@
+{
+    "name": "高速漏斗",
+    "icon": "littlelogistics:rapid_hopper",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:rapid_hopper",
+            "text": "功能同原版漏斗，但速度大幅提升！"
+        }
+    ]
+}

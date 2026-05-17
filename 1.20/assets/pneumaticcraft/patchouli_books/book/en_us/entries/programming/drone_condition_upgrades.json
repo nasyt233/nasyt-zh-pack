@@ -1,0 +1,19 @@
+{
+    "name": "无人机状态:升级组件",
+    "icon": "pneumaticcraft:textures/progwidgets/condition_drone_upgrades_piece.png",
+    "category": "pneumaticcraft:widget_cond",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)无人机状态:升级/$组件用于检测此$(l:tools/drone)无人机/$已安装的升级数量。通过连接一个或多个$(l:programming/item_filter)物品过滤/$组件(设置为需检测的升级物品)来指定待检测升级类型；若无过滤器，则统计所有已安装的各类升级总数。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/condition_drone_upgrades_piece.png"
+            ],
+            "text": "$(italic)无人机状态:升级组件/$"
+        }
+    ]
+}

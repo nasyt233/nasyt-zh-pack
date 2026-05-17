@@ -1,0 +1,37 @@
+{
+    "name": "物流模块",
+    "icon": "pneumaticcraft:logistics_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该强力模块用于将容器接入 $(l:logistics/overview)物流系统/$，通过压力管道实现精准控制的物品与流体传输。$(p)模块指向的容器或流体罐必须安装 $(l:logistics/frames)物流框架/$。$(p)物流模块不支持安装 $(l:tubes/module_expansion_card)模块扩展卡/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/logistics_module.png"
+            ],
+            "border": "true",
+            "text": "两个物流模块分别连接带有 $(l:logistics/frames#passive_provider)被动供应方/$ 与 $(l:logistics/frames#requester)请求方/$ 框架的箱子。"
+        },
+        {
+            "type": "text",
+            "text": "物流网络由所有通过 $(l:tubes/pressure_tubes)压力管道/$ 互连的模块构成；注意耗气机器$(italic)不/$属于网络组成部分。$(p)可通过模块GUI界面或使用任意 $(item)染料/$ 右键选择频道；仅同色物流模块可相互通信，每个网络实际拥有16个 $(thing)独立频道/$。"
+        },
+        {
+            "type": "text",
+            "text": "物流模块需要 $(l:base_concepts/pressure)压力/$支持:最低需3巴方可运作。空气消耗量=距离×运输量×常数系数。因此运输整组物品或长距离运输将消耗更多空气。空气在$(italic)接收端/$物流模块消耗，因空气始终流向目标模块。"
+        },
+        {
+            "type": "text",
+            "text": "状态指示灯含义:$(p)$(li)$(#f00)红/$:压力不足，需至少3巴。$(li)$(#f80)橙/$:压力超3巴但不足以完成当前距离运输。$(li)$(#0f0)绿/$:压力充足，待机中。$(li)$(#00f)蓝(闪烁)/$:物品/流体运输中。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作物流模块",
+            "recipe": "pneumaticcraft:logistics_module"
+        }
+    ]
+}

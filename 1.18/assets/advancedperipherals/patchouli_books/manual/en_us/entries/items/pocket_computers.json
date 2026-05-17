@@ -1,0 +1,15 @@
+{
+    "name": "便携式计算机附加组件",
+    "icon": "computercraft:pocket_computer_advanced",
+    "category": "advancedperipherals:items",
+    "pages": [
+        {
+            "type": "text",
+            "text": "我们为以下外设提供便携式计算机升级:$(li)$(9)$(l:peripherals/environment_detector)环境检测器$(/l)$()$(li)$(9)$(l:peripherals/player_detector)玩家检测器$(/l)$()$(li)$(9)$(l:peripherals/chat_box)聊天框$(/l)$()$(p)完整文档请参见 $(9)$(l:https://docs.advanced-peripherals.de/items/pocket_computer/)官方维基页面$(/l)$()！"
+        },
+        {
+            "type": "text",
+            "text": "只需将这些与便携式计算机结合，即可添加外设。注意，您无法使用相关事件。"
+        }
+    ]
+}

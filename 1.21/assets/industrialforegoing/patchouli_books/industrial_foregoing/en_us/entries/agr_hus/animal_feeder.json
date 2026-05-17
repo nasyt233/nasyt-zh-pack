@@ -1,0 +1,17 @@
+{
+    "name": "动物喂食机",
+    "icon": "industrialforegoing:animal_feeder",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "sortnum": 8,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于$(6)喂养$()动物的机械，当投入饲料时能促进动物繁殖。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:animal_feeder"
+        }
+    ]
+}

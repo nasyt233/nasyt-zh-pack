@@ -1,0 +1,32 @@
+{
+    "name": "磁力仪式",
+    "icon": "minecraft:iron_ore",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "磁力仪式",
+            "multiblock_id": "bloodmagic:magnetism",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner)仪式测定杖$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "magnetism"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "默认情况下，$()磁力仪式$()会以$(item)主仪式石$()为中心，在3格半径范围内向下搜索至基岩层以采集矿石。可通过在主仪式石正下方放置昂贵方块进行增强，效果如下:$(br)$(li)$(item)铁块$() - 7格范围 $(li)$(item)金块$() - 15格范围 $(li)$(item)钻石块$() - 31格范围。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "magnetism",
+            "page_type": "placementRange",
+            "text_overrides": [
+                [
+                    "ores",
+                    "item"
+                ]
+            ]
+        }
+    ]
+}

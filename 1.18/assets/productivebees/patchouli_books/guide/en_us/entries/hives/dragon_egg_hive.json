@@ -1,0 +1,22 @@
+{
+    "name": "龙蛋蜂巢",
+    "icon": "productivebees:dragon_egg_hive",
+    "category": "productivebees:hives",
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:dragon_egg_hive",
+            "text": "专为龙息蜜蜂设计的特殊蜂巢，可采集稀有的龙纹蜂巢。龙息蜜蜂自然栖息于黑曜石巢穴，亦可居于中空龙蛋。虽能入驻高级蜂箱，但无法产出龙息。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:nests/dragon_egg_hive",
+            "text": "你可以用剩余食材制作丰盛的煎蛋卷"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "栖息于末地龙蛋蜂箱的龙蜂无需任何花粉源，它们会直接从空气中吸收龙之精华。若在其他维度运作，龙蜂则需额外花粉源。$(br2)龙蛋蜂箱不支持升级改造"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "name": "九枝烛台",
+    "icon": "merrymaking:menorah",
+    "category": "merrymaking:hanukkah",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/menorah.png"
+            ],
+            "text": "九枝烛台"
+        },
+        {
+            "type": "spotlight",
+            "title": "九枝烛台",
+            "item": "merrymaking:menorah",
+            "text": "光明节烛台具有方向性设计，旨在模拟先点燃仆人蜡烛(Shamash)，随后从右向左依次点燃其他蜡烛的过程。$(br2)"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "点燃烛台",
+            "text": "点燃烛台需要以下材料:$(li)1个蓝色蜡烛$(li)8个白色蜡烛$(li)打火石$(br2)蜡烛放置顺序为:先放置蓝色蜡烛，再放置白色蜡烛。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "点燃烛台步骤",
+            "text": "首先放置仆人蜡烛(蓝色蜡烛)并点燃，接着放置第二支蜡烛并点燃。重复此过程直至所有蜡烛点燃。$(br2)点燃的蜡烛越多，烛台散发的光亮越强。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "故障排除",
+            "text": "若使用错误颜色的蜡烛，系统将返还最近放置的蜡烛供你重试。$(br2)若烛台未点亮，请移除所有蜡烛(空手点击即可)，并按正确顺序重新放置并点燃。"
+        },
+        {
+            "type": "crafting",
+            "title": "光明节烛台",
+            "recipe": "merrymaking:menorah"
+        }
+    ]
+}

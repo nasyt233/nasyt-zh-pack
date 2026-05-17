@@ -1,0 +1,56 @@
+{
+    "name": "热源系统",
+    "icon": "pneumaticcraft:vortex_tube",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)静态热源/$指与机器相邻时能向其添加或移除热量的方块与流体。当热量增减过量时，它们可能转化为其他方块或流体。需注意热量增减数据存储于外部系统，故破坏/替换方块以重置热量并非有效策略。"
+        },
+        {
+            "type": "text",
+            "title": "原版热源",
+            "text": "以下原版方块与流体可作为静态热源:$(li)空气$(li)冰/浮冰/蓝冰$(li)雪$(li)火把$(li)火焰(会熄灭)$(li)岩浆块(冷却成地狱岩)$(li)水(可能冻结或蒸发)$(li)熔岩(冷却成黑曜石)$(li)营火(会熄灭)"
+        },
+        {
+            "type": "text",
+            "title": "模组热源",
+            "text": "下列模组方块亦可作为特性各异的静态热源:$(li)IC2蒸汽与过热蒸汽$(li)IC2冷却液与高温冷却液$(li)IC2及沉浸工程铀块$(li)夸克模组烈焰灯$(li)夸克模组硫磺石与永冻冰$(li)自然模组炽热沙$(li)所有模组流体均具热特性(温度由模组定义)"
+        },
+        {
+            "type": "text",
+            "title": "添加自定义热源",
+            "text": "(面向整合包作者)所有方块热属性均通过数据包定义。您可在$(thing)data/<模组ID>/pneumaticcraft/block_heat_properties/$路径添加JSON文件，以创建自定义定义或覆盖/移除默认定义。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:vortex_tube",
+            "text": "$(l:machines/vortex_tube)涡流管/$属于$(thing)动态热源/$，能将$(l:base_concepts/pressure)压力/$直接转化为冷热能。建议在涡流管闲置侧安装$(l:machines/heat_sink)散热片/$以提升效率。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:heat_frame",
+            "text": "$(l:semiblocks/heat_frame)热框架/$是可加热(或冷冻)任意容器内物品的装置。注意热框架无法直接从$(thing)静态热源/$吸收热量，但可通过侧置$(l:machines/heat_pipe)热导管/$传递热能。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:heat_sink",
+            "text": "$(l:machines/heat_sink)散热片/$能高效将其附着方块的热量(或冷能)消散至大气中。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:heat_pipe",
+            "text": "$(l:machines/heat_pipe)热导管/$由压缩铁制成的绝缘核心，可在方块间传递热量且不与相邻气液方块产生热交换。相比使用$(item)压缩铁块/$传热更紧凑经济。散热片亦可直接附着于热导管。"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:furnace",
+            "text": "当原版$(item)熔炉/$连接动态热源(如$(l:machines/vortex_tube)涡流管/$或产热设备$(l:compressors/advanced_air_compressor)高级空气压缩机/$)时，熔炉将消耗热量“充当燃料"
+        },
+        {
+            "type": "text",
+            "title": "熔炉(续)",
+            "text": "该熔炉的「燃料注入」功能将在100°C时启动，温度越高效率越快。在熔炉周围放置多个热源可增强加热效果。$(p)此加热效果同样适用于原版$(item)高炉/$与$(item)烟熏炉/$。"
+        }
+    ]
+}

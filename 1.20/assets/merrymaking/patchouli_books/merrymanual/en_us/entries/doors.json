@@ -1,0 +1,30 @@
+{
+    "name": "装饰门",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:doors",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/door.png"
+            ],
+            "text": "装饰云杉木门！"
+        },
+        {
+            "type": "spotlight",
+            "item": "merrymaking:oak_wreath_lights_white_door",
+            "text": "要给任意原版门添加花环，请在合成台中将门与花环组合。$(br2)悬挂发光花环的门也会散发光亮。"
+        },
+        {
+            "type": "crafting",
+            "title": "带花环的门",
+            "recipe": "merrymaking:spruce_wreath_door",
+            "recipe2": "merrymaking:cherry_wreath_lights_white_door"
+        },
+        {
+            "type": "crafting",
+            "title": "带花环的门",
+            "recipe": "merrymaking:dark_oak_wreath_lights_multi_door"
+        }
+    ]
+}

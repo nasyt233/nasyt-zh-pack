@@ -1,0 +1,47 @@
+{
+    "name": "印刷电路板",
+    "icon": "pneumaticcraft:printed_circuit_board",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)印刷电路板/$(PCB)是高级机械与工具的核心组件。制作$(item)PCB/$需分步进行:$(p)首先按图示在$(l:manufacturing/pressure_chamber)压力室/$制作$(item)空白电路板/$，后续有两种加工方案(见下页)。"
+        },
+        {
+            "type": "pneumaticcraft:pressure_chamber",
+            "recipe": "pneumaticcraft:pressure_chamber/empty_pcb"
+        },
+        {
+            "type": "text",
+            "title": "方案一",
+            "text": "此为初始唯一方案，若无自动化加热设备则效率较低:将$(item)空白电路板/$置于$(l:manufacturing/uv_light_box)紫外线照射盒/$曝光，再放入$(l:manufacturing/etching_tank)蚀刻槽/$进行化学处理，最终获得$(item)未组装电路板/$。"
+        },
+        {
+            "type": "blasting",
+            "title": "报废电路板回收",
+            "recipe": "pneumaticcraft:empty_pcb_from_failed_pcb",
+            "text": "若$(item)空白电路板/$未在$(l:manufacturing/uv_light_box)紫外线照射盒/$中100%曝光，蚀刻过程可能失败；$(item)报废电路板/$可置于$(item)高炉/$中回收。"
+        },
+        {
+            "type": "spotlight",
+            "title": "方案二",
+            "item": "pneumaticcraft:assembly_controller",
+            "text": "解锁$(l:manufacturing/assembly_system)装配系统/$后，可使用$(item)装配程序:激光/$将$(item)空白电路板/$直接转化为$(item)未组装电路板/$。此方案无需紫外线曝光或蚀刻槽处理。"
+        },
+        {
+            "type": "text",
+            "title": "方案二(续)",
+            "text": "$(p)装配系统是生产$(item)未组装电路板/$的高效便捷方案；但若配备完善的自动化加热设备，$(thing)紫外线照射盒/蚀刻槽/$组合方案速度更快，尤其适用于批量生产PCB。"
+        },
+        {
+            "type": "pneumaticcraft:assembly_system",
+            "recipe": "pneumaticcraft:assembly/unassembled_pcb"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:printed_circuit_board",
+            "text": "最后，你可以添加一些$(l:components/capacitor)电容器/$和$(l:components/transistor)晶体管/$来组装完整的$(item)印刷电路板/$！"
+        }
+    ]
+}

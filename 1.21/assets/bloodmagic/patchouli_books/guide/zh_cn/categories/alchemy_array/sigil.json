@@ -1,0 +1,7 @@
+{
+  "name": "印记",
+  "description": "$(item)印记$()是使用 $(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)炼金矩阵$()、某种形式的 $(item)试剂$() 和一块 $(l:bloodmagic:altar/slates)板岩$()制成的。它们会从你的 $(l:bloodmagic:altar/soul_network)灵魂网络$() 中汲取 $(blood)LP$()，以执行各种有用的任务。",
+  "icon": "bloodmagic:divinationsigil",
+  "parent": "bloodmagic:alchemy_array",
+  "sortnum": 1
+}

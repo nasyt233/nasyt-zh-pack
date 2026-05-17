@@ -1,0 +1,19 @@
+{
+    "name": "空气符文",
+    "icon": "bloodmagic:airsigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "将你朝面对的方向抛出，每次使用消耗$(blood)50 LP$()。注意:这不会提供任何缓降效果，因此落地时要小心！这是一个快速移动的好方法，尽管有些风险。许多粗心的法师在乡村上空飞行数英里时，因$(l:bloodmagic:altar/soul_network)灵魂网络$()中的$(blood)LP$()耗尽而丧命。"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Air Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_air",
+            "array.heading": "Air Sigil",
+            "array.recipe": "bloodmagic:array/airsigil",
+            "array.text": "$(italic)I feel lighter already...$()"
+        }
+    ]
+}

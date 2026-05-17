@@ -1,0 +1,21 @@
+{
+    "name": "加压刷怪器",
+    "icon": "pneumaticcraft:pressurized_spawner",
+    "category": "pneumaticcraft:spawning",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)加压刷怪器/$是通过$(l:base_concepts/pressure)压力/$生成生物的强力设备，无视光照等级与玩家距离，可通过红石信号启停。$(p)使用时需要放置内含生物精华的$(l:spawning/spawner_core)刷怪核心/$并提供至少10巴的压力。"
+        },
+        {
+            "type": "text",
+            "text": "当核心含多种生物精华时，每次会随机选择生成目标。例如:若核心含50%僵尸、25%苦力怕及25%空槽，则每次生成时有50%概率出僵尸，25%出苦力怕，25%无产出。$(p)空槽仍会消耗空气，故含空槽的核心效率较低(但含有50%稀有生物概率的核心仍胜于无核心...)"
+        },
+        {
+            "type": "crafting",
+            "text": "合成加压刷怪器",
+            "recipe": "pneumaticcraft:pressurized_spawner"
+        }
+    ]
+}

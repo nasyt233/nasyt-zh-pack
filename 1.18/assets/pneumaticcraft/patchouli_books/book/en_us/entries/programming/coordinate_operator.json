@@ -1,0 +1,27 @@
+{
+    "name": "坐标运算符部件",
+    "icon": "pneumaticcraft:textures/progwidgets/coordinate_operation_plus_minus.png",
+    "category": "pneumaticcraft:widget_other",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)坐标运算器/$部件用于定义和/或操作$(l:programming/variables)变量/$，以实现某些高级无人机功能。该部件需连接一个或多个$(l:programming/coordinate)坐标/$部件以定义运算值，并对连接的部件执行指定算术运算(通过部件GUI界面设定)。"
+        },
+        {
+            "type": "text",
+            "text": "可用运算方式:$(li)$(bold)加法/减法/$:将右侧部件数值相加，并减去左侧部件数值$(li)$(bold)乘法/除法/$:将右侧部件数值相乘，再除以左侧部件数值$(li)$(bold)最小值/最大值/$:取右侧部件的最大X/Y/Z值，再取左侧部件数值与该最大值的较小值"
+        },
+        {
+            "type": "text",
+            "text": "最终结果将存储于$(l:programming/variables)变量/$中(变量名在坐标运算器GUI界面输入)。通过该$(thing)变量/$可后续调用坐标:$(li)在$(l:programming/area)区域/$部件中，可使用$(thing)变量/$名替代GPS坐标$(li)可通过$(l:programming/condition_coordinate)坐标条件/$部件对$(thing)变量/$进行检测"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/coordinate_operation_plus_minus.png"
+            ],
+            "text": "$(italic)坐标运算器部件/$"
+        }
+    ]
+}

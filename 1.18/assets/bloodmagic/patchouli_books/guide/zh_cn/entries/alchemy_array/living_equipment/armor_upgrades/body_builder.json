@@ -1,0 +1,15 @@
+{
+  "name": "强劲身躯",
+  "icon": "minecraft:cooked_beef",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "效果：提供击退抗性和额外生命值。上限为 100% 击退抗性和 10 半颗红心的生命值。$(br2)训练方式：进食食物。$(br2)等级上限：5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:knockback_resist"
+    }
+  ]
+}

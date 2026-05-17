@@ -1,0 +1,17 @@
+{
+    "name": "溶解室",
+    "icon": "industrialforegoing:dissolution_chamber",
+    "category": "industrialforegoing:basics",
+    "sortnum": 6,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于合成材料的强力机器，最多可处理$(6)8$()个物品和/或$(6)1$()种流体。该机器可产出物品和/或流体。$(br2)所有配方均为无序合成，原料可放置于任意槽位。$(br2)存在有效配方时，机器将锁定所有槽位以防止继续放入物品。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:dissolution_chamber"
+        }
+    ]
+}

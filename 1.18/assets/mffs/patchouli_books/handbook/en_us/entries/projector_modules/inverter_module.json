@@ -1,0 +1,18 @@
+{
+    "name": "反相模块",
+    "icon": "mffs:inverter_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:inverter_module",
+            "link_recipe": true,
+            "text": "$(5)反相模块$()可置于$(l:mffs:machines/projector)力场投影仪$()的矩阵槽位，通过内外翻转投射形状，生成实心力场区域。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:inverter_module",
+            "text": "合成$(5)反相模块$()。"
+        }
+    ]
+}

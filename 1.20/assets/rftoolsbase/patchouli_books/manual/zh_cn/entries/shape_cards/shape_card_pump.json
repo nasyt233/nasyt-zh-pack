@@ -1,0 +1,12 @@
+{
+  "name": "液泵卡",
+  "icon": "rftoolsbuilder:shape_card_pump",
+  "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "text",
+      "text": "液泵卡可用于让建筑机为采石场抽液"
+    }
+  ]
+}

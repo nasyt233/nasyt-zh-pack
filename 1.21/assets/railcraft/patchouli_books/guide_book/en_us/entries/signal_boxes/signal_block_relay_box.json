@@ -1,0 +1,15 @@
+{
+    "name": "信号区段中继盒",
+    "icon": "railcraft:signal_block_relay_box",
+    "category": "railcraft:signal_boxes",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "信号区段中继盒最多可连接两个信号牌或其他中继盒，既能作为信号区段终点，亦可充当延伸器。作为延伸器使用时，可使信号区段沿拐角延伸并保持整体功能统一。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "该中继盒还可配置为红石信号发射器(控制器模式)，并能像信号接收盒那样毗邻信号控制器盒与信号电容盒安装。"
+        }
+    ]
+}

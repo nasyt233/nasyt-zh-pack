@@ -1,0 +1,12 @@
+{
+    "name": "船舶探测器",
+    "icon": "littlelogistics:vessel_detector",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:vessel_detector",
+            "text": "当船舶进入指定方向3格范围内时发出红石信号。需要直线水域环境。"
+        }
+    ]
+}

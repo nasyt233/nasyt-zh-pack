@@ -1,0 +1,18 @@
+{
+  "name": "已开镶孔",
+  "icon": "bloodmagic:soulsnare",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "flag": "mod:curios",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "为玩家添加 $(thing)束灵盔甲槽$() 饰品栏，可用于放置兼容的 $(6)血魔法$() 物品。$(br2)此升级无法通过训练获得，只能合成。默认情况下，每本 $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)升级册$() 会额外增加一个槽位。"
+    },
+    {
+      "type": "bloodmagic:crafting_upgrade_alchemy_table",
+      "a.heading": "镶嵌著作",
+      "a.recipe": "bloodmagic:alchemytable/curios_upgrade",
+      "b.upgrade": "bloodmagic:curios_socket"
+    }
+  ]
+}

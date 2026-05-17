@@ -1,0 +1,19 @@
+{
+    "name": "流体模块Mk2",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:fluid_module_2",
+    "pages": [
+        {
+            "type": "text",
+            "text": "与$(l:modules/fluid_1)流体模块Mk1/$类似，当缓冲区存在含流体物品时，本模块可实现流体输入输出。但其最大作用距离提升至12格(装配$(l:augments/range_up)距离增强组件/$可达24格)。"
+        },
+        {
+            "type": "text",
+            "text": "对任意方块$(thing)潜行右键/$可设定目标位置。$(p)目标方块不必是流体储罐:设定模块目标后若破坏该方块，模块仍能向该位置倾倒整桶流体。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:fluid_module_2"
+        }
+    ]
+}

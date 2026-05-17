@@ -1,0 +1,28 @@
+{
+    "name": "甘油",
+    "icon": "pneumaticcraft:glycerol",
+    "category": "pneumaticcraft:renewables",
+    "advancement": "pneumaticcraft:ethanol",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)甘油/$是生产$(l:renewables/biodiesel)生物柴油/$的副产品，但其本身亦是极具价值的物质，具体用途详见后续页面。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:bandage",
+            "text": "$(thing)绷带/$可快速恢复3点生命值。需注意“快速“非“瞬时“:需右键按住2秒进行包扎，且每次使用后有8秒冷却时间。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
+            "text": "产量是直接使用$(thing)糖/$的两倍，何乐而不为？这将节省您宝贵的$(l:components/lubricant)润滑液/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:furnace",
+            "title": "作为燃料",
+            "text": "$(thing)甘油/$也可作为高效燃料，其燃烧值相当于4块$(thing)木板/$或半块$(thing)煤炭/$。"
+        }
+    ]
+}

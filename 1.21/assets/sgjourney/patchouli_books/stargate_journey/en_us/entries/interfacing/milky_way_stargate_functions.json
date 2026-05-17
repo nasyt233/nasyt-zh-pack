@@ -1,0 +1,12 @@
+{
+    "name": "银河系星门功能",
+    "icon": "sgjourney:milky_way_stargate",
+    "sortnum": 5,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

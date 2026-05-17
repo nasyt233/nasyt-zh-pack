@@ -1,0 +1,17 @@
+{
+  "name": "缺陷发电机",
+  "icon": "industrialforegoing:pitiful_generator",
+  "category": "industrialforegoing:generators",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "一台效率极低的发电机，会消耗煤炭等可燃燃料。$(br2)它的效率低到即使机器的能量缓冲器已满，仍会继续消耗燃料。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:pitiful_generator"
+    }
+  ]
+}

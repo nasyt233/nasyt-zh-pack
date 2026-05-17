@@ -1,0 +1,36 @@
+{
+    "name": "金字塔模式",
+    "icon": "mffs:pyramid_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:pyramid_mode",
+            "link_recipe": true,
+            "text": "默认情况下，$(2)金字塔模式$()会将投影仪设置为生成金字塔状的力场。金字塔形状的厚度取决于其尺寸。每个$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()可使力场在所有方向扩大1格。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:pyramid_mode",
+            "text": "合成$(2)金字塔模式$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调整",
+            "text": "将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入带方向箭头的物品槽会产生不同效果:放入左/右/前/后物品槽时，力场会在两个相反方向同时扩大1格；放入上/下物品槽时，力场仅在该方向扩大1格。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "例如:要使力场高度增加1格，将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入指向GUI界面左上角或右上角的方向箭头物品槽。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/pyramid_mode.png"
+            ],
+            "border": true,
+            "title": "投影效果",
+            "text": "正在投影经过缩放的$(2)金字塔模式$()力场。"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "能量缓存器部件",
+    "description": "能量缓存器由下列部件构成。",
+    "icon": "bigreactors:energizercontroller",
+    "parent": "bigreactors:energizer",
+    "sortnum": 6
+}

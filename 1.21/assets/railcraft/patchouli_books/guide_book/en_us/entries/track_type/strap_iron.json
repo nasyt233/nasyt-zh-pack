@@ -1,0 +1,15 @@
+{
+    "name": "束铁轨道",
+    "icon": "railcraft:strap_iron_track",
+    "category": "railcraft:track_type",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "束铁轨道(或称木质轨道类型)的特点是极限速度极低——仅为铁轨的30%。此类轨道由木质轨道和木质轨床制成。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "束铁轨道比铁轨消耗更少的铁锭，但略多木材和杂酚油。通常建议在铁锭短缺时建造此类轨道。其他推荐用途包括观光路线和精密计时应用场景。"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "卷帘",
+    "icon": "sushigocrafting:roller",
+    "category": "sushigocrafting:using_tools",
+    "sortnum": 4,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "寿司卷帘是制作寿司时最重要的工具。要正确使用卷帘并制作最佳料理，您需要先进行练习。$(br2)制作寿司卷时，工具提示会显示完美重量的区间范围，达成完美卷制可获得更优的食物属性与效果。"
+        },
+        {
+            "type": "text",
+            "text": "使用卷帘时，先选定寿司种类，将食材放入对应槽位，调整食材用量，随后多次左键点击卷帘即可完成制作。$(br2)您无需记忆完美重量——卷帘会自动显示您已解锁的完美重量参数。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "sushigocrafting:roller"
+        }
+    ]
+}

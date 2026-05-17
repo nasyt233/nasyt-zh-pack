@@ -1,0 +1,23 @@
+{
+    "name": "隐秘领域边缘",
+    "icon": "bloodmagic:simplekey",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "隐秘领域边缘",
+            "multiblock_id": "bloodmagic:simple_dungeon",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner)仪式测定杖$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "simple_dungeon",
+            "text_overrides": [
+                [
+                    "Demon Realm",
+                    "thing"
+                ]
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "name": "原油",
+    "icon": "pneumaticcraft:oil_bucket",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)中唯一自然生成的资源是$(thing)原油/$。其生成机制类似湖泊，但油矿更常深藏地下而非地表。因此强烈建议使用$(l:tools/seismic_sensor)地震传感器/$等工具辅助勘探。"
+        },
+        {
+            "type": "text",
+            "text": "原油有两大用途:通过$(l:manufacturing/refinery)精炼/$制成高品质燃料(用于$(l:compressors/liquid_compressor)液体压缩机/$)，以及制造$(l:components/plastic)塑料/$与$(l:components/lubricant)润滑剂/$。$(p)$(item)塑料/$广泛用于$(pncr)配方，$(item)润滑剂/$则是制作$(l:base_concepts/upgrades#speed)速度升级/$的必备材料。"
+        },
+        {
+            "type": "text",
+            "text": "发现原油后需进行开采运输。推荐使用$(l:machines/gas_lift)气举机/$开采，其他模组的流体泵亦可使用。若开采点远离基地，前期可采用$(l:machines/tanks)小型储罐/$运输——其容量达32，000mB且破坏时保留内容物(气举机本身也可临时储运)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/oil_pumping.png"
+            ],
+            "text": "$(italic)使用气举机抽取原油，上方配置液体漏斗/$"
+        },
+        {
+            "type": "text",
+            "title": "模组兼容性",
+            "text": "添加$(thing)原油/$的模组不限于$(pncr)(如$(thing)建筑工艺/$与$(thing)沉浸石油/$)。$(p)根据世界生成设置，$(pncr)原油可能不生成，但$(l:manufacturing/refinery)精炼厂/$可处理其他模组的「原油」流体。"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "性能",
+    "icon": "productivebees:upgrade_time",
+    "category": "productivebees:misc",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "如果设置不当，这个模组的一些功能可能会占用大量资源。本节将提供一些建议，帮助您充分利用蜜蜂而不拖慢您的电脑。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "蜜蜂作为世界中的实体而不仅仅是方块或物品，自然会占用更多资源。实体的一个主要资源消耗者是路径计算和AI，而蜜蜂在这方面表现不佳。为了防止不必要的AI计算，确保所有蜜蜂都有居住地和所需的花块。同时，将蜜蜂关在一个不太大的围栏中，否则它们会开始游荡。或者，您可以在蜂箱中使用模拟器升级来防止蜜蜂实体出现在世界中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "另一个资源消耗者可能是离心机中的蜂巢渲染。如果您运行许多离心机，考虑关闭蜂巢渲染。该选项可以在config/productivebees-client.toml中找到。"
+        }
+    ]
+}

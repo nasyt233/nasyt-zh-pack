@@ -1,0 +1,24 @@
+{
+    "name": "考古学",
+    "icon": "sgjourney:archeology_table",
+    "sortnum": 1,
+    "category": "sgjourney:getting_started",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "1. 找到一个Goa'uld神庙。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "2. 在Goa'uld神庙内部会有一个存放黄金偶像的房间，拿走它。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "3. 使用黄金偶像制作考古桌"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "4. 将考古桌放置在村民附近，该村民将变为考古学家"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "创建维度卡",
+  "description": "你可以使用维度卡工作台和知识持有器来制作维度卡",
+  "parent": "rftoolsbase:category_rftoolsdimensions",
+  "icon": "rftoolsdim:empty_dimlet",
+  "sortnum": 10
+}

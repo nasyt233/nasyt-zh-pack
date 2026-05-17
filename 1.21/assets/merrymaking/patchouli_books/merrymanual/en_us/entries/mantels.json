@@ -1,0 +1,94 @@
+{
+    "name": "欢乐壁炉架",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:mantels",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "寒夜依偎在精美壁炉旁。这些欢乐壁炉架可自由装饰，最适合围炉啜饮热可可。$(br2)壁炉架占地3x3x1方块，以放置点为中心生成。$(br2)继续阅读了解装饰方法..."
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "欢乐壁炉架",
+            "multiblock": {
+                "mapping": {
+                    "A": "merrymaking:oak_mantel[facing=west,section=0]",
+                    "B": "merrymaking:oak_mantel[facing=west,section=1]",
+                    "C": "merrymaking:oak_mantel[facing=west,section=2]",
+                    "D": "merrymaking:oak_mantel[facing=west,section=3]",
+                    "E": "merrymaking:oak_mantel[facing=west,section=4]"
+                },
+                "pattern": [
+                    [
+                        "DCB"
+                    ],
+                    [
+                        "E0A"
+                    ]
+                ],
+                "symmetrical": true
+            }
+        },
+        {
+            "type": "patchouli:text",
+            "text": "欢乐壁炉架可通过点击各区域添加任意类型的水平花环饰带和/或长袜装饰。$(br2)在两端形成转角时，只需放置同款花环的第二段。$(br2)徒手点击壁炉架可移除装饰物。$(br2)继续查看合成配方..."
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "壁炉架装饰指南",
+            "multiblock": {
+                "mapping": {
+                    "A": "merrymaking:oak_mantel[facing=west,section=0,type=garland]",
+                    "B": "merrymaking:oak_mantel[corner=true,facing=west,section=1,type=garland,stocking=true]",
+                    "C": "merrymaking:oak_mantel[facing=west,section=2,type=garland,stocking=true]",
+                    "D": "merrymaking:oak_mantel[corner=true,facing=west,section=3,type=garland,stocking=true]",
+                    "E": "merrymaking:oak_mantel[facing=west,section=4,type=garland]"
+                },
+                "pattern": [
+                    [
+                        "DCB"
+                    ],
+                    [
+                        "E0A"
+                    ]
+                ],
+                "symmetrical": true
+            }
+        },
+        {
+            "type": "text",
+            "text": "欢乐壁炉架提供原版所有木材颜色变种。如图所示，可用4块木板和3个半砖合成。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:oak_mantel",
+            "text": "继续了解壁炉架装饰物..."
+        },
+        {
+            "type": "text",
+            "text": "特定装饰方块专为欢乐壁炉架顶部设计:$(br) $(li)烛台装饰 $(li)姜饼屋装饰 $(li)灯笼配一品红装饰 $(li)圣诞树装饰 $(li)灯笼配彩球装饰 $(li)喜悦装饰"
+        },
+        {
+            "type": "text",
+            "text": "因点击装饰中的壁炉架会移除部件，放置壁炉架装饰块时需使用潜行点击。"
+        },
+        {
+            "type": "crafting",
+            "title": "壁炉架装饰物",
+            "recipe": "merrymaking:mantel_deco_candles",
+            "recipe2": "merrymaking:mantel_deco_gbhouse"
+        },
+        {
+            "type": "crafting",
+            "title": "壁炉架装饰物",
+            "recipe": "merrymaking:mantel_deco_lantern",
+            "recipe2": "merrymaking:mantel_deco_tree"
+        },
+        {
+            "type": "crafting",
+            "title": "壁炉架装饰物",
+            "recipe": "merrymaking:mantel_deco_ball",
+            "recipe2": "merrymaking:mantel_deco_joy"
+        }
+    ]
+}

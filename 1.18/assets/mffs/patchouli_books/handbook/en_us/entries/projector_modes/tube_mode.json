@@ -1,0 +1,32 @@
+{
+    "name": "管道模式",
+    "icon": "mffs:tube_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:tube_mode",
+            "link_recipe": true,
+            "text": "默认情况下，$(2)管道模式$()会将投影仪设置为生成方形管状(四棱柱)且厚度精确为1格的力场。管道状力场由四个沿水平面延伸的实心面组成，投影仪的前后面代表力场管道的开口面。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:tube_mode",
+            "text": "合成$(2)管道模式$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调整",
+            "text": "将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入带方向箭头的物品槽时，力场仅在该方向扩大1格。例如:要使力场高度增加1格，将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入指向GUI界面左上角或右上角的方向箭头物品槽。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/tube_mode.png"
+            ],
+            "border": true,
+            "title": "投影效果",
+            "text": "正在投影经过缩放的$(2)管道模式$()力场。"
+        }
+    ]
+}

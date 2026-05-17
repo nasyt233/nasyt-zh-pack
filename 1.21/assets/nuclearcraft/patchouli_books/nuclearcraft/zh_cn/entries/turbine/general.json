@@ -1,0 +1,113 @@
+{
+  "name": "基本信息",
+  "icon": "nuclearcraft:turbine_controller",
+  "category": "nuclearcraft:turbine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "casing",
+      "type": "blocks/2",
+      "header": "涡轮机外壳",
+      "block1": "nuclearcraft:turbine_glass",
+      "block2": "nuclearcraft:turbine_casing",
+      "text": "涡轮机的内部组件必须容纳在一个长方体内。涡轮机的边缘必须由 $(thing)涡轮外壳$() 构成，而涡轮机的墙面可以由 $(thing)涡轮机玻璃$()、涡轮外壳，或两者共同构成。"
+    },
+    {
+      "anchor": "controller",
+      "type": "blocks/1",
+      "header": "涡轮机控制器",
+      "block": "nuclearcraft:turbine_controller",
+      "text": "没有控制器，涡轮机多方块结构将无法成型。它的 GUI 会显示有关涡轮机的信息，例如相关组件统计的平均值。"
+    },
+    {
+      "anchor": "port",
+      "type": "blocks/1",
+      "header": "涡轮机端口",
+      "block": "nuclearcraft:turbine_port",
+      "text": "用于将流体和能量传入或传出涡轮机的涡轮机端口。该端口可配置为输入或输出流体和能量，也可用于红石控制和电脑。"
+    },
+    {
+      "anchor": "coils",
+      "type": "blocks/2",
+      "block1": "nuclearcraft:turbine_copper_coil,nuclearcraft:turbine_magnesium_coil,nuclearcraft:turbine_silver_coil,nuclearcraft:turbine_gold_coil,nuclearcraft:turbine_beryllium_coil,nuclearcraft:turbine_aluminum_coil",
+      "header": "线圈",
+      "text": "$(thing)线圈$()用于将转子的动能转换为能量。所有线圈都有不同的效率和放置规则"
+    },
+    {
+      "anchor": "simple_turbine",
+      "header": "简易涡轮机",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "W": "nuclearcraft:turbine_casing",
+          "G": "nuclearcraft:turbine_glass",
+          "L": "nuclearcraft:turbine_steel_rotor_blade",
+          "N": "nuclearcraft:turbine_controller[facing=north]",
+          "P": "nuclearcraft:turbine_port[facing=north]",
+          "M": "nuclearcraft:turbine_magnesium_coil",
+          "B": "nuclearcraft:turbine_beryllium_coil",
+          "K": "nuclearcraft:turbine_rotor_shaft",
+          "R": "nuclearcraft:turbine_bearing"
+        },
+        "pattern": [
+          [
+            "WWWWW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WWWWW"
+          ],
+          [
+            "WBMBW",
+            "P L G",
+            "G L G",
+            "N L G",
+            "G L G",
+            "P L G",
+            "WBMBW"
+          ],
+          [
+            "WMRMW",
+            "GLKLG",
+            "GLKLG",
+            "GLKLG",
+            "GLKLG",
+            "GLKLG",
+            "WMRMW"
+          ],
+          [
+            "WBMBW",
+            "G L G",
+            "G L G",
+            "G L G",
+            "G L G",
+            "G L G",
+            "WBMBW"
+          ],
+          [
+            "WWWWW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WGGGW",
+            "WWWWW"
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     ",
+            "     "
+          ]
+        ],
+        "symmetrical": true
+      },
+      "text": "这是一个简单的涡轮机设计。它有 1 个燃料单元和 1 条辐照线路。作为涡轮机的起步方案，它是个不错的选择。这个涡轮机最适合使用的燃料是 HEU-235。"
+    }
+  ]
+}

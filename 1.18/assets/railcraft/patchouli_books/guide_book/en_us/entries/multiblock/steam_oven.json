@@ -1,0 +1,16 @@
+{
+    "name": "蒸汽熔炉",
+    "icon": "railcraft:steam_oven",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "蒸汽熔炉为2x2x2结构，通入蒸汽后可自动烹饪物品。它能在256游戏刻(12.8秒)内同时烹饪多达9件物品！"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "蒸汽熔炉",
+            "multiblock_id": "railcraft:steam_oven"
+        }
+    ]
+}

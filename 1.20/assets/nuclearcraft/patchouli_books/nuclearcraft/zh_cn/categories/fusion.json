@@ -1,0 +1,7 @@
+{
+  "name": "核聚变场",
+  "description": "$(l)让原子聚变，只为乐趣与至高荣耀。",
+  "icon": "nuclearcraft:fusion_core",
+  "parent": "nuclearcraft:multiblocks",
+  "sortnum": 1
+}

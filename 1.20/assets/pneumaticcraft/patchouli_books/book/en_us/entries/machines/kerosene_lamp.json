@@ -1,0 +1,25 @@
+{
+    "name": "煤油灯",
+    "icon": "pneumaticcraft:kerosene_lamp",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:refinery",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)煤油灯/$是一种强效光源，其燃料正如您所料——$(l:manufacturing/refinery)煤油/$。它类似于您可能熟悉的远程光源，例如$(thing)神秘时代的奥术灯/$。$(p)$(italic)技术上，此灯可使用任何可燃燃料，但煤油在此灯中的效率远超其他燃料(包括液化石油气)。/$"
+        },
+        {
+            "type": "text",
+            "text": "$(item)煤油灯/$的默认照明范围为10格。但可通过图形界面调整至最大30格。请注意:范围越大，燃料消耗将按平方增长。因此当范围翻倍时，燃料消耗量将变为4倍！$(p)不过该灯仅消耗少量燃料。使用1000毫桶煤油且保持默认10格范围时，煤油灯可持续运行约$(ttcolor)$(t:灯的效能可通过模组配置修改:参见'D:keroseneLampFuelEfficiency')40真实分钟/$。"
+        },
+        {
+            "type": "text",
+            "text": "$(item)煤油灯/$可像大多数$(pncr)方块一样受$(thing)红石/$控制。除常规开关模式外，还具有$(bold)信号插值/$模式。此模式将(如其名所示)根据信号强度动态调整照明范围。$(p)例如:假设默认最大范围10格，当施加强度为8(满格为15)的$(#f00)红石信号/$时，照明范围将变为5格。"
+        },
+        {
+            "type": "crafting",
+            "text": "煤油灯的合成配方",
+            "recipe": "pneumaticcraft:kerosene_lamp"
+        }
+    ]
+}

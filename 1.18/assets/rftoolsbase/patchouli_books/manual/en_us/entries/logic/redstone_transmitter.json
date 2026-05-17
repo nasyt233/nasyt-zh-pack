@@ -1,0 +1,15 @@
+{
+    "name": "红石发射器",
+    "icon": "rftoolsutility:redstone_transmitter",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此方块在收到红石信号时，会通过特定信道无线发送信号。需配合红石接收器使用。放置时将自动创建新信道，右键点击其他发射器或接收器可链接至现有信道。"
+        },
+        {
+            "type": "text",
+            "text": "使用$(l:rftoolsutility:logic/redstone_receiver)红石接收器$(/l)接收信号。$(br2)通过GUI界面可为信道命名以便识别"
+        }
+    ]
+}

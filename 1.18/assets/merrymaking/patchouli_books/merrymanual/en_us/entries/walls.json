@@ -1,0 +1,23 @@
+{
+    "name": "墙",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:fences",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:brick_garland_wall",
+            "text": "所有原版墙方块都能用花彩装饰。$(br2)只需在工作台上将墙与你选择的花彩组合即可。"
+        },
+        {
+            "type": "crafting",
+            "title": "带花彩的墙",
+            "recipe": "merrymaking:andesite_wall_garland",
+            "recipe2": "merrymaking:stone_brick_wall_garland_white"
+        },
+        {
+            "type": "crafting",
+            "title": "带花彩的墙",
+            "recipe": "merrymaking:sandstone_wall_garland_multi"
+        }
+    ]
+}

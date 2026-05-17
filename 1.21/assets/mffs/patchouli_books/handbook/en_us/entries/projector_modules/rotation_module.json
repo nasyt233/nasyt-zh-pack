@@ -1,0 +1,18 @@
+{
+    "name": "旋转模块",
+    "icon": "mffs:rotation_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:rotation_module",
+            "link_recipe": true,
+            "text": "$(5)旋转模块$()可置于$(l:mffs:machines/projector)力场投影仪$()的场槽位，用于旋转投射力场。通过在对应轴向槽位安装模块，可控制力场绕x/y/z轴旋转:$(li)东/西 - 调节偏航角$(li)上/下 - 调节俯仰角$(li)南/北 - 调节翻滚角$()"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:rotation_module",
+            "text": "合成$(5)旋转模块$()。"
+        }
+    ]
+}

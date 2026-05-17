@@ -1,0 +1,19 @@
+{
+    "name": "能量机车",
+    "icon": "littlelogistics:energy_locomotive",
+    "category": "littlelogistics:trains",
+    "pages": [
+        {
+            "type": "patchouli:entity",
+            "entity": "littlelogistics:energy_locomotive",
+            "scale": 0.4,
+            "offset": 0.5,
+            "text": "使用Forge能量驱动的机车，停靠$(l:vessel_charger)载具充电器$()时可补充能量。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:energy_locomotive",
+            "text": "机车设有额外能量物品槽位，当机车中途耗尽能量需紧急充电时此设计尤为实用。"
+        }
+    ]
+}

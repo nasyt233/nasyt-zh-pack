@@ -1,0 +1,27 @@
+{
+    "name": "记忆棒",
+    "icon": "pneumaticcraft:memory_stick",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "一个 $(item)记忆棒/$ 是一个有用的手持设备，用于提取、存储和恢复玩家的经验等级:$(li)$(thing)右键点击/$:将一个经验等级从你自己移动到棒中$(li)$(thing)潜行 + 右键点击/$:将一个经验等级从棒中移动到你自己$(li)$(thing)左键点击/$:切换经验自动吸收，其中任何你收集的经验球都会被棒自动吸收"
+        },
+        {
+            "type": "text",
+            "text": "存储在记忆棒中的经验也可以提取为 $(l:base_concepts/memory_essence)记忆精华/$ 流体。要做到这一点，只需 $(thing)右键点击/$ 任何 $(l:machines/tanks)流体罐/$ 来将经验转移到罐中或从罐中转移(其他Mod的流体罐在这里也应该工作良好)。右键点击一个空罐会尝试将记忆精华从棒转移到罐中；右键点击一个有记忆精华的罐会尝试从罐转移到棒中"
+        },
+        {
+            "type": "text",
+            "title": "饰品",
+            "flag": "mod:curios",
+            "text": "安装了 $(thing)饰品/$ Mod后，你可以将记忆棒存储在任意饰品槽中，以节省背包空间。这在经验自动吸收开启时特别有用"
+        },
+        {
+            "type": "crafting",
+            "text": "制作记忆棒",
+            "recipe": "pneumaticcraft:memory_stick"
+        }
+    ]
+}

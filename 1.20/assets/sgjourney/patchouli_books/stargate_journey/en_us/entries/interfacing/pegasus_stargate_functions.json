@@ -1,0 +1,12 @@
+{
+    "name": "飞马座星门功能",
+    "icon": "sgjourney:pegasus_stargate",
+    "sortnum": 6,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

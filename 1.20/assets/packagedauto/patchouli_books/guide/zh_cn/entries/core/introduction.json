@@ -1,0 +1,19 @@
+{
+  "name": "简介",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:package",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#822)封包自动化/$使用物品的$(thing)封包/$来简化某些合成任务。$(p)首先，你需要使用$(l:core/encoder)封包配方编码器/$为$(l:core/recipe_holder)配方样板存储器/$编码。$(br)然后，你就可以用这些已编码的存储器来告诉$(l:core/packager)打包机/$它们能制作哪些$(l:core/package)配方包/$，而这些封包可以在$(l:core/unpackager)解包机/$中拆开。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:ae2",
+      "title": "AE2集成",
+      "text": "$(#822)封包自动化/$的大部分内容都以与 AE2 集成为设计核心；请查看各机器的词条，以了解连接到$(thing)ME Networks/$后会增加哪些功能。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

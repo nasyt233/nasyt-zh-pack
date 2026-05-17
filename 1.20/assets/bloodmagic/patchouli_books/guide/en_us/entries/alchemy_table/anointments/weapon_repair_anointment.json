@@ -1,0 +1,37 @@
+{
+    "name": "修复药膏",
+    "icon": "bloodmagic:weapon_repair_anointment",
+    "category": "bloodmagic:alchemy_table/anointments",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Repairing Salve",
+            "recipe": "bloodmagic:alchemytable/weapon_repair_anointment",
+            "text": "当工具使用时，修复受损工具1点耐久。$(br2)有效物品:工具、剑。$(br2)应用:常规维护 I(256个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Repairing Salve L",
+            "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_l",
+            "text": "此升级版涂油效果持续时间延长四倍。$(br2)应用:常规维护 I(1024个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Repairing Salve II",
+            "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_2",
+            "text": "此升级版涂油效果在工具受到伤害时，每点伤害修复工具2点耐久。如果这样做会浪费部分修复加成，则不会激活。$(br2)应用:常规维护 II(256个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Repairing Salve XL",
+            "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_xl",
+            "text": "此升级版涂油效果持续时间延长十六倍。$(br2)应用:常规维护 I(4096个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Repairing Salve III",
+            "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_3",
+            "text": "此升级版涂油效果在工具受到伤害时，每点伤害修复工具3点耐久。如果这样做会浪费部分修复加成，则不会激活。$(br2)应用:常规维护 III(256个方块)"
+        }
+    ]
+}

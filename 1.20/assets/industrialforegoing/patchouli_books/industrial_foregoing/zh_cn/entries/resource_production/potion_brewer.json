@@ -1,0 +1,17 @@
+{
+  "name": "自动炼药机",
+  "icon": "industrialforegoing:potion_brewer",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 9,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "一个自动化的原版酿造台。$(br2)当供应 $(6)能量$() 时，它会利用提供的材料酿造药水。$(br)如果内部的 $(6)水$() 容器已装满，空瓶就会被灌装，且其中的水不会被消耗。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:potion_brewer"
+    }
+  ]
+}

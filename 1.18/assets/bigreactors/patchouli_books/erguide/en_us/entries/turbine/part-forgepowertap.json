@@ -1,0 +1,38 @@
+{
+    "name": "Forge能量电源分接头",
+    "icon": "bigreactors:reinforced_turbinepowertapfe_active",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinepowertapfe_active",
+            "link_recipe": true,
+            "title": "Forge能量电源分接头",
+            "text": "Forge能量电源分接头允许您从涡轮机提取能量。$(br2)如其名所示，此电源分接头使用Forge能量$(l:bigreactors:misc/powersystem)能量系统$(/l)输出能量，因此只能连接到与该系统兼容的管道或机器。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每个涡轮机只能使用一个$(l:bigreactors:misc/powersystem)能量系统$(/l)，因此只能使用一种类型的电源分接头来构建单个涡轮机。$(br2)电源分接头有$(l:bigreactors:misc/passiveactiveparts)被动和主动$(/l)两种形式。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic (Passive)",
+            "recipe1": "bigreactors:turbine/basic/passivetap_fe",
+            "title2": "Reinforced (Passive)",
+            "recipe2": "bigreactors:turbine/reinforced/passivetap_fe"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic (Active)",
+            "recipe1": "bigreactors:turbine/basic/activetap_fe",
+            "title2": "Reinforced (Active)",
+            "recipe2": "bigreactors:turbine/reinforced/activetap_fe"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意面(不在框架上)$(br)$(l)变体:$() 全部$(br)$(l)图形界面:$() 否$(br)$(l)能量系统:$() Forge能量"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "name": "自定义模式",
+    "icon": "mffs:custom_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:custom_mode",
+            "link_recipe": true,
+            "text": "$(2)自定义模式$()是所有模式中功能最全面的，它能投射任意形状或结构的力场。当用户定义的方块结构被$(2)自定义模式$()物品分析存储后，投影仪即可生成与原始结构$(9)完全一致$()的力场。通过此方式，力场可被塑造成$(9)任何可建造的形态$()——包括桥梁、房屋，甚至整座堡垒！"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:custom_mode",
+            "text": "合成$(2)自定义模式$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "使用方式",
+            "text": "手持$(2)自定义模式$()物品点击世界中两个方块。这两个(主次)方块将定义可被分析的3D空间。点击每个方块时，其世界坐标将存储为'主坐标'和'次坐标'。潜行状态下使用可令$(2)自定义模式$()物品分析并保存所选两点之间的所有方块。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当投影仪检测到$(2)自定义模式$()物品放入正确槽位时，上方将持续出现随机全息图(此为特性，非漏洞)，表示力场形态与已知模式不匹配。如需设定力场生成位置(相对于投影仪)，请将$(l:mffs:projector_modules/translation_module)$(5)平移模块$()放入方向箭头标记的物品槽。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调整",
+            "text": "与其他投影模式相同，$(2)自定义模式$()力场可分别通过$(l:mffs:projector_modules/rotation_module)$(5)旋转模块$()和$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()进行旋转与缩放。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/custom_mode.png"
+            ],
+            "border": true,
+            "title": "投射效果",
+            "text": "正在投射的$(2)自定义模式$()力场。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/custom_mode_camo.png"
+            ],
+            "border": true,
+            "title": "投射效果",
+            "text": "应用$(l:mffs:projector_modules/camouflage_module)$(5)伪装模块$()后投射的$(2)自定义模式$()力场。"
+        }
+    ]
+}

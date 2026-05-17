@@ -1,0 +1,19 @@
+{
+    "name": "压制之印",
+    "icon": "bloodmagic:sigilofsuppression",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)压制之印$()在按下[$(k:use)]激活后，将暂时消除持有者周围约6格半径内的所有流体。离开目标流体区域片刻后，流体会恢复原状。虽然这能极大简化下界熔岩海的探索，但千万小心——激活时勿跳入深水池！"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Suppression Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_suppression",
+            "array.heading": "Sigil of Suppression",
+            "array.recipe": "bloodmagic:array/suppressionsigil",
+            "array.text": "$(italic)Better than a Void Sigil®!"
+        }
+    ]
+}

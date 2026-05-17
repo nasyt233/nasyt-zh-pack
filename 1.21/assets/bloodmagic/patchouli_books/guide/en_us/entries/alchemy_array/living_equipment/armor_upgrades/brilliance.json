@@ -1,0 +1,17 @@
+{
+    "name": "光辉护体",
+    "icon": "minecraft:diamond",
+    "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Brilliance",
+            "recipe": "bloodmagic:alchemytable/upgrade_brilliance",
+            "text": "效果:提升盔甲防御。上限为+5护甲值与+8韧性。$(br2)训练方式:在炼金台合成活体魔典。每本魔典提升1级。$(br2)最高等级:5"
+        },
+        {
+            "type": "bloodmagic:living_armour_upgrade_table",
+            "upgrade": "bloodmagic:diamond_protect"
+        }
+    ]
+}

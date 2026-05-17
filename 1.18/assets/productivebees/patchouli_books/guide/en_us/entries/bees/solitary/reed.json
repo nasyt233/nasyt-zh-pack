@@ -1,0 +1,19 @@
+{
+    "name": "芦苇蜂",
+    "icon": "productivebees:spawn_egg_reed_bee",
+    "read_by_default": true,
+    "sortnum": 11,
+    "category": "productivebees:bees_solitary",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "芦苇蜂",
+            "text": "[壮无刺蜂]",
+            "anchor": "reed"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:reed_bee"
+        }
+    ]
+}

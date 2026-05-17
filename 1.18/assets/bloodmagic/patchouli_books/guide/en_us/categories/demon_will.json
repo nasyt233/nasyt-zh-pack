@@ -1,0 +1,6 @@
+{
+    "name": "恶魔意志",
+    "description": "$(item)恶魔意志$()是你可以用$(blood)血魔法$()创建的首批物品之一。一旦你用$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()收集到一些，你将能够制作$(l:bloodmagic:demon_will/will_manipulation/soul_gem)小塔尔塔罗斯宝石$()和$(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$(/l)$()。",
+    "icon": "bloodmagic:basemonstersoul",
+    "sortnum": 3
+}

@@ -1,0 +1,7 @@
+{
+    "name": "活体装备",
+    "description": "使用一些$(item)奥术灰烬$()和一把这种新的$(item)绑定试剂$()，一个完整的防御和实用世界在你面前展开。$(br)点击下方图标查看所有修饰符列表。",
+    "icon": "bloodmagic:livinghelmet",
+    "parent": "bloodmagic:alchemy_array",
+    "sortnum": 2
+}

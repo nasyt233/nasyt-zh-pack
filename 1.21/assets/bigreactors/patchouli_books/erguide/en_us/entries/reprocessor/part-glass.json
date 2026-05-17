@@ -1,0 +1,22 @@
+{
+    "name": "玻璃",
+    "icon": "bigreactors:reprocessorglass",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorglass",
+            "link_recipe": true,
+            "title": "玻璃",
+            "text": "玻璃是装饰性方块，可替代机械外壳以展示回收处理器内部结构。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Glass",
+            "crafting.recipe1": "bigreactors:reprocessor/glass",
+            "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

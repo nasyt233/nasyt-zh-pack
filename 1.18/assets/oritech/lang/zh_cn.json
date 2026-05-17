@@ -1,0 +1,15 @@
+{
+    "title.oritech.item_filter.nbt": "使用NBT",
+    "tooltip.oritech.mode_sided_slot_number": "%s:槽位 %s\n",
+    "tooltip.oritech.mode_sided_bottom": "%s:仅输出\n",
+    "tooltip.oritech.trillion_abbrev": "万亿",
+    "button.oritech.input_mode_sided": "侧面模式",
+    "tooltip.oritech.machine.quality": "机器品质:%d\n\n决定能添加到该方块的机器插件层数.\n\n用更好的核心来提升此项\n\n当前品质进度:%s",
+    "tooltip.oritech.billion_abbrev": "十亿",
+    "tooltip.oritech.input_mode_sided": "物品交互按侧面区分.\n\n",
+    "tooltip.oritech.mode_sided_top": "%s:仅输入\n",
+    "tooltip.oritech.thousand_abbrev": "千",
+    "oracle_index.title.oritech": "奥瑞科技",
+    "advancements.oritech.begin": "奥瑞科技",
+    "tooltip.oritech.million_abbrev": "百万"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "物质发射器",
+    "icon": "rftoolsutility:matter_transmitter",
+    "category": "rftoolsbase:category_rftoolsutility_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "物质发射器可将玩家传送至任意$(l:rftoolsutility:machines/matter_receiver)物质接收器$(/l)。使用$(l:rftoolsutility:machines/dialing_device)拨号装置$(/l)将发射器连接至接收器。$(br2)$(5)注能$()此机器可降低能耗并提升传送速度"
+        }
+    ]
+}

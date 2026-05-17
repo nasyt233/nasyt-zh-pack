@@ -1,0 +1,12 @@
+{
+  "name": "路由器",
+  "icon": "xnet:router",
+  "category": "rftoolsbase:category_xnet_network",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "路由器允许连接多个网络。这需要使用路由网络线缆。"
+    }
+  ]
+}

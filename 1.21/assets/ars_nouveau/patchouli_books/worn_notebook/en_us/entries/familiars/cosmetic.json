@@ -1,0 +1,15 @@
+{
+    "category": "ars_nouveau:familiars",
+    "icon": "starbunclemania:star_hat",
+    "name": "星邦克狂热.装饰",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "starbunclemania.page.star_hat"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "starbunclemania:star_hat"
+        }
+    ]
+}

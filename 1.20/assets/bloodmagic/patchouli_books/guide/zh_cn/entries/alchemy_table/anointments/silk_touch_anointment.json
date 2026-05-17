@@ -1,0 +1,25 @@
+{
+  "name": "柔软覆层",
+  "icon": "bloodmagic:silk_touch_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "柔软覆层",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment",
+      "text": "使采集的方块获得精准采集效果。无法与原版附魔叠加。$(br2)适用物品：工具、剑、炸药。$(br2)效果：柔触 I（256 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "软质涂层 L",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment_l",
+      "text": "这种升级版涂覆强化的持续时间延长为原来的四倍。$(br2)效果：柔触 I（1024 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "柔软覆层 XL",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment_xl",
+      "text": "这种升级版的涂覆强化持续时间延长了十六倍。$(br2)效果：柔触 I（4096 个方块）"
+    }
+  ]
+}

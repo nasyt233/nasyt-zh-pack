@@ -1,0 +1,22 @@
+{
+    "name": "主动式FE能源端口",
+    "icon": "bigreactors:energizerpowerport_fe_active",
+    "category": "bigreactors:energizer-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:energizerpowerport_fe_active",
+            "link_recipe": true,
+            "title": "主动式FE能源端口",
+            "text": "主动式FE能源端口支持从能量器中存取能源。$(br2)任何兼容Forge Energy的线缆或机器均可连接此端口。若被连接方支持能源传输，端口将自动完成能源输送。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Active FE Power Port",
+            "crafting.recipe1": "bigreactors:energizer/powerport_fe_active",
+            "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes"
+        }
+    ]
+}

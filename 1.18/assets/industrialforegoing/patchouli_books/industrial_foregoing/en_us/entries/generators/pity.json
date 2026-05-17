@@ -1,0 +1,17 @@
+{
+    "name": "低效发电机",
+    "icon": "industrialforegoing:pitiful_generator",
+    "category": "industrialforegoing:generators",
+    "sortnum": 0,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "一种效率极低的发电机，消耗可燃燃料(如煤炭)。$(br2)其效率低下到即使机器能量缓存已满仍会持续消耗燃料。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:pitiful_generator"
+        }
+    ]
+}

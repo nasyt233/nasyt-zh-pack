@@ -1,0 +1,25 @@
+{
+    "name": "热导管",
+    "icon": "pneumaticcraft:heat_pipe",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)热导管/$是压缩铁制成的绝缘核心，可在方块间传递$(l:base_concepts/heat)热量/$，且不与相邻空气/流体方块产生热交换。这是使用$(thing)压缩铁块/$传热的更紧凑(且廉价)替代方案。$(p)可使用$(l:tools/camo_applicator)伪装施加器/$隐藏热导管。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/heat_sinks.png"
+            ],
+            "border": "true",
+            "text": "$(italic)待补充:热导管图示/$"
+        },
+        {
+            "type": "crafting",
+            "text": "热导管合成配方",
+            "recipe": "pneumaticcraft:heat_pipe"
+        }
+    ]
+}

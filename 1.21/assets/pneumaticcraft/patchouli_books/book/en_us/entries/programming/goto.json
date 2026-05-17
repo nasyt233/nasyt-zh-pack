@@ -1,0 +1,19 @@
+{
+    "name": "前往位置组件",
+    "icon": "pneumaticcraft:textures/progwidgets/goto_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)前往位置/$功能直截了当:$(l:tools/drone)无人机/$将移动至指定$(l:programming/area)区域/$内最近的可抵达位置。$(p)此组件将在$(ttcolor)$(t:可配置组件立即'完成'；右击打开设置GUI)无人机抵达该区域时/$或该区域不可抵达时完成操作。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/goto_piece.png"
+            ],
+            "text": "$(italic)前往位置组件/$"
+        }
+    ]
+}

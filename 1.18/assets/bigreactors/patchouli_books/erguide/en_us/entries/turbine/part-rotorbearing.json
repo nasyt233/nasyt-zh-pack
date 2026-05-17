@@ -1,0 +1,27 @@
+{
+    "name": "转子轴承",
+    "icon": "bigreactors:reinforced_turbinerotorbearing",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinerotorbearing",
+            "link_recipe": true,
+            "title": "转子轴承",
+            "text": "转子轴承是涡轮$(l:bigreactors:turbine/rotor)转子$(/l)组件的基座。$(br2)必须置于涡轮任意表面(通常居中)，后续连接$(l:bigreactors:turbine/part-rotorshaft)转轴$(/l)方块。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:turbine/basic/bearing",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:turbine/reinforced/bearing"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需组件:$()需且仅需一个$(br)$(l)有效位置:$()任意表面(非框架)$(br)$(l)变体类型:$()全部$(br)$(l)图形界面:$()无"
+        }
+    ]
+}

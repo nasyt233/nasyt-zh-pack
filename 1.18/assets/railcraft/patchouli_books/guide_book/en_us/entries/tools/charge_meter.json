@@ -1,0 +1,11 @@
+{
+    "name": "电荷计量器",
+    "icon": "railcraft:charge_meter",
+    "category": "railcraft:tools",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "电荷计量器是铁路模组(Railcraft)的专用工具，用于检测使用/传输铁路电荷的设备(电力机车、电力馈电单元、各类带电轨道等)的电荷值，并记录5秒内的网络使用数据。"
+        }
+    ]
+}

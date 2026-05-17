@@ -1,0 +1,12 @@
+{
+    "name": "虹膜",
+    "icon": "sgjourney:iron_iris",
+    "sortnum": 8,
+    "category": "sgjourney:getting_started",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待完成"
+        }
+    ]
+}

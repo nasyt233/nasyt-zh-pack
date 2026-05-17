@@ -1,0 +1,40 @@
+{
+    "name": "基纳拉烛台",
+    "icon": "merrymaking:kinara",
+    "category": "merrymaking:kwanzaa",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/kinara.png"
+            ],
+            "text": "基纳拉烛台"
+        },
+        {
+            "type": "spotlight",
+            "title": "基纳拉烛台",
+            "item": "merrymaking:kinara",
+            "text": "基纳拉烛台具有方向性，可放置在姆克卡毯上(可选)。$(br2)它完全功能性运作，设计用于模拟宽扎节蜡烛的顺序点燃仪式。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "点燃基纳拉",
+            "text": "点燃基纳拉需要以下材料:$(li)1支黑色蜡烛 $(li)3支红色蜡烛 $(li)3支绿色蜡烛 $(li)打火石$(br2)蜡烛按以下颜色顺序放入烛台:黑、红、绿、红、绿、红、绿。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "点燃基纳拉",
+            "text": "先放置第一支蜡烛并点燃，接着放置第二支并点燃。重复此过程直至所有蜡烛点燃。$(br2)聊天栏将显示每支蜡烛的点燃状态。点燃的蜡烛越多，烛台发出的光线越强。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "故障排除",
+            "text": "若使用错误颜色的蜡烛，系统将返还最近放置的蜡烛供你重试。$(br2)若烛台未亮起，请移除所有蜡烛(空手点击即可)，并按正确顺序重新放置和点燃。"
+        },
+        {
+            "type": "crafting",
+            "title": "基纳拉烛台",
+            "recipe": "merrymaking:kinara"
+        }
+    ]
+}

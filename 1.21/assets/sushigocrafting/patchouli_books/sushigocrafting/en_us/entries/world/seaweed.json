@@ -1,0 +1,13 @@
+{
+    "name": "海藻",
+    "icon": "minecraft:kelp",
+    "category": "sushigocrafting:world",
+    "sortnum": 1,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "海藻生长在海洋中。"
+        }
+    ]
+}

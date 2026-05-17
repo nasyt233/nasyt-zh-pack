@@ -1,0 +1,32 @@
+{
+    "name": "立方体模式",
+    "icon": "mffs:cube_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:cube_mode",
+            "link_recipe": true,
+            "text": "默认$(2)立方体模式$()会生成厚度精确为1方块的立方体力场。每个$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()可使力场各方向尺寸增加1方块。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:cube_mode",
+            "text": "$(2)立方体模式$()合成配方"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调节",
+            "text": "$(2)立方体模式$()物品亦可创建长方体力场。将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入带方向箭头的物品槽，可仅在该箭头方向扩展1方块力场。例如:在指向GUI界面左上方或右上方的方向箭头槽位添加$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()，可使力场高度增加1方块。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/cube_mode.png"
+            ],
+            "border": true,
+            "title": "投射效果",
+            "text": "经尺寸调整的$(2)立方体模式$()力场投射实例。"
+        }
+    ]
+}

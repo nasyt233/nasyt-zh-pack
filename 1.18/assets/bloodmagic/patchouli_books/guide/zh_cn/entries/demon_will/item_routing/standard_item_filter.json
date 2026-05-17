@@ -1,0 +1,31 @@
+{
+  "name": "标准物品过滤器",
+  "icon": "bloodmagic:itemrouterfilterexact",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当插入到 $(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$() 中时，标准物品过滤器可让你选择最多 9 种物品，从相邻容器中抽取，或插入到其中。$(br2)每种物品都可以设置数量——留空时将默认为“全部”。$(br2)该过滤器还具有允许和拒绝功能。在拒绝模式下，数量会被忽略。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "标准物品过滤器",
+      "recipe": "bloodmagic:alchemytable/router_filter",
+      "text": "$(br)当它用于 $(item)输入路由节点$() 时，数量会告诉该节点在所选容器中保留多少该物品。超过此数量的部分将被导入网络中。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当用于 $(item)输出路由节点$() 时，该数量会告诉节点要向所选容器中填充多少该物品。超过此数量的任何物品都会留在网络中——要么被传送到另一个有效容器中，要么留在原处。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/standard_item_filter_gui.png",
+        "bloodmagic:images/entries/routing/standard_item_filter_mouseover.png"
+      ],
+      "title": "标准物品过滤器 GUI",
+      "border": true,
+      "text": "已配置过滤器的 GUI 和鼠标悬停文本。"
+    }
+  ]
+}

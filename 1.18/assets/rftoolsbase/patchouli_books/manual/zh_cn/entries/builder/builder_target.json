@@ -1,0 +1,12 @@
+{
+  "name": "目标",
+  "icon": "minecraft:compass",
+  "category": "rftoolsbase:category_rftoolsbuilder_builder",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "有多种方式可以控制建筑机会影响的区域。... @todo"
+    }
+  ]
+}

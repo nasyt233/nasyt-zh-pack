@@ -1,0 +1,6 @@
+{
+    "name": "链接",
+    "description": "如果您需要帮助，这里有几个链接。$(li)Github 适合处理模组包问题。$(li)Discord 适合与他人讨论模组包。$(li)Reddit 适合展示建筑和提问问题。",
+    "icon": "allthetweaks:atm_star",
+    "sortnum": 1
+}

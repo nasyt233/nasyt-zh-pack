@@ -1,0 +1,12 @@
+{
+    "name": "模块化存储器",
+    "icon": "rftoolsstorage:modular_storage",
+    "category": "rftoolsbase:category_rftoolsstorage_modularstorage",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "模块化存储器是强大的被动库存单元，在配备对应存储模块时可容纳多达500组物品"
+        }
+    ]
+}

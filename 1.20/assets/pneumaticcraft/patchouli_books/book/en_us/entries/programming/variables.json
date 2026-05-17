@@ -1,0 +1,79 @@
+{
+    "name": "变量",
+    "icon": "minecraft:paper",
+    "category": "pneumaticcraft:programming",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)变量/$ 允许无人机程序存储和操作方块位置(又称坐标)，以提供一些高级无人机功能。$(p)要在无人机程序中创建或操作变量，请使用 $(l:programming/coordinate_operator)坐标操作符/$ 和 $(l:programming/coordinate)坐标/$ 部件，要对变量运行测试，请使用 $(l:programming/condition_coordinate)条件:坐标/$ 部件。"
+        },
+        {
+            "type": "text",
+            "text": "在 $(l:programming/area)区域/$ 部件中，你可以使用 $(thing)变量/$ 名称，而不是使用GPS坐标。$(p)这些 $(thing)变量/$ 在重新加载世界后仍然存在，因此可以用于创建无限采矿程序，例如，无人机的挖掘位置由 $(thing)变量/$ 跟踪。$(p)有关一个旧但仍然相关的教程，请参见 $(l:https://www.youtube.com/watch?v=FIjEdD_Yj9Y)MineMaarten的这个YouTube视频/$。"
+        },
+        {
+            "type": "text",
+            "text": "虽然 $(thing)变量/$ 只存储坐标(一个X/Y/Z三元组)，但如果你仔细想想，你会意识到你也可以处理 $(thing)整数/$ 和 $(thing)布尔值/$。只需使用一个轴来表示整数，而对于布尔值，定义类似'0' = false，其他所有值 = true。玩得开心！"
+        },
+        {
+            "type": "text",
+            "title": "物品变量",
+            "text": "在上一页，我们提到变量只能存储坐标。嗯，那是个小谎言:还有 $(thing)物品变量/$，它存储(你猜对了)一个物品值。这些是通过 $(l:programming/item_assign)物品分配/$ 和 $(l:programming/for_each_item)每个物品/$ 部件创建的，并由 $(l:programming/item_filter)物品过滤器/$ 部件使用。"
+        },
+        {
+            "type": "text",
+            "title": "变量类型",
+            "text": "有三种类型的变量:$(li)$(thing)局部变量/$:这些是每个无人机存储的，并简单地引用为'varname'。$(li)$(thing)全局变量/$:这些对所有无人机都是全局的，可以用于共享数据。它们引用为'#varname'或'%varname'(见后续页面)。$(li)$(thing)特殊变量/$:可以用于检索关于无人机的一些元数据，并引用为'$varname'。"
+        },
+        {
+            "type": "text",
+            "anchor": "global",
+            "title": "全局变量",
+            "text": "普通变量对每个 $(l:tools/drone)无人机/$ 是唯一的；它们不能被共享。然而，$(thing)全局变量/$ $(italic)可以/$ 被共享。这允许无人机相互通信。$(p)此外，$(l:tools/gps_tool)GPS工具/$ 可以链接并修改它们，$(l:machines/universal_sensor)通用传感器/$ 可以基于它们发出 $(#f00)红石信号/$，而 $(l:tools/remote)遥控器/$ 可以显示并修改它们。"
+        },
+        {
+            "type": "text",
+            "title": "全局变量(续)",
+            "text": "$(ttcolor)$(t:玩家全局变量在PNC:R 3.0.0， MC 1.18.1中添加)有两种类型的全局变量/$:$(thing)玩家全局/$ 和 $(thing)服务器全局/$。$(li)玩家全局变量以'#'为前缀。这些在玩家的无人机之间共享，但对每个玩家是私有的。$(li)服务器全局变量以'%'为前缀。这些变量在服务器上的 $(italic)所有/$ 玩家之间共享。$(p)注意:在模组的早期版本中，只有服务器全局存在，前缀为'#'。"
+        },
+        {
+            "type": "text",
+            "title": "变量命令",
+            "text": "存在以下命令(所有玩家可用)用于操作全局变量:$(li)/pncr global_var set <变量名> <x> <y> <z>$(li)/pncr global_var set <变量名> <物品注册ID>$(li)/pncr global_var get <变量名>$(li)/pncr global_var list$(li)/pncr global_var delete <变量名>"
+        },
+        {
+            "type": "text",
+            "anchor": "special",
+            "title": "特殊变量",
+            "text": "以下特殊变量可被识别:$(li)$(thing)$owner_pos/$:$(l:tools/drone)无人机/$所有者的(头部)方块坐标，若所有者离线则为(0，0，0)。$(li)$(thing)$drone_pos/$:无人机自身的方块坐标。$(li)$(thing)$player_pos=<玩家名>/$:玩家'<玩家名>'的(头部)方块坐标(不区分大小写)，无效或离线玩家名将返回(0，0，0)。"
+        },
+        {
+            "type": "text",
+            "anchor": "special",
+            "title": "特殊变量(续)",
+            "text": "$(li)$(thing)$owner_look/$:表示所有者玩家朝向的向量；各轴值为-1、0或1。$(li)$(thing)$controller_pos/$:控制中$(l:programming/programmable_controller)可编程控制器/$方块的坐标，若当前为真实无人机而非可编程控制器则返回(0，0，0)。"
+        },
+        {
+            "type": "text",
+            "anchor": "special",
+            "title": "特殊变量(续)",
+            "text": "以下旧版变量仍兼容可用(但建议使用前页变量):$(li)$(thing)$owner/$:$(thing)$owner_pos/$的别名。$(li)$(thing)$drone/$:因历史原因获取无人机$(italic)正上方/$的方块坐标。$(li)$(thing)$player=<玩家名>/$:$(thing)$player_pos/$的别名。"
+        },
+        {
+            "type": "text",
+            "title": "调试",
+            "text": "调试时显示变量值很有用，可通过以下方式实现:$(li)使用$(l:programming/rename)重命名/$组件将变量显示为无人机名牌$(li)通过$(l:programming/edit_sign)编辑告示牌/$组件写入文本$(li)在$(l:tools/remote)遥控器/$中使用$(l:tools/remote#label)标签/$。"
+        },
+        {
+            "type": "text",
+            "title": "调试(续)",
+            "text": "使用语法$(thing)$变量名/$将变量插入上述文本。$(p)注意特殊变量和全局变量前缀仍适用:插入无人机位置用$(thing)$$drone_pos/$，插入全局变量用$(thing)$#全局变量名/$或$(thing)$%全局变量名/$。"
+        },
+        {
+            "type": "text",
+            "title": "调试(续)",
+            "text": "可通过后缀$(thing).x/$、$(thing).y/$或$(thing).z/$单独显示坐标分量。例如显示无人机所有者Y坐标用$(thing)$$owner_pos.y/$。$(p)若为$(thing)物品变量/$，$(thing).id/$后缀将获取物品注册ID而非显示名(默认行为)。这在$(l:machines/aphorism_tile#items)箴言牌/$上显示物品时特别有用。"
+        }
+    ]
+}

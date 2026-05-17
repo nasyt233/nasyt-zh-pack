@@ -1,0 +1,17 @@
+{
+    "name": "手动压缩机",
+    "icon": "pneumaticcraft:manual_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)手动压缩机/$是前期设备，通过体力劳动与饥饿值转化$(l:base_concepts/pressure)压缩空气/$。对其长按右键可泵入空气进行压缩。压缩机内部压力越高，单次泵气耗时越长，直至无法继续泵入空气。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成$(item)手动压缩机/$",
+            "recipe": "pneumaticcraft:manual_compressor"
+        }
+    ]
+}

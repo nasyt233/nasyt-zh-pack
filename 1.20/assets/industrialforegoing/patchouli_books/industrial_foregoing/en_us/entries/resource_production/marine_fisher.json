@@ -1,0 +1,17 @@
+{
+    "name": "海洋捕鱼机",
+    "icon": "industrialforegoing:marine_fisher",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "猫咪最好的朋友<3$(br2)置于至少$(6)3×3$()面积、$(6)1$()格深的水池上方时，将开始$(6)垂钓$()并将渔获(可能还有其他物品？)存入内部库存，每次操作消耗$(6)5000$()RF。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:marine_fisher"
+        }
+    ]
+}

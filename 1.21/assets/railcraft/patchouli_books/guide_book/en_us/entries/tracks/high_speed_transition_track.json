@@ -1,0 +1,11 @@
+{
+    "name": "高速过渡轨道",
+    "icon": "railcraft:high_speed_transition_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "这些定向速度轨道在充能时只在一个方向上助推矿车。向相反方向行驶的矿车如果轨道充能会被减速到正常矿车速度，如果不充能则会被减速到停止。"
+        }
+    ]
+}

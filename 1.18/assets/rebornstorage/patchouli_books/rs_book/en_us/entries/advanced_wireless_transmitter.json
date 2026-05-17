@@ -1,0 +1,12 @@
+{
+    "name": "高级无线发射器",
+    "sortnum": 1,
+    "category": "rebornstorage:blocks",
+    "icon": "rebornstorage:advanced_wireless_transmitter",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "能传得很远的无线(警告:可能导致COVID)"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "快速拾取增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:fast_pickup_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此增强仅可添加至$(l:modules/vacuum)真空模块/$。使真空模块忽略掉落物的常规拾取延迟——玩家丢弃物品的40刻延迟(2秒)及其他方式(如剪羊毛)产生物品的10刻延迟(0.5秒)——实现即时拾取。$(p)最多可添加一个快速拾取增强。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:fast_pickup_augment"
+        }
+    ]
+}

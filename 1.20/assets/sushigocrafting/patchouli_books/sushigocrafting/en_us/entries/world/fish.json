@@ -1,0 +1,13 @@
+{
+    "name": "金枪鱼与虾",
+    "icon": "sushigocrafting:raw_tuna",
+    "category": "sushigocrafting:world",
+    "sortnum": 3,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "这些可爱生物栖息于海洋。$(br2)不妨带上鞍具，或许会有意外收获。"
+        }
+    ]
+}

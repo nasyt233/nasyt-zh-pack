@@ -1,0 +1,6 @@
+{
+    "name": "液化器",
+    "description": "摘自炼金术实验室目录:$(br)自然，你可能想把H₂O变回可以用来浇灌花园的东西。别担心！我们的液化器就能做到！只要确保你认为的H₂O不是H₂SO₄！",
+    "icon": "alchemistry:liquifier",
+    "sortnum": 6
+}

@@ -1,0 +1,22 @@
+{
+    "name": "流体接口",
+    "icon": "bigreactors:reinforced_reactorfluidport_mekanism_passive",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 11,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorfluidport_mekanism_passive",
+            "link_recipe": true,
+            "title": "流体接口",
+            "text": "机械动力的流体端口允许你从$(l:bigreactors:reactor/active)主动冷却$(/l)的反应堆中提取蒸汽作为机械动力的气体。$(br2)如果反应堆内存储的流体存在机械动力的旋转配方，此端口会自动将蒸汽转化为气体。转换率遵循旋转配方的定义。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Reinforced (Passive)",
+            "crafting.recipe1": "bigreactors:reactor/reinforced/passivefluidport_mekanism",
+            "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Variants:$() Reinforced$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

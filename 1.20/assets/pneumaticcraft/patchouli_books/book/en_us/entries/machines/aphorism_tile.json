@@ -1,0 +1,33 @@
+{
+    "name": "箴言牌",
+    "icon": "pneumaticcraft:aphorism_tile",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:assembly_controller",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)箴言板/$类似于$(item)告示牌/$，但可显示任意长度的文本。所有文字会自动缩放以适应版面。$(p)放置箴言板时，其$(ttcolor)$(t:可在客户端配置中禁用 - 参见 'B:dramaSplash')默认显示/$来自$(l:http://mc-drama.herokuapp.com/)戏剧生成器/$的随机闪烁标语。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)手持空手$(thing)右键点击/$可原地编辑$(item)箴言板/$。$(li)通过$(thing)Alt+0-9/a-f/l/m/n/o/r/$组合键可添加$(l:https://minecraft.gamepedia.com/Formatting_codes)Minecraft标准格式代码/$。$(li)按住$(thing)F1/$键可显示编辑器快捷键的悬浮帮助。$(li)使用任意染料$(thing)右键点击/$可重染$(item)箴言板/$。点击对应区域可分别设置边框与背景色。"
+        },
+        {
+            "type": "text",
+            "anchor": "items",
+            "text": "$(li)$(item)箴言板/$可显示$(thing)物品/$(替代或伴随文本)。在独立行输入格式文本$(thing)item:<模组ID>:<物品ID>/$即可指定显示物品，例如$(thing)item:minecraft:diamond/$。$(li)或点击左侧GUI面板的$(thing)插入物品.../$按钮，在搜索弹窗选择物品。这将替换当前行的所有文本。单块板面可显示多个物品。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)提示:显示物品会按比例缩放至文本行高。若混排图文，请保持文本简短避免物品过小。$(li)通过左侧GUI面板的滑块可设置文本$(thing)边距/$以缩减版面占用空间。$(li)勾选左侧GUI面板的选框可使整块板面$(thing)隐形/$，此时$(italic)仅/$显示文本(和/或物品)。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)隐形箴言板在潜行前无碰撞箱，适合作为容器标签(尤其展示物品时)。因其无形体，交互操作将传递至后方方块(例如右键点击箱子)。$(li)隐形板面可通过潜行+右键点击编辑(常规操作，需手持空手)。"
+        },
+        {
+            "type": "pneumaticcraft:assembly_system",
+            "recipe": "pneumaticcraft:assembly/aphorism_tile"
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "线性加速器",
+  "icon": "nuclearcraft:linear_accelerator_controller",
+  "category": "nuclearcraft:accelerators",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "text",
+      "text": "线性加速器可用于生成粒子束，并提高其能量和聚焦程度，或提高现有粒子束的能量和聚焦程度。$(br2)能量和聚焦程度的变化由加速器内部的$(l:multiblocks/accelerators/general#structure)结构$(/l)决定。"
+    },
+    {
+      "type": "diagram_high",
+      "image": "nuclearcraft:textures/gui/book_images/linac.png",
+      "text": "线性加速器示例。"
+    },
+    {
+      "title": "建造",
+      "type": "text",
+      "text": "与所有 $(l:multiblocks/accelerators/general#construction)加速器$(/l) 一样，线性加速器由机壳或玻璃构成，并且需要一个分别设为输入和输出模式的冷却剂出入口，以及一个能量端口。它们的宽和高均为 5 个方块，长度至少为 6 个方块。其中心必须有一条连续的加速器束流方块。"
+    },
+    {
+      "type": "diagram_low",
+      "image": "nuclearcraft:textures/gui/book_images/linac_empty.png",
+      "text": "在束流方块与外壳连接的位置，两端必须分别安装一个加速器离子源，以及一个处于输出模式的加速器束流端口。下方是一个空的线性加速器示例。"
+    },
+    {
+      "type": "diagram_low",
+      "image": "nuclearcraft:textures/gui/book_images/linac_empty_input.png",
+      "text": "或者，你也可以将离子源替换为处于输入模式的光束端口，以使用已存在的光束。如下图所示。"
+    },
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "anchor": "ion_source",
+      "title": "离子源",
+      "type": "text",
+      "text": "在任何加速器系统的起点，都会有一台带有离子源的线性加速器。离子源用于通过液体或 $(l:items_and_devices/sources)离子源物品$(/l) 来生成新的粒子束。你可以在 JEI 中查看加速器离子源方块的用途来找到这些液体和离子源物品。液体可以直接通过管道输入离子源，也可以通过安装在加速器外壳上的加速器离子源端口输入。"
+    },
+    {
+      "type": "text",
+      "text": "物品也可以通过离子源或加速器离子源端口输入和输出。离子源也有一个可通过右击该方块查看的 GUI。这个 GUI 允许手动存取物品，也可以通过在 GUI 中对储罐执行 Shift加左键点击来清空当前流体。"
+    },
+    {
+      "type": "text",
+      "text": "默认有 2 种离子源：普通的加速器离子源和加速器激光器离子源。每种离子源都有不同的属性，可以在其方块的工具提示中查看。其中，基础运速表示该离子源为加速器的$(l:multiblocks/accelerators/general#power)组件功率$(/l)增加多少功率；粒子输出倍率会乘算离子源配方产出的粒子数量；而输出聚焦则是粒子初始拥有的$(l:multiblocks/accelerators/general#focus)聚焦$(/l)。"
+    },
+    {
+      "title": "操作",
+      "type": "text",
+      "text": "线性加速器的工作方式及需求与所有 $(l:multiblocks/accelerators/general#operation)加速器$(/l) 相同，运行时都需要能量和冷却剂。"
+    },
+    {
+      "title": "粒子能量",
+      "type": "text",
+      "text": "最大输出粒子能量使用公式 $(l)Eₓ= E₀+|q|V$() 计算，其中 $(l)E₀$() 为初始能量（对于离子源通常为 0），$(l)q$() 为粒子电荷，$(l)V$() 为加速器的电压，即所有射频腔（指整个结构而非方块）电压之和，可在加速器的 GUI 中查看。"
+    },
+    {
+      "anchor": "redstone",
+      "title": "红石控制",
+      "type": "text",
+      "text": "输出粒子能量可通过红石信号强度进行控制，遵循公式 $(l)E=EₓSᵣ/15$()，其中 $(l)Sᵣ$() 为红石信号强度。如果向控制器（或输入 $(l:multiblocks/accelerators/general#redstone)redstone port$(/l)）施加 15 级（最大）的红石信号强度，它将输出最大能量；若小于 15，则会输出最大能量对应比例的能量。例如，红石信号强度为 2 时，即为 2/15 = 最大能量的 13.3%。"
+    },
+    {
+      "title": "计算机控制",
+      "type": "text",
+      "text": "输出粒子能量也可以通过开放式电脑进行控制，更多信息请参阅开放式电脑章节。"
+    }
+  ]
+}

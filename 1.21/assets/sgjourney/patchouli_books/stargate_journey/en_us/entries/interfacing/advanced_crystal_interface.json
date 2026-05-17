@@ -1,0 +1,12 @@
+{
+    "name": "高级水晶接口",
+    "icon": "sgjourney:advanced_crystal_interface",
+    "sortnum": 3,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

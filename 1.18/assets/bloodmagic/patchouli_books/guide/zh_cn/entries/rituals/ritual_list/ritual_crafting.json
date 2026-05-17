@@ -1,0 +1,120 @@
+{
+  "name": "敲击铁砧的节奏",
+  "icon": "minecraft:crafting_table",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "敲击铁砧的节奏",
+      "multiblock_id": "bloodmagic:crafting",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner#dusk)仪式推测杖【薄暮】$(/l) 可更轻松地进行搭建。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "crafting",
+      "text_overrides": [
+        [
+          "Item Filter",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)跃动铁砧的节奏$()是一种强大且用途广泛的仪式，它可以让你自动合成标准合成配方，以及使用你的 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 或 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 的配方（如果已正确强化）。不过，它可能会有些复杂，因此接下来将介绍如何进行设置。$(br2)每个仪式只能处理一种配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首先，我们需要指定想让该仪式合成的配方。这需要通过使用物品过滤器来完成。$(br2)可以使用多种类型的物品过滤器，不过该仪式一次只会接受一个过滤器；任何额外的过滤器都会被忽略。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可接受以下过滤器：$(li)标准物品过滤器：精确指定每个槽位中要使用的物品。$(li)标签物品过滤器：使用 $(thing)标签$() 来指定要使用哪些物品。例如，如果配方需要任意一种石头（也适用于安山岩、花岗岩等），你可以在过滤器中使用 forge:stone。$(li)模组物品过滤器：这会尝试在此槽位中使用该模组中的任意物品。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/filter_pickaxe.png"
+      ],
+      "title": "样本过滤器",
+      "border": true,
+      "text": "已配置为自动合成 $(item)石镐$() 的标准物品过滤器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "接下来，需要将物品过滤器放置在仪式上。在这张图片中，我们使用的是一个 $(item)物品展示框$()，不过也可以改用箱子。请注意，如果你在箱子中放入多个 $(item)过滤器$()，则只会使用第一个。$(br2)默认情况下，输入箱和输出箱位于同一位置；不过，你可以使用 $(l:bloodmagic/rituals/ritual_tinkerer)仪式调整器$() 来更改这一点。对于一些会重复使用部分材料的配方来说，这会很有用，比如你的 $(l:bloodmagic:altar/soul_network)血晶球$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/default_placement.png",
+        "bloodmagic:images/entries/ritual/autocraft/optional_placement.png"
+      ],
+      "title": "已放置的过滤器",
+      "border": true,
+      "text": "一个过滤器和箱子位于常规位置，以及一个带有输入和输出箱子的 $(l:bloodmagic/rituals/ritual_tinkerer)Tinkered$() 仪式"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你为该仪式提供 $(steadfast)坚固$() 或 $(corrosive)腐蚀$() 意志，那么该仪式将分别尝试使用已连接的 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 或 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 进行自动合成。这些配方均为无序配方，但如果你需要某个物品 2 个，就必须在过滤器中将其指定两次。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/catalyst_recipe.png"
+      ],
+      "title": "炼金过滤器",
+      "border": true,
+      "text": "一个已配置为合成 $(l:bloodmagic:alchemy_table/potions)简单的催化剂$() 的过滤器。"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "recipeRange",
+      "text_overrides": [
+        [
+          "Item Filter",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ],
+      "text": "支持 $(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准$()、$(l:bloodmagic:demon_will/item_routing/tag_item_filter)标签$() 和 $(l:bloodmagic:demon_will/item_routing/mod_item_filter)模组物品过滤器$()。"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "inputRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "outputRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "outputFilterRange",
+      "text_overrides": [
+        [
+          "filter",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ],
+      "text": "支持 $(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准$()、$(l:bloodmagic:demon_will/item_routing/tag_item_filter)标签$() 和 $(l:bloodmagic:demon_will/item_routing/mod_item_filter)模组物品过滤器$()。"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "hellforgedRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "corrosive"
+    }
+  ]
+}

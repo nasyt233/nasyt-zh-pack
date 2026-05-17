@@ -1,0 +1,45 @@
+{
+    "name": "守卫无人机",
+    "icon": "pneumaticcraft:guard_drone[pneumaticcraft:air=120000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_chamber",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)守卫型无人机/$是一种特化的非编程类$(l:tools/drone)无人机/$，需部署在任意物品栏方块旁。它将导入一个物品作为武器，并以此攻击范围内所有生物。"
+        },
+        {
+            "type": "spotlight",
+            "title": "自动充能",
+            "item": "pneumaticcraft:charging_station",
+            "text": "与所有无人机相同，此类无人机需依赖$(l:base_concepts/pressure)气压/$运作。当气压不足时，会自动寻找$(l:tools/drone#charging)配备分发器升级的充能站/$。"
+        },
+        {
+            "type": "text",
+            "title": "作用范围",
+            "text": "$(thing)守卫型无人机/$会锁定部署点水平16格、向上8格、向下5格内的敌对生物。$(p)垂直范围较小的设计旨在减少对深洞穴生物的误判，避免因传送浪费气压，防止玩家困惑无人机去向。"
+        },
+        {
+            "type": "spotlight",
+            "title": "武器配置",
+            "item": "minecraft:netherite_sword",
+            "text": "$(thing)守卫型无人机/$不识别物品栏内容物，请务必放置有效的近战武器。若武器损毁且无替代品，无人机将徒手作战，效率极低。"
+        },
+        {
+            "type": "spotlight",
+            "title": "远程作战",
+            "item": "pneumaticcraft:minigun_upgrade",
+            "text": "可装备$(l:base_concepts/upgrades#minigun)机枪升级组件/$改装为远程型，此时需在物品栏放置$(l:tools/minigun_ammo)机枪弹药/$。"
+        },
+        {
+            "type": "entity",
+            "entity": "pneumaticcraft:guard_drone",
+            "offset": -0.3
+        },
+        {
+            "type": "crafting",
+            "text": "合成守卫型无人机",
+            "recipe": "pneumaticcraft:guard_drone"
+        }
+    ]
+}

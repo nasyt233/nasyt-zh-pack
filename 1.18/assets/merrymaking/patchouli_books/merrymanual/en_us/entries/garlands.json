@@ -1,0 +1,67 @@
+{
+    "name": "花环装饰",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:garlands",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "花环与灯饰极为相似，其造型布局沿袭经典/迷你灯饰(除顶盖造型外，水平花环适用于尖顶)。共分三种样式:$(li)素色花环 $(li)白光花环 $(li)彩光花环"
+        },
+        {
+            "type": "spotlight",
+            "title": "水平花环",
+            "item": "merrymaking:garland_horizontal",
+            "text": "水平花环可沿转角内外连接，效果同灯饰。"
+        },
+        {
+            "type": "spotlight",
+            "title": "对角花环",
+            "item": "merrymaking:garland_lights_diagonal_left",
+            "text": "对角花环会略微延伸至放置位置下方，效果类似冰棱灯饰，此举旨在优化排列对齐效果。"
+        },
+        {
+            "type": "spotlight",
+            "title": "垂直花环",
+            "item": "merrymaking:garland_vertical_right",
+            "text": "Vertical Garland will line up with the left or right side of a block."
+        },
+        {
+            "type": "spotlight",
+            "title": "垂直转角花环",
+            "item": "merrymaking:garland_vertical_corner_multi_right",
+            "text": "垂直转角花环将创建两段呈90度角的花环，与方块的左侧或右侧对齐。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "首先你需要制作水平花环。$(br2)制作需要三个云杉树叶和两个蝴蝶结。$(br2)与其他灯饰类似，你还需要模板来制作其他形状的花环。继续阅读查看配方..."
+        },
+        {
+            "type": "crafting",
+            "title": "花环与蝴蝶结",
+            "recipe": "merrymaking:garland_horizontal",
+            "recipe2": "merrymaking:garland_horizontal_lights_multi"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "要制作发光花环，请在工作台中将水平花环与你选择的'树形灯'组合。$(br2)制作其他形状时，在工作台中将3个花环与模板组合，如图所示:"
+        },
+        {
+            "type": "crafting",
+            "title": "对角花环",
+            "recipe": "merrymaking:garland_diag_left",
+            "recipe2": "merrymaking:garland_lights_diag_right"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直花环",
+            "recipe": "merrymaking:garland_vert_left",
+            "recipe2": "merrymaking:garland_multi_vert_right"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直转角花环",
+            "recipe": "merrymaking:garland_lights_vert_corner_right",
+            "recipe2": "merrymaking:garland_vert_corner_left"
+        }
+    ]
+}

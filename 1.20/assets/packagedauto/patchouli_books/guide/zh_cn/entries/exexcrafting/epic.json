@@ -1,0 +1,33 @@
+{
+  "name": "史诗合成",
+  "category": "packagedauto:recipe",
+  "icon": "packagedexexcrafting:epic_crafter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)史诗合成/$是一种配方类型，使用 $(item)史诗封包合成器/$ 来合成可在 $(item)史诗工作台/$ 中制作的配方。$(p)由 $(item)史诗封包合成器/$ 制作出的物品会被弹出到相邻的容器中。$(p)$(item)史诗封包合成器/$ 需要能量。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "flag": "mod:ae2",
+      "item": "packagedexexcrafting:epic_crafter",
+      "link_recipe": true,
+      "title": "AE2集成",
+      "text": "$(item)史诗封包合成器/$可以连接到$(thing)ME网络/$。$(p)它会从网络中提取能量供自身使用，并将合成出的物品弹出到网络中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "!mod:ae2",
+      "recipe": "packagedexexcrafting:epic_crafter",
+      "title": "合成"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "mod:ae2",
+      "recipe": "packagedexexcrafting:epic_crafter_ae",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5051
+}

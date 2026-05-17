@@ -1,0 +1,62 @@
+{
+    "name": "维度碎片",
+    "icon": "rftoolsbase:dimensionalshard",
+    "category": "rftoolsbase:category_basics",
+    "extra_recipe_mappings": {
+        "rftoolsbase:dimensionalshard": 0,
+        "rftoolsbase:dimensionalshard_overworld": 0,
+        "rftoolsbase:dimensionalshard_nether": 0,
+        "rftoolsbase:dimensionalshard_end": 0
+    },
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)维度碎片矿石$() 可以在各种维度的地下小簇中找到。它受 $(thing)时运$() 影响，破坏时会掉落 $(item)维度碎片$()。$(br2)这些用于一些更复杂的配方，也可用于 $(l:rftoolsbase:machines/infusing)注入机器$()。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "rftoolsbase:textures/manual/image_ore.png"
+            ],
+            "text": "在主世界地下的一些维度碎片矿石。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolsbase:infused_diamond",
+            "recipe2": "rftoolsbase:infused_enderpearl"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolsdim",
+            "text": "$(item)维度碎片$() 也可用于制作各种 $(item)装饰方块$()。"
+        },
+        {
+            "type": "text",
+            "flag": "!mod:rftoolsdim",
+            "text": "如果您有RF工具维度模组，您可以制作一些很酷的装饰方块，但您没有，哦好吧:("
+        },
+        {
+            "type": "crafting",
+            "flag": "mod:rftoolsdim",
+            "recipe": "rftoolsdim:dimensional_blank_block",
+            "recipe2": "rftoolsdim:dimensional_block"
+        },
+        {
+            "type": "crafting",
+            "flag": "mod:rftoolsdim",
+            "recipe": "rftoolsdim:dimensional_small_blocks",
+            "recipe2": "rftoolsdim:dimensional_cross_block"
+        },
+        {
+            "type": "crafting",
+            "flag": "mod:rftoolsdim",
+            "recipe": "rftoolsdim:dimensional_pattern1_block",
+            "recipe2": "rftoolsdim:dimensional_pattern2_block"
+        },
+        {
+            "type": "crafting",
+            "flag": "mod:rftoolsdim",
+            "recipe": "rftoolsdim:dimensional_cross2_block"
+        }
+    ]
+}

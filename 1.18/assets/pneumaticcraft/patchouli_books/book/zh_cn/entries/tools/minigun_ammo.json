@@ -1,0 +1,72 @@
+{
+  "name": "加特林机枪弹药",
+  "icon": "pneumaticcraft:gun_ammo",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:minigun",
+  "pages": [
+    {
+      "type": "text",
+      "text": "枪械弹药供 $(l:tools/minigun)转管机枪/$ 使用。$(p)每个弹药匣最多可容纳 1000 发转管机枪弹药，具体取决于弹药类型。转管机枪 $(item)转管机枪/$ 开火时会持续消耗弹药，当前弹药量可在弹药物品的提示文本、其耐久条，以及（装备转管机枪时）HUD 上查看；HUD 显示在屏幕中央转管机枪准星的旁边。"
+    },
+    {
+      "type": "text",
+      "anchor": "magazine",
+      "text": "弹药必须装入$(item)速射机枪/$的弹匣中才能使用；它不会从玩家的物品栏中消耗。对着$(item)速射机枪/$按下$(thing)潜行右击/$即可将弹药装填进去。$(p)弹药会按顺序从编号为 1-4 的槽位中消耗，但你也可以对某个槽位按下$(thing)鼠标中键/$将其锁定，强制$(item)速射机枪/$只从该槽位消耗弹药；如果你装填了多种弹药类型，这会很有用。对已锁定的槽位按下$(thing)鼠标中键/$即可再次解锁。"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo",
+      "text": "普通的 $(item)枪械弹药/$ 本身没有任何特殊能力，但拥有一个可容纳 1000 发的大弹匣。$(p)此外，它也是唯一一种可以与 $(l:tools/minigun_ammo#potions)药水/$ 一起合成并获得其效果的弹药类型。"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_incendiary",
+      "text": "$(item)燃烧型加特林机枪弹药/$的弹匣容量为 500，击中实体时会使其着火。$(p)它也有几率点燃方块，因此建议谨慎使用！"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_weighted",
+      "text": "$(item)重质型加特林机枪弹药/$的弹药容量为 250，伤害极高，但由于重量过大，其射程只有普通子弹的 20%。"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_ap",
+      "text": "$(item)破甲型加特林机枪弹药/$的弹匣容量为 250，合成成本较高，但比普通弹药造成的伤害略高一些，并且可以无视目标的护甲。"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_explosive",
+      "text": "$(item)爆炸型加特林机枪弹药/$的弹匣容量为 125。它在命中时有几率产生一次小型但效果极强的爆炸；请注意，这次爆炸也会伤到你。爆炸默认$(ttcolor)$(t:See 'B:explosiveAmmoTerrainDamage' in config)不会破坏地形/$。"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_freezing",
+      "text": "$(item)寒冰型加特林机枪弹药/$的弹匣容量为 250。它在命中时会使目标缓慢，并有几率将其困在会造成伤害的冰冻云雾中；小心，这团云雾也会让你受伤。$(p)它对具有耐火性的目标能造成额外伤害，因此是在$(#800)下界/$战斗时的绝佳选择。"
+    },
+    {
+      "type": "text",
+      "title": "药水箭头弹药",
+      "anchor": "potions",
+      "text": "你可以用任意$(item)药水/$来合成标准加特林机枪弹药，这种弹药将不再造成物理伤害，而是有一定几率对目标施加该药水效果。$(p)$(thing)喷溅型药水/$和$(thing)滞留型药水/$也可以使用；它们会产生预期的范围效果，但使用喷溅型药水作为弹头时，弹药消耗速度会变为 3 倍，而使用滞留型药水时则会变为 6 倍！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo",
+      "recipe2": "pneumaticcraft:gun_ammo_incendiary"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_weighted",
+      "recipe2": "pneumaticcraft:gun_ammo_ap"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_explosive",
+      "recipe2": "pneumaticcraft:gun_ammo_freezing"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_potion_crafting"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "挤出机模块 Mk2型",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:extruder_module_2",
+    "pages": [
+        {
+            "type": "text",
+            "text": "本模块功能类似$(l:modules/extruder_1)挤出机模块 Mk1型/$，但存在关键差异:$(li)Mk2型模块不从路由器缓冲区放置物品，而是通过内置模板执行操作$(li)模板显示在模块界面右侧，含9个槽位，每槽可容纳多组物品。模板中的物品均为「幽灵」形态"
+        },
+        {
+            "type": "text",
+            "text": "$(li)挤出的方块具有「虚拟」特性——凭空生成但不可采集，也无法用于常规合成$(li)故本模块不适用于Mk1型的耕种场景，但可放置门/桥梁等更复杂的结构$(li)Mk2型默认作用范围24格，使用范围升级可扩展至48格"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:extruder_module_2"
+        }
+    ]
+}

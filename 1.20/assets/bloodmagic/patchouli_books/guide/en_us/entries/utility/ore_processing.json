@@ -1,0 +1,130 @@
+{
+    "name": "矿石处理",
+    "icon": "bloodmagic:basiccuttingfluid",
+    "category": "bloodmagic:utility",
+    "extra_recipe_mappings": {
+        "bloodmagic:copperfragment": 7,
+        "bloodmagic:goldfragment": 7,
+        "bloodmagic:fragment_netherite_scrap": 7,
+        "bloodmagic:coppergravel": 9,
+        "bloodmagic:goldgravel": 9,
+        "bloodmagic:gravel_netherite_scrap": 9,
+        "bloodmagic:coppersand": 7,
+        "bloodmagic:sand_netherite": 7
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()可实现矿石翻倍，而$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$()能将每块$(item)粗矿$()转化为2.5锭，或每块$(item)矿石$()转化为4.5锭。借助鲜血之力，让采矿效率倍增！"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Basic Cutting Fluid",
+            "anchor": "cutting_fluid",
+            "recipe": "bloodmagic:alchemytable/basic_cutting_fluid_sigil",
+            "text": "$(item)切削液$()是所有矿石处理流程的倒数第二步。可在$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$(/l)中使用，将单个矿石方块转化为3份矿石砂砾，或单个粗矿转化为1.5份矿石砂砾(平均值)。演示中使用的是$(l:bloodmagic:alchemy_array/sigil/water)水之印记$()，但普通$(water)水瓶$()亦可替代。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Intermediate Cutting Fluid",
+            "anchor": "intermediate_cutting_fluid",
+            "recipe": "bloodmagic:alchemytable/intermediate_cutting_fluid_sigil",
+            "text": "中级切削液具有八倍耐久度且提升50%合成速度。但需通过$(l:bloodmagic:dungeons/lobby)地牢探险$()获取$(l:bloodmagic:dungeons/tau_fruit)陶油$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Advanced Cutting Fluid",
+            "anchor": "advanced_cutting_fluid",
+            "recipe": "bloodmagic:alchemytable/advance_cutting_fluid_sigil",
+            "text": "高级切削液具备十六倍耐久度，双倍合成速度，并使配方额外产出概率翻倍。需深入$(l:bloodmagic:dungeons/endless_realm)地牢秘境$()获取所需材料$(l:bloodmagic:dungeons/demonite)地狱锻砂$()。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_alchemy_table",
+            "a.heading": "Iron Sand",
+            "a.recipe": "bloodmagic:alchemytable/sand_iron",
+            "b.heading": "Gold Sand",
+            "b.recipe": "bloodmagic:alchemytable/sand_gold"
+        },
+        {
+            "type": "bloodmagic:crafting_arc",
+            "heading": "Ore to 3 Metal Sand",
+            "recipe": "bloodmagic:arc/dustsfrom_ore_iron",
+            "text": "解锁$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$(/l)后，每块矿石均可产出3份砂砾。"
+        },
+        {
+            "type": "patchouli:smelting",
+            "recipe": "bloodmagic:smelting/ingot_iron",
+            "recipe2": "bloodmagic:smelting/ingot_gold"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Explosive Powder",
+            "anchor": "ore_processing",
+            "recipe": "bloodmagic:alchemytable/explosive_powder",
+            "text": "$(item)爆炸粉末$()在$(item)炼金反应室$()中可将:$(item)矿石$()平均转化为4.5份$(item)矿石碎片$()；$(item)粗矿$()平均转化为2.25份矿石；或将$(item)金属锭$()转化为对应$(item)砂砾$()形态。亦可将$(fire)下界岩$()转化为$(air)硫磺$()及50毫升$(fire)熔岩$()。其存在两种强化变体，详见后文。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_alchemy_table",
+            "a.heading": "Reinforced Explosive Cell",
+            "a.recipe": "bloodmagic:alchemytable/explosive_cell",
+            "b.heading": "Hellforged Explosive Cell",
+            "b.recipe": "bloodmagic:alchemytable/hellforged_explosive_cell",
+            "text": "强化型与地狱锻造型爆炸单元相较基础版本具有更高耐久度与更快合成速度。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_arc",
+            "a.heading": "Raw Ore to Fragments",
+            "a.recipe": "bloodmagic:arc/fragmentsiron",
+            "b.heading": "Ore to Fragments",
+            "b.recipe": "bloodmagic:arc/fragmentsfrom_ore_iron",
+            "c.heading": "Sulfur and Lava",
+            "c.recipe": "bloodmagic:arc/netherrack_to_sulfer",
+            "c.fluid_output": "minecraft:lava_bucket"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Resonator",
+            "recipe": "bloodmagic:soulforge/resonator",
+            "text": "$(item)共振器$()用于将$(item)矿石碎片$()转化为对应$(item)砂砾$()以延续处理流程，同时生成$(item)微末腐化尘埃$()。强化共振器耐久度提升4倍，地狱锻造共振器耐久度提升16倍且使额外产出翻倍。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Reinforced Resonator",
+            "a.recipe": "bloodmagic:soulforge/primitive_resonator",
+            "b.heading": "Hellforged Resonator",
+            "b.recipe": "bloodmagic:soulforge/hellforged_resonator"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_arc",
+            "a.heading": "Fragment to Gravel",
+            "a.recipe": "bloodmagic:arc/gravelsiron",
+            "b.heading": "Gravel to Sand",
+            "b.recipe": "bloodmagic:arc/dustsfrom_gravel_iron"
+        },
+        {
+            "type": "patchouli:crafting",
+            "heading": "Corrupted Dust",
+            "recipe": "bloodmagic:corrupted_dust",
+            "text": "微末腐化尘埃可合成$(item)腐化尘埃$()，用于提升其他矿石产量。应用范例详见后文。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_alchemy_table",
+            "a.heading": "Corrupted Coal",
+            "a.recipe": "bloodmagic:alchemytable/corrupted_coal",
+            "b.heading": "Corrupted Iron",
+            "b.recipe": "bloodmagic:alchemytable/corrupted_iron",
+            "c.heading": "Corrupted Debris",
+            "c.recipe": "bloodmagic:alchemytable/corrupted_netherite"
+        },
+        {
+            "type": "patchouli:crafting",
+            "heading": "Fuel Cell (Furnace)",
+            "recipe": "bloodmagic:primitive_furnace_cell",
+            "text": "$(item)炼金反应室$()兼具$(thing)熔炉$()功能，但仅接受$(item)原始燃料单元$()或$(l:bloodmagic:utility/lava_crystal)熔岩结晶$(/l)作为燃料。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(item)原始燃料单元$()可支持128次独立使用。其效能超越合成所需的$(item)煤炭块$()(60次)，且仅在合成完成时消耗耐久，避免燃料浪费。"
+        }
+    ]
+}

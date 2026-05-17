@@ -1,0 +1,19 @@
+{
+    "name": "储物驳船",
+    "icon": "littlelogistics:barge",
+    "category": "littlelogistics:vessels",
+    "pages": [
+        {
+            "type": "patchouli:entity",
+            "entity": "littlelogistics:barge",
+            "scale": 0.6,
+            "offset": 0.5,
+            "text": "基础储物驳船，功能类似运输矿车。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:barge",
+            "text": "需停靠码头且处于拖船-驳船编组中，方可与漏斗交互。"
+        }
+    ]
+}

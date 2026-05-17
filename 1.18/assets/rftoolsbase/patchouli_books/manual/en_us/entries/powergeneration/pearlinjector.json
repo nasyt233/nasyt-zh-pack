@@ -1,0 +1,12 @@
+{
+    "name": "珍珠注入器",
+    "icon": "rftoolspower:pearl_injector",
+    "category": "rftoolsbase:category_rftoolspower_powergeneration",
+    "sortnum": 40,
+    "pages": [
+        {
+            "type": "text",
+            "text": "该方块必须朝向$(l:rftoolspower:powergeneration/endergenic)末影发生器$(/l)放置或直接置于其下方。此机器是向能量系统注入末影珍珠的唯一途径。当接收到红石信号时，会将末影珍珠转化为末影能量珍珠并立即注入相邻的末影发生器。若该发生器已存有珍珠，则操作无效且珍珠将丢失。"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "维度卡工作台",
+  "icon": "rftoolsdim:dimlet_workbench",
+  "category": "rftoolsbase:category_rftoolsdimensions_dimlets",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "维度卡工作台是你制作维度卡所需的主要工具。它还需要至少有一个 $(l:rftoolsdim:dimlets/knowledge_holder)知识持有器$(/l) 与其临近放置。你需要知识才能制作维度卡"
+    }
+  ]
+}

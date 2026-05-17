@@ -1,0 +1,22 @@
+{
+  "name": "辐射检测",
+  "icon": "nuclearcraft:dosimeter",
+  "category": "nuclearcraft:items",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "geiger-counter",
+      "type": "items/1",
+      "header": "盖革计数器",
+      "item": "nuclearcraft:geiger_counter",
+      "text": "$(item)盖革计数器$()可让用户检测辐射，并了解自己当前的辐照等级。它也可用于探测实体的辐照等级。如果盖革计数器不在快捷栏中，它的音频将被静音。它还提供方块形式，可读取其所在区块的辐射读数。"
+    },
+    {
+      "anchor": "radiation-dosimeter",
+      "type": "items/1",
+      "header": "放射量测定器",
+      "item": "nuclearcraft:dosimeter",
+      "text": "佩戴 $(item)放射量测定器$() 时，用户可以了解自身辐照水平的变化。它会按特定的辐照增量通知用户其受到的辐射情况，直到达到辐照水平变化的最大值。"
+    }
+  ]
+}

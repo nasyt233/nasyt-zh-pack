@@ -1,0 +1,15 @@
+{
+    "name": "拨号装置",
+    "icon": "rftoolsutility:dialing_device",
+    "category": "rftoolsbase:category_rftoolsutility_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "拨号装置可将$(l:rftoolsutility:machines/matter_transmitter)物质发射器$(/l)与$(l:rftoolsutility:machines/matter_receiver)物质接收器$(/l)建立链接。注意物质发射器需在附近，但物质接收器可位于极远处(甚至跨维度)$(br2)$(5)注能$()可降低该设备能耗"
+        },
+        {
+            "type": "text",
+            "text": "拨号时需先选择物质发射器。若附近仅有一台将自动选中。随后在底部列表选择物质接收器，点击'持续拨号'或'单次拨号'。'单次拨号'将在人员传送后立即断开连接"
+        }
+    ]
+}

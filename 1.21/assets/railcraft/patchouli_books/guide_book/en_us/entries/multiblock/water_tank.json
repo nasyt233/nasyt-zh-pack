@@ -1,0 +1,16 @@
+{
+    "name": "储水箱",
+    "icon": "railcraft:water_tank_siding",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "储水箱为铁路系统提供水源。这个被动装置能从环境中收集水分维持水量，其400桶容量可为蒸汽机车(或其他耗水设备)补水。补水速率取决于生物群系、天气及露天状态(需能看见天空)，故不建议铁路穿越沙漠。$(br2)建造方式类似焦炉:用储水箱壁板搭建3x3x3空心结构。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "储水箱",
+            "multiblock_id": "railcraft:water_tank"
+        }
+    ]
+}

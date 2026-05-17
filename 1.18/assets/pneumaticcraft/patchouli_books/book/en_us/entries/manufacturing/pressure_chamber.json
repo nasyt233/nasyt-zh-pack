@@ -1,0 +1,67 @@
+{
+    "name": "压力室",
+    "icon": "pneumaticcraft:pressure_chamber_wall",
+    "category": "pneumaticcraft:manufacturing",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)压力室/$是通过压缩材料实现物质转化的多方块结构。凭借其超大储气容量，亦可作为高效"气压电池"使用。$(p)多方块建造需遵循以下规则:$(li)整体结构必须是3x3x3、4x4x4或5x5x5的中空立方体。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(thing)棱边/$与$(thing)角块/$必须使用$(item)压力室墙壁/$或$(item)压力室玻璃/$。$(li)$(thing)面块/$可选用$(item)压力室墙壁/$、$(item)压力室玻璃/$、$(item)压力室阀门/$或$(l:manufacturing/pressure_chamber#interface)压力室接口/$。$(li)至少需要安装一个$(item)压力室阀门/$。$(li)建议配置至少两个$(item)压力室接口/$(一个朝内设置，一个朝外设置)。"
+        },
+        {
+            "type": "multiblock",
+            "name": "压力室",
+            "multiblock_id": "pneumaticcraft:pressure_chamber_3",
+            "text": "3x3x3压力室示例(含1个$(item)阀门/$与2个$(item)接口/$)"
+        },
+        {
+            "type": "multiblock",
+            "name": "压力室",
+            "multiblock_id": "pneumaticcraft:pressure_chamber_4",
+            "text": "4x4x4压力室示例(含2个$(item)阀门/$与2个$(item)接口/$)"
+        },
+        {
+            "type": "multiblock",
+            "name": "压力室",
+            "multiblock_id": "pneumaticcraft:pressure_chamber_5",
+            "text": "5x5x5压力室示例(含4个$(item)阀门/$与4个$(item)接口/$)"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "interface",
+            "item": "pneumaticcraft:pressure_chamber_interface",
+            "text": "$(item)压力室接口/$用于自动化传输物品至$(thing)压力室/$。物品$(italic)必须/$通过$(item)漏斗/$或其他模组管道系统输入。建议配置两个接口:"I"朝外作为$(thing)输入接口/$，"O"朝外作为$(thing)输出接口/$。"
+        },
+        {
+            "type": "text",
+            "text": "输入模式接口仅接收压力室配方所需材料。输出模式接口默认仅导出合成品，但可通过界面按钮切换为导出$(italic)所有/$物品。$(p)$(italic)注意:此机制自1.12.2版本后已优化，现版本操作更用户友好。/$"
+        },
+        {
+            "type": "text",
+            "text": "输出模式$(item)接口/$会自动弹出物品至相邻容器，兼容性取决于其他模组管道是否被识别为有效容器。$(p)每次传输需消耗1000mL$(l:base_concepts/pressure)空气/$(即传输整组物品需64000mL，基础3x3x3压力室需4bar气压)。若接口出现"卡顿"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)提示/$$(li)当压缩 $(item)铁/$ 时，压缩 $(item)铁块/$，因为它将仅使用1/9的空气来移动物品进出腔室。$(li)如果你需要快速加压一个大腔室，额外的阀门会很有帮助(假设你有足够的压缩机来产生必要的空气)。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pressure_chamber_wall",
+            "recipe2": "pneumaticcraft:pressure_chamber_glass"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pressure_chamber_interface",
+            "recipe2": "pneumaticcraft:pressure_chamber_valve_x1"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pressure_chamber_valve_x4",
+            "recipe2": "pneumaticcraft:pressure_chamber_valve"
+        }
+    ]
+}

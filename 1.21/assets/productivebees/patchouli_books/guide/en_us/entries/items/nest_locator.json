@@ -1,0 +1,16 @@
+{
+    "name": "蜂巢定位仪",
+    "icon": "productivebees:nest_locator",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:nest_locator",
+            "text": "可定位附近蜂巢的微弱嗡鸣声。在目标蜂巢或同类蜂巢方块上按住Shift键右键使用定位器。例如寻找沙巢时，可右键点击沙巢或沙方块。再次右键将定位附近同类蜂巢。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:nest_locator"
+        }
+    ]
+}

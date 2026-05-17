@@ -1,0 +1,20 @@
+{
+    "name": "喂食板",
+    "icon": "productivebees:feeder",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:feeder",
+            "text": "作为蜜蜂喂食点使用，可容纳3个物品块。伐木蜂/采石蜂取食时，随机消耗喂食板内物品进行生产。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "涂蜜的喂食板能让蜜蜂休憩恢复，为其提供生命恢复效果。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "因$(l:items/upgrades#simulator)模拟蜂巢$(/l)仅支持单花位，喂食板可完美适配，使蜂巢内同时容纳3种工作蜂种。"
+        }
+    ]
+}

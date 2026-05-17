@@ -1,0 +1,53 @@
+{
+    "name": "痛苦之井",
+    "icon": "bloodmagic:life_essence_bucket",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "痛苦之井",
+            "multiblock_id": "bloodmagic:well_of_suffering",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式测定仪[黄昏]$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "well_of_suffering",
+            "text_overrides": [
+                [
+                    "LP",
+                    "blood"
+                ],
+                [
+                    "blood altar",
+                    "l:bloodmagic:altar/blood_altar"
+                ]
+            ]
+        },
+        {
+            "type": "patchouli:text",
+            "text": "该仪式会攻击作用范围内的生物，并将收集的$(blood)血液$()输送至附近的$(l:bloodmagic:altar/blood_altar)血之祭坛$()。在祭坛中放置$(l:bloodmagic:altar/soul_network)血之宝珠$()，并添加若干$(l:bloodmagic:altar/blood_rune/sacrifice_rune)献祭符文$()，即可永久解决LP供应问题——前提是你能提供足够的生物。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "well_of_suffering",
+            "page_type": "altar",
+            "text": "仪式每次仅能连接一座祭坛。",
+            "text_overrides": [
+                [
+                    "Blood Altar",
+                    "l:bloodmagic:altar/blood_altar"
+                ],
+                [
+                    " Blood",
+                    "blood"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "well_of_suffering",
+            "page_type": "damage",
+            "text": "生物仍会掉落非玩家击杀的战利品。"
+        }
+    ]
+}

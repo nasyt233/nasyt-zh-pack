@@ -1,0 +1,15 @@
+{
+    "name": "狱火熔炉",
+    "icon": "bloodmagic:soulforge",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)狱火熔炉$()是$(blood)血魔法$()与$(l:bloodmagic:altar/blood_altar)血之祭坛$()并重的核心合成机制。在此可利用从生物采集的$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()，制造包括$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活体剑$()在内的$(l:bloodmagic:demon_will/demonic_items/sentient_tools)活体工具$()、$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔洛斯宝石$()、各类$(item)反应物$()、$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术灰烬$()及其他多种物品。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:soul_forge"
+        }
+    ]
+}

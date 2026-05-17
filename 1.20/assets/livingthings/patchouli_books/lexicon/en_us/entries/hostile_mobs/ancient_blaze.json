@@ -1,0 +1,27 @@
+{
+    "name": "远古烈焰人(Ancient Blaze)",
+    "icon": "livingthings:ancient_blaze_spawn_egg",
+    "category": "livingthings:hostile_mobs_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "来自下界的又一Boss！$(br2)$(bold)生命值:$()125颗心$(br)$(bold)攻击伤害:$()3颗心$(br2)$(bold)攻击方式:$()$(li)6枚大型火球$(li)∞枚小型火球"
+        },
+        {
+            "type": "entity",
+            "entity": "livingthings:ancient_blaze{Shoots:6}",
+            "rotate": false,
+            "scale": 1.0,
+            "default_rotation": 35,
+            "text": "可通过仪式召唤(见下页)"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)召唤仪式$()$(br2)召唤远古烈焰人需将$(br)南瓜灯置于两块荧石块上方。$(br2)远古烈焰人现身时处于无敌状态，直至蓄满6枚大型火球。$(br2)环绕的烈焰棒数量代表当前大型火球储备量。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)死亡$()$(br2)死亡时将掉落其头盔。$(br2)远古烈焰人会召唤4只普通烈焰人复仇。"
+        }
+    ]
+}

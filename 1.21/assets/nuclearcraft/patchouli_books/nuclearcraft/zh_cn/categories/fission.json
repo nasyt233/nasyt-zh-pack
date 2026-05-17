@@ -1,0 +1,7 @@
+{
+  "name": "核裂变",
+  "description": "$(l)分裂原子，乐趣与收益兼得。",
+  "icon": "nuclearcraft:fission_reactor_controller",
+  "parent": "nuclearcraft:multiblocks",
+  "sortnum": 0
+}

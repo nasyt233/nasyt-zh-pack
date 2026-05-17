@@ -1,0 +1,5 @@
+{
+    "name": "船舶系统",
+    "description": "船舶分为两类:驳船(具备多种实用功能)与拖船(用于牵引驳船)。若船舶卡住，可用拴绳拖拽或钓鱼竿牵引。急弯处务必使用$(l:vessel_corner_rail)船舶转向轨$()防止卡滞。",
+    "icon": "littlelogistics:tug"
+}

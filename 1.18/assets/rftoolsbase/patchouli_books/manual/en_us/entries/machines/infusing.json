@@ -1,0 +1,46 @@
+{
+    "name": "注入",
+    "icon": "rftoolsbase:machine_infuser",
+    "category": "rftoolsbase:category_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该$(item)机器注入器$()使用$(l:rftoolsbase:basics/dimensional_shards)维度碎片$()来$(thing)提高$()许多机器的效率。对于大多数物品，注入它们会减少其能量需求。一些设备会从注入中获得额外好处。$(br2)$(thing)注入$()注入器本身会使其消耗更少的能量"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolsbase:machine_infuser",
+            "text": "请参阅背面以获取机器注入器的其他用途，取决于您安装的其他模组"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolsutility",
+            "title": "RFTools实用工具",
+            "text": "$(li)$(l:rftoolsutility:machines/environmental)环境控制器$() $(li)$(l:rftoolsutility:machines/dialing_device)拨号设备$() $(li)$(l:rftoolsutility:machines/matter_receiver)物质接收器$() $(li)$(l:rftoolsutility:machines/matter_transmitter)物质发射器$() (+速度) $(li)$()刷怪器$() $(li)$()物质光束器$() (+速度， -所需物品) $(li)$(l:rftoolsutility:machines/screen_controller)屏幕控制器$() (+范围) $(li)$(l:rftoolsutility:machines/crafter)合成器$()"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolsstorage",
+            "title": "RFTools存储",
+            "text": "$(li)$(l:rftoolsstorage:scanner/scanner)存储扫描器$()"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolspower",
+            "title": "RFTools能量",
+            "text": "$(li)$(l:rftoolspower:powergeneration/coalgenerator)煤炭发电机$() $(li)$(l:rftoolspower:powergeneration/endergenic)末影发电机$() (+生成能量， 持有时珍珠能量损失减少) $(li)$(l:rftoolspower:powerstorage/dimensionalcell)维度电池$() (- 远程提取RF成本， + RF/t输出) $(li)$(l:rftoolspower:powergeneration/blazingagitator)烈焰搅拌器$() (+烈焰棒质量) $(li)$(l:rftoolspower:powergeneration/blazinggenerator)烈焰发电机$() (+生成能量)"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolsdim",
+            "title": "RFTools维度",
+            "text": "$(li)$(l:rftoolsdim:dimlets/researcher)研究员$() (+速度) $(li)$(l:rftoolsdim:dimensions/dimension_builder)维度建造器$() (+速度)"
+        },
+        {
+            "type": "text",
+            "flag": "mod:rftoolsbuilder",
+            "title": "RFTools建造器",
+            "text": "$(li)$(l:rftoolsbuilder:shield/shield_intro)护盾投射仪$() (+伤害) $(li)$(l:rftoolsbuilder:builder/builder_intro)建造器$() (+速度)"
+        }
+    ]
+}

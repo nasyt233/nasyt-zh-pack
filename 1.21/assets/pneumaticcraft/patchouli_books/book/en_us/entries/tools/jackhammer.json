@@ -1,0 +1,62 @@
+{
+    "name": "气动钻头",
+    "icon": "pneumaticcraft:jackhammer[pneumaticcraft:air=120000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:jackhammer",
+            "text": "$(item)气动钻机/$是一种多功能采矿工具，能通过$(l:base_concepts/pressure)气压/$驱动高效挖掘所有类型的方块。其挖掘速度和储气容量可分别在$(l:machines/charging_station)充能站/$中使用$(l:base_concepts/upgrades#speed)速度升级/$与$(l:base_concepts/upgrades#volume)容量升级/$进行强化。"
+        },
+        {
+            "type": "text",
+            "title": "钻头组件",
+            "text": "新制作的气动钻机不含$(thing)钻头/$组件，因此无法直接使用。您需要安装钻头:右键点击钻机打开配置界面，将钻头放入右上角插槽。$(p)钻头按性能与成本递增分为四类:$(li)铁质/$$(li)压缩铁质/$$(li)钻石/$$(li)下界合金/$"
+        },
+        {
+            "type": "text",
+            "title": "挖掘模式",
+            "text": "该钻机支持多种挖掘模式，包含部分$(thing)矿脉开采/$功能，可快速挖掘大面积区域。可用模式取决于当前安装的$(thing)钻头/$类型；高级钻头除提升挖掘速度外，还支持更多模式。$(p)设置挖掘模式需打开钻机界面(右键点击)，使用右下角按钮切换(参见对页图示)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/jackhammer_gui.png"
+            ],
+            "text": "$(italic)安装下界合金钻头并选择3×3挖掘模式的钻机界面/$"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:enchanted_book",
+            "title": "附魔机制",
+            "text": "气动钻机无法通过$(thing)附魔台/$常规附魔，但可通过界面嵌入$(thing)精准采集/$或$(thing)时运/$附魔书。将书放入顶部中央的书本插槽即可赋予相应附魔效果。"
+        },
+        {
+            "type": "text",
+            "title": "附魔机制(续)",
+            "text": "此设计便于您根据需要随时切换精准采集与时运附魔书。$(p)若获取所需附魔书困难(原版附魔机制随机性过高)，请注意$(l:manufacturing/pressure_chamber)压力室/$可将工具附魔剥离并转移至书本。"
+        },
+        {
+            "type": "crafting",
+            "text": "钻机制作配方",
+            "recipe": "pneumaticcraft:jackhammer"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/iron_drill_bit"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/compressed_iron_drill_bit"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/diamond_drill_bit"
+        },
+        {
+            "type": "pneumaticcraft:assembly_system",
+            "recipe": "pneumaticcraft:assembly/netherite_drill_bit"
+        }
+    ]
+}

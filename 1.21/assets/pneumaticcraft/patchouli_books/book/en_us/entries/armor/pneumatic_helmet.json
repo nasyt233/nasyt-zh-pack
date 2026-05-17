@@ -1,0 +1,73 @@
+{
+    "name": "气动头盔",
+    "icon": "pneumaticcraft:pneumatic_helmet",
+    "category": "pneumaticcraft:armor",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)气动头盔/$是四件套$(thing)气动护甲/$组件之一。$(p)在很长时期内，它是唯一可用的部件。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pneumatic_helmet",
+            "text": "合成气动头盔"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "entity_tracker",
+            "item": "pneumaticcraft:entity_tracker_upgrade",
+            "text": "安装$(l:base_concepts/upgrades#entity_tracker)实体追踪器/$升级后，16格范围内的生物将被自动追踪，即使隔着墙壁。当实体是敌对生物时，如果它锁定你，你会收到警告。这让你能准备战斗(或逃跑！)。你可以在图形用户界面中过滤应该追踪的实体，使用$(l:base_concepts/entity_filter)实体过滤器/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:block_tracker_upgrade",
+            "text": "安装$(l:base_concepts/upgrades#block_tracker)方块追踪器/$升级后，30格范围内的特殊方块将被追踪，即使隔着墙壁。追踪的方块包括:$(li)任何物品栏(内容将被显示)$(li)生物生成器(生成时间将被显示)$(li)蠹虫方块$(li)末地传送门框架$(li)TNT$(li)绊线钩"
+        },
+        {
+            "type": "text",
+            "title": "方块追踪器(续)",
+            "text": "由于其中一些方块相当常见(如玩家房屋中的物品栏、要塞中的蠹虫方块)，当达到一定数量的特定类型方块时，抬头显示器将自动停止显示标签。不过，你仍然可以通过将十字准星悬停在追踪的方块上来获取信息。你也可以在配置图形用户界面中取消勾选来指定你想追踪的方块。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:coordinate_tracker_upgrade",
+            "text": "$(l:base_concepts/upgrades#coordinate_tracker)坐标追踪器/$升级将计算到选定位置的最短路径，使用Minecraft自身的寻路系统来实现。$(p)当你在洞穴中迷路并想出去时，这非常有用:打开选项菜单(按下$(thing)$(k:pneumaticcraft.armor.options)/$)并选择$(bold)导航到地表/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:search_upgrade",
+            "text": "你知道在基地里有许多箱子时，试图找到特定物品的问题吗？如果是这样，那么$(l:base_concepts/upgrades#item_searcher)搜索升级/$就是为你准备的。你可以在图形用户界面中搜索物品:要么使用滚动条浏览到你寻找的物品，要么在搜索框中输入物品名称。找到物品后，将其放入目标槽位。"
+        },
+        {
+            "type": "text",
+            "title": "物品搜索器(续)",
+            "text": "现在，16格范围内掉落在地面上或任何物品栏中的选定物品将获得$(thing)绿色发光/$。发光的大小取决于该位置物品数量与总找到物品的比例。$(p)注意，你还需要在头盔中安装$(l:base_concepts/upgrades#entity_tracker)实体追踪器/$(用于地面物品)和/或$(l:base_concepts/upgrades#block_tracker)方块追踪器/$(用于物品栏中的物品)升级。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:dispenser_upgrade",
+            "text": "$(l:base_concepts/upgrades#dispenser)发射器升级/$，当与$(l:base_concepts/upgrades#entity_tracker)实体追踪器升级/$一起安装时，允许你监控/调试$(l:tools/drone)无人机/$。只需在看着一个$(item)无人机/$时按下$(thing)$(k:pneumaticcraft.helmet.debugging.drone)/$。追踪动画现在将有红色边框。然后通过按下$(thing)$(k:pneumaticcraft.armor.options)/$打开头盔选项窗口，并导航到$(bold)无人机调试/$面板。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:range_upgrade",
+            "text": "$(l:base_concepts/upgrades#range)范围升级/$可使$(l:base_concepts/upgrades#entity_tracker)实体追踪器/$与$(l:base_concepts/upgrades#block_tracker)方块追踪器/$的检测范围每级增加5格。实体追踪器升级无上限，但方块追踪器最多可升级5次。$(p)注意:此升级会增加头盔的空气消耗量。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:night_vision_upgrade",
+            "text": "$(l:base_concepts/upgrades#night_vision)夜视升级/$如其名称所示:使你在黑暗中视物，仅需消耗微量$(l:base_concepts/pressure)空气/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:scuba_upgrade",
+            "text": "$(l:base_concepts/upgrades#scuba)水肺升级/$允许你水下呼吸，通过消耗头盔储备空气供氧。额外提供面罩功能，大幅提升水下视野清晰度；若配合$(l:base_concepts/upgrades#night_vision)夜视升级/$，视觉效果将更为惊艳。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:ender_visor_upgrade",
+            "text": "$(l:base_concepts/upgrades#ender_visor)末影视界升级/$基于先进$(thing)南瓜/$研究成果，提供可开关的防$(thing)末影人/$仇恨功能，同时缓解了将头部塞入实体南瓜导致的视觉障碍问题。"
+        }
+    ]
+}

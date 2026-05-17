@@ -1,0 +1,17 @@
+{
+    "name": "发酵站",
+    "icon": "industrialforegoing:fermentation_station",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 20,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "使用生矿肉作为原料，当达到设定容量时本设备将密封容器，并通过选定生产模式进行发酵处理。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:fermentation_station"
+        }
+    ]
+}

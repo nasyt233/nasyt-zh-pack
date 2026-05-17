@@ -1,0 +1,23 @@
+{
+    "name": "标签控件",
+    "icon": "pneumaticcraft:textures/progwidgets/label_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该控件专用于$(l:programming/flow_control)程序流程/$。标签定义了$(l:programming/jump)跳转/$与$(l:programming/conditions)条件/$控件可跳转的程序节点。必须连接$(l:programming/text)文本/$控件为其命名，任何使用该名称的跳转/条件控件都将指向此标签。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)标签/$控件可创建程序流$(italic)分支/$(配合$(l:programming/conditions)条件/$控件使用)，或通过相邻排布优化程序结构。实用技巧:勾选$(l:programming/programmer)编程器/$GUI左下角的$(bold)显示流程/$复选框，可展示同名$(thing)跳转/条件/标签/$控件间的连接线。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/label_piece.png"
+            ],
+            "text": "$(italic)标签组件/$"
+        }
+    ]
+}

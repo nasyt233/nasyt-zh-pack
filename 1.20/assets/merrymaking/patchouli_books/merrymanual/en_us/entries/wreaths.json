@@ -1,0 +1,28 @@
+{
+    "name": "花环",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:wreaths",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:christmas_wreath",
+            "text": "花环用途广泛。你可以直接放置，用于灯柱装饰，或与门、栅栏门等方块组合进行美化。$(br2)提供三种样式:$(li)素雅款 $(li)白光款 $(li)彩光款"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "制作花环需要8个云杉树叶和1个蝴蝶结。"
+        },
+        {
+            "type": "crafting",
+            "title": "花环",
+            "recipe": "merrymaking:wreath",
+            "text": "获得基础花环后，可用灯饰进行升级。$(br2)在工作台上将花环与你选择的树灯组合即可制作发光花环:"
+        },
+        {
+            "type": "crafting",
+            "title": "发光花环",
+            "recipe": "merrymaking:wreath_white_lights",
+            "recipe2": "merrymaking:wreath_multi_lights"
+        }
+    ]
+}

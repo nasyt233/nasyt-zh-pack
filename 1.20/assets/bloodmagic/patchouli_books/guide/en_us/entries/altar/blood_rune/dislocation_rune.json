@@ -1,0 +1,25 @@
+{
+    "name": "位移符文",
+    "icon": "bloodmagic:dislocationrune",
+    "category": "bloodmagic:altar/blood_rune",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)位移符文$()在向外部储罐泵入或泵出时，以乘法方式增加$(blood)生命精华$()流入和流出祭坛的流速+20%。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_displacement"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_displacement_2",
+            "text": "使用一些从$(l:bloodmagic:dungeons/endless_realm)恶魔领域$()掠夺的$(item)下界合金碎片$()和$(item)精密地狱锻造部件$()，你可以将你的$(item)位移符文$()的效能翻倍，每符文增加流速乘法+40%。"
+        },
+        {
+            "type": "bloodmagic:crafting_arc",
+            "recipe": "bloodmagic:arc/reversion/displacement",
+            "text": "如果你改变主意，可以在ARC中撤销配方。"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "末影自动机核心",
+    "icon": "advancedperipherals:end_automata_core",
+    "category": "advancedperipherals:metaphysics",
+    "advancement": "advancedperipherals:weak_automata_core",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "末影自动机核心",
+            "item": "advancedperipherals:end_automata_core",
+            "text": "消耗10个末影人后，弱自动机核心将转化为末影自动机核心！$(p)除了作为更强大的弱自动机核心变体外，似乎这个核心还为海龟本身提供了一些有限的传送能力。"
+        },
+        {
+            "type": "link",
+            "text": "除了弱自动机核心的能力外，这个核心还允许有限的世界绑定传送。似乎，您需要存储点然后传送到它们！$(p)但请注意，海龟被破坏后，任何存储的点都将丢失。",
+            "url": "https://docs.advanced-peripherals.de/metaphysics/end_automata/",
+            "link_text": "API documentation"
+        }
+    ]
+}

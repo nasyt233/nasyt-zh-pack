@@ -1,0 +1,7 @@
+{
+    "name": "涡轮机部件",
+    "description": "涡轮机由以下部件构建而成。$(br2)有些部件是必需的，而有些是可选的。有些适用于所有涡轮机变体，有些则不是。部件页面将说明哪些部件可用于所需的涡轮机。",
+    "icon": "bigreactors:basic_turbinecontroller",
+    "parent": "bigreactors:turbine",
+    "sortnum": 3
+}

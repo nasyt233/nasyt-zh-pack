@@ -1,0 +1,43 @@
+{
+  "name": "反应堆：概述",
+  "icon": "alchemistry:reactor_casing",
+  "category": "alchemistry:reactor_category",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "裂变反应堆和融合反应堆是操控物质、形成各种元素以制造你所需之物的重要组成部分。它们是复杂的多方块机器，想要开始搭建需要满足许多要求。$(br2)每个反应堆都需要以下这些方块：$(li)反应堆外壳$(li)反应堆玻璃$(li)反应堆控制器$(li)反应堆核心$(li)能量输入$(li)物品输入仓$(li)物品输出仓"
+    },
+    {
+      "type": "crafting",
+      "title": "反应堆外壳",
+      "recipe": "alchemistry:reactor_casing",
+      "text": "反应堆外壳构成了反应堆结构的大部分。外壳足够坚固，能够承受元素分裂与聚变产生的压力。要制作一座反应堆，你需要大量这种材料。"
+    },
+    {
+      "type": "spotlight",
+      "title": "反应堆玻璃",
+      "item": "alchemistry:reactor_glass",
+      "text": "反应堆玻璃可以让你查看反应堆内部。它内衬铅层，希望能把辐射挡在外面——大概吧。这些需要在融合机中制作，配方请查看 JEI。"
+    },
+    {
+      "type": "crafting",
+      "title": "反应堆能量",
+      "recipe": "alchemistry:reactor_energy",
+      "text": "你的反应堆需要电力——$(bold)大量$()电力。这个方块可以连接到能量线缆上，希望它们能胜任这项挑战。"
+    },
+    {
+      "type": "crafting",
+      "title": "反应堆输入",
+      "recipe": "alchemistry:reactor_input",
+      "text": "你可以手动将元素放入反应堆中，但那还有什么乐趣呢？把它连接到你的物品管道上，让反应堆自动化运作吧。"
+    },
+    {
+      "type": "crafting",
+      "title": "反应堆输出",
+      "recipe": "alchemistry:reactor_output",
+      "text": "基本上和反应堆输入端口一样，只不过是反过来的。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "抗辐射",
+  "icon": "nuclearcraft:rad_x",
+  "category": "nuclearcraft:items",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "radx",
+      "type": "items/1",
+      "header": "抗辐射",
+      "item": "nuclearcraft:rad_x",
+      "text": "$(item)防辐射药$()会在一定时间内为使用者提供一定量的抗辐。虽然该效果可以堆叠，但较高等级的抗辐会比低等级更快消退。"
+    }
+  ]
+}

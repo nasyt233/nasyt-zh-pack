@@ -1,0 +1,13 @@
+{
+  "name": "液泵",
+  "icon": "nuclearcraft:pump",
+  "category": "nuclearcraft:machines",
+  "sortnum": 2,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "用于从环境中收集流体和气体的液泵。要运行它，需要合适的催化剂和能量。"
+    }
+  ]
+}

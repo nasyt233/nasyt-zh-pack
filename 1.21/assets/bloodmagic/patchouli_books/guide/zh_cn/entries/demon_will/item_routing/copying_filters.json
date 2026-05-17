@@ -1,0 +1,29 @@
+{
+  "name": "编辑过滤器",
+  "icon": "minecraft:writable_book",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "如果你要配置大量的 $(thing)过滤器$()，或想扩展现有的过滤器设置，只需将 2 到 9 个过滤器放入工作台中，即可把第一个槽位中的过滤器复制到其余所有过滤器上。"
+    },
+    {
+      "type": "bloodmagic:manual_recipe",
+      "input1": "bloodmagic:itemrouterfilterexact{Items: [{Slot: 0b, id: \"minecraft:leather\", Count: 1b, tag: {stackSize: 1}}], \"button:blackwhitelist\": 0}",
+      "input2": "bloodmagic:itemrouterfilterexact",
+      "input9": "bloodmagic:itemrouterfilterexact",
+      "output": "bloodmagic:itemrouterfilterexact#3{Items: [{Slot: 0b, id: \"minecraft:leather\", Count: 1b, tag: {stackSize: 1}}], \"button:blackwhitelist\": 0}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "同样地，如果你想清除过滤器，就像这样将它单独放进工作台中。"
+    },
+    {
+      "type": "bloodmagic:manual_recipe",
+      "input1": "bloodmagic:itemrouterfilterexact{Items: [{Slot: 0b, id: \"minecraft:leather\", Count: 1b, tag: {stackSize: 1}}], \"button:blackwhitelist\": 0}",
+      "input2": "minecraft:air",
+      "input9": "minecraft:air",
+      "output": "bloodmagic:itemrouterfilterexact"
+    }
+  ]
+}

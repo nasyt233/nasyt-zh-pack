@@ -1,0 +1,16 @@
+{
+  "name": "疲瘸双腿",
+  "icon": "minecraft:soul_sand",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_downgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "效果：显著降低你的移动速度，最多可降低 70%。$(br2)等级上限：10"
+    },
+    {
+      "type": "bloodmagic:living_armour_downgrade",
+      "a.recipe": "bloodmagic:downgrade/speed_decrease",
+      "b.upgrade": "bloodmagic:speed_decrease"
+    }
+  ]
+}

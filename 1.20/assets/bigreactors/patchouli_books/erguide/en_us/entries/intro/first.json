@@ -1,0 +1,66 @@
+{
+    "name": "初代反应堆",
+    "icon": "bigreactors:basic_reactorcasing",
+    "category": "bigreactors:intro",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "反应堆是多方块结构机械，核心功能是高效产能。$(br2)多方块机械需将不同方块在世界中相邻放置构成。$(br2)制作并驱动反应堆需要黄铀锭，请立即开采黄铀矿石熔炼！"
+        },
+        {
+            "type": "bigreactors:zcmultiblock",
+            "multiblock_id": "bigreactors:bookfirstbasicreactor"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "建造初代反应堆需合成以下基础组件:$(br2)$(li)22块 外壳$(li)1个 控制器$(li)1根 控制棒$(li)1根 燃料棒$(li)1个 固体访问口$(li)1个 激活的锻造能量输出口$(br2)玻璃方块为可选件，可用外壳方块替代。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Casing",
+            "recipe1": "bigreactors:reactor/basic/casing",
+            "title2": "Glass",
+            "recipe2": "bigreactors:reactor/basic/glass"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Controller",
+            "recipe1": "bigreactors:reactor/basic/controller_ingots_uranium",
+            "title2": "Control Rod",
+            "recipe2": "bigreactors:reactor/basic/controlrod"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Fuel Rod",
+            "recipe1": "bigreactors:reactor/basic/fuelrod_ingots_uranium",
+            "title2": "Access Port",
+            "recipe2": "bigreactors:reactor/basic/solidaccessport"
+        },
+        {
+            "type": "bigreactors:crafting-text",
+            "title": "锻造能量输出口",
+            "recipe": "bigreactors:reactor/basic/activetap_fe",
+            "text": "合成全部组件后，按此布局建造:$(br2)将燃料棒置于中心，下方放置外壳方块。"
+        },
+        {
+            "type": "bigreactors:zcmultiblock",
+            "multiblock_id": "bigreactors:bookfirstbasicreactor"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "放置最后一块方块时，若结构正确反应堆将自动成型。右击控制器方块可打开操作界面。$(br2)若未成型，右击任意组件将显示错误提示。修正问题后反应堆将成型或显示新错误信息。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "反应堆就绪后开始添加燃料:$(br2)持黄铀锭右击固体访问口，将端口设为输入模式后放入输入槽。$(br2)反应堆将快速消耗锭块转化为燃料。$(br2)打开控制器界面启动反应堆！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "反应堆升温时缓慢产能，内部能量缓存逐渐充盈。$(br2)使用存储能量需将能量管道或机械连接至激活的锻造能量输出口。$(br)输出口会向可接收能量的连接方块传输能源。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "恭喜你，你已经建造了你的第一个反应堆！$(br2)用它来生成你早期游戏所需的所有能量，然后在你阅读完本手册的剩余部分后，继续建造其他反应堆和涡轮机。"
+        }
+    ]
+}

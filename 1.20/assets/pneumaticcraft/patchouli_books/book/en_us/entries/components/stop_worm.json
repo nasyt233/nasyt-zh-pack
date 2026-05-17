@@ -1,0 +1,17 @@
+{
+    "name": "停止蠕虫",
+    "icon": "pneumaticcraft:stop_worm",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这是一个特殊组件，仅在尝试入侵$(l:machines/security_station)安全站/$时使用。它不可合成，只能在地牢战利品中找到，或(罕见地)作为村民交易获得。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:stop_worm",
+            "text": "在入侵时应用一个$(thing)停止蠕虫/$会暂时冻结该站的$(l:components/network_components#diagnostic)诊断子程序/$，使其无法追踪你。"
+        }
+    ]
+}

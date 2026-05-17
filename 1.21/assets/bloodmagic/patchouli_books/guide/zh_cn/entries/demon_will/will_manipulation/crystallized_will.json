@@ -1,0 +1,37 @@
+{
+  "name": "晶化意志",
+  "icon": "bloodmagic:defaultcrystal",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "extra_recipe_mappings": {
+    "bloodmagic:demoncrucible": 1,
+    "bloodmagic:demoncrystallizer": 1,
+    "bloodmagic:rawdemoncrystal": 1,
+    "bloodmagic:defaultcrystal": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "现在你的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$() 中已经储存了大量 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()，是时候探索一下将它释放到世界中后会发生什么了。$(br2)首先，你需要将 $(raw)意志$() 注入 $(l:bloodmagic:demon_will/will_manipulation/aura)灵气$() 中。接下来，你需要制作一个 $(thing)恶魔结晶坛$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "恶魔结晶坛",
+      "recipe": "bloodmagic:soulforge/demon_crystallizer",
+      "text": "这会缓慢消耗 $(l:bloodmagic:demon_will/will_manipulation/aura)灵气$() 中的 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$() 来生成 $(item)意志晶体$()。形成第一根尖塔需要消耗 100 $(raw)意志$()，之后每根尖塔各需 45，但可以在 $(item)恶魔坩埚$() 中燃烧以回收 50，因此净赚 5。最大的 $(item)晶簇$() 最多可有 7 根尖塔。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你的容器中总共拥有超过 512 $(raw)意志$()（分布在任意数量的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$() 中，且类型不限），你就可以空手右击尖塔来采掘这些水晶。这样会移除除中央尖塔外的所有部分。$(br2)不过，如果你没有足够的 $(raw)意志$()，$(italic)真的$()需要中央尖塔中的水晶，或者只是赶时间，你也可以用镐把它们全部采掘掉。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "相关链接",
+      "entries": [
+        "bloodmagic:rituals/ritual_list/ritual_crystal_split",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_catalyst",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_harvest"
+      ],
+      "text": "每采集一个水晶只能获得 5 点意志，这并不是特别可观的收获，但上述仪式（再加上 $(l:bloodmagic:demon_will/will_manipulation/will_catalysts)意志催化剂$()）应该能让你提升并自动化它们的产出，从而获得相当可观的收益。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "鸵鸟巢",
+    "icon": "livingthings:ostrich_nest",
+    "category": "livingthings:item_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(br)$(bold)获取方式:$()$(br)未使用精准采集工具挖掘时巢穴会解体，仅获得几根木棍"
+        },
+        {
+            "type": "spotlight",
+            "item": "livingthings:ostrich_nest",
+            "text": "$(br)$(bold)用途:$()$(br)可放置$(br)鸵鸟可能在其中产卵"
+        }
+    ]
+}

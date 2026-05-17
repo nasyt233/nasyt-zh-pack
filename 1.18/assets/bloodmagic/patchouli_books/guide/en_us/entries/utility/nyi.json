@@ -1,0 +1,42 @@
+{
+    "name": "尚未实装",
+    "icon": "minecraft:barrier",
+    "category": "bloodmagic:utility",
+    "extra_recipe_mappings": {
+        "bloodmagic:lightritualstone": 0,
+        "bloodmagic:mimic": 0,
+        "bloodmagic:ethereal_mimic": 0,
+        "bloodmagic:etherealslate": 0,
+        "bloodmagic:nether_soil": 0,
+        "bloodmagic:growing_doubt": 0,
+        "bloodmagic:doubt_bucket": 0,
+        "bloodmagic:activationcrystalawakened": 0,
+        "bloodmagic:will_power_anointment": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "【打破第四面墙提示】$(blood)血魔法$()模组尚未完全开发完毕，旧版部分内容当前处于「尚未实装」状态。其中部分功能未来可能回归，另一些则永久移除(说的就是你，缚甲与缚武...)"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)奥术灰烬仪式:部分即将回归(具体时间待定)$(li)束缚仪式:1.7.10版本后已移除，请勿再询$(li)残缺仪式(青金石等):部分已转为奥术灰烬阵列$(li)冰湖符印$(li)弹性符印$(li)元素亲和符印$(li)利爪符印$(li)禁行仪式$(li)禁锢仪式$(li)寒霜火山仪式"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)压制仪式$(li)仪式解构器$(li)仪式占卜器(破晓)$(li)宏伟禁忌宝石$(li)幽魂武器与工具$(li)置换符印$(li)末影割裂符印$(li)压缩符印$(li)幻影桥符印$(li)高阶祭坛组装$(li)永恒灵魂哀嚎$(li)虹吸圣歌"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)折叠之门$(li)羽化大地仪式$(li)驱逐仪式$(li)觉醒激活水晶"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "随着模组开发推进，内容可能动态调整。$(br2)更多信息请访问:$(li)$(l:https://github.com/WayofTime/BloodMagic)血魔法GitHub$() $(li)$(l:https://www.curseforge.com/minecraft/mc-mods/blood-magic)血魔法Curseforge页面$() $(li)$(l:https://discord.gg/VtNrGrs)血魔法Discord$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "本手册由Wrincewind与VT-14基于Way的原始手册编纂，并得到帕秋莉手册系统与MinecraftGuides.net支持。感谢游玩！:)"
+        }
+    ]
+}

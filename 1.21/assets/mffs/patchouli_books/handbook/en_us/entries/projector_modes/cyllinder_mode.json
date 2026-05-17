@@ -1,0 +1,32 @@
+{
+    "name": "圆柱模式",
+    "icon": "mffs:cylinder_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:cylinder_mode",
+            "link_recipe": true,
+            "text": "默认状态下，$(2)圆柱模式$()会使投影仪生成厚度精确为1格的圆柱形力场。每安装一个$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()可使力场在目标方向扩大1格。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:cylinder_mode",
+            "text": "合成$(2)圆柱模式$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调整",
+            "text": "将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入方向箭头标记的物品槽，可仅在该方向扩大力场1格。例如:要增加力场高度1格，请将$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()放入指向GUI界面左上或右上的方向箭头槽位。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/cylinder_mode.png"
+            ],
+            "border": true,
+            "title": "投射效果",
+            "text": "正在投射的缩放版$(2)圆柱模式$()力场。"
+        }
+    ]
+}

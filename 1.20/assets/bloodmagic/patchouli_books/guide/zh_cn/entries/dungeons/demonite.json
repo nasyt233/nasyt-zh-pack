@@ -1,0 +1,54 @@
+{
+  "name": "恶魔金属锭",
+  "icon": "bloodmagic:dungeon_ore",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_ore": 0,
+    "bloodmagic:rawdemonite": 0,
+    "bloodmagic:dungeon_metal_c": 6,
+    "bloodmagic:dungeon_metal_d": 6,
+    "bloodmagic:dungeon_metal_s": 6,
+    "bloodmagic:dungeon_metal_v": 6
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)恶魔金属矿石$()只能在$(thing)恐怖生物地牢$()中找到，具体来说是在$(thing)钢铁史莱姆矿洞$()内。你需要先在这片迷宫般的结构中某处找到一把$(item)领工钥匙$()，再用它解锁一个$(thing)空间扭曲$()。它可用于制作$(item)狱锻锭$()或$(item)狱锻矿砂$()。$(br2)使用精准采集开采时，可以直接获得矿石本身；否则，它会掉落成团的$(item)粗恶魔金属$()。"
+    },
+    {
+      "type": "patchouli:smelting",
+      "heading": "狱锻锭",
+      "recipe": "bloodmagic:smelting/ingot_from_demonite",
+      "recipe2": "bloodmagic:smelting/ingot_from_raw_hellforged",
+      "recipe3": "bloodmagic:smelting/ingot_hellforged"
+    },
+    {
+      "type": "patchouli:smelting",
+      "heading": "狱锻锭",
+      "recipe": "bloodmagic:smelting/ingot_hellforged"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "狱锻矿砂",
+      "a.recipe": "bloodmagic:arc/dustsfrom_gravel_hellforged",
+      "b.recipe": "bloodmagic:arc/dustsfrom_ore_hellforged",
+      "c.recipe": "bloodmagic:arc/dustsfrom_raw_hellforged"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_arc",
+      "a.heading": "恶魔金属处理",
+      "a.recipe": "bloodmagic:arc/fragmentshellforged",
+      "b.recipe": "bloodmagic:arc/gravelshellforged"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "狱锻块",
+      "recipe": "bloodmagic:hellforged_block",
+      "recipe2": "bloodmagic:raw_hellforged_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该方块有数种装饰变种，可在$(thing)切石机$()中用 $(corrosive)腐蚀$()、$(destructive)破坏$()、$(steadfast)坚固$() 或 $(vengeful)复仇$()意志进行轻微侵染来制作。$(br2)它们每一种都可以直接合成为 9 个 $(item)狱锻锭$()。"
+    }
+  ]
+}

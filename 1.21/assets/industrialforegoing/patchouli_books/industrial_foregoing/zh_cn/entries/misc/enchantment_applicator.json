@@ -1,0 +1,17 @@
+{
+  "name": "魔咒施加机",
+  "icon": "industrialforegoing:enchantment_applicator",
+  "category": "industrialforegoing:misc",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "这台机器的功能与铁砧相同，但它消耗的不是经验值，而是 $(l:agr_husb/essence)精华液$()。如果消耗过大，它可以从上方的储罐中抽取精华液。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:enchantment_applicator"
+    }
+  ]
+}

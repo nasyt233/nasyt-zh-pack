@@ -1,0 +1,23 @@
+{
+    "name": "身份卡",
+    "icon": "mffs:id_card",
+    "category": "mffs:tools",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:id_card",
+            "link_recipe": true,
+            "text": "MFFS $(5)身份卡$()与$(l:mffs:machines/biometric_identifier)生物识别器$()结合使用，以管理玩家的权限和特权。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:id_card",
+            "text": "合成$(5)身份卡$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "用法",
+            "text": "在使用身份卡之前，需要将其分配给玩家。您可以通过按住Shift键右键点击手持卡片将其分配给自己。您也可以按住Shift键右键点击其他玩家将卡片分配给他们。再次激活卡片以清除存储的身份。"
+        }
+    ]
+}

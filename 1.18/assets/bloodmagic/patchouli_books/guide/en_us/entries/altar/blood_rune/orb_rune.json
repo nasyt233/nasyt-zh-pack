@@ -1,0 +1,25 @@
+{
+    "name": "球体符文",
+    "icon": "bloodmagic:orbcapacityrune",
+    "category": "bloodmagic:altar/blood_rune",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)球体符文$()在祭坛内时，以加法方式增加祭坛内$(item)血之宝珠$()的容量+2%每符文。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_orb"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_orb_2",
+            "text": "使用一些从$(l:bloodmagic:dungeons/endless_realm)恶魔领域$()掠夺的$(item)下界合金碎片$()和$(item)精密地狱锻造部件$()，你可以将你的$(item)球体符文$()的效能翻倍，每符文增加宝珠容量加法+4%。"
+        },
+        {
+            "type": "bloodmagic:crafting_arc",
+            "recipe": "bloodmagic:arc/reversion/orb_rune",
+            "text": "如果你改变主意，可以在ARC中撤销配方。"
+        }
+    ]
+}

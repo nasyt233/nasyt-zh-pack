@@ -1,0 +1,11 @@
+{
+    "name": "汽笛调音器",
+    "icon": "railcraft:whistle_tuner",
+    "category": "railcraft:tools",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "为机车寻觅完美汽笛音调？此工具可助您实现。对机车使用即可调整。"
+        }
+    ]
+}

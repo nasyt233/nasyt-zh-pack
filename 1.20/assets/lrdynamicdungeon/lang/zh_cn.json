@@ -1,0 +1,20 @@
+{
+  "itemGroup.lrdynamicdungeon.main_tab": "动态地下城物品",
+  "item.lrdynamicdungeon.dungeon_pass": "地牢通行证",
+  "item.lrdynamicdungeon.dungeon_refill": "地牢补充",
+  "item.lrdynamicdungeon.stage_refill": "补充阶段",
+  "item.lrdynamicdungeon.challenger_pass": "挑战者通行证",
+  "block.lrdynamicdungeon.room_connection_block": "房间连接方块",
+  "block.lrdynamicdungeon.enemy_spawn_block": "敌对生物生成方块",
+  "block.lrdynamicdungeon.portal_block": "传送块",
+  "block.lrdynamicdungeon.next_stage_portal_block": "下一阶段传送门方块",
+  "block.lrdynamicdungeon.enemy_spawn_ground_block": "敌人生成地面方块",
+  "block.lrdynamicdungeon.enemy_spawn_flying_block": "敌怪生成飞行方块",
+  "block.lrdynamicdungeon.enemy_spawn_submerged_block": "敌对生物生成浸没方块",
+  "block.lrdynamicdungeon.enemy_spawn_miniboss_block": "敌对生物生成迷你 Boss 方块",
+  "block.lrdynamicdungeon.enemy_spawn_boss_block": "敌对 Boss 生成方块",
+  "block.lrdynamicdungeon.lock_block": "锁方块",
+  "block.lrdynamicdungeon.boss_lock_block": "守卫之锁方块",
+  "block.lrdynamicdungeon.loot_filler_block": "战利品填充方块",
+  "block.lrdynamicdungeon.void_block": "虚空块"
+}

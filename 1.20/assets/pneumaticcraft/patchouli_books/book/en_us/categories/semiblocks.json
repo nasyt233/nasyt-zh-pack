@@ -1,0 +1,6 @@
+{
+    "name": "半方块/装置",
+    "description": "$(thing)半方块/$是特殊物品:它们并非完整方块，但可像方块一样放置，并能与实体方块共存于同一空间。$(p)另见技术上同属半方块的$(l:logistics/frames)物流框架/$。",
+    "icon": "pneumaticcraft:transfer_gadget",
+    "sortnum": 7
+}

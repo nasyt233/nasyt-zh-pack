@@ -1,0 +1,22 @@
+{
+    "name": "涡流管",
+    "icon": "pneumaticcraft:vortex_tube",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)涡流管/$基于$(l:https://en.wikipedia.org/wiki/vortex_tube)现实物理原理/$，可将输入的$(l:base_concepts/pressure)空气/$分离为$(l:base_concepts/heat)冷热/$两股气流。注意冷热端存在热传导，若需利用热量时排放冷端更高效(反之亦然)，可通过$(l:machines/heat_sink)热沉/$实现。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:vortex_tube",
+            "text": "当你放置或旋转一个$(thing)涡流管/$时，热端会朝向你自己。注意，每一端都有一个窄的红色或蓝色带，指示哪一端是哪一端。$(p)需要加压空气来使$(thing)涡流管/$工作。更高的压力会导致更大的温差，但空气也会以更快的速率被消耗。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作涡流管",
+            "recipe": "pneumaticcraft:vortex_tube"
+        }
+    ]
+}

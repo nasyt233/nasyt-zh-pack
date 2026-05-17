@@ -1,0 +1,12 @@
+{
+  "name": "维度构建器",
+  "icon": "rftoolsdim:dimension_builder",
+  "category": "rftoolsbase:category_rftoolsdimensions_dimensions",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "维度构建器会接收一个实例化维度表，并据此创建一个维度。若该维度已经创建，它将维持该维度（为其供能）"
+    }
+  ]
+}

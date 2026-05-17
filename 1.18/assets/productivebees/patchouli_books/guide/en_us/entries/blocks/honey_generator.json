@@ -1,0 +1,16 @@
+{
+    "name": "蜂蜜发电机",
+    "icon": "productivebees:honey_generator",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:honey_generator",
+            "text": "燃烧蜂蜜产生能源。可通过管道输入蜂蜜，亦可在GUI界面添加蜂蜜瓶/蜂蜜块/蜜桶。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "蜂蜜发电机支持两种升级:$(l:items/upgrades#productivity)产能升级$(/l)降低蜂蜜消耗，$(l:items/upgrades#speed)加速升级$(/l)提升...处理速度。"
+        }
+    ]
+}

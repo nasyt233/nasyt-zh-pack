@@ -1,0 +1,6 @@
+{
+    "gui.advanced_ae.SlowerThroughputMonitorValue": "%s%s/10分钟",
+    "gui.tooltips.advanced_ae.DirectionalOutputHint": "配置允许自动输出的方向",
+    "gui.tooltips.advanced_ae.Disabled": "已禁用",
+    "gui.tooltips.advanced_ae.Enabled": "已启用"
+}

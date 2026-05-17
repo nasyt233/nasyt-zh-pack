@@ -1,0 +1,31 @@
+{
+    "name": "固体访问端口",
+    "icon": "bigreactors:reinforced_reactorsolidaccessport",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorsolidaccessport",
+            "link_recipe": true,
+            "title": "固体访问端口",
+            "text": "固体访问端口将固体材料(通常是锭)转化为燃料反应物，这些反应物将填充你的$(l:bigreactors:reactor/part-fuelrod)燃料棒$(/l)并为你的反应堆提供动力。$(br2)在图形界面中，你可以设置端口模式:在$(bold)入口模式$()下，端口会接受燃料源材料；在$(bold)出口模式$()下，它会输出废物。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "可使用$(l:bigreactors:misc/wrench)扳手$(/l)更改端口模式。$(br2)图形界面也可用于手动输入和提取材料。$(br2)固体接入端口是为反应堆补充燃料的快捷方案，但如同所有快捷方案一样，它并不完美，不可避免会造成少量材料损耗。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/solidaccessport",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/solidaccessport"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否，但仍需准备若干$(br)$(l)有效位置:$() 任意面(框架除外)$(br)$(l)变体:$() 全部$(br)$(l)图形界面:$() 是$(br)$(l)扳手:$() 可用$(l:bigreactors:misc/wrench)扳手$(/l)切换端口模式。"
+        }
+    ]
+}

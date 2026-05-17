@@ -1,0 +1,49 @@
+{
+    "name": "蜂宝属性",
+    "icon": "productivebees:gene",
+    "category": "productivebees:genetics",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "将分离基因置于蜜糖点心喂食蜂宝，即可转移属性。$(br)详见$(l:genetics/collecting#crystalline)基因收集$(/l)页面。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "生产力",
+            "text": "生产力等级越高，单次采集蜂巢产量越大。$(br2)等级分为:$(br)普通$(br)中等$(br)高等$(br)极效"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "天气耐受",
+            "text": "通常蜂群会在雨雪雷暴时归巢。将蜂宝拴绳暴露在恶劣天气中可提升耐受性。注意:适应过程中可能受伤死亡，需密切监护并备好蜜糖点心。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "等级分为:$(br)无 - 仅晴天工作$(br)降雨 - 可在雨天工作$(br)全能 - 适应任何天气"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "蜂群行为",
+            "text": "多数蜂宝昼间活动，但可通过拴绳调整:$(br)昼行蜂夜间拴绳可能转为夜行性$(br)夜行蜂白天拴绳可能转为全时性$(br)注意:非适应环境拴绳可能导致受伤"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "行为模式:$(br)昼行性 - 仅白天活动$(br)夜行性 - 仅夜间活动$(br)全时性 - 全天候活动"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "耐力",
+            "text": "影响蜂宝最大生命值。$(br)高耐力蜂宝攻击时可能保留螫针。$(br)等级分为:$(br)脆弱$(br)普通$(br)中等$(br)强健"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "性情",
+            "text": "蜂宝性情各异:有的主动攻击，有的完全避战。喂食蜜糖点心可改善性情。$(br)等级分为:$(br)温顺$(br)普通$(br)易怒$(br)敌对"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "效果赋予",
+            "text": "部分蜂宝能为附近玩家施加正面或负面效果。"
+        }
+    ]
+}

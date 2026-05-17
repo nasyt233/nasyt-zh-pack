@@ -1,0 +1,16 @@
+{
+    "name": "高炉",
+    "icon": "railcraft:blast_furnace_bricks",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "高炉是3x3x4的砖石结构，内部中空，用于将铁锭冶炼成钢锭。$(br2)该熔炉由34块特殊砖块构成，这些砖块由地狱砖、灵魂沙和岩浆膏合成。拆解计算，建造一座高炉需要36块地狱砖、36份灵魂沙和9份岩浆膏。高炉不可相邻建造——熔炉之间必须至少间隔一格方块间距。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "高炉",
+            "multiblock_id": "railcraft:blast_furnace"
+        }
+    ]
+}

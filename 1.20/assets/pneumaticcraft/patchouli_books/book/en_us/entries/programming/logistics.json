@@ -1,0 +1,19 @@
+{
+    "name": "物流组件",
+    "icon": "pneumaticcraft:textures/progwidgets/logistics_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此组件使$(l:tools/drone)无人机/$具备$(l:logistics/logistics_drone)物流无人机/$功能，并增加基础物流无人机不具备的灵活性:$(li)可与其他组件协同使用，例如配合$(l:programming/standby)待机组件/$提升空气利用效率$(li)可自定义$(l:programming/area)区域/$范围(标准物流无人机固定使用以自身为中心的33x33x33区域)"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/logistics_piece.png"
+            ],
+            "text": "$(italic)物流组件/$"
+        }
+    ]
+}

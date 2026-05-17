@@ -1,0 +1,17 @@
+{
+    "name": "无限锯",
+    "icon": "industrialforegoing:infinity_saw",
+    "category": "industrialforegoing:tools",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "无限锯是高效伐木工具，等级越高可同时砍伐的方块数量越多。持续破坏同一区块即可砍倒巨型树木。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/infinity_saw"
+        }
+    ]
+}

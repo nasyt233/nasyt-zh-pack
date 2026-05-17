@@ -1,0 +1,41 @@
+{
+    "name": "转子",
+    "icon": "bigreactors:reinforced_turbinerotorshaft",
+    "category": "bigreactors:turbine",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "转子是涡轮机的核心组件，其设计将直接影响涡轮机的$(l:bigreactors:turbine/innerworking)发电效率$(/l)。$(br2)转子由四种方块构成:$(li)单个$(l:bigreactors:turbine/part-rotorbearing)转子轴承$(/l)$(li)若干$(l:bigreactors:turbine/part-rotorshaft)转子轴$(/l)$(li)若干$(l:bigreactors:turbine/part-rotorblade)转子叶片$(/l)$(li)单个$(l:bigreactors:turbine/part-casing)机匣$(/l)。"
+        },
+        {
+            "type": "bigreactors:zcmultiblock",
+            "multiblock_id": "bigreactors:bookturbinerotor"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)转子建造指南$()$(br2)转子可沿涡轮机三轴(X/Y/Z)任意方向建造。$(br2)首块必须是置于涡轮机端面(通常居中)的$(l:bigreactors:turbine/part-rotorbearing)转子轴承$(/l)。$(br2)从轴承开始铺设$(l:bigreactors:turbine/part-rotorshaft)转子轴$(/l)直至涡轮机对侧端面，末端需连接$(l:bigreactors:turbine/part-casing)机匣$(/l)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "完成主轴后，在$(l:bigreactors:turbine/part-rotorshaft)转子轴$(/l)垂直相邻位置或现有叶片旁放置$(l:bigreactors:turbine/part-rotorblade)转子叶片$(/l)。$(br2)转子可配置任意数量的叶片组合。$(br)需注意:叶片数量及其蒸汽容量直接影响转子转速。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)叶片数量计算$()$(br2)每种叶片均有最大蒸汽容量，即其可捕获并$(italic)驱动$(/l)转子旋转的蒸汽上限值。$(br2)将鼠标悬停于物品栏中的叶片可查看容量值。$(br2)根据涡轮机控制器界面设定的蒸汽流速，用该值计算所需叶片数量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)电感线圈$()$(br2)实际发电需在转子末端(靠近$(l:bigreactors:turbine/part-casing)机匣$(/l)处)放置至少若干$(l:bigreactors:turbine/coils)电感线圈$(/l)。$(br2)$(italic)切记在$(l:bigreactors:turbine/part-controller)控制器$(/l)图形界面中启用线圈！$()$(br2)最多可放置三圈线圈，每圈不超过八个线圈方块。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "允许混用线圈类型，此时涡轮机将取其属性平均值。$(br2)此机制可先用易获取或廉价的线圈，逐步替换为稀有/昂贵线圈，无需等待材料齐备。$(br2)下页展示的前文示例转子已添加$(l:bigreactors:turbine/coils)电感线圈$(/l)。"
+        },
+        {
+            "type": "bigreactors:zcmultiblock",
+            "multiblock_id": "bigreactors:bookturbinerotor_coil"
+        }
+    ]
+}

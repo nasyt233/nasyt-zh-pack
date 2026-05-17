@@ -1,0 +1,16 @@
+{
+    "name": "孵化器",
+    "icon": "productivebees:incubator",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:incubator",
+            "text": "厌倦等待那些脆弱的小蜂宝成长？使用孵化器加速进程。只需将蜂宝放入笼中，与蜜糖点心一同放入孵化器。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "孵化器另一用途是将特定蜂种$(l:genetics/collecting#crystalline)基因$(/l)注入蛋中，获得该蜂种的刷怪蛋。蜂种基因需通过遗传装置获取。$(br)制作刷怪蛋时仅使用类型基因，蜜糖点心上其他基因将丢失"
+        }
+    ]
+}

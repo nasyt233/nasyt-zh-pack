@@ -1,0 +1,15 @@
+{
+    "name": "网络的无线连接。@待办",
+    "icon": "rftoolsbase:tablet",
+    "category": "rftoolsbase:category_tools",
+    "pages": [
+        {
+            "type": "text",
+            "text": "平板电脑可用于远程访问各类机器。$(5)潜行右击$()可打开内置操作界面，最多可安装6个模块。直接右击平板将显示当前模块的操作界面。使用$(k:prevDestination)和$(k:nextDestination)按键可在已安装模块间切换"
+        },
+        {
+            "type": "text",
+            "text": "请注意:远程访问需确保目标机器在有效范围内或所在区块已加载。若区块被正确加载，平板甚至可跨维度操作"
+        }
+    ]
+}

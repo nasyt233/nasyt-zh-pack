@@ -1,0 +1,12 @@
+{
+  "name": "挖矿维度",
+  "icon": "allthemodium:allthemodium_ore",
+  "category": "allthemodium:dimensions",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "挖矿维度很适合用来设置采石场进行采矿。由于它是一个超平坦维度，也很适合作为测试区域使用。要传送到该维度，请在主世界使用 $(l:dimensions/teleport_pad)传送垫$(/c)。"
+    }
+  ]
+}

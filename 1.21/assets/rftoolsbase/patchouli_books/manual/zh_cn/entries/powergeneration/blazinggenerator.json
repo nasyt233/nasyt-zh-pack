@@ -1,0 +1,12 @@
+{
+  "name": "烈焰发电机",
+  "icon": "rftoolspower:blazing_generator",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "烈焰发电机可以用烈焰棒发电。但在此之前，这些烈焰棒必须先由$(l:rftoolspower:powergeneration/blazingagitator)烈焰激活器$(/l)处理。注意，烈焰发电机最多可以同时利用四根烈焰棒发电，并且在持续发电时效率最佳。发电机在完全发挥烈焰棒全部潜力之前，需要一段升功时间。"
+    }
+  ]
+}

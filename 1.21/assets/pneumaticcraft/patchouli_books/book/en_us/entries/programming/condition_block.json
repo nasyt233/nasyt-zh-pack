@@ -1,0 +1,23 @@
+{
+    "name": "条件:方块控件",
+    "icon": "pneumaticcraft:textures/progwidgets/condition_block_piece.png",
+    "category": "pneumaticcraft:widget_cond",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此为$(l:programming/conditions)条件/$控件。$(p)$(thing)条件:方块/$控件可检测$(l:programming/area)区域/$内特定方块状态，例如判断某区域作物是否完全成熟。可通过附加$(l:programming/item_filter)物品过滤器/$设定有效方块的匹配条件。"
+        },
+        {
+            "type": "text",
+            "text": "无人机将检测方块是否可被精准采集:若可，则校验物品过滤器是否匹配精准采集所得方块；若不可，则使用方块的掉落物进行过滤。$(p)例如:设定过滤器为小麦后，当作物可掉落小麦(即完全成熟)时即视为匹配成功。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/condition_block_piece.png"
+            ],
+            "text": "$(italic)条件:方块控件/$"
+        }
+    ]
+}

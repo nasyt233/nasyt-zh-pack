@@ -1,0 +1,6 @@
+{
+  "name": "意志操纵",
+  "description": "恶魔意志是一种奇特的东西。未被汲取时，它似乎会凝聚在实体周围，但它也可以被汲取、利用并加以控制。本章将介绍操纵恶魔意志的基础概念与进阶技巧。",
+  "icon": "bloodmagic:basemonstersoul",
+  "parent": "bloodmagic:demon_will"
+}

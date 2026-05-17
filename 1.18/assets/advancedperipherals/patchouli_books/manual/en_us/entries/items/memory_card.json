@@ -1,0 +1,15 @@
+{
+    "name": "存储卡",
+    "icon": "advancedperipherals:memory_card",
+    "category": "advancedperipherals:items",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(9)$(l:items/ar_goggles)增强现实护目镜$(/l)$() 可与 $(9)$(l:peripherals/inventory_manager)库存管理器$(/l)$() 结合使用，以与玩家的库存通信。$(p)手持存储卡右键点击以将其分配给自己。$(p)完整文档请参见 $(9)$(l:https://docs.advanced-peripherals.de/items/ar_goggles/)官方维基页面$(/l)$()！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:memory_card"
+        }
+    ]
+}

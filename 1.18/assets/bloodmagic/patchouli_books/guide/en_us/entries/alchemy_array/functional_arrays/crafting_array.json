@@ -1,0 +1,15 @@
+{
+    "name": "使用阵列制作",
+    "icon": "bloodmagic:divinationsigil",
+    "category": "bloodmagic:alchemy_array/functional_array",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(1)制作炼金阵列$()是最简单的阵列形式之一。这些阵列将$(item)基础物品$()刻印到$(item)催化剂$()上，将它们两者转化为有用的物品(在一个小而漂亮的动画之后)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "虽然其中一些结果物品可以用$(l:bloodmagic:alchemy_array/sigil/divination)非常简单的成分$(/l)制作，但其他需要额外步骤来创建有用的物品。"
+        }
+    ]
+}

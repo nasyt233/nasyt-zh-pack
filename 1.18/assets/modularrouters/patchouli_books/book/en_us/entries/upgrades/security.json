@@ -1,0 +1,40 @@
+{
+    "name": "安全升级",
+    "category": "modularrouters:upgrades",
+    "icon": "modularrouters:security_upgrade",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)安全升级/$ 有几个重要功能，详情见以下页面。"
+        },
+        {
+            "type": "text",
+            "title": "保护",
+            "text": "安装了安全升级的路由器 $(italic)只能/$ 由该升级白名单的玩家打开。该升级不能防止路由器被破坏；但由于升级和模块在破坏的路由器中保留，玩家不能破坏路由器来偷窃模块/升级或重新配置路由器。如果你想防止路由器被破坏，你可能需要探索其他模组的方块保护功能。"
+        },
+        {
+            "type": "text",
+            "title": "假玩家",
+            "text": "几个模块($(l:modules/placer)放置器/$、$(l:modules/breaker)破坏器/$、$(l:modules/activator)激活器/$)以 $(thing)假玩家/$ 的身份工作。默认情况下，这是一个用户名为 $(thing)[模块化路由器]/$ 的玩家，但当安装了安全升级时，这些模块以升级所有者的身份操作。这在有领地保护的多玩家服务器上比简单地允许 $(thing)[模块化路由器]/$ 对你的领地做任何事情要安全得多。"
+        },
+        {
+            "type": "text",
+            "title": "激活器攻击模式",
+            "text": "当 $(l:modules/activator)激活器模块/$ 处于 $(thing)攻击模式/$ 时，它将忽略路由器中安装的安全升级白名单的任何玩家。这通常是个好主意，以避免痛苦和苦难，如果你的路由器中有高伤害武器..."
+        },
+        {
+            "type": "spotlight",
+            "item": "modularrouters:override_card",
+            "anchor": "override",
+            "text": "$(li)有一个不可合成的物品叫做 $(thing)安全覆盖卡/$ - 这可以在创造模式中获得，或通过JEI等作弊物品。玩家在任何一只手中持有此卡时，不受任何安全升级影响，并能访问任何路由器。"
+        },
+        {
+            "type": "text",
+            "text": "你可以通过 $(thing)右键点击/$ 玩家(主手中持有升级)来添加额外玩家到安全升级。$(p)你可以通过 $(thing)潜行右键点击/$ 玩家来从安全升级中移除玩家。$(p)每个安全升级最多有6个额外玩家(所以总共7个，包括创建者)，但如果需要，你可以在路由器中安装多个安全升级。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:security_upgrade"
+        }
+    ]
+}

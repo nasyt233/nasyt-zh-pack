@@ -1,0 +1,18 @@
+{
+    "name": "囤积蜜蜂",
+    "icon": "minecraft:shulker_shell",
+    "read_by_default": true,
+    "sortnum": 6,
+    "category": "productivebees:bees_worker",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "囤积蜜蜂",
+            "text": "收集地面上的物品并将其放入蜂巢，它是一个更酷更好的$(l:bees/worker/collector)收集蜜蜂$(/l)。$(br)与农夫蜜蜂结合可实现自动化农场。"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:hoarder_bee"
+        }
+    ]
+}

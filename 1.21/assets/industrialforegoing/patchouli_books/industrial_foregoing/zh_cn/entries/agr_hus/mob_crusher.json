@@ -1,0 +1,17 @@
+{
+  "name": "生物粉碎机",
+  "icon": "industrialforegoing:mob_crusher",
+  "category": "industrialforegoing:agriculture_husbandry",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "一台可像玩家一样$(6)击杀$()生物并产出掉落物和精华液的机器。掉落物会直接根据生物的掉落池生成。$(br2)这台机器还有一种替代模式，在该模式下它不会生成精华液，而是会生成带有随机$(6)时运$()等级的掉落物。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_crusher"
+    }
+  ]
+}

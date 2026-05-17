@@ -1,0 +1,11 @@
+{
+    "name": "信号调谐器",
+    "icon": "railcraft:signal_tuner",
+    "category": "railcraft:tools",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此电子频率扫描仪用于配对控制器与接收器。启动配对仅需右击控制器，再移至目标接收器右击即可。成功时屏幕显示确认信息。清除现有配对时，右击控制器或接收器均可实现。"
+        }
+    ]
+}

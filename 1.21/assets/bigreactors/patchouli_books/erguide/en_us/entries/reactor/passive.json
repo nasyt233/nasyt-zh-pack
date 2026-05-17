@@ -1,0 +1,13 @@
+{
+    "name": "被动冷却",
+    "icon": "bigreactors:graphite_block",
+    "category": "bigreactors:reactor-operational_mode",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "被动冷却反应堆是直接$(l:bigreactors:reactor/innerworking)产生能量$(/l)且无需外部介质消散内部热量的反应堆。$(br2)本书前文所述的$(l:bigreactors:intro/first)首个反应堆$(/l)即运行于被动冷却模式。"
+        }
+    ]
+}

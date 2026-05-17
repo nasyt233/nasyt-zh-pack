@@ -1,0 +1,24 @@
+{
+    "name": "活体进化仪式",
+    "icon": "bloodmagic:livingplate",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "活体进化仪式",
+            "multiblock_id": "bloodmagic:armour_evolve",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式占卜器 [暮色]$()来更轻松地建造。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "armour_evolve",
+            "text_overrides": [
+                [
+                    "Living Armor",
+                    "l:bloodmagic:alchemy_array/living_equipment/living_basics"
+                ]
+            ],
+            "text": "站在$(l:bloodmagic:rituals/ritual_stones)主仪式石$()上，同时穿着$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()来使用这个$(thing)仪式$()。"
+        }
+    ]
+}

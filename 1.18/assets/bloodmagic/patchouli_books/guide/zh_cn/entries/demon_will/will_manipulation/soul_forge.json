@@ -1,0 +1,19 @@
+{
+  "name": "狱火锻炉",
+  "icon": "bloodmagic:soulforge",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)狱火锻炉$()与$(l:bloodmagic:altar/blood_altar)血之祭坛$(/l)一样，是$(blood)血魔法$()的核心合成机制之一。在这里，你可以利用从生物身上收集到的$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()，来制作$(l:bloodmagic:demon_will/demonic_items/sentient_tools)感知工具$()，其中包括$(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()、$(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()、各种$(item)试剂$()、$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术粉末$()，以及许多其他物品。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:soul_forge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "所有$(item)狱火锻炉$()的槽位都可以从任意方向访问，但从不同方向输入物品时，它会优先选择某些槽位。例如，四个基本方向各自会优先使用自己的输入槽，而从顶部放入物品则会优先尝试将其放入宝石槽。物品永远不会被放入输出槽，而从底部提取时只会尝试从输出槽取出物品。"
+    }
+  ]
+}

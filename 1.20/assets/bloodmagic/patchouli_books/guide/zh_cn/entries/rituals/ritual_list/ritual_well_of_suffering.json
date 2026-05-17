@@ -1,0 +1,53 @@
+{
+  "name": "苦难之井",
+  "icon": "bloodmagic:life_essence_bucket",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "苦难之井",
+      "multiblock_id": "bloodmagic:well_of_suffering",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner#dusk)仪式推测杖【薄暮】$(/l) 可更轻松地进行搭建。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "well_of_suffering",
+      "text_overrides": [
+        [
+          "LP",
+          "blood"
+        ],
+        [
+          "blood altar",
+          "l:bloodmagic:altar/blood_altar"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这个仪式会攻击其伤害范围内的生物，并将收集到的 $(blood)血$() 注入附近的 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 中。在祭坛里放入一个 $(l:bloodmagic:altar/soul_network)血晶球$()，再酌情加上几个 $(l:bloodmagic:altar/blood_rune/sacrifice_rune)献祭符文$()，你就再也不用担心 LP 供应了……前提是你能提供足够多的生物。"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "well_of_suffering",
+      "page_type": "altar",
+      "text": "该仪式一次只能连接到一个祭坛。",
+      "text_overrides": [
+        [
+          "Blood Altar",
+          "l:bloodmagic:altar/blood_altar"
+        ],
+        [
+          " Blood",
+          "blood"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "well_of_suffering",
+      "page_type": "damage",
+      "text": "生物仍然会掉落不要求玩家击杀的生物掉落物。"
+    }
+  ]
+}

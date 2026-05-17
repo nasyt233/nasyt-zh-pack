@@ -1,0 +1,15 @@
+{
+    "name": "计算机工具",
+    "icon": "advancedperipherals:computer_tool",
+    "category": "advancedperipherals:items",
+    "pages": [
+        {
+            "type": "text",
+            "text": "计算机工具是一种用于从我们的方块中打开图形用户界面的工具。目前，计算机工具无用，它只是一个奇妙的物品。$(p)完整文档请参见 $(9)$(l:https://docs.advanced-peripherals.de/items/computer_tool/)官方维基页面$(/l)$()！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:computer_tool"
+        }
+    ]
+}

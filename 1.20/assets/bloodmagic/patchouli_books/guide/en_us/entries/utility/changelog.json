@@ -1,0 +1,299 @@
+{
+    "name": "更新日志",
+    "icon": "minecraft:map",
+    "category": "bloodmagic:utility",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "按时间倒序列出$(6)血魔法$()迄今所有版本更新记录。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.767text",
+            "text": "$(li)修复鱼竿实际使用功能$(li)别问，问就是修好了"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.769text",
+            "text": "$(li)实装了「无尽领域之道」仪式，可通往规模更大的恶魔地牢！$(li2)「无尽领域」是程序生成的庞大地下城，遍布装满战利品的箱子和实力强悍的怪物！$(li2)成功探索其众多密室者可能发现魔金矿——"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "这种矿石在其他任何地方都无法获取。$(li2)当前地下城包含两大区域:$(li3)「入口区」:内含丰富战利品与怪物$(li3)「隐秘矿坑」:蕴藏大量魔金矿，用于高阶炼金术及将血之祭坛强化至五阶。通过在入口区获取「工头钥匙」进入。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)若深入探索地牢，偶尔会形成「空间诡异」现象:将房间内某扇门替换为通往稀有地牢密室的传送门。$(li)未来将新增更多地牢房间、房间类型及特殊密室(即将推出™)！$(li)新增魔金矿，可精炼为狱炎锻铸砂与狱炎锻铸锭。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)新增高阶涂药剂型:延长版(XL)可提升持续时间，强化版(III)可增强效果。$(li)新增「标准延效催化剂」与「标准强效催化剂」，可在炼金烧瓶中进一步提升药水效果。$(li)新增强化版炼金反应室工具，较旧版工具更高效耐用:$(li2)狱炎锻铸谐振器$(li2)狱炎锻铸爆裂核心$(li2)高阶切削液"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)使用这些工具还能提升额外产出概率。例如:中级切削液使粗铁产出1.5倍铁砂，而高阶切削液可达1.67倍。$(br2)$(li)新增强化型爆破装置并调整旧版威力:$(li2)强化聚能炸药——爆破7×7×7方块区域"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)隧道聚能炸药——爆破5×5×20长条形方块区域$(li2)强化定向爆破装置——最多爆破8组同类型方块$(li2)强化伐木爆破装置——最多爆破8组原木并清除相连树叶$(li2)强化真菌爆破装置——最多爆破8组主世界/下界巨型菌类相关方块"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)新增狱炎锻铸部件，仅可通过隐秘矿坑的战利品获取。$(li2)用于强化血符文，使对应符文效果翻倍。$(li)提升炼金反应室使用谐振器时产出「微末的腐化尘」概率。$(li2)腐化尘可用于提升目标矿石的产出量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)为占卜与先知符文新增功能:潜行状态下激活符文将开启GUI界面，可拖拽调整单个HUD元素位置并保存。$(li)新增涂药剂型:$(li2)「修复药膏」——工具使用时小幅修复耐久$(li2)「虚空精华」——破坏开采的普通方块"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)调整「矿工秘术」仅对提供经验的方块生效，且仅在提供额外经验时消耗。$(li)更新了原版矿石处理相关的多个材质。$(li)修复血之祭坛合成后的延迟问题。祭坛完成合成后尝试开始新合成的间隔现为30游戏刻。$(li)修复「健体者」使其可正常获取。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)修复丰收仪式中的下界疣处理机制。$(li)修复活体镰刀材质异常(不再呈纸质)，且现在可实际造成伤害！$(li)允许活体镰刀在附魔时获得锋利附魔。$(li)调整「羽刃仪式」使其可与「坚韧掌纹」活体升级交互。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)新增紫晶飞刀，伤害与铁质飞刀相同。$(li2)可在ARC中与滞留药水瓶合成，为飞刀附加药水效果。$(li)新增重制仪式「锻砧韵律」，可自动合成原版配方。增强后还能简化狱炎锻炉与炼药台的自动化流程。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)调整「沉魂苦修」机制，使其适配当前佩戴的训练腕甲。$(li)重新实装黑曜石路径配方。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.782text",
+            "text": "$(li)修复幸运萃取物在特定条件下无法正确附加时运加成的问题。$(li)修复传送置换器导致方块实体无法移动的崩溃问题。$(li)新增铜砂→铜锭的熔炼配方，并为所有矿粉添加高炉配方。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.784text",
+            "text": "$(li)本次已彻底修复游戏内指南书。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.786text",
+            "text": "$(li)修复游戏内指南书的配方加载问题。$(li)修复非合成类炼金阵列。$(li)修复坠塔之印与磁力仪式，使其遵循当前世界建筑高度限制。$(li)更新矿石碎块等若干材质。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.788text",
+            "text": "$(li)1.18.2版本初始发布。$(li)ARC材质现根据使用工具及激活状态动态变化。$(li)因基础矿石掉落原材料，重平衡部分配方。$(li)新增铜矿处理流程。$(li)为丰收之月仪式添加发光浆果与浆果丛支持。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "已知问题:$(li)游戏内指南书部分功能异常，主要出现在查看血之祭坛等模组配方时。$(li)生命精华方块在液体中无正确覆盖层效果。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.791text",
+            "text": "$(li)重制并实装药水瓶系统！与旧版差异较大，请务必查阅指南。$(li)新增(及保留)的非原版药水效果包含:$(li2)弹跳$(li2)失重$(li2)地缚$(li2)滞空$(li2)心重$(li2)消极"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)灵视$(li2)坚甲$(li2)黑曜甲$(li2)飞行$(li)修复神鹰礼赞仪式导致的服务器崩溃。$(li)重新实装传送置换器。喝彩！$(li)重新实装传送印记。$(li)重新实装压制印记。$(li)重新实装恶魔柱。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)新增意志催化剂，可作用于恶魔意志结晶以大幅提升其生长速率。$(li)改造地狱火熔炉，使其能在合成操作中使用定向意志。$(li)优化仪式占卜器，现可通过左键点击空气反向循环仪式列表。$(li)新增基础路由逻辑升级组件，可提升主路由节点系统的总吞吐量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)重新实装以下仪式:$(li2)伐木工之陨$(li2)新月破晓$(li2)饱腹仪式$(li2)迅捷仪式$(li2)高跃仪式$(li2)填充者之筑$(li2)诅咒者集会(重制版)$(li2)罪者重负(由'接地仪式'更名)"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)坠塔之印(全新陨石系统！哦哦，亮闪闪的~！)$(li)新增虚空之啸仪式，用于彻底清除大范围方块。$(li)调整框架零件的合成配方，使其更便宜。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.797text",
+            "text": "$(li)修复'光辉'活体升级的合成配方。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.799text",
+            "text": "$(li)修复服务端特定类型配方无法加载的问题。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.801text",
+            "text": "$(li)补充若干活体护甲降级缺失的配方。$(li2)是的，Way确实瞎。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.803text",
+            "text": "$(li)将帕秋莉手册设为必备库。$(li)重新实装铅魂苦修仪式，运作机制略有调整。$(li)重新实装以下活体护甲降级:$(li2)冲锋兵$(li2)嗜战$(li2)淬熄$(li2)钝刃$(li2)弱化镐$(li2)病疫"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)残臂$(li2)跛足$(li)重新实装修复功能$(li)新增以下活体护甲升级/降级:$(li2)光辉(提升活体护甲防御值与韧性)$(li2)混凝土靴(降低游泳速度)$(li)降低成型炸药的硬度。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "已知问题:特定条件下活体护甲胸甲在服务端与客户端间出现同步异常。发生于按住Shift键点击移出玩家胸甲槽位时，常规点击无此问题。$(li)仅导致客户端背包显示幽灵物品，不影响护甲实际性能。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.807text",
+            "text": "$(li)修复活体护甲另一处崩溃问题。这次应该搞定了！"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.809text",
+            "text": "$(li)将Tau植株作用范围扩展至以植株为中心的3x1x3区域，便于培育饱和变种。$(li)修复特定条件下活体护甲崩溃问题。$(li)修复献祭匕首使其兼容墓碑模组等死亡触发效果。$(li)修复牺牲匕首使其同样兼容死亡事件。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.811text",
+            "text": "$(li)修复炼金台在服务器端的客户端崩溃问题。$(li)禁止水之符文在下界生效(使用时仍会消耗LP)。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.813text",
+            "text": "$(li)修复了从$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()移除最大等级升级时的错误。$(li)修复了$(item)物品过滤器$()计数的客户端-服务器不同步问题。$(li)添加了当$(l:bloodmagic:alchemy_table/anointments)涂油$()在$(item)工具$()上耗尽时的听觉和视觉指示。$(li)在$(l:bloodmagic:alchemy_table/alchemy_table#errors)炼金台GUI$()中添加了警告标志，用于说明如果LP不足或宝珠未绑定/等级错误。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)添加了$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/elytra)鞘翅活体护甲升级$()！不包括鞘翅。$(li)为$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()添加了$(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)训练手镯$()！现在你可以训练你想要的升级了！$(li)将$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()的耐久度提高到钻石级别，但允许所有非胸甲部件损坏。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.816text",
+            "text": "$(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$()现在对有耐久附魔的工具消耗更少的耐久度。耐久度消耗的概率为$(br)(1/(耐久等级+1))。$(li)修复了ARC的流体处理能力。$(li)使$(item)过滤器$()的文本框只能接受数字。同时允许使用'Delete'键从文本字段中删除值。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.818text",
+            "text": "$(li)重新实现了$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$()！$(li)为某些物品添加了Curios支持。$(li)添加了使用各自$(l:bloodmagic:alchemy_array/sigil)符文$()的水桶和熔岩桶配方(以及在炼金台内符文的几种其他用途)。$(li)修复了$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/gift_of_ignis)火之恩赐$()在未着火时不降低冷却时间的问题。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)允许$(l:bloodmagic:alchemy_array/sigil/divination)占卜符文$()和$(l:bloodmagic:alchemy_array/sigil/seer)先知符文$()的HUD元素在副手和$(l:bloodmagic:alchemy_array/sigil/holding)持有符文$()中工作。同时允许$(l:bloodmagic:demon_will/will_manipulation/aura_gauge)恶魔光环计$()在副手工作(为什么你会把它放在副手，我说不清)。$(li)添加了配置！耶！$(li)添加了仪式'$(l:bloodmagic:rituals/ritual_list/ritual_zephyr)西风召唤$()'。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.821text",
+            "text": "$(li)修复了$(l:bloodmagic:demon_will/demonic_items/throwing_daggers)投掷匕首$()，使其表现为正确的类型。$(li)修复了$(l:bloodmagic:alchemy_array/sigil/magnetism)磁力符文$()的范围，使其以玩家为中心。$(li)修复了$(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)活体护甲升级$()'坚韧'，使其现在可获取。现在你可以为真实原因受伤了！$(li)修复了由于$(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)活体进化仪式$()导致的NPE崩溃。崩溃发生在玩家装备一个新制作的"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(br)在激活仪式时设置活体护甲。$(li)添加了$(l:bloodmagic:demon_will/will_manipulation/aura_gauge)恶魔意志气场仪$()的配方。$(li)更改了$(l:bloodmagic:alchemy_array/living_equipment/living_tomes)活体升级卷轴$()的行为:$(li2)$(item)卷轴$()现在会尝试应用其包含的$(thing)经验值$()(不是等级)，无论当前或$(item)卷轴$()的等级如何。$(li2)如果来自$(item)卷轴$()的$(thing)经验值$()会使你超过$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()的点数上限，$(thing)经验值$()则被添加到该$(thing)活体升级$()的最大可能值减一。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)应用到$(item)活体护甲$()的$(thing)经验值$()是从$(item)卷轴$()吸取的，剩余的$(thing)经验值$()不会丢失。$(li2)如果$(item)活体升级卷轴$()上剩余的$(thing)经验值$()低于其相应升级至少一级所需的数量，$(item)卷轴$()会被销毁。$(li)水淹方块现在被视为“水“用于香炉祭坛。$(li)$(l:bloodmagic:altar/blood_rune/aug_capacity_rune)增强容量符文$()使用其之前的公式(书再次准确)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)修复了$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$()的复制故障。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.826text",
+            "text": "$(li)大幅重构了模组的进程。不再从制作$(l:bloodmagic:demon_will/will_manipulation/soul_snare)陷阱$()开始，而是从制作$(l:bloodmagic:altar/blood_altar)血祭坛$()开始。这些变化已在指南中记录，你可以跟随其$(l:bloodmagic:utility/getting_started)入门指南$()条目！$(li)更改了工具提示，使其变为灰色，更容易与物品名称区分。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)添加了$(l:bloodmagic:alchemy_array/holding)持有印记$()。$(li)更改了$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔罗斯宝石$()的制作，因此你不再需要在宝石槽中使用前一阶的宝石。$(li2)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)地狱火熔炉$()现在会首先从工作台中的宝石吸取，所有未使用的意志从消耗的宝石中会被放入制作的宝石中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)更改了$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()的界面。请参阅更新部分。$(li)修复了$(l:bloodmagic:alchemy_table/anointments/looting_anointment)掠夺者闪光$()未正确应用掠夺等级的问题。$(li)还修复了由于$(l:bloodmagic:alchemy_table/anointments/bow_power_anointment)铁尖$()导致的空指针异常崩溃。修复了由于模组使用物品使用完成事件引起的一些崩溃。$(li)修复了$(l:bloodmagic:blood_altar/blood_altar)血祭坛$()无法输入流体的问题。终于，Way！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)新增了$(l:bloodmagic:demon_will/demonic_items/explosive_charges)爆炸物$()$(li2)$(item)真菌炸药$()，对巨型蘑菇和下界蘑菇特别有效$(li2)$(item)定向炸药$()，仅会摧毁与其附着方块相同的方块$(li)现在可为炸药施加特定药膏效果，每次仅能施加一种$(li2)$(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)柔化涂层$()$(li2)$(l:bloodmagic:alchemy_table/anointments/fortune_anointment)幸运精华$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)$(l:bloodmagic:alchemy_table/anointments/smelting_anointment)缓燃油$()$(li)修复了$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()，现在无法通过升级典籍突破点数上限$(li2)修复了$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/strong_legs)强健腿甲$()，其不再运行'嘎嘣脆腿.exe'程序——因此同平面跳跃不再承受跌落伤害，同时移除了该组件的直接跌落伤害减免"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)为血法师战斗装备新增两种$(l:bloodmagic:demon_will/demonic_items/throwing_daggers)飞刀$()$(li2)$(item)铁制飞刀$()$(li2)$(item)注射飞刀$()$(li)重构指南书，使其酷炫值+2$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.833text",
+            "text": "$(li)重新实装了$(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)苦难之井$()$(li)新增数种'$(l:bloodmagic:alchemy_table/anointments)药膏$()'！这些物品可为工具武器提供时效果(如精准采集、伤害提升等)，请在指南书实用章节查阅，包括:$(li2)磨砺油 $(li2)柔化涂层 $(li2)幸运精华 $(li2)圣水"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li2)矿工秘剂 $(li2)灵巧溶剂 $(li2)铁质锋刃 $(li2)掠夺者辉光 $(li2)缓燃油 $(li)使$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)聚形炸药$()与$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)伐木炸药$()可投掷化"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.836text",
+            "text": "修复了$(l:bloodmagic:altar/blood_altar)血祭坛$()卸载时崩溃问题，并调整$(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)白昼法阵$()配方:用$(item)煤炭$()替代$(item)钟$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.838text",
+            "text": "$(li)新增两种$(l:bloodmagic:demon_will/demonic_items/explosive_charges)爆炸物$():$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)聚形炸药$()，放置时可破坏5×5×5区域$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)伐木炸药$()，最多可砍伐128块原木$(li)(两种炸药均会掉落所有被破坏方块，且不会造成额外环境或实体伤害)"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)添加了新的炼金阵列:$(li2)$(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)两个阵列$()，可将当前昼夜循环更改为白天和黑夜。配方是临时的。 $(li)修复了以下 $(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)活体护甲升级$() 使它们现在可获取:$(li2)经验丰富 $(li2)健美"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.841text",
+            "text": "$(li)更新了 $(item)《血之科学》$() - 写得非常好！特别感谢 $(fire)VT-14$() 和 $(raw)Wrincewind$() 感谢他们长时间的努力，使这本书比我所能做的更好！ $(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$() 在附魔后立即制作和穿戴时的崩溃问题。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.843text",
+            "text": "重新添加了 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()。目前仅有少数 $(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)升级$()，且无降级。 $(li)针垫 $(li)软着陆 $(li)坚韧 $(li)强健腿部(现在可通过潜行跳跃时临时停用) $(li)健康 $(li)经验丰富 $(li)冲锋打击 $(li)坚韧手掌 $(li)迅捷脚步 $(li)抗毒"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)伊格尼斯之赐 $(li)矮人之力 $(li)健美 $(br2)重新实现了以下仪式:$(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)多面水晶的共鸣$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)破碎水晶的裂纹$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_harvest)丰收月之收割$()(主要为原版作物) $(li)$(l:bloodmagic:rituals/ritual_list/ritual_animal_growth)牧羊人仪式$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_green_grove)绿林仪式$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_ellipse)椭球焦点$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)净化灵魂之声$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)活体进化仪式$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.847text",
+            "text": "$(li)重新实现了 $(l:bloodmagic:utility/incense_altar)香炉祭坛$() 及其所有相关方块。 $(li)添加了 $(l:bloodmagic:utility/incense_altar)香炉祭坛$() 和 $(l:bloodmagic:altar/blood_altar)血祭坛$() 的指南条目。还添加了其他杂项条目。 $(li)修复了客户端在 $(l:bloodmagic:alchemy_array/sigil/grove)绿林符文$() 上发生的服务器相关崩溃问题。 $(li)为 $(item)远古残骸$() 添加了 $(l:bloodmagic:utility/alchemical_reaction_chamber#ore_processing)矿石处理$()。 $(li)重新添加了其他 $(l:bloodmagic:demon_will/demonic_items/sentient_tools)感知工具$() 类型(还有一个即将添加)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)添加了一些尚不可用的开发中物品 - 它们是我为第4层添加的 D*$)@ D*#@(@* 系统的一部分。 $(li)添加了API - 它仍在变动中，预计很快会更改！ $(li)可能忘记了重要内容。 $(li)修复了 $(l:bloodmagic:utility/lava_crystal)熔岩水晶$() 的崩溃问题，该问题导致在服务器上使用时客户端崩溃。不，这不是预期目的！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)为仪式添加了$(l:bloodmagic:rituals/ritual_tinkerer)仪式调整器$()。 $(li)再次添加了“$(l:bloodmagic:utility/book_experience)技艺之书$()“——存储经验值。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.851text",
+            "text": "$(li)修复了意志处理器的一个问题，该问题会导致严重卡顿。 $(li)重新实现了一些...未正确实现的合成配方。这些包括在$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()中的$(l:bloodmagic:alchemy_table/alchemy_table#cutting_fluid)切割液$()配方。哎呀！ $(li)降低了$(l:bloodmagic:altar/blood_altar#blank_rune)空白符文$()的成本，用一个$(item)平滑石头$()替换了其中一个$(l:bloodmagic:altar/slates)空白石板$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "bookNingna.paqiuli1translate.853text",
+            "text": "$(item)Minecraft 1.16.3$()的首次更新！理论上它也应该适用于1.16.4，但它是为1.16.3构建的。$(br2)这个版本我最好描述为“早期alpha“——许多系统已经就位并工作，但一些东西明显缺失。这可能意味着系统要么会完全重做，要么在日后从之前的MC版本重新实现，要么"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "不会被添加以为另一个系统腾出空间。$(br2)这个版本的Blood Magic中目前缺失的一些东西包括:$(li)$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()，它需要完全重写以修复一些客户端-服务器错误。$(li)几个仪式。仪式在这个版本中是有的，但只有少数。大多数仪式将会重新添加。$(li)$(l:bloodmagic:utility/incense_altar)香炉祭坛$()。将会很快重新实现。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)物品路由系统。可能需要重新实现？而且它需要一堆杀虫剂，因为我听说有一些bug。$(li)等级5——在之前的版本中，T5没有太多内容，所以它暂时禁用，直到我完全决定升级路径。虽然我不会透露太多，但它会涉及恶魔。还有*^$%@)$#。$(li)等级6——为什么人们还在问这个？"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "以及其他我没有具体提到的系统和物品。$(br2)目前正在实验和/或调整的显著新内容包括:$(li)$(item)血魔法指南$()！它正在完全重写，并且目前使用模组Patchouli！$(strike)这是Vazkii的一个相当整洁的模组$()它处于写作的早期阶段，但目前的计划是让它纯粹是信息性的——我暂时放弃基于叙述的主要原因是"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "指南是我需要某种形式的游戏内指南，告诉用户模组中所有新的和改进的系统。而构建一个全面的叙述会使这种事情进展缓慢。$(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$()！它是一个多用途方块，可以处理矿石，并且是达到等级4的关键。它仍在平衡中，所以对此的任何反馈都非常感谢。$(br2)我希望你会喜欢这个模组！$(br)                - WayofTime"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "name": "恒温器模块",
+    "icon": "pneumaticcraft:thermostat_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该管道模块会检测其朝向方块的温度，当温度高于设定阈值时，将在配置的信道上输出红石信号(需在输出模式下使用$(l:tubes/redstone_module)红石模块/$来发射信号)。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:module_expansion_card",
+            "text": "对恒温模块使用$(l:tubes/module_expansion_card)模块扩展卡/$可解锁高级GUI界面，实现对$(#f00)红石信号/$发射的更精准控制。默认可设置阈值:低于阈值时信号关闭，高于阈值时信号全开(亦可反向设置)。若在GUI中启用$(bold)高级配置/$开关，将获得更精细的控制权(见下文)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/thermostat_gui.png"
+            ],
+            "text": "$(italic)<0°C = 红石信号强度0；>1000°C = 红石信号强度15；0-1000°C = 线性插值(例如200°C = 红石信号强度3)/$",
+            "anchor": "img"
+        },
+        {
+            "type": "crafting",
+            "text": "合成恒温模块",
+            "recipe": "pneumaticcraft:thermostat_module"
+        }
+    ]
+}

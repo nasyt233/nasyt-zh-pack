@@ -1,0 +1,23 @@
+{
+    "name": "自动道岔轨道",
+    "icon": "littlelogistics:automatic_switch_rail",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此类道岔在机车接近时将自动切换方向。其切换逻辑基于$(l:loco_route)机车路线$()中当前循环未抵达的最近目标站点。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "自动道岔轨道",
+            "recipe": "littlelogistics:automatic_switch_rail",
+            "text": "在直行与左/右转间自动切换。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "自动三向道岔",
+            "recipe": "littlelogistics:automatic_tee_junction_rail",
+            "text": "在左转与右转间自动切换。"
+        }
+    ]
+}

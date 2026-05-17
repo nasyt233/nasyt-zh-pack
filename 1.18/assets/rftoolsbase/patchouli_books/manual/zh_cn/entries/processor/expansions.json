@@ -1,0 +1,12 @@
+{
+  "name": "扩展",
+  "icon": "rftoolscontrol:cpu_core_2000",
+  "category": "rftoolsbase:category_rftoolscontrol_processor",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "各种扩展……"
+    }
+  ]
+}

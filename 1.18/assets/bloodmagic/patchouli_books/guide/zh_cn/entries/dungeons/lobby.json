@@ -1,0 +1,29 @@
+{
+  "name": "前厅",
+  "icon": "bloodmagic:dungeon_seal",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:inversion_pillar": 0,
+    "bloodmagic:dungeon_seal": 0,
+    "bloodmagic:dungeon_controller": 0,
+    "bloodmagic:inversion_pillar_cap": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "进行 $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)隐域之缘仪式$() 后，你会发现自己正面对着一根 $(thing)倒转柱石$()。右键点击这根柱石即可将你传送到前厅，也就是你初次踏入 $(thing)恶魔领域。$() $(br)在这个第一间房间里，有几样值得注意的东西：$(li)一个装有一些基础战利品的宝箱，以及如果你足够幸运的话，还会有几把 $(l:bloodmagic:dungeons/keys)铁钥匙$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)其次，这里有若干 $(thing)门道$()，每一处都被 $(thing)地牢封印。$()用 $(item)钥匙$() 对这些封印使用，即可解锁下一个房间。$(li)第三，这里还有一根 $(item)反转柱石$()，是你之前召唤出的那根柱石的镜像。[$(k:use)] 这个即可返回你的世界。$(br2)这里还有大量装饰方块，如果你觉得你的基地还需要再增添点风采的话。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "从这个前厅打开的任何额外房间中，都可能包含战利品、怪物、陷阱，以及一些可能尚未激活的仪式组合。请时刻保持警惕！$(br2)你可能找到的一些战利品示例：$(li)附魔书$(li)附魔武器和盔甲$(li)$(l:bloodmagic:alchemy_table/anointments)各种受魔之膏$() $(li)$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$() $(li)药水构成"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)血命果 $(li)饱满血命果 $(li)血命油$(br2)所以快去狩猎吧，同时留意宝藏和陷阱！"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "炼金矩阵",
+  "description": "炼金矩阵是由用 $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术粉灰$(/l) 在地面上绘制的圆圈产生的简单效果。它们建造起来很简单，并且无论是在游戏前期还是后期都非常有用。",
+  "icon": "bloodmagic:arcaneashes",
+  "sortnum": 2
+}

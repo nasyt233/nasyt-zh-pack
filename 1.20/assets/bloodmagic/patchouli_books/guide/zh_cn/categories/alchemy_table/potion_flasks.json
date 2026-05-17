@@ -1,0 +1,6 @@
+{
+  "name": "药水烧瓶",
+  "description": "存在许多不同的效果，因此为了便于整理，你尝试按它们的来源对其进行了分类。",
+  "icon": "bloodmagic:alchemy_flask",
+  "parent": "bloodmagic:alchemy_table"
+}

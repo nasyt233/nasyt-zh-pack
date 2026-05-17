@@ -1,0 +1,13 @@
+{
+    "name": "鳄梨",
+    "icon": "sushigocrafting:avocado",
+    "category": "sushigocrafting:world",
+    "sortnum": 2,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "鳄梨树常见于平原生物群系。$(br2)果实成熟后对树叶右键点击即可收获。"
+        }
+    ]
+}

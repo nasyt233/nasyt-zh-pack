@@ -1,0 +1,35 @@
+{
+    "name": "水之印",
+    "icon": "bloodmagic:watersigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)水之印$()是基础符印。注视方块时按下[$(k:use)]，可从$(l:bloodmagic:altar/soul_network)灵魂网络$(/l)消耗100LP在世界中放置水源。若LP不足则消耗持有者生命值。由$(item)水之反应物$()与$(item)空白刻印$()合成。"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Water Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_water",
+            "array.heading": "Water Sigil",
+            "array.recipe": "bloodmagic:array/watersigil",
+            "array.text": "$(italic)Infinite water, anyone?"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/water_sigil1.png",
+                "bloodmagic:images/entries/sigil/water_sigil2.png"
+            ],
+            "title": "水之印阵列",
+            "border": true,
+            "text": "水之印与其合成阵列及主要用途图示"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Water Bucket",
+            "recipe": "bloodmagic:alchemytable/sigil_water_bucket",
+            "text": "此外，它可用于$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()自动化生产$(water)水桶$()，此配方不消耗符印。"
+        }
+    ]
+}

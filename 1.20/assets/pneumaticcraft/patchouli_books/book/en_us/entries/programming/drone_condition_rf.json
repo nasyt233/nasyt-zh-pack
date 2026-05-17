@@ -1,0 +1,19 @@
+{
+    "name": "无人机状态:RF组件",
+    "icon": "pneumaticcraft:textures/progwidgets/condition_drone_rf_piece.png",
+    "category": "pneumaticcraft:widget_cond",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这是一个$(l:programming/conditions)状态/$组件。$(p)$(thing)无人机状态:RF/$组件可检测此$(l:tools/drone)无人机/$携带的$(thing)Forge能量(FE)/$总量。$(p)$(italic)尽管名称如此，该组件检测的是FE而非RF(红石通量)。此命名具有历史沿革。/$"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/condition_drone_rf_piece.png"
+            ],
+            "text": "$(italic)无人机状态:RF组件/$"
+        }
+    ]
+}

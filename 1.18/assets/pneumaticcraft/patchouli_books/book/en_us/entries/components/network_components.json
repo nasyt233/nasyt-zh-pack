@@ -1,0 +1,48 @@
+{
+    "name": "网络组件",
+    "icon": "pneumaticcraft:network_api",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这些组件主要用于设置$(l:programming/security_station)安全站/$，但有些也用作合成组件，$(l:components/network_components#network_storage)网络存储/$和$(l:components/network_components#network_api)网络API/$可用于存储$(l:tools/drone)无人机/$程序。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "diagnostic",
+            "text": "$(item)诊断子程序/$是$(l:machines/security_station)安全站/$中的必需组件。$(br)它负责追踪$(l:machines/security_station#hacking)黑客攻击尝试/$回源到黑客。如果所有$(item)诊断子程序/$被黑，你的$(item)安全站/$已被入侵。",
+            "recipe": "pneumaticcraft:diagnostic_subroutine"
+        },
+        {
+            "type": "crafting",
+            "anchor": "io_port",
+            "text": "$(item)网络输入输出端口/$是$(l:machines/security_station)安全站/$中的必需组件。$(br)这是对你的$(item)安全站/$进行黑客攻击的入口点。",
+            "recipe": "pneumaticcraft:network_io_port"
+        },
+        {
+            "type": "crafting",
+            "anchor": "registry",
+            "text": "$(item)网络注册表/$是$(l:machines/security_station)安全站/$中的必需组件。$(br)这是黑客的目标；如果$(italic)所有/$注册表被黑，你的$(item)安全站/$已被入侵。",
+            "recipe": "pneumaticcraft:network_registry"
+        },
+        {
+            "type": "crafting",
+            "anchor": "node",
+            "text": "$(item)网络节点/$是$(l:machines/security_station)安全站/$中的通用组件，用于在所需组件间构建通路。",
+            "recipe": "pneumaticcraft:network_node"
+        },
+        {
+            "type": "crafting",
+            "anchor": "network_api",
+            "text": "$(item)网络API/$可用于存储$(l:tools/drone)无人机/$程序。其编程需使用$(l:programming/puzzle_pieces)拼图碎片/$，并可在$(l:programming/programmable_controller)可编程控制器/$中运行，或通过$(l:programming/external_program)外部程序组件/$执行。",
+            "recipe": "pneumaticcraft:network_api"
+        },
+        {
+            "type": "crafting",
+            "anchor": "network_storage",
+            "text": "$(item)网络数据存储器/$可用于存储$(l:tools/drone)无人机/$程序。其编程$(italic)无需/$消耗$(l:programming/puzzle_pieces)拼图碎片/$，因此不可直接运行程序；但适用于建立程序库或与其他玩家交易程序。",
+            "recipe": "pneumaticcraft:network_data_storage"
+        }
+    ]
+}

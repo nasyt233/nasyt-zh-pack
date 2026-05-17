@@ -1,0 +1,16 @@
+{
+    "name": "捕蜂器",
+    "icon": "productivebees:catcher",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:catcher",
+            "text": "装入空蜂箱后自动捕捉飞越的蜜蜂。顶部放置花朵或$(l:blocks/feeder)喂食板$(/l)可吸引蜜蜂。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "捕蜂器支持三种升级:$(l:items/upgrades#babee)幼蜂升级$(/l)将过滤成年蜂仅捕捉幼蜂；$(l:items/upgrades#filter)过滤升级$(/l)仅捕捉过滤器中设定的蜂种；$(l:items/upgrades#range)范围升级$(/l)扩大捕捉半径，可叠加安装多个。"
+        }
+    ]
+}

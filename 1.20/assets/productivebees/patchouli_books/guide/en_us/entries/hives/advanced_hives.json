@@ -1,0 +1,26 @@
+{
+    "name": "高级蜂箱",
+    "icon": "productivebees:advanced_oak_beehive",
+    "category": "productivebees:hives",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:advanced_oak_beehive",
+            "text": "本模组在原有蜂箱基础上新增高级蜂箱。无需营火即可采收，破坏时蜜蜂仍存其中且无需精准采集附魔。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:hives/advanced_oak_beehive",
+            "text": "根据模组内木材类型，高级蜂箱拥有多种变体。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "高级蜂箱自带操作界面，可查看箱内蜜蜂状态并收取产物。通过添加$(l:hives/expansion_boxes)扩展箱$(/l)可将容量从3提升至5格，并支持安装$(l:items/upgrades)升级组件$(/l)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "若需强制蜜蜂离巢，可用木棍敲打蜂箱/蜂巢，但会清空当前生产进度。此操作仅在蜜蜂安全离巢时生效。"
+        }
+    ]
+}

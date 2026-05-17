@@ -1,0 +1,6 @@
+{
+    "name": "仪式列表",
+    "description": "建造三级$(l:bloodmagic:altar/blood_altar)血之祭坛$()后可解锁部分基础$(thing)仪式$()，但高阶仪式需$(dusk)暮色符文$()及四级祭坛。$(br2)使用$(item)仪式规划仪$()构建仪式，$(item)激活水晶$()启动仪式，$(item)仪式调试器$()进行微调。切记保持$(thing)灵魂网络$()充盈！",
+    "icon": "bloodmagic:masterritualstone",
+    "parent": "bloodmagic:rituals"
+}

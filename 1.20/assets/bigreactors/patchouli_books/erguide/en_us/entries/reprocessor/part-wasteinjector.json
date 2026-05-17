@@ -1,0 +1,22 @@
+{
+    "name": "废料注入器",
+    "icon": "bigreactors:reprocessorwasteinjector",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorwasteinjector",
+            "link_recipe": true,
+            "title": "废料注入器",
+            "text": "废物注入器允许你将反应堆中的废料插入再处理器。$(br2)图形界面可用于手动插入材料，或者你可以连接某种管道将废物注入注入器。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Waste Injector",
+            "crafting.recipe1": "bigreactors:reprocessor/wasteinjector",
+            "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() top face (not on frame)$(br)$(l)Graphical interface:$() yes"
+        }
+    ]
+}

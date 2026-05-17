@@ -1,0 +1,73 @@
+{
+    "name": "条件",
+    "icon": "minecraft:comparator",
+    "category": "pneumaticcraft:programming",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)条件/$ 是一组部件，允许你检查某些东西，如果检查成功，则跳转到程序的另一部分。$(p)每个 $(thing)条件/$ 部件接受一个 $(l:programming/text)文本/$ 部件参数(总是最底部的参数)，配置有一个 $(thing)标签名称/$。"
+        },
+        {
+            "type": "text",
+            "text": "当条件评估为 $(thing)真/$ 时，$(l:programming/flow_control)程序执行/$ 将跳转到与其 $(italic)右侧/$ 的 $(thing)文本/$ 参数同名的 $(l:programming/label)标签/$ 部件。当条件为 $(thing)假/$ 时，它将跳转到与其 $(italic)左侧/$ 的 $(thing)文本/$ 参数同名的 $(thing)标签/$。$(p)当 $(thing)条件/$ 部件找不到有效的 $(thing)文本/$ 参数时，它将直接继续到下一个部件(连接在 $(italic)下方/$)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/condition_widget.png"
+            ],
+            "border": "true",
+            "text": "$(italic)一个红石条件部件，如果信号 >= 10，则杀死无人机/$"
+        },
+        {
+            "type": "text",
+            "text": "大多数 $(thing)条件/$ 部件可以 $(thing)右键点击/$ 来打开配置GUI。GUI通常包含 '=' 和 '>=' 选项，以及一个你可以输入数字的文本框。$(p)通过这个，你可以设置条件(例如箱子中的物品数量)为例如正好10('=' 模式和文本框10)、超过20('>=' 模式和文本框'21')、或少于12('>=' 模式和文本框'12'，但检查条件是否为 $(thing)假/$)。"
+        },
+        {
+            "type": "text",
+            "title": "测量",
+            "text": "所有$(thing)条件/$控件界面(除$(l:programming/condition_item)条件:物品过滤器/$外)均设有$(thing)测量/$文本框，可在此输入$(l:programming/variables)变量/$名称。若在此处提供变量名，无人机执行的所有测量结果将存储于该变量的X字段。$(p)此后可像其他变量一样调用该值，例如测量流体储罐液位并将其写入告示牌。"
+        },
+        {
+            "type": "text",
+            "title": "测量功能(续)",
+            "text": "若提供测量变量名，则条件控件上无需分支文本控件将不再报错(通常至少需要一个分支)。这意味着条件控件可专用于量化测量，程序将正常向下执行。$(p)注:压力测量条件以毫巴为单位存储测量值(例如5.5巴记为5500毫巴)。"
+        },
+        {
+            "type": "text",
+            "title": "条件类型",
+            "text": "条件分为两类:$(thing)世界条件/$与$(thing)无人机条件/$。$(p)世界条件用于检测游戏世界中的状态，例如$(item)箱子/$是否含有特定数量物品，或某处是否存在特定方块？$(p)$(thing)无人机条件/$专门检测$(l:tools/drone)无人机/$状态，例如无人机是否携带特定物品，或承受特定压力值？"
+        },
+        {
+            "type": "text",
+            "text": "所有基于方块的$(thing)世界条件/$均含$(thing)任意/全部/$区块选项，适用于同时检测多个方块的情况。$(li)$(thing)任意/$模式下，选定$(l:programming/area)区域/$内仅需$(italic)一个/$方块匹配即判定条件为$(thing)真/$。$(li)$(thing)全部/$模式下，需$(italic)所有/$方块匹配才判定条件为$(thing)真/$。"
+        },
+        {
+            "type": "relations",
+            "title": "世界条件",
+            "entries": [
+                "pneumaticcraft:programming/condition_block",
+                "pneumaticcraft:programming/condition_coordinate",
+                "pneumaticcraft:programming/condition_entity",
+                "pneumaticcraft:programming/condition_item",
+                "pneumaticcraft:programming/condition_item_inventory",
+                "pneumaticcraft:programming/condition_liquid_inventory",
+                "pneumaticcraft:programming/condition_pressure",
+                "pneumaticcraft:programming/condition_redstone",
+                "pneumaticcraft:programming/condition_rf"
+            ]
+        },
+        {
+            "type": "relations",
+            "title": "无人机条件",
+            "entries": [
+                "pneumaticcraft:programming/drone_condition_item",
+                "pneumaticcraft:programming/drone_condition_liquid",
+                "pneumaticcraft:programming/drone_condition_entity",
+                "pneumaticcraft:programming/drone_condition_pressure",
+                "pneumaticcraft:programming/drone_condition_rf"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "name": "速度模块",
+    "icon": "mffs:speed_module",
+    "category": "mffs:upgrade_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:speed_module",
+            "link_recipe": true,
+            "text": "$(5)速度模块$()可安装于各类MFFS机器的升级插槽中，用于提升其运行效率。具体效果因机器而异，但通常包括:$(li)加速力场投射$(li)提升$(l:mffs:machines/fortron_capacitor)福通电容$()的$(l:mffs:getting_started/fortron)福通$()传输上限$(li)增强$(l:mffs:machines/coercion_deriver)强制导出机$()的运作效能"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:speed_module",
+            "text": "合成$(5)速度模块$()。"
+        }
+    ]
+}

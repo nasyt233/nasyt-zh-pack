@@ -1,0 +1,13 @@
+{
+    "name": "基础型",
+    "icon": "bigreactors:basic_reactorcasing",
+    "category": "bigreactors:reactor-variants",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "基础型是您的入门级反应堆。$(br2)最大尺寸为5x5x5方块(外部尺寸)，且主要仅需铁锭合成，是满足游戏初期能源需求的完美廉价解决方案。"
+        }
+    ]
+}

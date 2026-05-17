@@ -1,0 +1,21 @@
+{
+    "name": "气动扳手",
+    "icon": "pneumaticcraft:pneumatic_wrench[pneumaticcraft:air=30000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "气动扳手是 $(pncr) 的 $(thing)扳手/$ 物品。你可以用它执行多种任务，包括:$(p)$(li)$(thing)右键单击/$ 原版和模组方块以旋转它们$(li)$(thing)潜行+右键单击/$ $(pncr) 机器以将其作为物品掉落，保留任何存储的升级和机器中的空气。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(thing)右键单击/$ $(l:base_concepts/drones)无人机/$ 以拆卸它们，将其作为物品掉落。$(li)$(thing)右键单击/$ $(l:tubes/pressure_tubes)压力管/$ 以关闭/重新打开部分以隔离彼此。$(p)$(item)气动扳手/$ 在使用前必须在 $(l:machines/charging_station)充电站/$ 中加压。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作气动扳手",
+            "recipe": "pneumaticcraft:pneumatic_wrench"
+        }
+    ]
+}

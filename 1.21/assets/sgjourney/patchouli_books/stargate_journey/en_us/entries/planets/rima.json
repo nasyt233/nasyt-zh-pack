@@ -1,0 +1,12 @@
+{
+    "name": "里玛",
+    "icon": "minecraft:coarse_dirt",
+    "sortnum": 4,
+    "category": "sgjourney:planets",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "表面死寂的星球，生命藏匿于地裂之中，属于阿波菲斯势力范围。"
+        }
+    ]
+}

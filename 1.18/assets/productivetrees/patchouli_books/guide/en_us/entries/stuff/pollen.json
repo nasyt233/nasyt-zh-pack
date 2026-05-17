@@ -1,0 +1,19 @@
+{
+    "name": "花粉",
+    "icon": "productivetrees:pollen",
+    "category": "productivetrees:stuff",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "flag": "mod:productivebees",
+            "item": "productivetrees:pollen",
+            "text": "蜜蜂采集的花粉可用于手动授粉培育新树种。通过JEI查询树木杂交配方以确定特定树叶所需的花粉类型。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "flag": "!mod:productivebees",
+            "item": "productivetrees:pollen",
+            "text": "花粉筛分器收集的花粉可用于手动授粉培育新树种。通过JEI查询树木杂交配方以确定特定树叶所需的花粉类型。"
+        }
+    ]
+}

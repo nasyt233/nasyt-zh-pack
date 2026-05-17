@@ -1,0 +1,13 @@
+{
+  "name": "无限发射器",
+  "icon": "industrialforegoing:infinity_launcher",
+  "category": "industrialforegoing:tools",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "无限发射器是一种工具，可让你在一定距离内使用生物捕捉工具来捕捉或释放实体。在 GUI 中选择模式并发射发射器后，你就能使用物品栏中的 MIT 来释放或捕捉生物。"
+    }
+  ]
+}

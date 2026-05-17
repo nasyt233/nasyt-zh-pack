@@ -1,0 +1,21 @@
+{
+    "name": "银河系星门",
+    "icon": "sgjourney:milky_way_stargate",
+    "sortnum": 2,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "银河系星门",
+            "type": "patchouli:image",
+            "images": [
+                "sgjourney:textures/gui/patchouli/milky_way_stargate.png"
+            ],
+            "text": "拥有39个符号的第二代星门。"
+        },
+        {
+            "title": "特性",
+            "type": "patchouli:text",
+            "text": "此星门支持手动拨号。"
+        }
+    ]
+}

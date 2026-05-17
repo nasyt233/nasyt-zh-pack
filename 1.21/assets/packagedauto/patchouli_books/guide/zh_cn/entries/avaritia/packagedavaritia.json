@@ -1,0 +1,14 @@
+{
+  "name": "封包无尽贪婪 (PackagedAvaritia)",
+  "category": "packagedauto:recipe",
+  "icon": "packagedavaritia:extreme_crafter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#822)封包无尽贪婪/$为$(#822)贪婪/$的配方向$(#822)封包自动化/$添加了配方类型。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1500,
+  "entry_color": "882222"
+}

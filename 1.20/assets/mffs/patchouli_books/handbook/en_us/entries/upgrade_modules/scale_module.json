@@ -1,0 +1,18 @@
+{
+    "name": "规模模块",
+    "icon": "mffs:scale_module",
+    "category": "mffs:upgrade_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:scale_module",
+            "link_recipe": true,
+            "text": "$(5)规模模块$()可安装于各类MFFS机器的升级插槽中，用于提升其作用距离。具体效果因机器而异，但通常包括:$(li)扩大力场范围$(li)增加拦截区域$(li)提升$(l:mffs:machines/coercion_deriver)强制导出机$()的燃料转化效率"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:scale_module",
+            "text": "合成$(5)规模模块$()。"
+        }
+    ]
+}

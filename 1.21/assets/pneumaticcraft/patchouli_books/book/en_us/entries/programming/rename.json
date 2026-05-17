@@ -1,0 +1,24 @@
+{
+    "name": "重命名组件",
+    "icon": "pneumaticcraft:textures/progwidgets/rename_piece.png",
+    "category": "pneumaticcraft:widget_other",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此组件可为$(l:tools/drone)无人机/$重命名，效果等同于使用$(item)命名牌/$对其$(thing)右键点击/$。名称需在关联的$(l:programming/text)文本组件/$中输入。"
+        },
+        {
+            "type": "text",
+            "title": "变量",
+            "text": "您可通过在文本中包含$(thing)$<变量名>/$来插入$(l:programming/variables)变量/$值，例如:$(p)$(formula)计数器:$counter/$$(p)若$(thing)counter/$变量设为$(thing)x=1，y=2，z=3/$，则将展开为$(thing)计数器:1， 2， 3/$。此处亦可使用$(l:programming/variables#special)特殊变量/$与$(l:programming/variables#global)全局变量/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/rename_piece.png"
+            ],
+            "text": "$(italic)您哪位来着？/$"
+        }
+    ]
+}

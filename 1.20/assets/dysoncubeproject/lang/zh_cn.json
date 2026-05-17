@@ -1,0 +1,20 @@
+{
+    "gui.dysoncubeproject.progress": "进度:%s%%",
+    "item.dysoncubeproject.beam_package": "能量束包",
+    "gui.dysoncubeproject.needs_more_beams": "需要更多能量束",
+    "itemGroup.dyson_cube_project": "戴森立方计划",
+    "gui.dysoncubeproject.power_con": "能耗:%s FE",
+    "block.dysoncubeproject.em_railejector_controller": "电磁弹射控制器",
+    "block.dysoncubeproject.multiblock_structure": "多方块结构",
+    "block.dysoncubeproject.ray_receiver_controller": "射线接收控制器",
+    "gui.dysoncubeproject.power_gen": "发电:%s FE",
+    "gui.dysoncubeproject.dyson_information": "戴森球信息",
+    "item.dysoncubeproject.beam": "能量束",
+    "gui.dysoncubeproject.beams": "能量束:%s",
+    "gui.dysoncubeproject.subscribe": "绑定此戴森球",
+    "gui.dysoncubeproject.sails": "太阳帆:%s/%s",
+    "item.dysoncubeproject.solar_sail_package": "太阳帆包",
+    "item.dysoncubeproject.solar_sail": "太阳帆",
+    "tooltip.dysoncubeproject.contains_beams": "包含 %s 束光束",
+    "tooltip.dysoncubeproject.contains_solar_sails": "包含 %s 个太阳帆"
+}

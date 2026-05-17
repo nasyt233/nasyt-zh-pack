@@ -1,0 +1,11 @@
+{
+    "name": "铁轨",
+    "icon": "minecraft:rail",
+    "category": "railcraft:track_type",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "标准轨道本质上等同于原版Minecraft铁轨。它们由标准铁轨和木质轨床建造而成。但与其他铁路工艺模组的柔性轨道相同，它们也可应用轨道套件。"
+        }
+    ]
+}

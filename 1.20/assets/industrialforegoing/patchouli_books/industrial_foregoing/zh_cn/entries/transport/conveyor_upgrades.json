@@ -1,0 +1,51 @@
+{
+  "name": "传送带升级",
+  "icon": "industrialforegoing:conveyor_extraction_upgrade",
+  "category": "industrialforegoing:transport",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_extraction_upgrade",
+      "title": "提取",
+      "text": "从容器中提取物品和流体。它也可以从玩家物品栏中提取物品。$(br2)需要提取的物品和流体可以在 GUI 中进行筛选。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_insertion_upgrade",
+      "title": "插入",
+      "text": "向容器中插入物品和流体。它有 2 种模式：插入接触传送带的物品，或插入直接接触升级模块的物品。$(br2)需要插入的物品和流体都可以在 GUI 中进行过滤。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_detection_upgrade",
+      "title": "检测",
+      "text": "检测位于传送带上方的物品和实体。$(br2)需要检测的物品和实体都可以在 GUI 中进行过滤。实体可以通过装有该实体的御币进行过滤。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_bouncing_upgrade",
+      "title": "弹跳",
+      "text": "会发射位于传送带上方的物品和实体。可在 GUI 中调整垂直和水平力度。$(br2)可在 GUI 中筛选需要发射的物品和实体。可使用内部包含该实体的 MIB 来筛选实体。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_dropping_upgrade",
+      "title": "掉落",
+      "text": "将正上方的物品和实体直接掉落到下方的传送带上。$(br2)需要掉落的物品和实体可以在 GUI 中进行筛选。实体可以使用内部装有该实体的御币来筛选。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_blinking_upgrade",
+      "title": "闪烁",
+      "text": "传送位于传送带上方的物品和实体。可在 GUI 中更改垂直和水平距离。$(br2)需要发射的物品和实体可以在 GUI 中进行筛选。实体可以使用内含该实体的御币进行筛选。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:conveyor_splitting_upgrade",
+      "title": "拆分",
+      "text": "按照 GUI 中设定的比例，拆分位于传送带上方的物品和实体。所有需要进行分配的侧面都需要安装升级卡。"
+    }
+  ]
+}

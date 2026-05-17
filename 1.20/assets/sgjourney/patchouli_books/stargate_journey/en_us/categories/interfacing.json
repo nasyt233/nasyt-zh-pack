@@ -1,0 +1,6 @@
+{
+    "name": "接口连接",
+    "description": "接口允许红石和计算机连接到各种外星技术。",
+    "sortnum": 5,
+    "icon": "sgjourney:basic_interface"
+}

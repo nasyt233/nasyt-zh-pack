@@ -1,0 +1,55 @@
+{
+    "name": "物流框架",
+    "icon": "pneumaticcraft:logistics_frame_passive_provider",
+    "category": "pneumaticcraft:logistics",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)物流框架/$是可附着在容器或储罐上的装置，用于将其标记为$(thing)物流系统/$的组成部分。$(p)放置后的框架可通过$(thing)右键点击/$$(l:tools/logistics_configurator)物流配置器/$进行设置，按住潜行键+右键点击可移除。手持框架时右键物品形态亦可配置。"
+        },
+        {
+            "type": "text",
+            "text": "可配置的框架属性:$(li)所有框架支持$(thing)过滤/$功能，以控制可提供/接收的物品/流体。另见$(l:tools/tag_filter)标签过滤器/$。$(li)$(thing)过滤/$侧边栏可设置按$(thing)物品NBT/$或$(thing)模组ID/$匹配，并切换白名单(默认)/黑名单模式。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)对于$(l:logistics/frames#requester)请求框架/$，$(thing)最小订单量/$栏可设置单次移动物品/流体的最小值，避免无人机频繁运送微量物资。$(li)所有框架均可设为$(thing)隐形/$状态(仅当玩家手持物流物品时可见)。注:隐形框架会将左击操作传递给下方方块。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "active_provider",
+            "title": "主动供应框架",
+            "recipe": "pneumaticcraft:logistics_frame_active_provider",
+            "text": "$(item)主动供应框架/$可向$(l:logistics/frames#requester)请求框架/$、$(l:logistics/frames#storage)存储框架/$及$(l:logistics/frames#default_storage)默认存储框架/$提供物品/流体。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "passive_provider",
+            "title": "被动供应框架",
+            "recipe": "pneumaticcraft:logistics_frame_passive_provider",
+            "text": "$(item)被动供应框架/$仅向$(l:logistics/frames#requester)请求框架/$提供物品/流体。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "storage",
+            "title": "存储框架",
+            "recipe": "pneumaticcraft:logistics_frame_storage",
+            "text": "$(item)存储框架/$ 可以从 $(l:logistics/frames#active_provider)主动提供者框架/$ 接收物品/流体，并向 $(l:logistics/frames#requester)请求者框架/$ 提供物品。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "default_storage",
+            "title": "默认存储框架",
+            "recipe": "pneumaticcraft:logistics_frame_default_storage",
+            "text": "$(item)默认存储框架/$ 可以从 $(l:logistics/frames#active_provider)主动提供者框架/$ 接收物品/流体，并向 $(l:logistics/frames#requester)请求者框架/$ 和 $(l:logistics/frames#storage)存储框架/$ 提供资源。它们的优先级低于存储框架，如果可能，存储框架总是会被优先使用。"
+        },
+        {
+            "type": "crafting",
+            "anchor": "requester",
+            "title": "请求者框架",
+            "recipe": "pneumaticcraft:logistics_frame_requester",
+            "text": "$(item)请求者框架/$ 可以从任何其他框架化库存请求物品/流体。对于这些框架，使用配置图形用户界面来告诉框架每种物品或流体要尝试保持 $(thing)库存/$。"
+        }
+    ]
+}

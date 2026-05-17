@@ -1,0 +1,7 @@
+{
+    "name": "运作模式",
+    "description": "反应堆可构建为两种运作模式:被动冷却或主动冷却。$(br2)运作模式决定反应堆运行时的产出物。",
+    "icon": "bigreactors:reinforced_reactorfluidport_forge_passive",
+    "parent": "bigreactors:reactor",
+    "sortnum": 1
+}

@@ -1,0 +1,6 @@
+{
+    "name": "炼金台",
+    "description": "$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()作为血法师装备中高度多用途的部分。它可以双倍矿石产量，从其他不太有用的物品中生产基本原料，甚至能创建$(l:bloodmagic:alchemy_table/anointments)涂油$()！",
+    "icon": "bloodmagic:alchemytable",
+    "sortnum": 1
+}

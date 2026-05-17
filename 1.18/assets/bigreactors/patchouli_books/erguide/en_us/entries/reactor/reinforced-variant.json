@@ -1,0 +1,17 @@
+{
+    "name": "强化型",
+    "icon": "bigreactors:reinforced_reactorcasing",
+    "category": "bigreactors:reactor-variants",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "强化变体可建造满足任意需求的巨型反应堆，以生成并存储巨量能源。$(br2)最大尺寸可通过极限反应堆配置文件由玩家、整合包作者或服务器管理员设定(最高256方块)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "强化反应堆虽因结构强度提升导致造价略高且效率稍逊于其他变体，但其卓越的产能优势足以弥补这些不足。"
+        }
+    ]
+}

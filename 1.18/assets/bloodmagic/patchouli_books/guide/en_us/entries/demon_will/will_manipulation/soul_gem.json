@@ -1,0 +1,52 @@
+{
+    "name": "塔尔塔洛斯宝石",
+    "icon": "bloodmagic:soulgemgreater",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()是极其珍贵的资源，但你目前收集的意志碎片显然力量不足。你需要一个存储容器；$(item)塔尔塔罗斯宝石$()正是理想之选。它还能吸收散落在地的$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()残余——只需将碎片丢在地上，这颗新宝石便会自动吸纳。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Petty Tartaric Gem",
+            "recipe": "bloodmagic:soulforge/pettytartaricgem",
+            "text": "初始宝石最多可容纳64单位$(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()，存储效率远超以往！$(br2)若需转移$(raw)意志$()，手持待清空宝石时按住[$(k:use)]键，其储存的意志将自动注入背包中首个有效宝石。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(item)初级塔尔塔罗斯宝石$()虽实用，但容量明显不足。通过精密加工$(item)钻石$()、$(item)青金石$()与$(item)红石$()，你成功将其存储能力提升四倍。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Lesser Tartaric Gem",
+            "recipe": "bloodmagic:soulforge/lessertartaricgem",
+            "text": "强化宝石现可容纳256单位$(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。$(br2)注:升级仅需一颗宝石——$(item)狱炎锻炉$()会优先消耗锻造中的宝石内$(raw)意志$()，其次才使用宝石槽内的储备。无需担心，新铸宝石将自动继承锻造过程中的$(raw)意志$()残余。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(item)进阶塔尔塔罗斯宝石$()虽显著改良，你仍受其限制所困。突破瓶颈需聚焦$(l:bloodmagic:altar/blood_altar)血祭坛$()，因你亟需$(l:bloodmagic:altar/slates)灌注石板$()之力。将此石板与宝石结合，并辅以$(item)钻石$()和$(item)金块$()精炼，你再次实现存储容量四倍跃升。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Common Tartaric Gem",
+            "recipe": "bloodmagic:soulforge/commontartaricgem",
+            "text": "这颗精工宝石现可容纳惊人的1，024单位$(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "打造$(item)标准塔尔塔罗斯宝石$()已彰显非凡造诣，但你坚信仍有精进空间。然而进一步突破需集当前大成:不仅需要$(l:bloodmagic:altar/slates)恶魔石板$()，还需$(l:bloodmagic:utility/alchemical_reaction_chamber#blood_shard)虚弱血晶$()$(o)和$()$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔意志结晶$()。回报亦将匹配付出——它将前所未有地强化你的$(l:bloodmagic:demon_will/demonic_items/sentient_tools)活体工具$()..."
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Greater Tartaric Gem",
+            "recipe": "bloodmagic:soulforge/greatertartaricgem",
+            "text": "这件工艺杰作现可容纳骇人的4，096单位$(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "flag": "mod:curios",
+            "text": "由于你安装了$(thing)Curios API$()，可将$(item)塔尔塔洛斯宝石$()作为项链佩戴。若需同时装备更多饰品，可考虑使用$(l:bloodmagic:alchemy_array/sigil/holding)容纳印记$()，或为$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()添加$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)嵌孔升级$()。"
+        }
+    ]
+}

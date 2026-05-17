@@ -1,0 +1,13 @@
+{
+    "name": "星门网络",
+    "icon": "sgjourney:universe_stargate_chevron",
+    "sortnum": 0,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "首选星门",
+            "type": "patchouli:text",
+            "text": "待办事项"
+        }
+    ]
+}

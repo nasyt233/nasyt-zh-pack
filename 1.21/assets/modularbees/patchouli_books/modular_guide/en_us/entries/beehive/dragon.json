@@ -1,0 +1,17 @@
+{
+    "name": "模块化龙息蜂箱",
+    "icon": "modularbees:modular_dragon_hive",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "模块化龙息蜂箱",
+            "text": "专门用于收集龙晶蜜蜂龙息的特种蜂箱。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_dragon_hive"
+        }
+    ]
+}

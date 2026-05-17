@@ -1,0 +1,43 @@
+{
+  "name": "灵魂网络",
+  "icon": "bloodmagic:weakbloodorb",
+  "category": "bloodmagic:altar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)灵魂网络$()是将你的 $(thing)灵魂$() 与所有已绑定的物品、仪式和方块连接起来的网络。从功能上来说，它是每位玩家独有的全局 $(blood)LP$() 存储，可通过玩家的已绑定物品作为中介进行添加和提取。当你首次手持可绑定到 $(thing)灵魂网络$() 的物品按下 [$(k:use)] 时，它就会绑定到你，并被标记为"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "被你“拥有”。因此，该物品执行的任何带有 $(blood)LP 消耗$() 的操作，都会从你的 $(thing)灵魂网络$() 中扣除。在某些情况下，如果该物品无法从 $(thing)灵魂网络$() 中获取所需的 $(blood)LP$()，它就会直接从你的生命值中扣除这部分 $(blood)LP$() 消耗。$(br2)而在其他情况下（例如持续进行的 $(thing)仪式$() 将你的网络完全耗尽时），则只会导致持续不断的恶心，直到该仪式被停用，或者你的 $(thing)灵魂网络$() 被重新补满。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "为了填充你的 $(thing)灵魂网络$()，你需要制作一个 $(item)血晶球$()。$(br2)血晶球可以通过两种方式之一用 $(blood)LP$() 充能。$(li)玩家手持 $(item)血晶球$() 按下 [$(k:use)] 时，可以献祭 1 颗心的生命值，为已绑定的 $(thing)灵魂网络$() 提供 $(blood)200 LP$()。$(li)$(item)血晶球$() 也可以放入含有一些 $(blood)生命源质$() 的 $(l:bloodmagic:altar/blood_altar)血之祭坛$(/l) 中。血晶球会以它所能达到的最快速度吸收这些源质，而这个速度会受到你的祭坛上 $(item)速度符文$() 的限制。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)血之祭坛$()的每个等级都可以制作对应的$(item)血晶球$()。其配方记载于背页。$(li)$(item)虚弱气血宝珠$() - 最大容量：$(blood)5k LP$()。$(li)$(item)学徒气血宝珠$() - 最大容量：$(blood)25k LP$()。$(li)$(item)法师气血宝珠$() - 最大容量：$(blood)150k LP$()。$(li)$(item)导师气血宝珠$() - 最大容量：$(blood)1M LP$()。$(li)$(item)[贤者]气血宝珠$() - 最大容量：$(blood)10M LP$()。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "虚弱气血宝珠",
+      "a.recipe": "bloodmagic:altar/weakbloodorb",
+      "b.heading": "学徒气血宝珠",
+      "b.recipe": "bloodmagic:altar/apprenticebloodorb"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "法师气血宝珠",
+      "a.recipe": "bloodmagic:altar/magicianbloodorb",
+      "b.heading": "导师气血宝珠",
+      "b.recipe": "bloodmagic:altar/masterbloodorb"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "[贤者]气血宝珠",
+      "recipe": "bloodmagic:altar/archmagebloodorb",
+      "text": "如果对你来说，$(blood)LP存储量$()仍然不够，可以考虑使用$(l:bloodmagic:altar/blood_rune/orb_rune)宝珠符文$()。"
+    }
+  ]
+}

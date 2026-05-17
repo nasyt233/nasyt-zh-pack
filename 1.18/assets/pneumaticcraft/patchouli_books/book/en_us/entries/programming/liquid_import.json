@@ -1,0 +1,23 @@
+{
+    "name": "流体输入组件",
+    "icon": "pneumaticcraft:textures/progwidgets/liquid_import_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)流体输入组件/$会使$(l:tools/drone)无人机/$移动到指定$(l:programming/area)区域/$内最近的储罐，从中抽取流体并存入自身储罐。$(p)该组件也可吸取世界中的流体方块，使$(item)无人机/$成为便携式抽水泵。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)右击/$组件打开设置GUI，可指定无人机从储罐的哪些侧面抽取流体，以及单次操作最大输入流体量(单位:mB)。$(p)可$(ttcolor)$(t:右侧连接白名单，左侧连接黑名单)连接/$$(l:programming/liquid_filter)流体过滤器/$以限制无人机可输入的流体类型。$(p)当$(item)无人机/$储罐满载或区域内无更多适用流体时，该组件执行完成。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/liquid_import_piece.png"
+            ],
+            "text": "$(italic)吸取/$"
+        }
+    ]
+}

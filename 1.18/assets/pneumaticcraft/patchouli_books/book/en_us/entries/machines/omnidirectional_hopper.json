@@ -1,0 +1,33 @@
+{
+    "name": "全向漏斗",
+    "icon": "pneumaticcraft:omnidirectional_hopper",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)全向漏斗/$的功能与原版$(item)漏斗/$类似。但此漏斗可朝向$(italic)任意/$方向(不仅限于上方)。此外，它可接受$(l:base_concepts/upgrades)升级模块/$，能显著提升漏斗效率。它不消耗$(l:base_concepts/pressure)气压/$，是前期非常实用的装置。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:omnidirectional_hopper",
+            "text": "放置漏斗时，其$(9)输入口/$将朝向玩家，$(6)输出口/$则朝向所依附的方块。$(p)使用$(l:tools/pneumatic_wrench)气动扳手/$(其他扳手或也可用)$(thing)右键点击/$可调整输入口方向。$(thing)潜行+右键点击/$可调整输出口方向。"
+        },
+        {
+            "type": "text",
+            "title": "发射器升级模块",
+            "flag": "pneumaticcraft:omniHopperDispenser",
+            "text": "若安装$(l:base_concepts/upgrades#dispenser)发射器升级模块/$，漏斗将在$(6)输出口/$侧自动向世界弹出物品(当该位置无容器时)。$(p)这相当于强化版$(item)投掷器/$:速度更快、精度更高且具备更优的$(#f00)红石控制/$能力。"
+        },
+        {
+            "type": "text",
+            "title": "实体追踪升级模块",
+            "text": "若安装$(l:base_concepts/upgrades#entity_tracker)实体追踪升级模块/$，漏斗可从其$(9)输入口/$前方的实体中提取物品。通过将实体加入$(thing)pneumaticcraft:omnihopper_blacklisted/$实体类型标签可禁用提取功能；村民默认禁用，因其可能成为无限物品来源。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成全向漏斗",
+            "recipe": "pneumaticcraft:omnidirectional_hopper"
+        }
+    ]
+}

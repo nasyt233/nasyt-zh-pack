@@ -1,0 +1,32 @@
+{
+    "name": "缓慢",
+    "icon": "minecraft:soul_sand",
+    "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)缓慢$()每级降低目标移动速度15%。$(br2)它由$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/speed)速度$()或$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/jump_boost)跳跃提升$()药水制成。$(br2)见反面催化剂组合。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_flask",
+            "a.heading": "Slowness from Speed",
+            "a.recipe": "bloodmagic:flask/speed_to_slow",
+            "b.heading": "Slowness from Jump Boost",
+            "b.recipe": "bloodmagic:flask/jump_to_slow"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_flask",
+            "a.heading": "Slowness (8:00)",
+            "a.recipe": "bloodmagic:flask/length_slowness",
+            "b.heading": "Slowness II (1:30)",
+            "b.recipe": "bloodmagic:flask/potency_slowness"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_flask",
+            "a.heading": "Slowness III (0:45)",
+            "a.recipe": "bloodmagic:flask/potency_average_slowness",
+            "b.heading": "Slowness (21:20)",
+            "b.recipe": "bloodmagic:flask/length_average_slowness"
+        }
+    ]
+}

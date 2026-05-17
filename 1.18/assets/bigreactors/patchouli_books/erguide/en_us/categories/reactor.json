@@ -1,0 +1,6 @@
+{
+    "name": "反应堆",
+    "description": "反应堆是可直接发电或用于汽化冷却剂的多方块结构设备。产生的蒸汽可驱动涡轮转子。",
+    "icon": "bigreactors:basic_reactorfuelrod",
+    "sortnum": 2
+}

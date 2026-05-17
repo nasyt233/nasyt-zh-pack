@@ -1,0 +1,19 @@
+{
+  "name": "冻湖印记",
+  "icon": "bloodmagic:icesigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你曾听说过一种附魔了$(thing)冰霜行者$()的古老靴子，能让穿戴者脚下的地面和水瞬间冻结。这听起来很适合作为印记的灵感！它甚至还能切换开关，这样你就不会每次靠近农田时都把它们冻住了。"
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "霜之试剂",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_frost",
+      "array.heading": "冻湖印记",
+      "array.recipe": "bloodmagic:array/frostsigil",
+      "array.text": "$(italic)滑溜溜冰世界！$()"
+    }
+  ]
+}

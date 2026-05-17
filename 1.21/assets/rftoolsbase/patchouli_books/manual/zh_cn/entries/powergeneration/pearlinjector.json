@@ -1,0 +1,12 @@
+{
+  "name": "末影珍珠填充器",
+  "icon": "rftoolspower:pearl_injector",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "这个方块必须放置为朝向$(l:rftoolspower:powergeneration/endergenic)末影能发电机$(/l)，或者直接放在它的下方。这个机器是将末影珍珠注入能量系统的唯一方式。当它接收到红石信号时，会将末影珍珠转换为末影能珍珠，并立即将其插入相邻的末影能发电机中。如果那个发电机已经持有一颗珍珠，则不会发生任何事，且这颗珍珠会丢失。"
+    }
+  ]
+}

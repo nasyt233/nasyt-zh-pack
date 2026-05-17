@@ -1,0 +1,15 @@
+{
+  "name": "地牢发射器",
+  "icon": "bloodmagic:dungeon_emitter",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_emitter": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_emitter",
+      "text": "$(thing)地牢发射器$()会发出恒定的红石信号，类似于 $(thing)红石块$()。与 $(l:bloodmagic:dungeons/dungeon_alternator)地牢切换器$() 不同，这种信号是稳定且不会变化的。"
+    }
+  ]
+}

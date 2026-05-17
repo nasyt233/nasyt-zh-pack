@@ -1,0 +1,7 @@
+{
+    "name": "反应堆部件",
+    "description": "反应堆由下列部件构成。$(br2)部分为必需部件，部分为可选部件。某些部件适用于所有反应堆变体，某些则否。部件页面将标注特定反应堆可用的部件。",
+    "icon": "bigreactors:basic_reactorcontroller",
+    "parent": "bigreactors:reactor",
+    "sortnum": 3
+}

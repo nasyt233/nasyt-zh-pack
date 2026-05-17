@@ -1,0 +1,12 @@
+{
+    "name": "采石场卡片",
+    "icon": "rftoolsbuilder:shape_card_quarry",
+    "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+    "sortnum": 20,
+    "pages": [
+        {
+            "type": "text",
+            "text": "采石场卡片为建造者描述一个形状。除了形状外，您还可以指定要虚空某些方块。此形状卡片有几个变体(清除/非清除、时运和精准采集)。"
+        }
+    ]
+}

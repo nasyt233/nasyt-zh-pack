@@ -1,0 +1,6 @@
+{
+    "name": "地牢探索",
+    "description": "执行$(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)隐藏领域边缘$()仪式，以在$(thing)恶魔领域$()获得立足点。这个危险的地方充满了威胁、陷阱和宝藏！",
+    "icon": "bloodmagic:simplekey",
+    "sortnum": 7
+}

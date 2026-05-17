@@ -1,0 +1,27 @@
+{
+    "name": "批量物品过滤器",
+    "category": "modularrouters:filters",
+    "icon": "modularrouters:bulk_item_filter",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该过滤器支持高性能匹配最多54种物品(含NBT匹配选项)，可通过以下方式配置:$(p)$(li)对任意容器执行$(thing)潜行+右键点击/$操作，将该容器内容合并至过滤器。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(thing)右键点击/$过滤器打开配置界面，可添加物品(幽灵副本)、点击移除物品，或点击红色$(bold)$(4)X/$按钮清空过滤器。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)当过滤器置于路由器模块内时，可通过中键点击或按下$(bold)$(4)[$(k:modularrouters.configure)]/$键打开界面。$(p)$(bold)若/$模块已绑定有效容器，界面将显示两个额外按钮:绿色$(bold)$(2)+/$按钮用于$(italic)合并/$目标容器物品，蓝色$(bold)$(1)=/$按钮用于$(italic)载入/$目标容器物品(覆盖当前过滤内容)。"
+        },
+        {
+            "type": "text",
+            "text": "最后一种配置方式配合$(l:modules/sender_2)发送模块/$可构建分类系统——即使目标容器后续清空，批量物品过滤器仍会记忆其应有内容。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:bulk_item_filter"
+        }
+    ]
+}

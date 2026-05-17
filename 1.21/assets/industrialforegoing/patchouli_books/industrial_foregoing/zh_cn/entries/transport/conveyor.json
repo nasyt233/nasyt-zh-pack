@@ -1,0 +1,27 @@
+{
+  "name": "传送带",
+  "icon": "industrialforegoing:conveyor",
+  "category": "industrialforegoing:transport",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "传送带可用于运输物品、实体和流体。它们可以使用 $(l:conveyor_upgrades)升级卡$() 与世界进行交互。物品和实体可以在传送带上向上或向下移动，但流体只能水平移动。$(br2)可以通过手持染料右击传送带来为其着色。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:conveyor"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:glowstone_dust",
+      "text": "使用荧石可以让传送带非常快速地移动物品和实体。"
+    },
+    {
+      "type": "spotlight",
+      "item": "industrialforegoing:plastic",
+      "text": "使用塑料可以防止物品在传送带上方时被拾取。"
+    }
+  ]
+}

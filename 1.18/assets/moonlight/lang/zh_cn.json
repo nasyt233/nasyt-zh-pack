@@ -1,0 +1,8 @@
+{
+    "message.moonlight.cached_zipped": "已压缩的缓存资源",
+    "message.moonlight.merged_pack.title": "月光动态资源",
+    "message.moonlight.merged_pack.description": "%s 个模组的资源",
+    "leaves_type.ulterlands.souldrained": "石化",
+    "message.moonlight.runtime": "运行时资源",
+    "message.moonlight.cached": "已缓存的资源"
+}

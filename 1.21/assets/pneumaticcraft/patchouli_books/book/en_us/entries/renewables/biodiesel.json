@@ -1,0 +1,17 @@
+{
+    "name": "生物柴油",
+    "icon": "pneumaticcraft:biodiesel_bucket",
+    "category": "pneumaticcraft:renewables",
+    "advancement": "pneumaticcraft:ethanol",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)生物柴油/$可通过在$(l:manufacturing/fluid_mixer)流体混合器/$中混合$(l:renewables/ethanol)乙醇/$与$(l:renewables/vegetable_oil)植物油/$制得。其燃料效能与普通$(thing)柴油/$相当，且具备可再生生产的优势。$(p)生物柴油还可在$(thing)热力化工厂/$中用于制造$(l:components/plastic)塑料/$与$(l:components/lubricant)润滑剂/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:biodiesel_bucket",
+            "text": "用食物提炼燃料？何乐而不为？"
+        }
+    ]
+}

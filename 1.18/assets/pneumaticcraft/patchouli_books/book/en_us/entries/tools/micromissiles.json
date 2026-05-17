@@ -1,0 +1,43 @@
+{
+    "name": "微型导弹",
+    "icon": "pneumaticcraft:micromissiles",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)微型导弹/$ 是小型手持发射的导弹，带有爆炸载荷和智能生物目标锁定。要发射一个 $(item)微型导弹/$，只需 $(thing)右键点击/$ 导弹舱。每个舱默认有100枚导弹。$(p)微型导弹在导弹为中心的24格球形半径内寻找目标。一旦找到合适的目标，导弹会转向该目标"
+        },
+        {
+            "type": "entity",
+            "entity": "pneumaticcraft:micromissile",
+            "offset": "-0.3",
+            "text": "$(italic)小巧但致命/$"
+        },
+        {
+            "type": "text",
+            "text": "$(item)微型导弹/$ 永远不会锁定发射导弹的玩家或属于该玩家的任何实体(宠物、无人机等)。但要小心附近爆炸的附带伤害:不建议用于近距离战斗！$(p)$(item)微型导弹/$ 可以锁定活体实体、矿车和船，但不会锁定物品实体或其他非活体实体如画"
+        },
+        {
+            "type": "text",
+            "text": "如果一个 $(item)微型导弹/$ 击中任何实体或方块，它会立即爆炸。爆炸默认不会破坏地形 $(ttcolor)$(t:参见模组配置中的'B:damageTerrain')/$.$(p)$(item)微型导弹/$ 有有限的生命周期，默认是300刻(15秒) $(ttcolor)$(t:参见模组配置中的'I:missileLifetime')/$. 之后导弹会耗尽燃料并从天空坠落，但当它击中地面时仍会爆炸"
+        },
+        {
+            "type": "text",
+            "text": "如果你在发射时直接瞄准一个合适的实体，发射的 $(item)微型导弹/$ 会立即锁定该实体，无论其他东西有多近。$(p)如果你 $(thing)潜行+右键点击/$ 导弹舱，会打开一个GUI，允许配置几个导弹属性:$(li)选择三角形让你在最高速度、转向速率和爆炸威力之间平衡"
+        },
+        {
+            "type": "text",
+            "text": "$(li)您可以选择$(thing)智能/$和$(thing)笨拙/$模式:在$(thing)智能/$模式下，导弹会锁定目标如上所述；而在$(thing)笨拙/$模式下，导弹会直线飞行直到击中物体，但具有较高的速度和伤害能力。$(li)您可以通过在$(bold)实体过滤器/$字段中输入$(l:base_concepts/entity_filter)实体过滤器/$来过滤要攻击的实体。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(bold)保存为默认/$按钮会导致当前设置被保存并用于所有新制作的导弹舱。注意:设置保存在服务器端。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:micromissiles",
+            "text": "创建微型导弹"
+        }
+    ]
+}

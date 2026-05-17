@@ -1,0 +1,16 @@
+{
+    "name": "传送垫",
+    "icon": "allthemodium:teleport_pad",
+    "category": "allthemodium:dimensions",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "crafting",
+            "recipe": "allthemodium:teleport_pad"
+        },
+        {
+            "type": "text",
+            "text": "传送垫用于传送到$(l:dimensions/miningdim)采矿维度$(/c)和$(l:dimensions/otherdim)异界$(/c)，您需要用空手和副手同时按下潜行键右键点击。$(br2)请注意，在ATM6:飞向天空模组包中，$(l:dimensions/miningdim)采矿维度$(/c)已被禁用。"
+        }
+    ]
+}

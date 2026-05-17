@@ -1,0 +1,17 @@
+{
+    "name": "生物囚笼工具",
+    "icon": "industrialforegoing:mob_imprisonment_tool",
+    "category": "industrialforegoing:tools",
+    "sortnum": 0,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "手持MIB时$(6)右键点击$()实体，可将其囚禁于MIB内。$(br2)对地面$(6)右键点击$()即可释放囚禁实体。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:mob_imprisonment_tool"
+        }
+    ]
+}

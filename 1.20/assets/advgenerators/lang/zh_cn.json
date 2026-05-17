@@ -1,0 +1,7 @@
+{
+    "bdlib.unit.carbon_short": "碳",
+    "advgenerators.sensor.param.turbine.speed.medium": "> %s 转/分",
+    "bdlib.unit.eu": "能源单元",
+    "bdlib.unit.hu": "热量单元",
+    "bdlib.unit.rpm": "转/分钟"
+}

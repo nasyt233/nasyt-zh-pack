@@ -1,0 +1,7 @@
+{
+    "name": "再处理器部件",
+    "description": "再处理器由下列部件构成。$(br2)除玻璃(可替代设备四面垂直面的外壳方块)外，其余均为必需部件。",
+    "icon": "bigreactors:reprocessorcontroller",
+    "parent": "bigreactors:reprocessor",
+    "sortnum": 5
+}

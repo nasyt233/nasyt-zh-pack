@@ -1,0 +1,19 @@
+{
+    "name": "条件:RF部件",
+    "icon": "pneumaticcraft:textures/progwidgets/condition_rf_piece.png",
+    "category": "pneumaticcraft:widget_cond",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这是一个$(l:programming/conditions)条件/$部件。$(p)$(thing)条件:RF/$部件允许你(远程)检测连接的$(l:programming/area)区域/$部件中方块的$(thing)Forge能量(FE)/$等级是否符合配置的FE阈值。$(p)$(italic)尽管名称如此，该部件检测的是FE而非RF(红石通量)。此命名具有历史沿革。/$"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/condition_rf_piece.png"
+            ],
+            "text": "$(italic)条件:RF部件/$"
+        }
+    ]
+}

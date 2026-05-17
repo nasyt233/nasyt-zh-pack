@@ -1,0 +1,36 @@
+{
+  "name": "ME 打包提供器",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:packaging_provider",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)ME 打包供应器/$结合了$(l:core/packager)打包机/$与$(l:core/unpackager)解包机/$的功能。$(p)这台机器必须连接到$(thing)ME Network/$，并需要占用一个频道。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:packaging_provider",
+      "link_recipe": true,
+      "title": "用法",
+      "text": "要使用$(item)ME 打包供应器/$，请在其中放入一个已编码的$(l:core/recipe_holder)封包配方存储器/$。随后机器会根据设置提供直接、打包和/或解包配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "设置",
+      "text": "$(thing)直接/$：将封包配方作为大型处理配方提供，跳过打包与解包步骤。$(p)$(thing)打包/$：像$(l:core/packager)打包机/$一样提供打包配方。$(p)$(thing)解包/$：像$(l:core/unpackager)解包机/$一样提供解包配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "设置克隆",
+      "text": "使用$(l:core/settings_cloner)封包设定复制器/$，你可以复制并粘贴提供设置以及当前可用配方。$(p)要粘贴配方，目标$(item)ME 打包供应器/$不能已有配方，并且你的物品栏中必须有一个$(l:core/recipe_holder)封包配方存储器/$。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packagedauto:packaging_provider",
+      "title": "合成"
+    }
+  ],
+  "flag": "mod:ae2",
+  "read_by_default": true,
+  "sortnum": 10
+}

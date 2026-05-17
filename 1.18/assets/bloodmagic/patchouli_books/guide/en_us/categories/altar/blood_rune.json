@@ -1,0 +1,6 @@
+{
+    "name": "血之符文",
+    "description": "符文种类繁多且功效卓著！尝试混合搭配以探索最适合你的组合",
+    "icon": "bloodmagic:blankrune",
+    "parent": "bloodmagic:altar"
+}

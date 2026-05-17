@@ -1,0 +1,17 @@
+{
+    "name": "展示架",
+    "icon": "pneumaticcraft:display_shelf",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)展示架/$的功能与其大型版本$(l:machines/display_table)展示桌/$完全相同，但高度减半。此外，若其下方方块的顶面非实体表面，则不会渲染支架。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成展示架",
+            "recipe": "pneumaticcraft:display_shelf"
+        }
+    ]
+}

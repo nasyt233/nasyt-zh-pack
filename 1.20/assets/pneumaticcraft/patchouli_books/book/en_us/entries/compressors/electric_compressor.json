@@ -1,0 +1,26 @@
+{
+    "name": "电力压缩机",
+    "icon": "pneumaticcraft:electric_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "flag": "pneumaticcraft:electricCompressorEnabled",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)电动压缩机/$ 可以从 $(thing)IndustrialCraft 2 的 EU/$ 生成压缩空气。默认效率为40%，但这可以在配置中 $(ttcolor)$(t:参见 'I:electricCompressorEfficiency')更改/$。$(p)它的行为类似于 IC2 一级机器，因此如果接收超过32 EU/t 的能量，它会爆炸。然而，你可以添加 IC2 $(item)变压器升级/$ 来允许更高的电压，就像在普通 IC2 机器中一样。"
+        },
+        {
+            "type": "text",
+            "text": "能量输出以毫升/刻为单位是:$(p)  $(formula)输入速率 / E * 400/$ $(p)其中 $(formula)E/$ 是效率。$(p)例如，默认效率为40%，输入为32EU/刻时，压缩空气产量等于 $(formula)32 / 40 * 400 = 320毫升/刻./$"
+        },
+        {
+            "type": "text",
+            "text": "影响效率的另一个因素是机器的 $(l:base_concepts/heat)热量/$。机器需要被冷却，因为随着温度升高，效率会下降，直到完全不产生空气。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成一个 $(item)电动压缩机/$",
+            "recipe": "pneumaticcraft:electric_compressor"
+        }
+    ]
+}

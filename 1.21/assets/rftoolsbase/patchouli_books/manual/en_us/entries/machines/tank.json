@@ -1,0 +1,11 @@
+{
+    "name": "储罐",
+    "icon": "rftoolsutility:tank",
+    "category": "rftoolsbase:category_rftoolsutility_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "液体容器，默认可容纳最多32桶液体。通过在过滤槽放置特定液体的桶可限制液体类型"
+        }
+    ]
+}

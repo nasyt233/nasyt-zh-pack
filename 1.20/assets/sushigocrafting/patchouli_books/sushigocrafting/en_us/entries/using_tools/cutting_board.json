@@ -1,0 +1,18 @@
+{
+    "name": "砧板",
+    "icon": "sushigocrafting:cutting_board",
+    "category": "sushigocrafting:using_tools",
+    "sortnum": 3,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "切配食材是烹饪的关键步骤:右键点击砧板放置食材，再用$(6)切肉刀$()右键点击即可切配。$(br)潜行+右键点击砧板可清空食材。$(br2)使用砧板时，$(l:getting_started/effects)稳健之手$()效果将是您的好帮手。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "sushigocrafting:cutting_board",
+            "recipe2": "sushigocrafting:cleaver_knife"
+        }
+    ]
+}

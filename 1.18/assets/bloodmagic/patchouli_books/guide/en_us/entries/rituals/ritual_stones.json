@@ -1,0 +1,23 @@
+{
+    "name": "仪式石",
+    "icon": "bloodmagic:waterritualstone",
+    "category": "bloodmagic:rituals",
+    "extra_recipe_mappings": {
+        "bloodmagic:airritualstone": 0,
+        "bloodmagic:fireritualstone": 0,
+        "bloodmagic:waterritualstone": 0,
+        "bloodmagic:earthritualstone": 0,
+        "bloodmagic:duskritualstone": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)仪式石$()是绘制$(item)仪式$()的画布，其外观亦颇为精巧。可用各类$(l:bloodmagic:rituals/ritual_diviner)元素铭刻工具$()手动上色。$(br2)注:铭刻工具现已取消耐久设定！尽可随心用$(fire)火焰仪式石$()装点基地。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:ritual_stone_blank",
+            "recipe2": "bloodmagic:ritual_stone_master"
+        }
+    ]
+}

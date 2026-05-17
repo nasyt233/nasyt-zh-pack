@@ -1,0 +1,37 @@
+{
+    "name": "强制导出器",
+    "icon": "mffs:coercion_deriver",
+    "category": "mffs:machines",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:coercion_deriver",
+            "link_recipe": true,
+            "text": "$(9)强制导出器$()是MFFS机械家族成员，主要用于将FE能量转化为$(l:mffs:getting_started/fortron)福尔图$()能量——这是其他MFFS设备运作必需的能源。该设备需配合$(l:mffs:machines/fortron_capacitor)福尔图电容$()使用，为其充注$(l:mffs:getting_started/fortron)福尔图$()能量，再由电容将能量分配至其他设备。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:coercion_deriver",
+            "text": "$(9)强制导出器$()合成配方"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "使用说明",
+            "text": "生成$(l:mffs:getting_started/fortron)福尔图$()时，需将$(9)强制导出器$()连接FE能源并施加红石信号激活。启动后设备将从红色变为蓝色并开始产能。通过设置相同频率编号，可将导出器与其他MFFS设备(如$(l:mffs:machines/fortron_capacitor)福尔图电容$())建立连接。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "设置频率方式:$(li)右击设备在GUI界面输入指定频率$(li)手持频率卡时按住Shift键右击设备$(p)使用$(2)青金石$()或$(2)下界石英$()可强化$(9)强制导出器$()的产能效率:将其放入箭头旁插槽，可使$(l:mffs:getting_started/fortron)福尔图$()产量提升约20倍。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "运作模式",
+            "text": "$(9)强制导出器$()拥有两种模式:$(2)导出$()与$(2)整合$()。默认$(2)导出$()模式会稳定将FE转化为$(l:mffs:getting_started/fortron)福尔图$()。点击GUI中央的$(2)导出$()切换按钮可转为$(2)整合$()模式(反之亦然)，此模式下设备会将$(l:mffs:getting_started/fortron)福尔图$()逆向转化为FE能量。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "可升级性",
+            "text": "可通过安装模块提升设备性能:$(li)$(l:mffs:upgrade_modules/speed_module)$(5)速度模块$():增强$(2)青金石$()或$(2)下界石英$()的产能增幅效果$(li)$(l:mffs:upgrade_modules/capacity_module)$(5)容量模块$():提升设备$(l:mffs:getting_started/fortron)福尔图$()存储上限$()"
+        }
+    ]
+}

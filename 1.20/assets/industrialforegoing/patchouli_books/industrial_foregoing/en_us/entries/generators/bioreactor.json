@@ -1,0 +1,17 @@
+{
+    "name": "生物反应器",
+    "icon": "industrialforegoing:bioreactor",
+    "category": "industrialforegoing:generators",
+    "sortnum": 2,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "一种机器，当提供水和一些$(6)种子$()、$(6)树苗$()、$(6)染料$()以及...$(6)头颅$()???时，它将生成$(l:generators/biofuel)生物燃料$()。$(br2)反应器中的物品种类越多，每件物品产生的生物燃料就越多。例如:只有1种物品时，反应器仅能产生$(6)80$()mb，但如果有4种不同的物品，每件物品将产生$(6)110$()mb，总计$(6)440$()mb。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:bioreactor"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "封包拓展器",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:packager_extension",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)打包机扩展/$会复制附近$(l:core/packager)打包机/$的功能，从而在并行打包时减少$(l:core/recipe_holder)封包配方存储器/$的使用量。$(p)这台机器需要供电。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:packager_extension",
+      "link_recipe": true,
+      "title": "用法",
+      "text": "要使用$(item)打包机扩展/$，请将其放置在某个$(l:core/packager)打包机/$周围 3x3x3 区域内的任意位置，以复制其功能。$(p)如果存在多个$(l:core/packager)打包机/$，机器会复制它能找到的最偏西北下方的那一个。$(p)你可以从顶部面取出输入物。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "模式",
+      "text": "$(thing)要求精确/$：制作与容器内容完全匹配的第一个封包。$(p)$(thing)要求互斥/$：检查各封包之间是否没有重叠，并制作能够由容器内容合成的封包；否则回退到$(thing)要求精确/$。$(p)$(thing)首个匹配/$：制作第一个能够由容器内容合成的封包。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "设置克隆",
+      "text": "使用$(l:core/settings_cloner)封包设定复制器/$，你可以复制并粘贴模式设置。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:ae2",
+      "title": "AE2集成",
+      "text": "$(item)打包机扩展/$可以连接到$(thing)ME Network/$。$(p)它会从网络中提取所需电力，提供作为自动合成的打包功能，并且会将生成的$(l:core/package)配方包/$直接输出到网络中，而不是弹出到外部。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "!mod:ae2",
+      "recipe": "packagedauto:packager_extension",
+      "title": "合成"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "mod:ae2",
+      "recipe": "packagedauto:packager_extension_ae",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

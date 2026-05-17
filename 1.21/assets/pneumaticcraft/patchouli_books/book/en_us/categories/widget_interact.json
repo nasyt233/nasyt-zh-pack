@@ -1,0 +1,7 @@
+{
+    "name": "世界交互控件",
+    "description": "能与世界进行交互的控件。",
+    "icon": "pneumaticcraft:textures/progwidgets/dig_piece.png",
+    "parent": "pneumaticcraft:programming",
+    "sortnum": 2
+}

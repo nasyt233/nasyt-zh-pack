@@ -1,0 +1,23 @@
+{
+    "name": "强化典籍",
+    "icon": "bloodmagic:upgradetome",
+    "priority": true,
+    "category": "bloodmagic:alchemy_array/living_equipment",
+    "extra_recipe_mappings": {
+        "bloodmagic:upgradetome": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "启动$(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)净魂之声$()仪式后，数本魔法$(item)典籍$()将浮现于你周身。$(br2)手持典籍时按[$(k:use)]键可向胸甲'传授'该技能一级(需确保有足够剩余点数)。同时按住[$(k:sneak)]与[$(k:use)]键则会最大限度汲取典籍中的经验值。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "此操作将消耗$(item)典籍$()并将其全部经验注入胸甲——除非可用$(thing)升级点数$()不足。$(br2)若点数不足，典籍会注入最大可容纳经验值并保留剩余值；但若剩余经验不足一级，典籍将被销毁。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "此法可精准强化心仪能力，同时摒弃无用属性。$(br2)亦可为不同胸甲配置专属技能:采矿甲、战斗甲、勘探甲各司其职。"
+        }
+    ]
+}

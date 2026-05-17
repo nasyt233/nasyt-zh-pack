@@ -1,0 +1,22 @@
+{
+    "name": "收集器",
+    "icon": "bigreactors:reprocessorcollector",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 7,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorcollector",
+            "link_recipe": true,
+            "title": "收集器",
+            "text": "当回收处理作业完成后，收集器将从回收处理器内部获取材料。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Collector",
+            "crafting.recipe1": "bigreactors:reprocessor/collector",
+            "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() bottom face (not on frame)$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "炼金矩阵基础",
+  "icon": "bloodmagic:arcaneashes",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)奥术粉灰$()是制作炼金矩阵的关键物品。$(item)奥术粉灰$()可以在 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 中使用一些前期物品合成。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "奥术粉灰",
+      "recipe": "bloodmagic:alchemytable/arcane_ash"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要创建一个炼金矩阵，手持$(item)奥术粉灰$()并看向一个方块时，按下 [$(k:use)]。这会消耗$(item)奥术粉灰$() 20 点耐久中的 1 点，并绘制出一个简单的$(thing)炼金矩阵$()，它本身没有任何效果。$(br2)当你点击$(thing)炼金矩阵$()时，它会从你手中那一组物品里消耗 1 个$(item)物品$()，并将其保存在矩阵中。随后，这些物品将用于决定$(thing)炼金矩阵$()的效果。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_array/simple_array.png",
+        "bloodmagic:images/entries/alchemy_array/divination_array_1.png",
+        "bloodmagic:images/entries/alchemy_array/divination_array_2.png"
+      ],
+      "title": "炼金矩阵",
+      "border": true,
+      "text": "$(thing)炼金矩阵$()展示了该矩阵的几种状态：无输入；仅有 $(item)基底物品$()；同时具有 $(item)基底$() 和 $(item)催化剂$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种效果都需要两种物品：一个$(item)基底$()和一个$(item)催化剂$()。$(item)基底$()是在绘制好法阵后你第一个对其使用的物品，而$(item)催化剂$()则是第二个物品。当你放入基底物品时，如果有效，法阵的图案就会发生变化；而当你放入催化剂时，法阵就会启动。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "尽管目前只实现了少数几种阵列，但最终你将拥有从简单的 $(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)合成阵列$(/l) 到甚至传送阵列的各种阵列。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "束灵盔甲强化",
+  "description": "可用的活体盔甲强化列表。",
+  "icon": "bloodmagic:upgradetome",
+  "parent": "bloodmagic:alchemy_array/living_equipment"
+}

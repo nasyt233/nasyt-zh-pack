@@ -1,0 +1,32 @@
+{
+    "name": "智能箱子",
+    "icon": "pneumaticcraft:smart_chest",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)智能箱子/$是一个拥有72格存储空间的容器。它(如同其小型版本$(l:machines/reinforced_chest)强化箱子/$)具有黑曜石级别的爆炸抗性，且在破坏时保留内部物品。然而，它还具备其他强大功能..."
+        },
+        {
+            "type": "text",
+            "title": "槽位过滤",
+            "text": "$(li)若对存放物品的槽位执行$(thing)Alt+左键点击/$，智能箱子将锁定该槽位仅接收同类物品。$(li)对已过滤槽位执行$(thing)Alt+左键点击/$可解除过滤。$(li)若对空槽位执行$(thing)Alt+左键点击/$，该槽位及后续所有槽位将被关闭，从而缩减有效存储空间。$(li)若对首个关闭的槽位执行$(thing)Alt+左键点击/$，所有关闭槽位将重新开启。"
+        },
+        {
+            "type": "text",
+            "title": "物品推送",
+            "text": "智能箱子的每个面均可独立配置推送物品、拉取物品或保持默认(无操作)。配置需通过$(thing)侧面配置/$GUI标签页完成。$(p)设为推送物品的面会尝试将箱内物品输送至相邻容器。安装$(item)发射器升级组件/$后，若无相邻容器，箱子将把物品弹射至世界中。"
+        },
+        {
+            "type": "text",
+            "title": "物品拉取",
+            "text": "设为拉取物品的面会尝试从相邻容器抽取物品。$(p)安装$(l:base_concepts/upgrades#magnet)磁吸升级组件/$后，箱子可吸收地面物品。此功能仅对设为拉取物品的面生效；默认吸收范围为拉取面相邻的3x3x3区域，可通过$(l:base_concepts/upgrades#range)范围升级组件/$扩大。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成智能箱子",
+            "recipe": "pneumaticcraft:smart_chest"
+        }
+    ]
+}

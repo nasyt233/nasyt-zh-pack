@@ -1,0 +1,36 @@
+{
+    "name": "福尔图电容",
+    "icon": "mffs:fortron_capacitor",
+    "category": "mffs:machines",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:fortron_capacitor",
+            "link_recipe": true,
+            "text": "$(9)福尔图电容$()是MFFS设备的能量存储管理装置，负责收集$(l:mffs:machines/coercion_deriver)强制导出器$()产生的福尔图能量，并传输至需$(l:mffs:getting_started/fortron)福尔图$()运作的设备，本质上充当着「能量枢纽」角色。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:fortron_capacitor",
+            "text": "$(9)福尔图电容$()合成配方"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "使用说明",
+            "text": "放置电容器并设置其使用频率。默认情况下电容器使用0号频率，可通过以下方式修改:$(li)右击电容器并在其界面输入目标频率$(li)手持$(l:mffs:tools/frequency_card)频率卡$()时按住潜行键右击电容器"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "通过红石信号激活弗洛顿电容器。激活后电容器将由红转蓝，开始向同频率且位于作用范围内(默认15格)的其他MFFS设备传输$(l:mffs:getting_started/fortron)弗洛顿$()能量。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "可升级性",
+            "text": "弗洛顿电容器可通过加装模块增强性能:$(li)$(l:mffs:upgrade_modules/scale_module)$(5)范围模块$():使电容器能与更远距离的MFFS设备连接。每安装一个模块，作用范围在默认15格基础上增加1格。$(li)$(l:mffs:upgrade_modules/speed_module)$(5)速度模块$():提升电容器与设备间的$(l:mffs:getting_started/fortron)弗洛顿$()传输速率。每模块增加50 FE传输量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(l:mffs:upgrade_modules/capacity_module)$(5)容量模块$():增加电容器可存储的$(l:mffs:getting_started/fortron)弗洛顿$()能量上限。"
+        }
+    ]
+}

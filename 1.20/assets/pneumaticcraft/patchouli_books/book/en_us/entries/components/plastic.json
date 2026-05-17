@@ -1,0 +1,69 @@
+{
+    "name": "塑料",
+    "icon": "pneumaticcraft:plastic_bucket",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:tp_plant",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)塑料/$是$(pncr)中的重要合成材料。$(p)在$(l:manufacturing/thermopneumatic_processing_plant)热风处理厂/$中，$(item)熔融塑料/$可由$(l:manufacturing/refinery)液化石油气/$与$(item)煤炭/$，或$(l:renewables/biodiesel)生物柴油/$与$(item)木炭/$制成。"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/plastic_from_lpg"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/plastic_from_biodiesel"
+        },
+        {
+            "type": "spotlight",
+            "title": "塑料板",
+            "item": "pneumaticcraft:plastic",
+            "flag": "pneumaticcraft:inWorldPlasticSolidification",
+            "text": "将$(item)熔融塑料/$倾倒入世界即可固化:约半秒内会转变为$(item)塑料板/$。使用配备$(l:base_concepts/upgrades#dispenser)发射器升级/$的$(l:machines/liquid_hopper)流体漏斗/$与$(l:machines/omnidirectional_hopper)全向漏斗/$可轻松实现自动化。"
+        },
+        {
+            "type": "spotlight",
+            "title": "塑料板",
+            "item": "pneumaticcraft:plastic",
+            "flag": "!pneumaticcraft:inWorldPlasticSolidification",
+            "text": "将装有$(item)熔融塑料/$的桶或$(l:machines/tanks)储罐/$放入附有$(l:semiblocks/heat_frame)热框架/$的容器中，并将热框架冷却至-80°C以下(温度越低越好)，即可生产$(item)塑料板/$。每消耗1000mB熔融塑料，都有概率额外获得一块$(item)塑料板/$。"
+        },
+        {
+            "type": "text",
+            "title": "提升产量",
+            "flag": "pneumaticcraft:inWorldPlasticSolidification",
+            "text": "另一种固化$(item)塑料板/$的方法:将装有$(item)熔融塑料/$的桶或$(l:machines/tanks)储罐/$放入附有$(l:semiblocks/heat_frame)热框架/$的容器中，并将热框架冷却至-80°C以下(温度越低越好)。每消耗1000mB熔融塑料，都有概率额外获得一块$(item)塑料板/$。"
+        },
+        {
+            "type": "text",
+            "title": "关于储罐的注意事项",
+            "text": "虽然$(pncr)流体储罐自带物品栏且允许放置$(thing)热框架/$，但直接将热框架附着在装满熔融塑料的储罐上无效；必须将储罐以物品形式放入箱子等容器内，再为其附加热框架。"
+        },
+        {
+            "type": "spotlight",
+            "title": "塑料建筑砖™",
+            "item": "pneumaticcraft:plastic_brick_red",
+            "text": "这些砖块由$(item)塑料板/$与任意染料制成，适用于建筑。$(p)切勿赤脚行走其上——否则会疼得离谱！$(p)$(italic)兼容其他主流建筑砖品牌/$"
+        },
+        {
+            "type": "spotlight",
+            "title": "平滑塑料建筑砖™",
+            "item": "pneumaticcraft:smooth_plastic_brick_red",
+            "text": "$(item)塑料建筑砖块/$的平滑版本也适合用于建筑。$(p)这些砖块还有一个优点，就是能制作出优秀的地板，因为它们会增加你的行走速度！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:plastic_brick_red",
+            "recipe2": "pneumaticcraft:smooth_plastic_brick_red",
+            "text": "你可以猜测其他颜色的合成配方。"
+        },
+        {
+            "type": "smelting",
+            "recipe": "pneumaticcraft:plastic_sheet_from_brick",
+            "recipe2": "pneumaticcraft:plastic_sheet_from_smooth_brick",
+            "text": "你可以将砖块熔炼回塑料板。"
+        }
+    ]
+}

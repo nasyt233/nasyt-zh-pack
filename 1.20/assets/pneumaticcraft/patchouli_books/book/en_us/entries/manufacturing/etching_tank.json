@@ -1,0 +1,27 @@
+{
+    "name": "蚀刻槽",
+    "icon": "pneumaticcraft:etching_tank",
+    "category": "pneumaticcraft:manufacturing",
+    "advancement": "pneumaticcraft:etchacid_bucket",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)蚀刻槽/$需先注入$(l:manufacturing/etching_acid)蚀刻酸/$。随后放入最多25个已在$(l:manufacturing/uv_light_box)紫外线曝光箱/$中部分或完全曝光的$(thing)空白印刷电路板/$。$(p)虽然可直接将蚀刻酸倾倒入世界并将PCB投入酸池，但使用蚀刻槽是更安全快捷的方式。"
+        },
+        {
+            "type": "text",
+            "title": "自动化",
+            "text": "可通过任意面管道输入$(thing)空白印刷电路板/$。成功蚀刻的$(thing)未组装印刷电路板/$将移至右上输出槽，$(thing)报废印刷电路板/$则进入右下槽。自动化提取时，从机器侧面提取未组装PCB，从顶部或底部提取报废PCB。可将报废PCB导入$(thing)高炉/$回收未曝光的空白PCB以重启流程，实现全自动化。"
+        },
+        {
+            "type": "text",
+            "title": "加热增效",
+            "text": "无$(l:base_concepts/heat)热量/$时，蚀刻槽需150秒完成单块PCB蚀刻(最多可并行处理25块)。对蚀刻槽加热可缩短处理时间，最低至30秒:温度越高处理越快。但需注意，加热状态下蚀刻PCB时会微量消耗蚀刻酸。"
+        },
+        {
+            "type": "crafting",
+            "text": "蚀刻槽合成配方",
+            "recipe": "pneumaticcraft:etching_tank"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "尖刺陷阱",
+  "icon": "bloodmagic:dungeon_spike_trap",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:spike_trap": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_spike_trap",
+      "text": "$(thing)尖刺陷阱$()看起来只是不太起眼，直到它们接收到红石信号，凶恶的刀刃便会猛地刺出，扎向前方的一切。设计出这些东西的人——或者也许并不是“人”——显然是想把入侵者挡在外面。"
+    }
+  ]
+}

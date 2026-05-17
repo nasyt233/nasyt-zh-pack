@@ -1,0 +1,48 @@
+{
+  "name": "沉灵之悔",
+  "icon": "bloodmagic:upgradescraps",
+  "category": "bloodmagic:rituals/ritual_list",
+  "extra_recipe_mappings": {
+    "bloodmagic:upgradescraps": 7
+  },
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "沉灵之悔",
+      "multiblock_id": "bloodmagic:downgrade",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner#dusk)仪式推测杖【薄暮】$(/l) 可更轻松地进行搭建。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "downgrade"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "downgrades",
+      "text": "此仪式会消耗多余的 $(thing)升级点数$()（形式为 $(item)秘典$()、$(item)废料$() 和 $(item)人造升级点$()），并且每一级还需要 1 个 $(item)关键道具$()，以便为你穿戴的 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()施加降级。每种降级所需的关键道具都不相同，并展示在各自的降级词条中。这些降级会大幅限制你的能力，但也会为你提供大量额外的 $(thing)升级点数$() 供你自由分配，让你能够比以前进行更多的专精。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:synthetic_point",
+      "text": "如果你当前可用的点数不够，你可以合成人造升级点。每个都相当于 1 点升级点数。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要使用该仪式，只需在穿着你的束灵盔甲时，将你的强化手册（或其他升级点数来源）以及你想要降级所需的物品放入连接的箱子中（见上一页）。该仪式会消耗点数，并将降级效果应用到你的盔甲上。消耗顺序依次为 $(item)束灵盔甲强化碎片$()、$(item)束灵盔甲强化手册$()，最后是 $(item)人造升级点$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "应用到你的盔甲上的降级效果取决于你放入箱子中的物品。每个与特定降级相匹配的物品，都会使对应目标降级的等级提高一级。这样一来，只需激活一次仪式，就能同时施加多个降级效果。所以，如果你想要例如 3 级的涌动饥渴，就需要将 3 个 $(item)腐肉$() 以及价值 35 $(thing)升级点数$() 的物品放入箱子中，并在穿着一整套 $(thing)活动铠甲$() 时激活该仪式。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该仪式会遵循你在 $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)束灵盔甲训练手镯$() 上配置的所有设置，因此如果你将其设为“禁用升级”，仪式就无法为你应用降级效果。如果拿不准，就先把你的训练手镯收起来！"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:upgradescraps",
+      "title": "LA升级碎片",
+      "text": "多余的点数将以 $(item)束灵盔甲强化碎片$() 的形式返还，可用于后续的仪式。"
+    }
+  ]
+}

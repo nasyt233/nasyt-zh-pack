@@ -1,0 +1,40 @@
+{
+    "name": "实体攻击控件",
+    "icon": "pneumaticcraft:textures/progwidgets/attack_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$将攻击区域内的所有生物实体。$(p)注意:任何连接至此控件的$(l:programming/area)区域/$控件必须使用$(thing)立方体/$区域类型，这是唯一支持的形状。但可通过在白名单(右侧)或黑名单(左侧)添加多个区域控件实现不同形状。"
+        },
+        {
+            "type": "text",
+            "title": "实体过滤",
+            "text": "可通过$(l:programming/text)文本/$控件作为$(l:base_concepts/entity_filter)实体过滤器/$指定可攻击的生物。例如:若需$(thing)无人机/$攻击所有玩家，请在$(thing)实体攻击/$控件$(italic)右侧/$连接包含$(#600)@player/$的$(thing)文本/$控件。$(p)若不想攻击自己，请在$(italic)左侧/$连接包含您玩家名的$(thing)文本/$控件。"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:diamond_sword",
+            "title": "近战攻击",
+            "text": "$(l:tools/drone)无人机/$将装备并使用其物品栏中的近战武器攻击。若$(thing)无人机/$携带多件武器，将装备伤害最高者。$(p)强烈建议使用$(l:programming/inventory_import)物品栏导入/$控件为其提供武器——徒手攻击伤害极低。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:minigun_upgrade",
+            "text": "将$(l:base_concepts/upgrades#minigun)机枪升级/$插入$(l:tools/drone)无人机/$可为其装备$(l:tools/minigun)机枪/$。当通过$(l:programming/inventory_import)物品栏导入/$控件提供$(l:tools/minigun_ammo)弹药/$时，$(thing)无人机/$将使用机枪进行远程攻击。$(p)默认射程为16格，最多可插入16个$(l:base_concepts/upgrades#range_upgrade)射程升级/$使最大射程提升至32格。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:micromissiles",
+            "text": "无人机还可发射$(l:tools/micromissiles)微型导弹/$:若执行此控件时$(thing)无人机/$持有$(item)微型导弹/$，将向当前目标发射导弹。任何连接的$(l:base_concepts/entity_filter)实体过滤器/$都会被无人机复制到微型导弹的过滤器中。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/attack_piece.png"
+            ],
+            "text": "$(italic)我会回来的/$"
+        }
+    ]
+}

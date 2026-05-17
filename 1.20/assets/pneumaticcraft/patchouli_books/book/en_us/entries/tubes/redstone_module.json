@@ -1,0 +1,29 @@
+{
+    "name": "红石模块",
+    "icon": "pneumaticcraft:redstone_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该模块通过连接管道与其他红石模块交换$(#f00)红石信号/$，使管道成为红石导线。$(p)可通过模块界面或使用任意$(item)染料/$右键点击模块选择最多16个独立频道。$(p)使用$(item)扳手/$右键点击可切换输入/输出模式。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/redstone_module.png"
+            ],
+            "border": "true"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:module_expansion_card",
+            "text": "使用$(l:tubes/module_expansion_card)模块扩展卡/$后，将解锁额外信号处理功能。当模块处于$(thing)输出模式/$时，右键点击打开界面可选择输出信号处理模式，例如信号反转、与其他频道进行AND/OR/XOR等逻辑运算...$(p)各模式效果详见模块界面说明。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成一个红石模块",
+            "recipe": "pneumaticcraft:redstone_module"
+        }
+    ]
+}

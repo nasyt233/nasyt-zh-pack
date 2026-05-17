@@ -1,0 +1,6 @@
+{
+  "name": "探墓人",
+  "description": "施行 $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)隐域之缘仪式$() 仪式，以便在 $(thing)恶魔领域$() 立足。这个危险的地方充满了威胁、陷阱和宝藏！",
+  "icon": "bloodmagic:simplekey",
+  "sortnum": 7
+}

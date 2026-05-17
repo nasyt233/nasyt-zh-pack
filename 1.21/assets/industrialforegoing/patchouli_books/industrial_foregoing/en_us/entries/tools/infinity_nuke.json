@@ -1,0 +1,17 @@
+{
+    "name": "无限核弹",
+    "icon": "industrialforegoing:infinity_nuke",
+    "category": "industrialforegoing:tools",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "无限核弹是大规模毁灭性武器，其爆炸半径随等级提升及内部生物燃料量增加而扩大。核弹不会破坏已声明区块内的物体。$(br2)引爆需先放置于地面，右键启动引信，再用打火石右键触发爆炸。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/infinity_nuke"
+        }
+    ]
+}

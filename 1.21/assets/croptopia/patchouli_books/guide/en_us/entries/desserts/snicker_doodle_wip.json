@@ -1,0 +1,12 @@
+{
+    "name": "斯尼克涂鸦曲奇",
+    "icon": "croptopia:snicker_doodle",
+    "category": "croptopia:desserts",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:snicker_doodle",
+            "text": "斯尼克涂鸦曲奇的配方。(制作中)"
+        }
+    ]
+}

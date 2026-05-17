@@ -1,0 +1,26 @@
+{
+    "name": "燃料注入端口",
+    "icon": "bigreactors:reinforced_reactorfluidaccessport",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reinforced_reactorfluidaccessport",
+            "link_recipe": true,
+            "title": "燃料注入端口",
+            "text": "燃料注入端口用于输入/输出流体反应物，以填充$(l:bigreactors:reactor/part-fuelrod)燃料棒$(/l)并为反应堆供能。$(br2)在图形界面中可设置端口模式:$(bold)入口模式$()接收流体燃料，$(bold)出口模式$()输出流体废料。"
+        },
+        {
+            "type": "crafting-text",
+            "text": "可使用$(l:bigreactors/wrench)扳手$(/l)切换端口模式。$(br2)与固体存取端口不同，燃料注入端口不会造成材料损耗。",
+            "title1": "Reinforced",
+            "recipe": "bigreactors:reactor/reinforced/fluidaccessport"
+        },
+        {
+            "type": "part_usage",
+            "text": "$(l)是否必需:$() 否$(br)$(l)有效位置:$() 任意面(非框架)$(br)$(l)变体类型:$() 强化型$(br)$(l)图形界面:$() 有$(br)$(l)扳手操作:$() 可用$(l:bigreactors:misc/wrench)扳手$(/l)切换端口模式"
+        }
+    ]
+}

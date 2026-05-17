@@ -1,0 +1,17 @@
+{
+    "name": "鞘翅附魔",
+    "icon": "minecraft:elytra",
+    "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "为活体护甲添加鞘翅功能。需通过合成$(l:bloodmagic:alchemy_array/living_equipment/living_tomes)活体魔典$()获得。$(br2)鞘翅会消耗胸甲耐久，但损耗速度仅为普通鞘翅的一半。$(br2)外观亦颇为精致。"
+        },
+        {
+            "type": "bloodmagic:crafting_upgrade_array",
+            "a.heading": "Elytra Tome",
+            "a.recipe": "bloodmagic:array/living_elytra_upgrade",
+            "b.upgrade": "bloodmagic:elytra"
+        }
+    ]
+}

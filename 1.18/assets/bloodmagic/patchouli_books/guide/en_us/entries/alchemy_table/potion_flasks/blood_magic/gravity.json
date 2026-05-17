@@ -1,0 +1,31 @@
+{
+    "name": "重力",
+    "icon": "minecraft:tropical_fish",
+    "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)重力$() 会使目标下落更快并在落地时受到更多伤害。然而，它不会降低跳跃高度。$(br2)它由一瓶同时包含 $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/grounded)接地$() 和 $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/slow_falling)缓降$() 效果的药水制成。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_flask",
+            "a.heading": "Gravity (3:00)",
+            "a.recipe": "bloodmagic:flask/gravity",
+            "b.heading": "Gravity (8:00)",
+            "b.recipe": "bloodmagic:flask/length_gravity",
+            "c.heading": "Gravity II (1:30)",
+            "c.recipe": "bloodmagic:flask/potency_gravity"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "添加 $(l:bloodmagic:alchemy_table/potions#average_potions)标准催化剂$() 可以进一步增强你的药水。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_flask",
+            "a.heading": "Gravity III (0:45)",
+            "a.recipe": "bloodmagic:flask/potency_average_gravity",
+            "b.heading": "Gravity (21:20)",
+            "b.recipe": "bloodmagic:flask/length_average_gravity"
+        }
+    ]
+}

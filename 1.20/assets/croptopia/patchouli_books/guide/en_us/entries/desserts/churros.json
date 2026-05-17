@@ -1,0 +1,12 @@
+{
+    "name": "吉事果",
+    "icon": "croptopia:churros",
+    "category": "croptopia:desserts",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:churros",
+            "text": "吉事果配方"
+        }
+    ]
+}

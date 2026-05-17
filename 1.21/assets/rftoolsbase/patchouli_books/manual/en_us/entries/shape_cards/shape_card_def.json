@@ -1,0 +1,12 @@
+{
+    "name": "默认形状卡片",
+    "icon": "rftoolsbuilder:shape_card_def",
+    "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "默认形状卡片用于(由建造者)建造或为护盾投影仪描述形状。"
+        }
+    ]
+}

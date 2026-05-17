@@ -1,0 +1,6 @@
+{
+    "name": "制造系统",
+    "description": "用于生产组件以建造其他$(pncr)机械和工具的装置体系。",
+    "icon": "pneumaticcraft:assembly_controller",
+    "sortnum": 3
+}

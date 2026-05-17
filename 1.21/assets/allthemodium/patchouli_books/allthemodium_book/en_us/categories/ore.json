@@ -1,0 +1,6 @@
+{
+    "name": "矿石",
+    "description": "这将向您展示在哪里找到全钍矿特有的矿石。$(br2)全钍矿、振金和不可得矿是非常稀有的矿石，可能难以找到。",
+    "icon": "allthemodium:allthemodium_ore",
+    "sortnum": 2
+}

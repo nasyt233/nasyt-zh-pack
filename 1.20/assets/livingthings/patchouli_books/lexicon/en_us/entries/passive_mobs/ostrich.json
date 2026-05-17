@@ -1,0 +1,32 @@
+{
+    "name": "鸵鸟",
+    "icon": "livingthings:ostrich_spawn_egg",
+    "category": "livingthings:passive_mobs_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "快速奔跑的鸟，可以不用鞍骑乘。$(br2)$(bold)生命值:$()10心$(br2)$(bold)繁殖物品:$()$(li)小麦$(br2)$(bold)繁殖行为:$()$(br)    下一页 ..."
+        },
+        {
+            "type": "entity",
+            "entity": "livingthings:ostrich",
+            "rotate": false,
+            "scale": 1.0,
+            "default_rotation": 45,
+            "offset": 0.1,
+            "text": "可以在所有$(bold)热带草原$()生物群系中找到。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)繁殖行为:$()$(br2)当两只鸵鸟相爱后，其中一只会寻找最近的沙块在上面筑巢。$(br)如果附近已有空巢，鸵鸟会选择这个巢来产蛋。$(br)蛋需要一些时间才能孵化出小鸵鸟。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "livingthings:textures/other/ostrich_laying_egg.png"
+            ],
+            "border": true,
+            "text": "一只鸵鸟正在巢中产蛋。"
+        }
+    ]
+}

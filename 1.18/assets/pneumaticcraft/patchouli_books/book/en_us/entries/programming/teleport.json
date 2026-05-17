@@ -1,0 +1,19 @@
+{
+    "name": "传送小部件",
+    "icon": "pneumaticcraft:textures/progwidgets/teleport_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)传送/$ 是 $(l:programming/goto)Goto/$ 小部件的更昂贵版本(在使用的 $(l:base_concepts/pressure)空气/$ 方面)，但同样直接:$(l:tools/drone)无人机/$ 将传送至指定 $(l:programming/area)区域/$ 内最近的可到达位置。$(p)$(item)无人机/$ 使用10000mL空气进行传送，这几乎是未升级 $(item)无人机/$ 的容量，因此推荐使用 $(l:base_concepts/upgrades#volume)体积升级/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/teleport_piece.png"
+            ],
+            "text": "$(italic)此刻在此，瞬间在彼。/$"
+        }
+    ]
+}

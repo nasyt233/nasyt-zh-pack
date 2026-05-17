@@ -1,0 +1,13 @@
+{
+    "name": "基础",
+    "icon": "bigreactors:basic_turbinecasing",
+    "category": "bigreactors:turbine-variants",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "至于反应堆，基础变体是你的入门涡轮机。$(br2)最大尺寸为5x5x10方块，主要只需要铁锭来合成，它是你游戏早期到中期能量需求的经济高效解决方案。$(br2)基础涡轮机最多可以使用1000 mB/t的蒸汽来旋转其转子。"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "ftbteams.message.chat_redirected.off": "聊天消息将发送至原版聊天频道",
+    "ftbteams.message.chat_redirected.on": "聊天消息已重定向至队伍频道",
+    "ftbteams.gui.toggle_chat": "点击切换",
+    "ftbteams.click_show_info": "点击查看团队信息"
+}

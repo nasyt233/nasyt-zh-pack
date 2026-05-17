@@ -1,0 +1,12 @@
+{
+  "name": "刻录器",
+  "icon": "rftoolsdim:enscriber",
+  "category": "rftoolsbase:category_rftoolsdimensions_dimensions",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "使用刻录器，你可以将各种维度卡组合成一张实例化维度表。然后你可以将那张表交给维度构建器。"
+    }
+  ]
+}

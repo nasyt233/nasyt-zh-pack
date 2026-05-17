@@ -1,0 +1,31 @@
+{
+  "name": "红石与自动化",
+  "icon": "minecraft:redstone",
+  "category": "bloodmagic:altar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:altar/blood_altar)血之祭坛$()是个很棒的工具，但站在一旁等着石板完成制作，肯定不是你觉得有趣的事。幸运的是，物品和 $(blood)LP$() 都可以自动输入和输出祭坛，不过也有几点需要注意。$(br2)虽然一个简单的 $(item)漏斗$() 就能将物品输入其中，但祭坛并不会阻止它一次输入超过 1 个物品。它会很乐意一次性制作 64 个石板"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这样做时，它会消耗平时 64 倍的 $(blood)LP$()——但如果你无法足够快地提供这部分 $(blood)LP$()，那就会出问题。$(br2)另外，祭坛不会区分输入和输出，所以如果没有某种过滤器，物品会以你的物品传输系统所能承受的最快速度被拉进拉出。也许看看 $(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$() 会有帮助……"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "祭坛还支持与外部储罐双向传输 $(blood)生命源质$()。只需连接你选择的流体管道，就可以将多余的 $(blood)生命源质$() 储存起来，以备后续制作使用。$(br2)注意，默认传输速度非常慢。如果你想加快速度，最好去研究一下 $(l:bloodmagic:altar/blood_rune/acceleration_rune)促速符文$() 和 $(l:bloodmagic:altar/blood_rune/dislocation_rune)转位符文$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "别忘了，这些 $(blood)生命源质$() 并不是直接取自 $(l:bloodmagic:altar/blood_altar)祭坛$() 本身，而是来自第二个隐藏的内部储罐。这个储罐最多只能容纳祭坛本身可容纳的 $(blood)生命源质$() 的 $(thing)10%$()，所以如果数值看起来对不上，或者你的祭坛中的 $(blood)生命源质$() 似乎在消失，那它们大概率就是流到这里去了。通过管道输入的 $(blood)生命源质$() 也同样受这些限制。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可以像原版箱子一样，通过侧面的比较器读取 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 中 $(blood)生命源质$() 的数量。$(br2)如果你在祭坛下方放置一块 $(item)血石砖$()，比较器读取的将改为放入祭坛中的任意宝珠所属者的 $(l:bloodmagic:altar/soul_network)灵魂网络$(/l) 数值。$(br2)信号强度取决于祭坛中宝珠的大小，而不是该网络的最大 $(blood)LP$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "例如，如果你拥有 $(blood)500,000 LP$()，[虚弱]气血宝珠会显示为完全充满，而[导师]气血宝珠则只会显示为充满了一半。例如，这可以用来在你的 $(blood)LP$() 较低时停用某些仪式，以确保你不会耗尽。$(br2)最后，在祭坛下方放置一个 $(item)红石灯$()，即可在完成一次合成操作时输出红石信号。"
+    }
+  ]
+}

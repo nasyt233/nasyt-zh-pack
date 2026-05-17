@@ -1,0 +1,19 @@
+{
+    "name": "流体销毁组件",
+    "icon": "pneumaticcraft:textures/progwidgets/void_fluid_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "与$(l:programming/void_item)物品销毁组件/$类似，此操作将立即永久销毁无人机储罐内的所有流体——务必谨慎！强烈建议配合$(l:programming/liquid_filter)流体过滤器/$使用。启用过滤器后，仅允许通过的流体会被销毁。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/void_fluid_piece.png"
+            ],
+            "text": "$(italic)彻底干涸/$"
+        }
+    ]
+}

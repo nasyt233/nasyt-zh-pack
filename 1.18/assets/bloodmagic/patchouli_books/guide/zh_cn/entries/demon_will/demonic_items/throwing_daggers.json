@@ -1,0 +1,47 @@
+{
+  "name": "投掷匕首",
+  "icon": "bloodmagic:throwing_dagger",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "extra_recipe_mappings": {
+    "bloodmagic:slate_ampoule": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)弓$()和$(item)弩$()本身已经够用了，但还要去筛$(item)沙砾$()找$(item)燧石$()，再拔鸡毛收集它们的$(item)羽毛$()，坦白说，这也太掉价了。这些闪闪发亮（而且极其锋利）的$(item)投掷匕首$()，如果你非要这么说的话，还带着一些相当阴险的效果。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "铁投掷匕首",
+      "recipe": "bloodmagic:soulforge/throwing_dagger",
+      "anchor": "iron_throwing_dagger",
+      "text": "$(item)铁投掷匕首$()是一种攻击速度很快的武器，可造成 10 点伤害，冷却时间也相当不错。不仅如此，如果你身上带有一些$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()（无论是原始形态，还是储存在$(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()中），它都会像$(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()那样掉落$(raw)意志$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "针筒投掷匕首",
+      "recipe": "bloodmagic:soulforge/throwing_dagger_syringe",
+      "anchor": "syringe_throwing_dagger",
+      "text": "$(item)针筒投掷匕首$()适合那些比起$(raw)意志$()，更看重获取$(blood)生命源质$()的血术师。虽然它造成的伤害略低一些，但成本明显更低，而且被这把武器击杀的敌人有几率掉落$(item)安瓿石板$()——如果它们足够强壮，甚至还会掉得更多。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:slate_ampoule",
+      "title": "安瓿石板",
+      "text": "这些精致的小瓶可以在靠近 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 时被压碎，从而向其中转移 $(blood)500 LP$()，并在此过程中摧毁 $(item)安瓿$()。这些收益不会受到你拥有的任何 $(item)符文$() 影响。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "紫水晶投掷匕首",
+      "recipe": "bloodmagic:soulforge/throwing_dagger_copper",
+      "anchor": "amethyst_throwing_dagger",
+      "text": "$(item)紫水晶投掷匕首$()造成的伤害与$(item)铁投掷匕首$()一样高，但用它击杀生物时不会掉落$(raw)意志$()。相反，你可以在$(item)炼金反应炉$()中，用$(l:bloodmagic:alchemy_table/potions)滞留型炼金药水瓶$()与八把它合成，制作出$(item)涂毒的紫水晶投掷匕首$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "涂毒的投掷匕首",
+      "recipe": "bloodmagic:arc/tipped_copper",
+      "text": "它们会将其效果传递给任何被击中的生物，就像它们走进了由 $(item)滞留型炼金药水瓶$() 留下的药云一样。试着组合不同效果，找出你能制作出的最狠毒、最阴险的匕首吧！"
+    }
+  ]
+}

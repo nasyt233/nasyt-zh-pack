@@ -1,0 +1,23 @@
+{
+    "name": "外部程序组件",
+    "icon": "pneumaticcraft:textures/progwidgets/external_program_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此组件将搜索指定$(l:programming/area)区域/$内所有容器。对每个容器逐格扫描，当发现$(l:tools/drone)无人机/$或$(l:components/network_components#network_api)网络API/$时，将运行该物品存储的程序。$(p)程序运行完毕后，$(item)无人机/$会继续扫描下一格物品栏或容器。"
+        },
+        {
+            "type": "text",
+            "text": "此组件可用于调试$(item)无人机/$程序——因为$(l:programming/programmer)编程器/$也属于容器。只需用$(thing)外部程序/$组件(区域范围仅限$(item)编程器/$)给无人机编程并部署。$(p)将$(item)无人机/$或$(item)网络API/$放入编程器编写程序，点击$(item)编程器/$上的$(thing)⟶ (导出)/$按钮时，已部署的$(item)无人机/$将立即执行该程序。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/external_program_piece.png"
+            ],
+            "text": "$(italic)程序嵌套/$"
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "name": "气动胸甲",
+    "icon": "pneumaticcraft:pneumatic_chestplate",
+    "category": "pneumaticcraft:armor",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)气动胸甲/$是四件$(thing)气动装甲/$之一。$(p)它比其他三件拥有更大的$(l:base_concepts/pressure)空气容量/$。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pneumatic_chestplate",
+            "text": "制作气动胸甲"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:security_upgrade",
+            "text": "安装了$(l:base_concepts/upgrades#security)安全升级/$后，胸甲会保护你免受火焰和岩浆的伤害，但消耗大量空气:空气会迅速从胸甲中排出以熄灭附近的火焰并保持你凉爽。它甚至会缓慢固化附近的岩浆。"
+        },
+        {
+            "type": "text",
+            "title": "安全升级(续)",
+            "text": "注意:此保护在你即将受到火焰伤害时激活，因此如果你已经受到保护(例如通过药水)，此升级将不会生效。"
+        },
+        {
+            "type": "spotlight",
+            "flag": "mod:immersiveengineering",
+            "title": "沉浸工程",
+            "item": "immersiveengineering:wirecoil_copper",
+            "text": "$(item)安全升级/$还会保护你免受未绝缘的$(l:https://minecraft.curseforge.com/projects/immersive-engineering)沉浸工程/$线路的伤害；你不会因这些线路的电击而受伤，但这会消耗胸甲中的空气，消耗量与抵消的伤害成正比。这不会防止任何击退效果。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:magnet_upgrade",
+            "text": "安装一个或多个$(l:base_concepts/upgrades#magnet)磁吸升级/$后，附近的物品和经验球将被吸引至你身边，仅消耗微量空气。基础作用范围为5格，但可通过额外升级提升至10格。"
+        },
+        {
+            "type": "text",
+            "title": "磁吸升级(续)",
+            "text": "磁吸升级会遵循植物魔法的$(item)太阳花/$效果，且不会尝试从沉浸工程的$(item)传送带/$上吸取物品。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:charging_upgrade",
+            "text": "安装一个或多个$(l:base_concepts/upgrades#charging)充能升级/$后，胸甲可为背包内(包括装备栏和物品栏)所有其他气动物品充压。胸甲仅会将物品充压至自身气压等级。增加额外充能升级(最多6个)可提升充能速率。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:dispenser_upgrade",
+            "text": "$(l:base_concepts/upgrades#dispenser)发射器升级/$允许通过按下并释放$(thing)$(k:pneumaticcraft.chestplate.launcher)/$将副手槽位的物品/方块发射出去，效果类似$(l:machines/air_cannon)空气炮/$。完全充能发射器需15游戏刻(0.75秒)；提前释放按键将降低发射初速。"
+        },
+        {
+            "type": "text",
+            "title": "发射器升级(续)",
+            "text": "$(li)部分方块具有特殊$(item)发射器/$行为，例如$(item)TNT/$或$(item)箭矢/$...$(li)其他方块(如$(item)火把/$)将以'翻滚'形式发射，碰撞后恢复为方块形态。$(li)其余物品将作为实体直接发射。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:range_upgrade",
+            "text": "胸甲安装$(l:base_concepts/upgrades#range)范围升级/$后，可增加3.5格方块交互距离(不包含近战攻击)。但启用时会持续消耗微量空气。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:air_conditioning_upgrade",
+            "flag": "mod:toughasnails",
+            "title": "空调升级",
+            "text": "安装最多四个$(l:base_concepts/upgrades#air_conditioning)空调升级/$后，可抵御$(l:https://minecraft.curseforge.com/projects/tough-as-nails)意志坚定/$模组添加的极端环境温度。当检测到体温异常时空调将自动启动，待体温恢复平衡后关闭。"
+        },
+        {
+            "type": "text",
+            "flag": "mod:toughasnails",
+            "title": "空调升级(续)",
+            "text": "此功能会消耗中等量气压，具体取决于所需温控强度及安装的升级数量。根据所处环境，可能无需满配四个升级即可保持舒适状态。"
+        }
+    ]
+}

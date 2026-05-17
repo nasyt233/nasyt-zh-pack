@@ -1,0 +1,17 @@
+{
+    "name": "作物支架",
+    "icon": "pneumaticcraft:crop_support",
+    "category": "pneumaticcraft:semiblocks",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "置于含$(thing)作物/$的耕地上可加速其生长。当$(item)作物支架/$生效时，将释放$(thing)绿色粒子/$作为提示。$(p)拆除$(item)作物支架/$需破坏其下方方块，或使用$(l:tools/logistics_configurator)物流配置器/$/另一$(item)作物支架/$对其$(thing)潜行右击/$。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成作物支架",
+            "recipe": "pneumaticcraft:crop_support"
+        }
+    ]
+}

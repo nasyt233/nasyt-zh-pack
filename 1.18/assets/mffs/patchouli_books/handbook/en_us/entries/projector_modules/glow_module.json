@@ -1,0 +1,27 @@
+{
+    "name": "发光模块",
+    "icon": "mffs:glow_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:glow_module",
+            "link_recipe": true,
+            "text": "$(5)发光模块$()可在$(l:mffs:machines/projector)力场投影仪$()中激活，用于照亮力场周边区域。投影仪装载$(5)发光模块$()后，力场将散发光源。随着模块数量增加(上限64个)，力场亮度将持续提升，最终达到与萤石块同等亮度。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:glow_module",
+            "text": "合成$(5)发光模块$()。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/glow_module.png"
+            ],
+            "border": true,
+            "title": "投射效果",
+            "text": "装载$(5)发光模块$()的力场投影仪正在投射力场。"
+        }
+    ]
+}

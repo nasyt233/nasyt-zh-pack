@@ -1,0 +1,19 @@
+{
+    "name": "输出RF组件",
+    "icon": "pneumaticcraft:textures/progwidgets/rf_export_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$内置100，000 FE(锻模能源)缓存。使用此组件可从无人机储存中向供能方块(如$(item)热力膨胀能量单元/$或$(item)沉浸工程电容/$)输出能量。$(p)$(italic)尽管名称如此，此组件实际输出FE(锻模能源)而非RF(红石通量)，此命名属历史沿革。/$"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/rf_export_piece.png"
+            ],
+            "text": "$(italic)输出RF组件/$"
+        }
+    ]
+}

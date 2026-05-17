@@ -1,0 +1,43 @@
+{
+    "name": "酵母培养液",
+    "icon": "pneumaticcraft:yeast_culture_bucket",
+    "category": "pneumaticcraft:renewables",
+    "advancement": "pneumaticcraft:tp_plant",
+    "pages": [
+        {
+            "type": "text",
+            "text": "制备$(l:renewables/ethanol)乙醇/$、$(l:renewables/sourdough)酸面团/$均需使用$(thing)酵母培养液/$，可通过以下方式获取:"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:red_mushroom",
+            "title": "方法一",
+            "text": "这将是您最初唯一可用的方法。在$(l:manufacturing/thermopneumatic_processing_plant)热力处理厂/$中注入$(thing)水/$并添加蘑菇。该方法速度较慢(且需持续供应蘑菇)，但能轻松制备初始的酵母培养液。"
+        },
+        {
+            "type": "text",
+            "title": "方法一(续)",
+            "text": "此过程对温度敏感:需将热力处理厂温度维持在30°C至60°C之间。温暖生物群系中极易实现，但在寒冷区域需额外措施——需注意环境温度会随挖掘深度增加而上升，因此在温带生物群系中于较低Y坐标操作可能更适宜。"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/yeast_culture"
+        },
+        {
+            "type": "text",
+            "flag": "!pneumaticcraft:inWorldYeastCrafting",
+            "title": "重要提示",
+            "text": "$(italic)当前实例配置中已禁用后续页面描述的世界内酵母制作方法/$"
+        },
+        {
+            "type": "text",
+            "title": "方法二",
+            "text": "$(thing)酵母培养液/$作为活体生物可自我增殖。将一桶培养液倒入世界中的水池，并向池内投入$(thing)糖/$。$(p)随后在培养液相邻的方块空间倾倒$(thing)水/$，一至两秒后可见水转化为更多培养液。"
+        },
+        {
+            "type": "text",
+            "title": "方法二(续)",
+            "text": "需注意培养液扩散发生于注水时而非加糖时。$(p)此方法稍加设计即可自动化，即便游戏初期亦能实现(提示:配备$(l:base_concepts/upgrades#dispenser)发射器升级/$的$(l:machines/omnidirectional_hopper)全方位/$与$(l:machines/liquid_hopper)流体/$漏斗极有帮助)。"
+        }
+    ]
+}

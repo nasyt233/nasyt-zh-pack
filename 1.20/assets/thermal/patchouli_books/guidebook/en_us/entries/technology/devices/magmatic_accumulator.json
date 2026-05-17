@@ -1,0 +1,22 @@
+{
+    "name": "岩浆蓄积器",
+    "icon": "thermal_extra:device_lava_gen",
+    "category": "thermal:devices",
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "岩浆蓄积器是热力附加(Thermal Extra)模组添加的设备，当接触两个岩浆源方块时会产生岩浆。$(br2)该设备以10毫巴/刻(mb/t)的速度生成岩浆，在下界中生成速度提升至40毫巴/刻。"
+        },
+        {
+            "type": "thermal:double_crafting_page",
+            "A.recipe": "thermal_extra:crafting/device_lava_gen",
+            "title": "岩浆蓄积器"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "增强模块兼容性",
+            "text": "$(li)$(l:thermal:technology/augments/integral_components)集成元件$(/l)"
+        }
+    ]
+}

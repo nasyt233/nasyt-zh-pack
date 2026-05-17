@@ -1,0 +1,30 @@
+{
+    "name": "RS桥接器",
+    "icon": "advancedperipherals:rs_bridge",
+    "category": "advancedperipherals:peripherals",
+    "pages": [
+        {
+            "type": "text",
+            "text": "RS桥接器可与精致存储系统交互，实现物品检索、合成物品、获取物品列表等功能。$(p)完整文档请查阅$(9)$(l:https://docs.advanced-peripherals.de/peripherals/rs_bridge/)官方Wiki页面$(/l)$()！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:rs_bridge"
+        },
+        {
+            "type": "multiblock",
+            "multiblock": {
+                "mapping": {
+                    "0": "computercraft:computer_advanced",
+                    "P": "advancedperipherals:rs_bridge"
+                },
+                "pattern": [
+                    [
+                        "0P"
+                    ]
+                ]
+            },
+            "text": "将RS桥接器连接至计算机方可使用！"
+        }
+    ]
+}

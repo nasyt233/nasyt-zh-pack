@@ -1,0 +1,19 @@
+{
+    "name": "嬗变术",
+    "icon": "ars_nouveau:imbuement_chamber",
+    "category": "ars_nouveau:ars_ocultas",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "可将多余银锭转化为金锭，反之亦然！"
+        },
+        {
+            "type": "ars_nouveau:imbuement_recipe",
+            "recipe": "ars_ocultas:imbuement_gold_transmute"
+        },
+        {
+            "type": "ars_nouveau:imbuement_recipe",
+            "recipe": "ars_ocultas:imbuement_silver_transmute"
+        }
+    ]
+}

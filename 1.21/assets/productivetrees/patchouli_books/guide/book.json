@@ -1,0 +1,9 @@
+{
+    "name": "树木大百科",
+    "landing_text": "树木栽培学浅析。$(br2)快看，一颗橡果！",
+    "version": 1,
+    "creative_tab": "productivetrees:productivetrees",
+    "use_resource_pack": true,
+    "model": "productivetrees:book",
+    "show_progress": false
+}

@@ -1,0 +1,26 @@
+{
+    "name": "计算机端口",
+    "icon": "bigreactors:reinforced_turbinecomputerport",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 9,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinecomputerport",
+            "link_recipe": true,
+            "title": "计算机端口",
+            "text": "计算机端口允许你将涡轮机连接到计算机，以执行复杂的自动化任务。$(br2)一组标准方法暴露给连接的计算机，你可以使用它们查询涡轮机的状态并控制其行为。"
+        },
+        {
+            "type": "crafting-text",
+            "text": "要使用计算机端口，你需要一个外部模组，该模组向游戏中添加可编程计算机。$(br2)目前，唯一支持(且可用)的此类模组是CC。",
+            "title": "强化",
+            "recipe": "bigreactors:turbine/reinforced/computerport"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意面(不在框架上)$(br)$(l)变体:$() 强化$(br)$(l)图形界面:$() 否"
+        }
+    ]
+}

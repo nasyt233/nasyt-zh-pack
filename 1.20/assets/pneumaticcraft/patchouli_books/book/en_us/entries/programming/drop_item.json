@@ -1,0 +1,23 @@
+{
+    "name": "丢弃物品组件",
+    "icon": "pneumaticcraft:textures/progwidgets/item_drop_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此组件将使$(l:tools/drone)无人机/$从其物品栏向连接的$(l:programming/area)区域/$丢弃物品。通过$(thing)右键点击/$$(thing)丢弃物品/$组件可设定区域内每个位置最多丢弃的物品数量。还可在$(thing)随机/$与$(thing)直线/$模式间切换:前者会使物品带随机偏移量掉落(类似原版$(item)发射器)/$，后者则使物品垂直下落。"
+        },
+        {
+            "type": "text",
+            "text": "可连接$(l:programming/item_filter)物品过滤/$组件。使用过滤器时，仅允许符合过滤条件的物品被丢弃。$(p)当适用物品在$(item)无人机/$物品栏中耗尽，或$(item)无人机/$已遍历区域内所有位置时，组件执行完毕。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/item_drop_piece.png"
+            ],
+            "text": "$(italic)丢弃物品组件/$"
+        }
+    ]
+}

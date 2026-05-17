@@ -1,0 +1,31 @@
+{
+    "name": "椭球聚焦",
+    "icon": "minecraft:bucket",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "椭球聚焦",
+            "multiblock_id": "bloodmagic:ellipsoid",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式测定杖 [暮色]$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "ellipsoid"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "此仪式纯粹用于美学构建，专为满足我们每个人心中那个初出茅庐又懒惰的建筑师而设计。它尤其擅长构建复杂形状，比如你邪恶巢穴上方的宏伟黄金穹顶...你应该有这么一个巢穴吧？"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "ellipsoid",
+            "page_type": "chest"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "ellipsoid",
+            "page_type": "spheroidRange"
+        }
+    ]
+}

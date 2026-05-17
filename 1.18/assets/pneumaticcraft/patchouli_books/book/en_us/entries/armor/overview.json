@@ -1,0 +1,78 @@
+{
+    "name": "气动盔甲概述",
+    "icon": "minecraft:written_book",
+    "category": "pneumaticcraft:armor",
+    "priority": "true",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "如果你将$(pncr)与$(thing)钢铁侠/$的HUD混合会怎样？你会得到$(thing)气动盔甲/$！$(p)尽管这套盔甲受到托尼·斯塔克的玩具启发，但这并不意味着它在任何方面都是无敌的:默认情况下，这套盔甲的保护和耐久度仅比同等的$(thing)铁盔甲/$部件略好。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/pneumatic_armor.png"
+            ],
+            "border": "true",
+            "text": "压缩铁人"
+        },
+        {
+            "type": "text",
+            "text": "然而，这套盔甲高度可升级。要使用升级(并为盔甲加压)，将盔甲放入$(l:machines/charging_station)充电站/$中。$(p)所有部件共有的升级在后续页面中描述。特定部件的升级在各盔甲部件的页面中单独描述。"
+        },
+        {
+            "type": "text",
+            "text": "当你装备一个盔甲部件时，它会在几秒钟内$(thing)启动/$。你可以按下$(thing)$(k:pneumaticcraft.armor.options)/$来打开一个GUI，这允许你配置已安装的升级并调整盔甲HUD。安装更多升级后，GUI中会出现更多选项。$(p)注意，所有升级都可以通过GUI复选框切换开/关，你甚至可以为每个复选框绑定一个按键，以便在GUI外快速切换功能。"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:anvil",
+            "title": "修复",
+            "text": "有几种方法可以保持你的宝贵盔甲处于良好状态:$(li)它可以在$(thing)铁砧/$中用压缩铁锭修复$(li)为每个部件添加$(thing)物品生命升级/$以使其自我修复$(li)为每个部件应用$(thing)经验修补/$附魔"
+        },
+        {
+            "type": "text",
+            "title": "着色",
+            "text": "每个盔甲部件都可以从默认灰色纹理动态重新着色；每个部件有一个$(thing)主/$色和$(thing)次/$色，可以独立调整，头盔的$(thing)眼罩/$也可以有自己的颜色。$(p)要调整颜色，只需使用主盔甲GUI屏幕中的$(bold)颜色.../$屏幕。这不需要特殊升级；它是内置功能！"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:speed_upgrade",
+            "text": "$(l:base_concepts/upgrades#speed)速度升级/$减少每个盔甲部件的启动时间。此外，它们减少$(l:armor/pneumatic_helmet)头盔/$对$(l:base_concepts/upgrades#entity_tracker)实体追踪器/$和$(l:base_concepts/upgrades#block_tracker)方块追踪器/$的锁定时间，并增加$(l:armor/pneumatic_leggings)护腿/$的奔跑速度，但需要$(l:base_concepts/pressure)空气消耗/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:volume_upgrade",
+            "text": "$(l:base_concepts/upgrades#volume)容量升级/$增加每个盔甲部件的$(l:base_concepts/pressure)空气存储容量/$，使它们充电时间更长，但在使用时压力损失更慢。容量升级限制为25个，随着添加更多升级，收益递减。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:armor_upgrade",
+            "text": "$(l:base_concepts/upgrades#armor)盔甲升级/$ 提升每件盔甲部件的保护和韧性。安装2个升级后，每件盔甲的效果相当于对应的 $(thing)钻石盔甲/$ 部件。安装最大4个升级时，保护效果优于 $(thing)钻石盔甲/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:item_life_upgrade",
+            "text": "$(l:base_concepts/upgrades#item_life)物品寿命升级/$ 缓慢修复盔甲部件，代价是消耗 $(l:base_concepts/pressure)空气/$。每件盔甲最多可安装5个升级，提供逐渐加快(但空气效率较低)的修复。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:gilded_upgrade",
+            "text": "一个 $(l:base_concepts/upgrades#gilded)镀金升级/$ 可以安装在任何盔甲部件上，愚弄 $(thing)猪灵/$ 以为你实际上穿着 $(thing)金质盔甲/$。愚蠢的猪灵。"
+        },
+        {
+            "type": "spotlight",
+            "flag": "mod:mekanism",
+            "title": "Mekanism辐射",
+            "item": "pneumaticcraft:radiation_shielding_upgrade",
+            "text": "$(l:base_concepts/upgrades#radiation_shielding)辐射防护升级/$ 提供对Mekanism辐射有害影响的保护，与Mekanism自身的 $(l:https://wiki.aidancbrady.com/wiki/Radiation_Shielding_Unit)辐射防护单元/$ 相同。注意:你必须在每件盔甲部件上安装一个防护升级才能获得完全保护。"
+        },
+        {
+            "type": "text",
+            "title": "神秘时代",
+            "flag": "mod:thaumcraft",
+            "text": "$(l:base_concepts/upgrades#thaumcraft)Thaumcraft升级/$ 为盔甲部件提供与对应的 $(thing)秘术师盔甲/$ 相当的要素折扣。此外，安装在 $(l:armor/helmet)头盔/$ 上的Thaumcraft升级起到 $(item)揭示护目镜/$ 的作用，显示 $(thing)灵气节点/$ 并在容器中展示 $(thing)要素/$ 数量。"
+        }
+    ]
+}

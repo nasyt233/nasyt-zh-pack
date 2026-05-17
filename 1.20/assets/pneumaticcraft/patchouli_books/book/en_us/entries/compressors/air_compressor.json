@@ -1,0 +1,17 @@
+{
+    "name": "空气压缩机",
+    "icon": "pneumaticcraft:air_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)空气压缩机/$ 是一个简单的发电机，可以生成 $(l:base_concepts/pressure)压缩空气/$。它会燃烧任何原版 $(item)熔炉/$ 接受的固体燃料，以生成 $(ttcolor)$(t:这可以通过安装速度升级来增加)基础/$ 10毫升空气/刻。$(p)它 $(italic)不会/$ 接受 $(item)熔岩桶/$ 或任何包含液体燃料的桶；为此使用 $(l:compressors/liquid_compressor)液体压缩机/$。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成 $(item)空气压缩机/$",
+            "recipe": "pneumaticcraft:air_compressor"
+        }
+    ]
+}

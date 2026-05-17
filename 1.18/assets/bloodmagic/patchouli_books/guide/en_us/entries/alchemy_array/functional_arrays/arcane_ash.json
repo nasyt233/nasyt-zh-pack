@@ -1,0 +1,39 @@
+{
+    "name": "炼金阵列基础",
+    "icon": "bloodmagic:arcaneashes",
+    "category": "bloodmagic:alchemy_array/functional_array",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)奥术灰烬$()是构建炼金阵列的关键物品，可在$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()中用前期物品合成"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Arcane Ashes",
+            "recipe": "bloodmagic:alchemytable/arcane_ash"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "手持$(item)奥术灰烬$()对准方块时按[$(k:use)]键可创建炼金阵列，此举将消耗$(item)奥术灰烬$()的1点耐久(共20点)，绘制出无实际效果的$(thing)基础炼金阵列$()。$(br2)点击阵列将消耗手持物品堆叠中的1个$(item)物品$()并将其置入阵列，该物品将决定阵列效果"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/alchemy_array/simple_array.png",
+                "bloodmagic:images/entries/alchemy_array/divination_array_1.png",
+                "bloodmagic:images/entries/alchemy_array/divination_array_2.png"
+            ],
+            "title": "炼金阵列",
+            "border": true,
+            "text": "$(thing)炼金阵列$()展示:无输入状态；仅置入$(item)基底物品$()；同时置入$(item)基底$()与$(item)催化剂$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每个效果需要两个物品:一个$(item)基础$()和一个$(item)催化剂$()。$(item)基础$()是你在绘制阵列后点击阵列的第一个物品，$(item)催化剂$()是第二个物品。当你应用基础物品时，如果有效，阵列的设计会改变，一旦你应用催化剂，阵列就会激活。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "尽管目前只实现了少数阵列，但最终你将拥有从简单的$(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)制作阵列$(/l)到甚至传送阵列的各种阵列。"
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "name": "灵魂网络",
+    "icon": "bloodmagic:weakbloodorb",
+    "category": "bloodmagic:altar",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)灵魂网络$()是将你的$(thing)灵魂$()与所有绑定物品、仪式及方块相连的能量体系。其本质是每位玩家专属的全局$(blood)LP$()存储器，可通过绑定物品进行存取。首次使用[$(k:use)]键操作可绑定物品时，该物品将归属你名下并标记为"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "“所有者“。此后物品任何消耗$(blood)LP$()的行为都将从你的$(thing)灵魂网络$()扣除能量。某些情况下，若物品无法从$(thing)灵魂网络$()获取$(blood)LP$()，将直接消耗你的生命值。$(br2)其他情况(如持续运行的$(thing)仪式$()耗尽网络能量时)，仅会引发持续恶心效果，直至仪式停用或$(thing)灵魂网络$()重新充能。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "充能$(thing)灵魂网络$()需制作$(item)血之宝珠$()。$(br2)血之宝珠有两种充能方式:$(li)玩家手持$(item)血之宝珠$()时按[$(k:use)]键可消耗1颗心生命值，为绑定$(thing)灵魂网络$()注入$(blood)200 LP$()。$(li)将$(item)血之宝珠$()放入含$(blood)生命精华$()的$(l:bloodmagic:altar/blood_altar)血之祭坛$(/l)中，宝珠将以祭坛$(item)加速符文$()允许的最大速率吸收能量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每级$(item)血之祭坛$()均可制造专属$(item)血之宝珠$()，配方详见后页:$(li)$(item)弱效血之宝珠$() - 容量上限:$(blood)5k LP$() $(li)$(item)学徒血之宝珠$() - 容量上限:$(blood)25k LP$() $(li)$(item)魔术师血之宝珠$() - 容量上限:$(blood)150k LP$() $(li)$(item)大师血之宝珠$() - 容量上限:$(blood)1M LP$() $(li)$(item)大法师血之宝珠$() - 容量上限:$(blood)10M LP$()"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Weak Blood Orb",
+            "a.recipe": "bloodmagic:altar/weakbloodorb",
+            "b.heading": "Apprentice Blood Orb",
+            "b.recipe": "bloodmagic:altar/apprenticebloodorb"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Magician Blood Orb",
+            "a.recipe": "bloodmagic:altar/magicianbloodorb",
+            "b.heading": "Master Blood Orb",
+            "b.recipe": "bloodmagic:altar/masterbloodorb"
+        },
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Archmage Blood Orb",
+            "recipe": "bloodmagic:altar/archmagebloodorb",
+            "text": "如果这对你来说还不够 $(blood)LP 存储$()，考虑使用 $(l:bloodmagic:altar/blood_rune/orb_rune)球体符文$()。"
+        }
+    ]
+}

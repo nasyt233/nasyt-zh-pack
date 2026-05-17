@@ -1,0 +1,22 @@
+{
+    "name": "充能模块",
+    "icon": "pneumaticcraft:charging_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该管道模块可为面向容器内的可充压物品充能(或释放能量)，例如装有气动工具的箱子，或用于远程空气输送的$(l:components/air_canister)储气罐/$(可通过末影存储系统实现)。$(p)也可指向$(l:machines/aerial_interface)空中接口/$为玩家背包物品充能。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:module_expansion_card",
+            "text": "对充能模块使用$(l:tubes/module_expansion_card)模块扩展卡/$可将充能速率从10毫升/刻(每物品)提升至100毫升/刻(每物品)"
+        },
+        {
+            "type": "crafting",
+            "text": "制作充能模块",
+            "recipe": "pneumaticcraft:charging_module"
+        }
+    ]
+}

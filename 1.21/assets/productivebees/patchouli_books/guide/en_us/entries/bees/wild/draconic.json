@@ -1,0 +1,18 @@
+{
+    "name": "龙蜂",
+    "icon": "productivebees:draconic_chunk",
+    "read_by_default": true,
+    "category": "productivebees:bees_wild",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "龙蜂",
+            "text": "罕见地生活在末地主岛上的黑曜石柱中。龙蜂通过在末地飞行收集空气中的花蜜来授粉。如果有机会，它们还会啃食龙蛋。",
+            "anchor": "draconic"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:draconic'}"
+        }
+    ]
+}

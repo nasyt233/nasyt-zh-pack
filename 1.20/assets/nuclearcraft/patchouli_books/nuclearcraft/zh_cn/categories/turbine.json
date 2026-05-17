@@ -1,0 +1,7 @@
+{
+  "name": "涡轮机",
+  "description": "$(l)蒸汽旋转涡轮机 = 能量。",
+  "icon": "nuclearcraft:turbine_controller",
+  "parent": "nuclearcraft:multiblocks",
+  "sortnum": 0
+}

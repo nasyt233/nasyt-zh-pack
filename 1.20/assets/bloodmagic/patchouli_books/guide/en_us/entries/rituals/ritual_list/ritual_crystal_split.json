@@ -1,0 +1,40 @@
+{
+    "name": "多面水晶共振",
+    "icon": "bloodmagic:vengefulcrystal",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "多面水晶共振",
+            "multiblock_id": "bloodmagic:crystal_split",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式测定杖 [暮色]$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "crystal_split",
+            "text_overrides": [
+                [
+                    "Raw crystal cluster",
+                    "l:bloodmagic:demon_will/will_manipulation/crystallized_will"
+                ],
+                [
+                    "aspected crystal clusters",
+                    "l:bloodmagic:demon_will/will_manipulation/aspected_will"
+                ]
+            ]
+        },
+        {
+            "type": "patchouli:text",
+            "text": "该仪式要求将完全成熟(至少5个晶柱)的$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)原始水晶簇$(/l)置于$(item)主仪式石$()上方2格处，并将其分裂为四种$(l:bloodmagic:demon_will/will_manipulation/aspected_will)分相意志$(/l)水晶簇的单晶柱，这些新生晶簇将直接出现在四块元素仪式石正上方。此间距设计旨在为$(item)主仪式石$()顶部的$(item)恶魔结晶器$()预留空间。$(br2)关于培育恶魔意志水晶的详细信息，请参阅$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)意志结晶$(/l)。"
+        },
+        {
+            "type": "patchouli:image",
+            "title": "仪式布局",
+            "images": [
+                "bloodmagic:images/entries/demon_will/will_splitting.png"
+            ],
+            "border": true,
+            "text": "多面水晶共振仪式的推荐布局。"
+        }
+    ]
+}

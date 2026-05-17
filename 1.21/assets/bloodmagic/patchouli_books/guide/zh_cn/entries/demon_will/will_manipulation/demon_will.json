@@ -1,0 +1,30 @@
+{
+  "name": "恶魔意志",
+  "icon": "bloodmagic:basemonstersoul",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "extra_recipe_mappings": {
+    "bloodmagic:basemonstersoul": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当你拥有 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 后，你需要收集一些 $(item)恶魔意志$()。获取恶魔意志有两种方式：$(br)$(li)用 $(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂投网$(/l) 击中过生物后，在其出现白色粒子效果时将其击杀。$(li)使用 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$() 击杀敌对生物。$(br)由于你才刚开始使用这个模组，因此你还没有 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()，"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "因此，你将需要使用一个 $(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂投网$()。$(br2)$(item)恶魔意志$() 是 $(blood)血魔法$() 中反复出现的一种资源，并用于为 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 提供动力。$(br2)在 $(blood)血魔法$() 的设定中，$(raw)恶魔意志$() 是恶魔将自身意志灌入死者或其他怪物的身体后留下的残余效应。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/demon_will.png"
+      ],
+      "title": "恶魔意志",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一旦你获得了一些$(raw)意志$()，就可以在$(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$()中用它来制作有用的工具。如果你觉得它们把你的物品栏弄得乱七八糟，也许$(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()能帮上忙。"
+    }
+  ]
+}

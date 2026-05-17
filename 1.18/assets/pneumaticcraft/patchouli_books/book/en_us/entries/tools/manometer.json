@@ -1,0 +1,23 @@
+{
+    "name": "气压表",
+    "icon": "pneumaticcraft:manometer[pneumaticcraft:air=30000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "气压表可测量气动网络中的$(l:base_concepts/pressure)气压值/$。此外，部分气动设备/管道会显示特殊信息，例如$(l:tubes/safety_module)安全阀管道模块/$会显示其安全阈值。若您不擅长红石运算，此工具将大有裨益。"
+        },
+        {
+            "type": "crafting",
+            "text": "气压表制作配方",
+            "recipe": "pneumaticcraft:manometer"
+        },
+        {
+            "type": "text",
+            "title": "其他模组兼容性",
+            "flag": "|mod:theoneprobe,mod:hwyla",
+            "text": "安装$(thing)探针模组/$或$(thing)WAILA/HWYLA/$等模组时，$(item)气压表/$的功能可能受限。"
+        }
+    ]
+}

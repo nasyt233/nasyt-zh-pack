@@ -1,0 +1,27 @@
+{
+    "name": "结晶意志",
+    "icon": "bloodmagic:defaultcrystal",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "extra_recipe_mappings": {
+        "bloodmagic:demoncrucible": 1,
+        "bloodmagic:demoncrystallizer": 1,
+        "bloodmagic:rawdemoncrystal": 1,
+        "bloodmagic:defaultcrystal": 1
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "现在你$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()中有大量$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()，是时候探索当你将其释放到世界时会发生什么了。$(br2)首先，你需要将$(raw)意志$()放入$(l:bloodmagic:demon_will/will_manipulation/aura)灵气$()中。接下来，你需要制作一个$(thing)恶魔结晶器$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Demon Crystallizer",
+            "recipe": "bloodmagic:soulforge/demon_crystallizer",
+            "text": "该装置将缓慢消耗$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()形成的$(l:bloodmagic:demon_will/will_manipulation/aura)灵气场$()，以生成$(item)意志水晶$()。首个尖塔需消耗100点$(raw)意志$()形成，后续每个尖塔消耗40点，但可在$(item)恶魔熔炉$()中焚毁获得50点，实现10点净收益。最大型$(item)水晶簇$()可包含多达7个尖塔。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当背包中$(raw)意志$()总量超过512点(无论分散在多少颗$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔洛斯宝石$()中，也无论种类)，即可空手右击尖塔采集水晶。此操作将仅保留中心尖塔。$(br2)若$(raw)意志$()不足、$(italic)亟需$()中心尖塔的水晶或时间紧迫，可用镐子直接开采整簇水晶。"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "蜂箱增效器",
+    "icon": "modularbees:modular_treater",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "蜂箱增效器",
+            "text": "通过提供额外饲料提升蜜蜂产巢量。$(br)多重增效器同时运行时产量加成叠加。$(br)有效饲料及其加成信息可通过JEI查看。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "增效供给",
+            "text": "与蜂箱超频加速器不同，蜂箱处理器仅在蜜蜂完成花蜜采集时消耗食物。但每只蜜蜂都需要食物供应，若食物不足以喂养所有蜜蜂，增益效果将会减弱。$(br)剩余物将被输送至输出库存。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_treater"
+        }
+    ]
+}

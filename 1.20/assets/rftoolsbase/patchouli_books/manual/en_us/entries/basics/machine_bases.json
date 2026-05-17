@@ -1,0 +1,25 @@
+{
+    "name": "机器底座",
+    "icon": "rftoolsbase:machine_base",
+    "category": "rftoolsbase:category_basics",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)机器底座$() 类似于 $(l:rftoolsbase:basics/machine_frames)机器框架$()，因为它们是一种合成材料，但由此产生的机器略有不同。$(br2)机器底座产生的机器高度为四分之一格，通常具有某种形式的 $(thing)红石$() 输出或输入。"
+        },
+        {
+            "type": "text",
+            "text": "当您放置这些机器之一时，其朝向由 $(thing)您的光标最接近的方块边缘$() 决定。$(br2)想象您在放置机器的方块侧面画一个X，然后考虑您正在看的X的哪个“四分之一“部分可能会有帮助。$(br2)输出将朝向这个方向，输入将从相反方向进入。"
+        },
+        {
+            "type": "text",
+            "text": "这在狭窄空间或墙上放置这些机器时特别有用——这是这些方块更便利的功能之一。$(br2)当然，如果您不喜欢方块的朝向，您总是可以用 $(l:rftoolsbase:tools/smartwrench)扳手$() 调整——只需在扳手模式下右键点击扳手即可改变其朝向。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Machine Base",
+            "recipe": "rftoolsbase:machine_base",
+            "text": "$(item)机器基座$()本身不具备功能，但作为其他方块的基底被广泛用于合成配方中。"
+        }
+    ]
+}

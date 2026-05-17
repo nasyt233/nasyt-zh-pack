@@ -1,0 +1,42 @@
+{
+  "name": "合成代理",
+  "category": "packagedauto:recipe",
+  "icon": "packagedauto:crafting_proxy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)封包合成机器代理/$允许$(l:core/unpackager)解包机/$将物品远程发送到专用的封包合成机器。"
+    },
+    {
+      "type": "packagedauto:spotlight2",
+      "item1": "packagedauto:proxy_marker",
+      "item2": "packagedauto:crafting_proxy",
+      "title": "用法",
+      "text": "要使用它，请先将$(item)代理标记/$绑定到一个封包合成机器上，再将该标记放入代理中。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法（续）",
+      "text": "你可以$(thing)$(k:sneak) + $(k:use)/$一个已绑定的$(item)代理标记/$，或将其放入合成网格中以解除绑定。$(p)你可以空手对着$(item)封包合成机器代理/$按下 $(thing)$(k:sneak) + $(k:use)/$，以显示其当前范围和目标。$(p)你可以在合成网格中将一个已绑定的$(item)代理标记/$与未绑定的代理标记组合，以复制其内容。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "设置克隆",
+      "text": "使用$(l:core/settings_cloner)封包设定复制器/$，你可以复制并粘贴$(item)封包合成机器代理/$的当前目标设置。$(p)要粘贴目标设置，你的物品栏中必须有一个空的$(item)代理标记/$。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:ae2",
+      "title": "AE2集成",
+      "text": "$(item)封包合成机器代理/$可以连接到$(thing)ME Network/$。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packagedauto:proxy_marker",
+      "recipe2": "packagedauto:crafting_proxy",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 100
+}

@@ -1,0 +1,24 @@
+{
+    "name": "遍历物品组件",
+    "icon": "pneumaticcraft:textures/progwidgets/for_each_item.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此高级组件将为每个连接的$(l:programming/item_filter)物品过滤器/$执行子程序。对于每个过滤器，它将把指定变量设为该过滤器，并跳转到与连接的$(l:programming/text)文本/$组件匹配的$(l:programming/label)标签/$位置。当该子程序执行完毕(即到达通常会跳回$(l:programming/start)起始点/$的程序结尾时)，它将返回此组件并对下一个$(thing)物品过滤器/$执行相同操作。"
+        },
+        {
+            "type": "text",
+            "title": "跳出循环",
+            "text": "可通过将$(thing)遍历物品/$使用的物品变量设为空过滤器(使用$(l:programming/item_assign)物品分配/$组件实现)来跳出循环。下次当程序跳回$(thing)遍历物品/$时，组件将检测到此状态并终止后续过滤器的遍历。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/for_each_item.png"
+            ],
+            "text": "$(italic)遍历物品组件/$"
+        }
+    ]
+}

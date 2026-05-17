@@ -1,0 +1,35 @@
+{
+    "name": "熔岩符印",
+    "icon": "bloodmagic:lavasigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "这是 $(l:bloodmagic:alchemy_array/sigil/water)水符印$(/l) 的姐妹符印。手持 $(item)熔岩符印$() 时按下 [$(k:use)] 键，可以在地面上创建一个 $(fire)熔岩$() 源方块，消耗 $(blood)1000 LP$()。在 $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)炼金阵列$(/l) 中使用 $(item)熔岩试剂$() 和 $(item)空白石板$() 合成，如果你的 $(l:bloodmagic:altar/soul_network)灵魂网络$(/l) 中没有足够的 LP，它会消耗你 5 颗心。"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Lava Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_lava",
+            "array.heading": "Lava Sigil",
+            "array.recipe": "bloodmagic:array/lavasigil",
+            "array.text": "$(italic)HOT! DO NOT EAT$()"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/lava_sigil1.png",
+                "bloodmagic:images/entries/sigil/lava_sigil2.png"
+            ],
+            "title": "熔岩符印阵列",
+            "border": true,
+            "text": "熔岩符印，旁边是其合成阵列，以及其主要用途。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Lava Bucket",
+            "recipe": "bloodmagic:alchemytable/sigil_lava_bucket",
+            "text": "此外，它可以在 $(l:bloodmagic:alchemy_table/alchemy_table)炼金台$() 中用于自动化生产 $(fire)熔岩桶$()。在此配方中，符印不会被消耗。"
+        }
+    ]
+}

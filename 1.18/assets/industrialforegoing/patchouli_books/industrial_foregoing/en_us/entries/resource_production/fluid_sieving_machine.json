@@ -1,0 +1,17 @@
+{
+    "name": "流体筛分机",
+    "icon": "industrialforegoing:fluid_sieving_machine",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 21,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "使用发酵矿肉与沙子，将矿肉还原为原始矿石对应的矿粉。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:fluid_sieving_machine"
+        }
+    ]
+}

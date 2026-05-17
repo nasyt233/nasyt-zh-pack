@@ -1,0 +1,29 @@
+{
+    "name": "实体导入控件",
+    "icon": "pneumaticcraft:textures/progwidgets/entity_import_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$将前往指定$(l:programming/area)区域/$内，符合(可选)已连接$(l:programming/text)文本/$组件中$(l:base_concepts/entity_filter)实体过滤器/$条件的最近实体，并将其拾取运输。$(p)这包括玩家，但玩家可通过$(thing)潜行/$脱离无人机$(item)控制。话虽如此，被一个你能控制的飞行实体带着到处跑也有其好处..."
+        },
+        {
+            "type": "text",
+            "title": "经验球",
+            "text": "无人机也能通过此组件导入$(thing)经验球/$；$(item)@orb/$实体过滤器可匹配经验球。导入的经验球会转化为$(l:base_concepts/memory_essence)记忆精华/$并储存在无人机内部储罐中；随后可通过$(l:programming/liquid_export)液体导出/$组件将其转移至流体储罐。"
+        },
+        {
+            "type": "text",
+            "title": "区域限制",
+            "text": "请注意:连接至此组件的所有$(l:programming/area)区域/$组件必须使用$(thing)立方体/$区域类型——这是唯一支持的形状。但通过区域白名单/黑名单功能仍可创建不同形状。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/entity_import_piece.png"
+            ],
+            "text": "$(italic)外星人绑架/$"
+        }
+    ]
+}

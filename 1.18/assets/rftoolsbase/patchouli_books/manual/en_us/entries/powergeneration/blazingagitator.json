@@ -1,0 +1,16 @@
+{
+    "name": "烈焰搅拌器",
+    "icon": "rftoolspower:blazing_agitator",
+    "category": "rftoolsbase:category_rftoolspower_powergeneration",
+    "sortnum": 23,
+    "pages": [
+        {
+            "type": "text",
+            "text": "烈焰棒需经烈焰搅拌器处理后方可用于$(l:rftoolspower:powergeneration/blazinggenerator)烈焰发电机$(/l)。该设备消耗少量能量，缓慢提升输入区烈焰棒效力。相邻烈焰棒可互相提升强化效率"
+        },
+        {
+            "type": "text",
+            "text": "建议持续优化烈焰棒直至获得顶级品质，此类优质棒可加速同批次产品的强化进程。设备设有9个锁定按钮，用于阻止已处理完毕的烈焰棒进入输出区"
+        }
+    ]
+}

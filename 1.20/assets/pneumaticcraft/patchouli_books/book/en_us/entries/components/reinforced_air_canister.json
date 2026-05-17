@@ -1,0 +1,21 @@
+{
+    "name": "强化空气罐",
+    "icon": "pneumaticcraft:reinforced_air_canister",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "就像它的小兄弟$(l:components/air_canister)空气罐/$一样，$(thing)强化空气罐/$可以储存空气，并且可以在$(l:machines/charging_station)充电站/$中充放电。然而，它的容量增加到6000毫升，并且可以充到20巴(它不会爆炸)。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)强化空气罐/$的一个有趣用途是作为批量空气存储设备，与一个库存如箱子以及一个带有$(l:tubes/charging_module)充电模块/$的$(l:tubes/pressure_tubes)压力管/$结合使用。这在与一个$(l:machines/aerial_interface)空中接口/$和一个(原版)$(thing)末影箱/$结合时，会变得更加有趣..."
+        },
+        {
+            "type": "crafting",
+            "text": "合成强化空气罐",
+            "recipe": "pneumaticcraft:reinforced_air_canister"
+        }
+    ]
+}

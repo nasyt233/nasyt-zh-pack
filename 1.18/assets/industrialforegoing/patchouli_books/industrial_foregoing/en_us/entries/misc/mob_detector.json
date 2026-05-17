@@ -1,0 +1,17 @@
+{
+    "name": "生物探测器",
+    "icon": "industrialforegoing:mob_detector",
+    "category": "industrialforegoing:misc",
+    "sortnum": 6,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "该机器会检测前方实体数量，并在后方发射与检测实体数量强度相等的红石信号。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:mob_detector"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "存储模块",
+  "icon": "rftoolsstorage:storage_module0",
+  "category": "rftoolsbase:category_rftoolsstorage_modularstorage",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "存储模块共有 4 个等级，你可以直接将它们用于模块化存储器方块中"
+    }
+  ]
+}

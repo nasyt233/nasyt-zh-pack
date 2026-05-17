@@ -1,0 +1,16 @@
+{
+    "name": "入门指南",
+    "icon": "pneumaticcraft:textures/gui/icon/gui_no_problem.png",
+    "category": "pneumaticcraft:base_concepts",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "text",
+            "text": "欢迎来到 PneumaticCraft！$(li)获取$(thing)铁锭/$和$(thing)石头/$。建议准备各一组(铁锭可略少)$(li)将铁锭扔在地上并引爆。是的，没开玩笑$(li)收集爆炸产生的$(thing)压缩铁锭/$(爆炸会损耗少量)$(li)制作$(l:tubes/pressure_tubes)压力管/$$(li)制作$(l:base_concepts/building_materials)强化石头/$$(li)建造$(l:manufacturing/pressure_chamber)压力室/$"
+        },
+        {
+            "type": "text",
+            "text": "此后，本手册将根据您在$(pncr)中达成的$(thing)进度/$解锁更多章节。请随时查阅模组进度页面获取后续制作指引(解锁进度还可获得少量$(thing)经验值/$，稳赚不亏)"
+        }
+    ]
+}

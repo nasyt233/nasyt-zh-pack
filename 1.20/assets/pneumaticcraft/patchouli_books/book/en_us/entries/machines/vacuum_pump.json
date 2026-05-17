@@ -1,0 +1,38 @@
+{
+    "name": "真空泵",
+    "icon": "pneumaticcraft:vacuum_pump",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:pressure_chamber",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)真空泵/$是通过消耗$(l:base_concepts/pressure)压缩空气/$制造真空的机器。$(p)需在$(#0c0)'正极'/$侧施加正压；达到最小工作压力时，$(item)真空泵/$开始运转，使$(#c00)'负极'/$侧压力下降至最低-1.0巴(即真空状态)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/vacuum_pump.png"
+            ]
+        },
+        {
+            "type": "text",
+            "title": "应用场景",
+            "text": "负压(真空)的用途包括:$(li)祛魔:将含多重附魔的$(item)附魔物品/$或$(item)附魔书/$与普通$(item)书/$放入$(l:manufacturing/pressure_chamber)压力室/$，施加足够负压后随机附魔将转移至书本。$(li)$(l:tubes/air_grate_module)空气格栅模块/$在负压下会吸引实体。"
+        },
+        {
+            "type": "text",
+            "title": "应用场景(续)",
+            "text": "$(li)制造和使用$(l:spawning/pressurized_spawner)加压刷怪笼/$所需的$(l:spawning/vacuum_trap)真空陷阱/$与$(l:spawning/spawner_extractor)刷怪笼提取器/$均需负压运作。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作真空泵",
+            "recipe": "pneumaticcraft:vacuum_pump"
+        },
+        {
+            "type": "pneumaticcraft:pressure_chamber",
+            "header": "Vacuum Disenchanting",
+            "recipe": "pneumaticcraft:pressure_chamber/pressure_chamber_disenchanting"
+        }
+    ]
+}

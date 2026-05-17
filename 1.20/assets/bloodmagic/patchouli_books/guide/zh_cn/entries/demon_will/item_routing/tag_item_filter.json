@@ -1,0 +1,27 @@
+{
+  "name": "标签物品过滤器",
+  "icon": "bloodmagic:itemrouterfilteroredict",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)标签物品筛选器$()可让你最多选择 9 种物品，并按它们关联的 $(thing)标签$()进行筛选。与 $(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准物品过滤器$()类似，它也具有数量选择器和允许/禁止功能。将数量留空时，默认表示“全部”。$(br2)对于你放入此筛选器中的每种物品，你都可以选择是根据 $(thing)某一个特定标签$() 来匹配物品，还是根据 $(thing)其任意标签$() 来匹配。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "标签物品过滤器",
+      "recipe": "bloodmagic:alchemytable/tag_router_filter",
+      "text": "这可以让你禁止/允许某些类别的物品，例如你可以指定将所有带有标签 $(thing)forge:ores$() 的物品发送到你的熔炉。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/tag_item_filter_gui.png",
+        "bloodmagic:images/entries/routing/tag_item_filter_mouseover.png"
+      ],
+      "title": "标签物品筛选器 GUI",
+      "border": true,
+      "text": "已配置过滤器的 GUI 和鼠标悬停文本。"
+    }
+  ]
+}

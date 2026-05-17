@@ -1,0 +1,7 @@
+{
+    "name": "变体",
+    "description": "涡轮机部件有不同的变体，每个变体在后续页面中描述。$(br2)某些涡轮机部件可能不适用于特定变体，因为该变体的功能不支持它们。",
+    "icon": "bigreactors:basic_turbinepowertapfe_active",
+    "parent": "bigreactors:turbine",
+    "sortnum": 2
+}

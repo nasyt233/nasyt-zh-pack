@@ -1,0 +1,19 @@
+{
+  "name": "血光印记",
+  "icon": "bloodmagic:bloodlightsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)血光印记$()是一件十分实用的工具，适合任何矿工、地牢探索者，或只是任何不喜欢黑暗角落、觉得火把和荧石方块碍事的血魔法师。使用时，这个印记会朝你面对的方向发射一道血之光源。当它击中方块时，会生成一个几乎看不见的光源，代价为 $(blood)10 LP$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "血光试剂",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_blood_light",
+      "array.heading": "血光印记",
+      "array.recipe": "bloodmagic:array/bloodlightsigil",
+      "array.text": "$(italic)我看到一道光！"
+    }
+  ]
+}

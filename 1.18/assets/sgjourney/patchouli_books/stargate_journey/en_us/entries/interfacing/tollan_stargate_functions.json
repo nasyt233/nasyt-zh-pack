@@ -1,0 +1,12 @@
+{
+    "name": "托兰星门功能",
+    "icon": "sgjourney:tollan_stargate",
+    "sortnum": 7,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

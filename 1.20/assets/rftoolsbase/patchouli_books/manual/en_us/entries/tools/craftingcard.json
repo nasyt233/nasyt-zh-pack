@@ -1,0 +1,17 @@
+{
+    "name": "合成卡是一种可以存储配方的物品。它可以用于常规的3x3配方，也可以用于更复杂的形状。各种机器都可以使用这张卡。$(br2)注意:存储的配方实际上不必有效。这张卡也可以作为一种通用方式来表示'输入'和'输出'",
+    "icon": "rftoolsbase:crafting_card",
+    "category": "rftoolsbase:category_tools",
+    "pages": [
+        {
+            "type": "text",
+            "text": "过滤模块是一种非常通用的物品，可以用于为机器设置白名单或黑名单物品。各种机器都支持这个模块(建造者、模块化存储、合成器、...)$(br2)支持方块、物品和标签。你可以设置黑名单或白名单，并且要求匹配NBT和耐久度"
+        },
+        {
+            "type": "image",
+            "images": [
+                "rftoolsbase:textures/manual/image_craftingcard.png"
+            ]
+        }
+    ]
+}

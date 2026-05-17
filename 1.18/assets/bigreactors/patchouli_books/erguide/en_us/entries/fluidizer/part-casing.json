@@ -1,0 +1,22 @@
+{
+    "name": "外壳",
+    "icon": "bigreactors:fluidizercasing",
+    "category": "bigreactors:fluidizer-parts",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:fluidizercasing",
+            "link_recipe": true,
+            "title": "外壳",
+            "text": "外壳方块是流体转化机的基础构件。$(br2)用于搭建机器框架，亦是合成其他部件的原料。若不倾向使用玻璃，亦可用外壳方块填充机器表面。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Casing",
+            "crafting.recipe1": "bigreactors:fluidizer/casing",
+            "usage.text": "$(l)Mandatory:$() they are required to build the frame$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "命令",
+  "icon": "minecraft:command_block",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:command_block",
+      "title": "命令",
+      "text": "面向服务器管理员及启用作弊模式的玩家，$(6)血魔法$()现提供一些实用命令：$(li)$(l)/bloodmagic network <username> add [amount]$() 为指定玩家的$(l:bloodmagic:altar/soul_network)灵魂网络$()增加指定数量的LP。$(li)$(l)/bloodmagic network <username> query$() 查询该玩家灵魂网络的当前总量，"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "（类似于使用绑定至该玩家的$(l:bloodmagic:alchemy_array/sigil/divination)占卜印记$()）$(li)$(l)/bloodmagic network <username> reset$() 清空其灵魂网络。$(li)$(l)/bloodmagic network <username> set [amount]$() 将其灵魂网络中的LP总量设为指定数值。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "存储扫描器",
+    "description": "强大的方块，可以从中心位置访问附近的库存。",
+    "parent": "rftoolsbase:category_rftoolsstorage",
+    "icon": "rftoolsstorage:storage_scanner",
+    "sortnum": 20
+}

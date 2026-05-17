@@ -1,0 +1,6 @@
+{
+    "name": "再处理器",
+    "description": "再处理器是能循环利用乏燃料的多方块结构设备，可将反应堆产生的废料转化为新型燃料或其他资源。",
+    "icon": "bigreactors:reprocessorcollector",
+    "sortnum": 4
+}

@@ -1,0 +1,16 @@
+{
+    "name": "能量系统",
+    "icon": "minecraft:redstone_block",
+    "category": "bigreactors:misc",
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "极限反应堆能量生成器在设计上不绑定于Minecraft世界中现有的任何特定能量系统。$(br2)能量在从内部能量缓冲区提取时，由能量分接头即时转换。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "安装在你的反应堆或涡轮机中的能量分接头定义了机器的输出能量系统。$(br2)目前，该模组附带一个$(l:bigreactors/part-forgepowertap)Forge能量分接头$(/l)，它发送$(bold)Forge能量$()单位。$(br2)通过添加新型的能量分接头，可以轻松支持其他能量系统。"
+        }
+    ]
+}

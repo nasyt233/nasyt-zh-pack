@@ -1,0 +1,31 @@
+{
+    "name": "控制器",
+    "icon": "bigreactors:reinforced_reactorcontroller",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorcontroller",
+            "link_recipe": true,
+            "title": "控制器",
+            "text": "控制器是操作反应堆的主界面。$(br2)右键点击控制器可打开图形用户界面，您可由此启停反应堆、检查燃料棒内反应物储量、反应堆温度等参数。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "根据反应堆运行模式，您还可查看:$(l:bigreactors/passive)被动冷却$(/l)反应堆的内部能量缓存与产能比，或$(l:bigreactors/active)主动冷却$(/l)反应堆的冷却剂与蒸汽储量。$(br2)将光标悬停于界面控件时，将显示包含额外信息或说明文本的提示框。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/controller_ingots_yellorium",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/controller_ingots_yellorium"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需性:$() 至少需一个$(br)$(l)有效位置:$() 任意表面(框架除外)$(br)$(l)变体类型:$() 全部$(br)$(l)图形界面:$() 是"
+        }
+    ]
+}

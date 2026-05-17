@@ -1,0 +1,40 @@
+{
+  "name": "铁尖",
+  "icon": "bloodmagic:bow_power_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "extra_recipe_mappings": {
+    "bloodmagic:bow_power_anointment_strong": 0
+  },
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "铁尖",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment",
+      "text": "使射出的箭矢伤害提高 25%。还可与原版附魔叠加。$(br2)适用物品：弓、弩。$(br2)可应用：劲射 I（256 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "铁尖 L",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_l",
+      "text": "这种升级版的涂覆强化持续时间会延长四倍。$(br2)应用于：劲射 I（1024 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "铁尖 II",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_2",
+      "text": "这个升级版的物品涂覆强化会将伤害提高 50%。$(br2)适用效果：劲射 II（256 发）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "铁尖 XL",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_xl",
+      "text": "这种升级版的涂覆强化持续时间会延长十六倍。$(br2)应用效果：劲射 I（4096 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "铁尖 III",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_3",
+      "text": "该涂覆强化的升级版本会改为使伤害提高 75%。$(br2)应用：劲射 III（256 发）"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "发送模块 Mk3",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:sender_module_3",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此顶级发送模块运作方式类似$(l:modules/sender_3)发送模块Mk2/$，但可无限制发送至$(italic)任意维度/$的容器！$(p)注意:目标容器所在区块必须已加载；$(modr)不会自动加载区块。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:sender_module_3"
+        }
+    ]
+}

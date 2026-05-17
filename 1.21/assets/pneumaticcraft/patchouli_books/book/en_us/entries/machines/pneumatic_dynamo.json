@@ -1,0 +1,22 @@
+{
+    "name": "气动发电机",
+    "icon": "pneumaticcraft:pneumatic_dynamo",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)气动发电机/$可将$(l:base_concepts/pressure)压缩空气/$转化为$(thing)Forge能量/$(兼容$(thing)红石通量/$及其他模组能源系统)。默认产能为40 FE/游戏刻，可通过$(l:base_concepts/upgrades#speed)速度升级/$强化。$(item)通量压缩机/$的FE产出率是当前产能的两倍(默认80 FE/游戏刻)，同样可通过速度升级提升。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:pneumatic_dynamo",
+            "text": "影响效率的关键因素是发电机的$(l:base_concepts/heat)温度/$。必须对发电机进行$(thing)冷却/$，否则效率将随温度上升而下降，直至完全停止产气。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成气动发电机",
+            "recipe": "pneumaticcraft:pneumatic_dynamo"
+        }
+    ]
+}

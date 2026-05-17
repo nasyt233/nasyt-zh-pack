@@ -1,0 +1,17 @@
+{
+  "name": "生命源质桶",
+  "icon": "bloodmagic:life_essence_bucket",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(blood)生命源质$()在$(l:bloodmagic:altar/blood_altar)血之祭坛$()中当然很好用，既可以用于合成，也可以灌入$(l:bloodmagic:altar/soul_network)法球$()来为$(thing)仪式$()提供能量，但如果你想在$(l:bloodmagic:utility/incense_altar)熏香祭坛$()周围用这东西建一圈护城河呢？幸运的是，提取$(blood)生命源质$()其实相对很简单。只需将一个$(item)桶$()放入$(l:bloodmagic:altar/blood_altar)血之祭坛$()中，等待几秒钟让它装满即可。$(blood)1 LP$()=1mb，所以$(blood)1,000 LP$()对于你的$(item)桶$()来说应该完全够用。"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "生命源质桶",
+      "recipe": "bloodmagic:altar/bucket_life",
+      "text": "$(italic)这绝对不是血。要是血的话，现在早就凝固了。$(br2)……你为什么那样看着我？$()"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "item.irons_spellbooks.infernal_sorcerer_chestplate.immolate.desc": "当灼烧叠加至3层时引发爆炸(%s点伤害),并扩散灼烧效果",
+    "item.irons_spellbooks.chronicle.chapter_1": "忠贞之魂",
+    "death.attack.irons_spellbooks.volt_strike": "%1$s被%2$s的雷霆突袭击中",
+    "item.irons_spellbooks.chronicle.chapter": "第%s章:\n",
+    "effect.irons_spellbooks.immolate.description": "当灼烧效果叠加至3层时,目标将爆炸并对周围生物造成伤害及灼烧效果",
+    "tooltip.irons_spellbooks.shift_tooltip": "[Shift+]键",
+    "item.irons_spellbooks.chronicle.chapter_2": "虔诚之魂",
+    "item.irons_spellbooks.twilight_gale": "暮色狂风",
+    "death.attack.irons_spellbooks.volt_strike.item": "%1$s被%2$s的%3$s施展的雷霆突袭击中",
+    "jukebox_song.irons_spellbooks.dead_king_lullaby": "Caner Crebes - 国王的摇篮曲",
+    "tooltip.irons_spellbooks.passive_ability_no_cooldown": "被动技能:",
+    "item.irons_spellbooks.chronicle": "编年史",
+    "jukebox_song.irons_spellbooks.flame_still_burns": "Caner Crebes - 火焰依旧燃烧",
+    "item.irons_spellbooks.chronicle.chapter_3": "迷失之魂",
+    "spell.irons_spellbooks.wololo": "沃洛洛",
+    "effect.irons_spellbooks.immolate": "灼烧",
+    "item.irons_spellbooks.infernal_sorcerer_chestplate": "炼狱巫师胸甲",
+    "item.irons_spellbooks.infernal_sorcerer_chestplate.desc": "造成火焰法术伤害时为目标添加1层灼烧效果"
+}

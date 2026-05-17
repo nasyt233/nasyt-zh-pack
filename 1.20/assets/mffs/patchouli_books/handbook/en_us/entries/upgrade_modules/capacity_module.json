@@ -1,0 +1,18 @@
+{
+    "name": "容量模块",
+    "icon": "mffs:capacity_module",
+    "category": "mffs:upgrade_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:capacity_module",
+            "link_recipe": true,
+            "text": "$(5)容量模块$()可安装于各类MFFS机器的升级插槽中，用于提升其$(l:mffs:getting_started/fortron)福通$()存储能力。具体效果因机器而异，但通常包括增加设备的$(l:mffs:getting_started/fortron)福通$()容量上限。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:capacity_module",
+            "text": "合成$(5)容量模块$()。"
+        }
+    ]
+}

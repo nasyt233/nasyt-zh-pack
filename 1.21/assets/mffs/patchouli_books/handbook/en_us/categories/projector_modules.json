@@ -1,0 +1,6 @@
+{
+    "name": "投影仪模块",
+    "description": "可用于您的力场投影仪的升级模块。",
+    "sortnum": 4,
+    "icon": "mffs:dome_module"
+}

@@ -1,0 +1,17 @@
+{
+    "name": "蜂箱输出舱口",
+    "icon": "modularbees:modular_export",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "蜂箱输出舱口",
+            "text": "核心方块的物流代理端，可自动将产物与蜂蜜输送至面向的箱子/储罐。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_export"
+        }
+    ]
+}

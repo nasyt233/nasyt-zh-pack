@@ -1,0 +1,26 @@
+{
+    "name": "控制器",
+    "icon": "bigreactors:reprocessorcontroller",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorcontroller",
+            "link_recipe": true,
+            "title": "控制器",
+            "text": "控制器是您操作回收处理器的主要界面。$(br2)右键点击控制器可打开图形界面。您可在此启停设备、查看机器内流体与能量储量，并监控当前回收作业状态。"
+        },
+        {
+            "type": "crafting-text",
+            "text": "将指针悬停在界面控件上时，将显示悬浮提示提供额外说明信息。$(br2)",
+            "title": "控制器",
+            "recipe": "bigreactors:reprocessor/controller"
+        },
+        {
+            "type": "part_usage",
+            "text": "$(l)强制要求:$() 至少需安装一个$(br)$(l)有效位置:$() 任意竖直侧面(非框架处)$(br)$(l)图形界面:$() 支持"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "机械村民",
+    "icon": "minecraft:emerald",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "你听说有一个 $(thing)村民/$ 储存了一些有趣的 $(pncr) 组件。显然他曾经与一个 $(l:manufacturing/pressure_chamber)压力室/$ 发生过事故？总之，现在他更喜欢待在自己的房子里，可以在村庄里找到。如果找不到，一个 $(l:machines/charging_station)充电站/$ 可能会吸引失业的村民..."
+        },
+        {
+            "type": "entity",
+            "name": "机械师",
+            "entity": "minecraft:villager{VillagerData:{profession:'pneumaticcraft:mechanic'}}",
+            "text": "$(italic)不喜欢 $(l:tools/amadron_tablet)Amadron/$。"
+        }
+    ]
+}

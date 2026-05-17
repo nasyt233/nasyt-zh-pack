@@ -1,0 +1,12 @@
+{
+    "name": "欢庆指南",
+    "landing_text": "《欢庆指南》是助您充分利用妈妈欢庆时刻的实用手册。",
+    "version": 1,
+    "creative_tab": "merrymaking:winter",
+    "index_icon": "merrymaking:candy_cane",
+    "header_color": "a81515",
+    "nameplate_color": "ffffff",
+    "book_texture": "merrymaking:textures/gui/green_book_gui.png",
+    "model": "merrymaking:merrymanual",
+    "use_resource_pack": true
+}

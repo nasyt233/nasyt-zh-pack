@@ -1,0 +1,23 @@
+{
+    "name": "流体输出组件",
+    "icon": "pneumaticcraft:textures/progwidgets/liquid_export_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "与$(l:programming/liquid_import)流体输入组件/$功能相反:$(l:tools/drone)无人机/$会移动到指定$(l:programming/area)区域/$内最近的储罐，将其自身储罐中的流体排出。$(p)此外，$(item)无人机/$可将流体直接放置在世界中:需在组件GUI中勾选$(thing)在世界中放置流体/$选项。注意，$(item)无人机/$执行此操作时极易困住自身！"
+        },
+        {
+            "type": "text",
+            "text": "可在组件GUI中指定无人机输出物品的储罐侧面方位，也可设定最大输出流体量(单位:mB)。$(p)可$(ttcolor)$(t:右侧连接白名单，左侧连接黑名单)连接/$$(l:programming/liquid_filter)流体过滤器/$以限制无人机可输出的流体类型。$(p)当$(item)无人机/$储罐内适用流体排空，或区域内无可用储罐时，该组件执行完成。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/liquid_export_piece.png"
+            ],
+            "text": "$(italic)流体输出组件/$"
+        }
+    ]
+}

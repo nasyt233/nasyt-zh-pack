@@ -1,0 +1,11 @@
+{
+  "name": "红石信号",
+  "icon": "rftoolsutility:redstone_information",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "该物品可存储多个红石频道（对$(l:rftoolsutility:logic/redstone_transmitter)红石发射器$(/l)或$(l:rftoolsutility:logic/redstone_receiver)红石接收器$(/l)$(5)右键$()可添加频道）。然后你可以把它放入$(l:rftoolsbase:tools/tablet)碑$(/l)中，这样就能在任何地方查看并更改红石信号。"
+    }
+  ]
+}

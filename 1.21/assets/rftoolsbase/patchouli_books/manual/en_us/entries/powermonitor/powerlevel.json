@@ -1,0 +1,17 @@
+{
+    "name": "能量等级",
+    "icon": "rftoolspower:power_level",
+    "category": "rftoolsbase:category_rftoolspower_monitor",
+    "sortnum": 20,
+    "pages": [
+        {
+            "type": "text",
+            "text": "此逻辑方块的输入端需朝向$(thing)能量方块$()放置。它将显示代表该方块能量值的数字(0-9)，并发出对应强度的红石信号。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Power Monitor",
+            "recipe": "rftoolspower:power_level"
+        }
+    ]
+}

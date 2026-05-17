@@ -1,0 +1,15 @@
+{
+    "name": "强化轨道",
+    "icon": "railcraft:reinforced_track",
+    "category": "railcraft:track_type",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "强化轨道相较铁轨具有多项优势:$(li)具备更强的爆炸抗性(45点，足以抵御TNT爆炸)$(li)速度比铁轨快25%"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "与高速轨道相比，其速度远慢但安全性更高。$(br2)但铺设强化轨道时需置于防爆方块上，因为一旦支撑方块被破坏，轨道必定会掉落。"
+        }
+    ]
+}

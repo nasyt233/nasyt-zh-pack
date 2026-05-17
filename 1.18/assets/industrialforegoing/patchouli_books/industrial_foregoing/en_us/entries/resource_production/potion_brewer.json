@@ -1,0 +1,17 @@
+{
+    "name": "药水酿造机",
+    "icon": "industrialforegoing:potion_brewer",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 9,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "自动化原版酿造设备。$(br2)输入$(6)能量$()时，将使用投放的原料酿造药水。$(br)若内部$(6)储水罐$()有存水，空玻璃瓶将被自动灌装且水源不会消耗。$(br2)需在绿色过滤器配置目标药水方可输出成品。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:potion_brewer"
+        }
+    ]
+}

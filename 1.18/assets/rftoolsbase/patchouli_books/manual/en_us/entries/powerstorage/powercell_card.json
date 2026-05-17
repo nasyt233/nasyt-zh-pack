@@ -1,0 +1,16 @@
+{
+    "name": "能量单元卡片",
+    "icon": "rftoolspower:powercell_card",
+    "category": "rftoolsbase:category_rftoolspower_powerstorage",
+    "sortnum": 30,
+    "pages": [
+        {
+            "type": "text",
+            "text": "此卡片用于将$(l:rftoolspower:powerstorage/dimensionalcell)维度单元$()链接在一起。制作时，它将是$(thing)未链接$()的。将其插入能量单元以链接。如果单元当前未链接，这将创建一个新链接。如果最左侧插槽中已有卡片，则新卡片将被重新编程为相同链接。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:powercell_card"
+        }
+    ]
+}

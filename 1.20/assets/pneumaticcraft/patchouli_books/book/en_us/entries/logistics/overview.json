@@ -1,0 +1,25 @@
+{
+    "name": "物流系统概览",
+    "icon": "pneumaticcraft:logistics_configurator",
+    "category": "pneumaticcraft:logistics",
+    "advancement": "pneumaticcraft:root",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)的$(thing)物流系统/$提供了一种独特的物品与流体运输方案，并能自动补充容器与储罐库存。$(p)可通过$(l:logistics/frames)物流框架/$标记容器与储罐——这些可附加的小装置能控制物品与流体进出对应方块的规则。"
+        },
+        {
+            "type": "text",
+            "text": "随后使用配备$(l:tubes/logistics_module)物流模块/$的$(l:logistics/logistics_drone)物流无人机/$或$(l:tubes/pressure_tubes)压力管道/$连接这些容器。$(p)$(thing)物流系统/$的设计灵感主要源自$(l:https://wiki.factorio.com/Logistic_network)异星工厂/$，若您玩过该游戏，会对其概念感到熟悉。主要区别在于本模组通过$(l:logistics/frames)框架/$附加到现有容器/储罐，而非使用独立物流箱子。"
+        },
+        {
+            "type": "relations",
+            "entries": [
+                "pneumaticcraft:logistics/frames",
+                "pneumaticcraft:logistics/logistics_drone",
+                "pneumaticcraft:tubes/logistics_module"
+            ]
+        }
+    ]
+}

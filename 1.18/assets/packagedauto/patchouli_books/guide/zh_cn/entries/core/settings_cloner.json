@@ -1,0 +1,25 @@
+{
+  "name": "克隆机设置",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:settings_cloner",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)封包设定复制器/$可以复制并粘贴某些打包机器的设置。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:settings_cloner",
+      "link_recipe": true,
+      "title": "用法",
+      "text": "要使用$(item)封包设定复制器/$，请对受支持的机器执行$(thing)$(k:sneak) + $(k:use)/$以复制其设置。$(p)然后，你可以在同类型机器上执行$(thing)$(k:use)/$来粘贴设置。$(p)若要清除，请对空气或不受支持的方块执行$(thing)$(k:sneak) + $(k:use)/$。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packagedauto:settings_cloner",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

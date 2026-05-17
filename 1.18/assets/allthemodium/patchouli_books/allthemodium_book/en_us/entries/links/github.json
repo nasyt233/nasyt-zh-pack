@@ -1,0 +1,14 @@
+{
+    "name": "Github",
+    "icon": "allthemodium:unobtainium_block",
+    "category": "allthemodium:links",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "link",
+            "url": "https://github.com/AllTheMods",
+            "link_text": "Github Link",
+            "text": "在GitHub上，你可以查看当前问题和模组包更新。"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "欧洽塔",
+    "icon": "croptopia:horchata",
+    "category": "croptopia:drinks",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:horchata",
+            "text": "欧洽塔的配方。"
+        }
+    ]
+}

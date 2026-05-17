@@ -1,0 +1,23 @@
+{
+    "name": "船舶码头",
+    "icon": "littlelogistics:tug_dock",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "设有两种码头方块:驳船码头与拖船码头。驳船码头需与拖船码头共存方可运作。拖船码头顶部纹理必须与驳船码头对齐，形成连续的码头线。码头本身不传输物品，但会向拖船通报传输需求并令其等待。也可通过红石信号强制拖船等待。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "拖船码头",
+            "recipe": "littlelogistics:tug_dock",
+            "text": "拖船码头仅可向拖船装载物品(橙色/输出模式)，需在码头顶部放置漏斗进行装载。按住潜行键右击拖船码头可翻转码头朝向。驳船码头说明见下页 >>>"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "驳船码头",
+            "recipe": "littlelogistics:barge_dock",
+            "text": "驳船码头支持向驳船输出(橙色模式)与从驳船输入(蓝色模式)，按住潜行键右击切换模式。在驳船行进路径下方放置漏斗可提取资源。"
+        }
+    ]
+}

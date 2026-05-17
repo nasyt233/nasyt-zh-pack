@@ -1,0 +1,31 @@
+{
+    "name": "食用效果",
+    "icon": "sushigocrafting:avocado_slices",
+    "category": "sushigocrafting:getting_started",
+    "sortnum": 0,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "使用不同类型的食材制作寿司，将赋予不同效果以提升食物品质"
+        },
+        {
+            "type": "spotlight",
+            "item": "sushigocrafting:salmon_fillet",
+            "title": "细嚼慢咽",
+            "text": "拥有此药水效果时进食，有小概率不消耗食物。"
+        },
+        {
+            "type": "spotlight",
+            "item": "sushigocrafting:tuna_fillet",
+            "title": "品味提升",
+            "text": "拥有此药水效果时进食，将获得额外饱食度。"
+        },
+        {
+            "type": "spotlight",
+            "item": "sushigocrafting:shrimp",
+            "title": "稳健之手",
+            "text": "拥有此药水效果时使用砧板，可为食材增加额外重量值。"
+        }
+    ]
+}

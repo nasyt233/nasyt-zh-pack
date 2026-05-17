@@ -1,0 +1,20 @@
+{
+  "itemGroup.em_ev": "埃姆 埃夫",
+  "item.em_ev.alloying_factory": "合金工厂",
+  "item.em_ev.combining_factory": "融合工厂",
+  "item.em_ev.compressing_factory": "压缩工厂",
+  "item.em_ev.crushing_factory": "粉碎工厂",
+  "item.em_ev.enriching_factory": "富集工厂",
+  "item.em_ev.induction_cell": "输导元件",
+  "item.em_ev.induction_provider": "输导供应器",
+  "item.em_ev.infusing_factory": "灌注工厂",
+  "item.em_ev.injecting_factory": "压射工厂",
+  "item.em_ev.logistical_transporter": "物流管道",
+  "item.em_ev.mechanical_pipe": "机械管道",
+  "item.em_ev.pressurized_tube": "加压管道",
+  "item.em_ev.purifying_factory": "提纯工厂",
+  "item.em_ev.sawing_factory": "锯木工厂",
+  "item.em_ev.smelting_factory": "双联电炉",
+  "item.em_ev.thermodynamic_conductor": "热导线缆",
+  "item.em_ev.universal_cable": "通用线缆"
+}

@@ -1,0 +1,12 @@
+{
+    "name": "离心机",
+    "icon": "productivebees:centrifuge",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:centrifuge",
+            "text": "将资源蜂巢加工为资源与蜂蜜。可储存10桶液体并通过管道输出，毗邻流体存储方块时自动导出。动力离心机消耗FE能量提升处理速度，亦用于从蜂浆瓶中分离$(l:genetics/transferring)基因$(/l)物质。"
+        }
+    ]
+}

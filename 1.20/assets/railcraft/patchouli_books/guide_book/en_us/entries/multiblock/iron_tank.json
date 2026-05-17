@@ -1,0 +1,20 @@
+{
+    "name": "钢铁储罐",
+    "icon": "railcraft:white_iron_tank_valve",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "在杂酚油里游泳？在生物燃料中溺水？浑身沾满蜂蜜...呃，这话题就此打住。总之，我们为您准备了解决方案！$(br2)今天我们带来这些闪亮的新工业堡垒——铁储罐！您的天际线将焕然一新！$(br2)共有四种规格:3×3、5×5、7×7和9×9。此外，高度可定制为4格至8格！建造这种奇迹设备时，需先用铁储罐墙壁方块搭建出所需尺寸的框架。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "铁储罐",
+            "multiblock_id": "railcraft:iron_tank"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "接着用墙壁方块、仪表方块或阀门方块的任意组合填充顶部、底部及侧面。$(br2)但等等，还有更多功能！您还可以堆叠储罐！只需在储罐接触面的中心位置放置几个阀门方块即可！"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "机械泥土",
+    "icon": "industrialforegoing:mechanical_dirt",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 1,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "灌注未知科技的方块，满足条件时可高速生成$(6)生物$()。$(br2)首要条件:每次操作需消耗$(6)1000$()RF及$(6)20mb$()$(6)肉汁$()；其次需符合普通生物生成条件(即光照等级不高于$(6)7$()且区块已加载)$(br2)"
+        },
+        {
+            "type": "text",
+            "text": "当某方块获得$(6)能量$()或$(6)肉汁$()供给时，将自动均分至所有相连方块。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/mechanical_dirt"
+        }
+    ]
+}

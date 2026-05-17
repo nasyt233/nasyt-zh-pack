@@ -1,0 +1,32 @@
+{
+    "name": "解构模块",
+    "icon": "mffs:disintegration_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:disintegration_module",
+            "link_recipe": true,
+            "text": "$(5)解构模块$()置于$(l:mffs:machines/projector)力场发射器$()时，可清除力场范围内的障碍方块。被破坏的方块会掉落为可拾取物品。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:disintegration_module",
+            "text": "$(5)解构模块$()合成配方"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "使用说明",
+            "text": "此模块兼容所有发射器模式，可抵消$(l:mffs:projector_modules/stabilization_module)$(5)力场稳定模块$()效果。添加$(l:mffs:upgrade_modules/speed_module)$(5)速度模块$()可同时解构多个方块，配合$(l:mffs:projector_modules/collection_module)$(5)收集模块$()可自动拾取掉落物。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/disintegration_module.png"
+            ],
+            "border": true,
+            "title": "投影效果",
+            "text": "力场发射器通过$(5)解构模块$()摧毁墙面的过程。"
+        }
+    ]
+}

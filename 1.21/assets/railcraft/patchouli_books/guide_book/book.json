@@ -1,0 +1,7 @@
+{
+    "name": "铁路工艺:重生手册",
+    "landing_text": "这是一本包含铁路工艺:重生建议的书。$(br2)当前处于测试阶段，新分类即将推出。",
+    "version": 1,
+    "creative_tab": "railcraft:main_tab",
+    "use_resource_pack": true
+}

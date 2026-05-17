@@ -1,0 +1,25 @@
+{
+    "name": "容量符文",
+    "icon": "bloodmagic:altarcapacityrune",
+    "category": "bloodmagic:altar/blood_rune",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)容量符文$() 以加法方式增加 $(l:bloodmagic:altar/blood_altar)血祭坛$(/l) 的容量，每个符文增加+20%。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_capacity"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:blood_rune_capacity_2",
+            "text": "使用一些从 $(l:bloodmagic:dungeons/endless_realm)恶魔领域$() 掠夺的 $(item)下界合金碎片$() 和 $(item)精密地狱锻造部件$()，你可以将 $(item)容量符文$() 的效能翻倍，每个符文以加法方式增加 $(l:bloodmagic:altar/blood_altar)血祭坛$(/l) 的容量+40%。"
+        },
+        {
+            "type": "bloodmagic:crafting_arc",
+            "recipe": "bloodmagic:arc/reversion/capacity",
+            "text": "如果你改变主意，可以在炼金反应室中撤销配方。"
+        }
+    ]
+}

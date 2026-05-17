@@ -1,0 +1,30 @@
+{
+    "name": "路灯",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:lamp_post",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/lamp.png"
+            ],
+            "text": "带蝴蝶结装饰的路灯！"
+        },
+        {
+            "type": "spotlight",
+            "title": "路灯",
+            "item": "merrymaking:lamp_post",
+            "text": "路灯方块叠加时会向上延伸，并具有装饰性方向。$(br)对路灯顶部使用火把可使其发光。$(br2)空手点击可移除火把以'关闭'路灯。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "灯柱装饰",
+            "text": "当路灯高度达3格时，可在细杆部位使用蝴蝶结或任意花环进行装饰。$(br2)空手点击灯柱可移除装饰物。"
+        },
+        {
+            "type": "crafting",
+            "title": "路灯",
+            "recipe": "merrymaking:lamp_post"
+        }
+    ]
+}

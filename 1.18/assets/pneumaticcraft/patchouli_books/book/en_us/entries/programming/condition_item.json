@@ -1,0 +1,27 @@
+{
+    "name": "条件:物品过滤器组件",
+    "icon": "pneumaticcraft:textures/progwidgets/condition_item.png",
+    "category": "pneumaticcraft:widget_cond",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这是一个 $(l:programming/conditions)条件/$ 组件。$(p)$(thing)条件:物品过滤器/$ 组件允许您比较 $(l:programming/item_filter)物品过滤器/$。这在您将物品过滤器与 $(l:programming/variables)变量/$ 一起使用时特别有用。$(p)该组件检查连接在顶行右侧的单个 $(l:programming/item_filter)物品过滤器/$ 组件中的物品，并检查该物品是否匹配第二行 $(thing)物品过滤器/$ 指定的过滤器。"
+        },
+        {
+            "type": "text",
+            "text": "通常，使用右侧进行白名单(意思是物品应匹配此过滤器)，左侧进行黑名单(表示该物品 $(italic)不应/$ 匹配此过滤器)。如果匹配，则条件评估为 $(thing)真/$。否则，条件评估为 $(thing)假/$。"
+        },
+        {
+            "type": "text",
+            "text": "您可以添加多个物品进行检查。通过在右侧连接多个第二行 $(l:programming/item_filter)物品过滤器/$，条件仅在 $(italic)所有/$ 物品匹配过滤器时才评估为 $(thing)真/$。放置在左侧的 $(l:programming/item_filter)物品过滤器/$ 必须 $(italic)不/$ 匹配过滤器，条件才能评估为 $(thing)真/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/condition_item.png"
+            ],
+            "text": "$(italic)条件:物品过滤器组件/$"
+        }
+    ]
+}

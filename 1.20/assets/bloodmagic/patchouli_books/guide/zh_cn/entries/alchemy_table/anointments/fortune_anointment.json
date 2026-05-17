@@ -1,0 +1,37 @@
+{
+  "name": "福尔图娜精华",
+  "icon": "bloodmagic:fortune_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "福尔图娜精华",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment",
+      "text": "提高部分已采集方块的产出。还可与时运附魔叠加。$(br2)适用物品：工具、剑、炸药。$(br2)效果：福运 I（256 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "福尔图娜精华 L",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_l",
+      "text": "这种升级版的涂覆强化持续时间会延长四倍。$(br2)赋予：福运 I（1024 格）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "福尔图娜精华 II",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_2",
+      "text": "这种升级版的涂覆强化可提高产量。$(br2)效果：幸运 II（256 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "福尔图娜精华 XL",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_xl",
+      "text": "这个升级版的涂覆强化持续时间延长了十六倍。$(br2)赋予：福运 I（4096 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "福尔图娜精华 III",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_3",
+      "text": "这种涂覆强化的升级版本会提高产量。$(br2)应用：福运 III（256 个方块）"
+    }
+  ]
+}

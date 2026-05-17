@@ -1,0 +1,25 @@
+{
+    "name": "发光树叶",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:wreaths",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "发光树叶",
+            "item": "merrymaking:spruce_leaves_lights_large_white",
+            "text": "为你的冬季树木和灌木增添节日光辉。在工作台中，云杉树叶可与灯饰合成发光树叶。$(br2)制作大型发光树叶需使用经典基础灯饰，常规尺寸则使用树灯饰。"
+        },
+        {
+            "type": "crafting",
+            "title": "发光树叶",
+            "recipe": "merrymaking:leaves_large_multi_lights",
+            "recipe2": "merrymaking:leaves_white_lights"
+        },
+        {
+            "type": "crafting",
+            "title": "发光树叶",
+            "recipe": "merrymaking:leaves_large_white_lights",
+            "recipe2": "merrymaking:leaves_multi_lights"
+        }
+    ]
+}

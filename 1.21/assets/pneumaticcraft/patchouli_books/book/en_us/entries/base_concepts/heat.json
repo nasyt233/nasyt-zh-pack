@@ -1,0 +1,30 @@
+{
+    "name": "热量系统",
+    "icon": "minecraft:blaze_powder",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)新增了$(thing)热量/$传递机制。其区块间传播方式模拟现实热传导原理，与$(l:base_concepts/pressure)压力扩散/$存在相似性:$(li)热量由高温物体向低温物体传递$(li)仅当相邻区块具备热传导属性时才会发生热传递(参见$(l:base_concepts/heat_sources)热源/$)"
+        },
+        {
+            "type": "text",
+            "text": "$(li)温差越大，热传递速率越快$(li)不同物体具有不同$(thing)热阻/$:$(item)火把/$与$(item)空气/$热阻较高，而$(l:base_concepts/basic_materials#compressed_iron_block)压缩铁块/$热阻极低。$(thing)热阻/$决定物体间热量传递速率"
+        },
+        {
+            "type": "text",
+            "text": "$(li)不同物体具有不同$(thing)热容/$。热容越高，同等热量输入时温升越慢；同理，热量流失时温降也越缓。换言之，提升高热容方块的$(thing)温度/$需更多$(thing)热量/$，但其散热时温度下降也更缓慢"
+        },
+        {
+            "type": "text",
+            "title": "隔热措施",
+            "anchor": "insulation",
+            "text": "机器暴露在空气中将损失热量；这在拥有大量暴露面的$(l:manufacturing/refinery)精炼厂/$尤为明显，但任何导热区块(包括$(l:base_concepts/basic_materials#compressed_iron_block)压缩铁块/$)均存在此现象。$(p)为避免热损耗，需确保所有表面不与空气区块接触——任何非导热方块均可满足要求。$(item)活板门/$与$(item)台阶/$等非完整方块同样有效"
+        },
+        {
+            "type": "text",
+            "title": "热源系统",
+            "text": "$(pncr)中部分机器运行时$(l:base_concepts/heat_sources)需要散热/$，另一些则需吸收热量运行。$(p)因此您需掌握调控这些机器温度的方法..."
+        }
+    ]
+}

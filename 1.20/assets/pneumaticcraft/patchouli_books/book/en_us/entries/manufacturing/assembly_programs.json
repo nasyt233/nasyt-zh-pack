@@ -1,0 +1,18 @@
+{
+    "name": "组装程序",
+    "icon": "pneumaticcraft:assembly_program_laser",
+    "category": "pneumaticcraft:manufacturing",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)组装程序/$必须插入到$(l:manufacturing/assembly_system)组装控制器/$中，以告诉它需要执行哪种操作。它们无法制作，而必须通过交易获得；要么从$(thing)机械村民/$那里，要么通过$(l:tools/amadron_tablet)阿玛德隆平板/$。"
+        },
+        {
+            "type": "spotlight",
+            "title": "钻头和激光",
+            "item": "pneumaticcraft:assembly_program_drill_laser",
+            "text": "$(item)组装程序:钻头和激光/$有点特殊。它不处理钻头和激光的配方；相反，它为涉及钻$(italic)和/$激光步骤的两步配方提供单一程序方法，例如$(l:tubes/pressure_tubes#advanced)高级压力管/$。"
+        }
+    ]
+}

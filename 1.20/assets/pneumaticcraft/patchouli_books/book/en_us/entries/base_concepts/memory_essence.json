@@ -1,0 +1,16 @@
+{
+    "name": "记忆精华",
+    "icon": "pneumaticcraft:memory_essence_bucket",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)记忆精华/$是以液态形式承载玩家记忆与经验的流体。可将其提取储存用于原版附魔或特定$(pncr)合成工序。$(p)获取$(item)记忆精华/$有两种方式:$(li)1. 使用$(l:tools/memory_stick)记忆棒/$$(li)2. 使用$(l:machines/aerial_interface)空中接口/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:memory_essence_bucket",
+            "text": "$(italic)你身经百战了吗/$"
+        }
+    ]
+}

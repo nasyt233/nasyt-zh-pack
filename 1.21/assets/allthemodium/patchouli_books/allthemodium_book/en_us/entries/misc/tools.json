@@ -1,0 +1,12 @@
+{
+    "name": "全钼矿工具",
+    "icon": "allthemodium:allthemodium_pickaxe",
+    "category": "allthemodium:misc",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "text",
+            "text": "全钼矿包含几种内置工具，所有工具都是不可破坏的。"
+        }
+    ]
+}

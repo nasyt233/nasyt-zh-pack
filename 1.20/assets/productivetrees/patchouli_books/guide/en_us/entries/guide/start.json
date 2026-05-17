@@ -1,0 +1,27 @@
+{
+    "name": "入门指南",
+    "icon": "minecraft:writable_book",
+    "category": "productivetrees:guide",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "flag": "mod:productivebees",
+            "text": "将两棵树木置于蜂群附近即可获得收益。$(br)蜂箱可模拟运作，每级范围升级增加2格工作区域，基础范围为4格。$(br2)请注意本模组处于测试阶段，功能尚未完善。$(br)树木生长特性(成树形态)正在开发中。"
+        },
+        {
+            "type": "patchouli:text",
+            "flag": "!mod:productivebees",
+            "text": "将两棵树木置于蜂群附近即可获得收益。$(br)也可收集树叶通过花粉筛分器提取花粉。对树叶使用花粉球授粉可获得新树种。$(br2)请注意本模组处于测试阶段，功能尚未完善。$(br1)树木生长特性(成树形态)正在开发中。"
+        },
+        {
+            "type": "patchouli:text",
+            "flag": "!mod:productivebees",
+            "text": "若使用蜜蜂授粉，需确保目标杂交树木的树叶位于蜂巢4格范围内，且蜜蜂附近有花朵。蜜蜂每次从花朵返回蜂巢时，会尝试对附近树叶进行授粉。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:spyglass",
+            "text": "可使用望远镜更清晰地观察已授粉的树叶。"
+        }
+    ]
+}

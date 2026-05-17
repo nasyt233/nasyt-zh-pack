@@ -1,0 +1,6 @@
+{
+  "name": "仪式列表",
+  "description": "当你拥有 III 级 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 时，一些较为简单的 $(thing)仪式$() 就会向你开放；而更高级的仪式则需要 $(dusk)黄昏符文$()，也就是说需要 IV 级祭坛。$(br2)使用 $(item)仪式推测杖$() 来组装仪式，用 $(item)激活水晶$() 来激活它们，再用 $(item)仪式调整器$() 进行微调。别忘了让你的 $(thing)灵魂网络$() 始终保持充盈！",
+  "icon": "bloodmagic:masterritualstone",
+  "parent": "bloodmagic:rituals"
+}

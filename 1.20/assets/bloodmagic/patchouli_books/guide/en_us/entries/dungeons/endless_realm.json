@@ -1,0 +1,51 @@
+{
+    "name": "无尽之境",
+    "icon": "bloodmagic:special_dungeon_seal",
+    "category": "bloodmagic:dungeons",
+    "extra_recipe_mappings": {
+        "bloodmagic:special_dungeon_seal": 0,
+        "bloodmagic:hellforgedparts": 3
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "如同其小型版本——$(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)隐秘之境边缘$()仪式，通过$(l:bloodmagic:rituals/ritual_list/ritual_standard_dungeon)无尽之境通路$()仪式可进入真正的$(thing)恶魔领域$()。你将再次面对$(thing)逆转之柱$()。与$(thing)前厅$()类似，此处可发现粗心恶魔(或倒霉血法师)遗留的普通战利品箱、若干门户通道，以及"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "用于返程的另一根逆转之柱。$(br2)此地牢房间中的敌人远比前厅凶险，战利品亦更为丰厚。务必留意所有$(thing)空间诡异$()，以及稀有$(l:bloodmagic:dungeons/keys)钥匙$()(如$(item)工头钥匙$())。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "空间诡异会通过聊天消息宣布自己——如果你看到这些消息之一，意味着你所在的房间有一个非常特殊的锁。目前，它要么是通往$(thing)矿井$()的入口，要么是通往一个包含$(thing)工头的钥匙$()的小房间的入口，后者可以用$(thing)铁钥匙$()打开。矿井入口总是会在钥匙之前生成，因此可能需要一些回溯。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/dungeon/mine_key.png"
+            ],
+            "title": "工头的钥匙",
+            "border": true,
+            "text": "这扇门可以用铁钥匙打开，门后隐藏着工头的钥匙。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/dungeon/mine_entrance.png"
+            ],
+            "title": "矿井入口",
+            "border": true,
+            "text": "这扇门只能用工头的钥匙打开。你可能需要回溯！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "工头的钥匙将允许进入$(thing)矿井$()，这是在难度和奖励上的另一个提升。除了$(l:bloodmagic:dungeons/demonite)恶魔矿石$()，这对于高级$(l:bloodmagic:alchemy_table/potions)药水制作$()和$(l:bloodmagic:altar/blood_altar)五级血祭坛$()及其伴随的$(l:bloodmagic:altar/soul_network)灵魂网络球$()至关重要外，你还会发现大量更普通的战利品、附魔武器和工具、涂油、药水等。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:hellforgedparts",
+            "title": "复杂的地狱锻造部件",
+            "text": "探索足够多，你可能会幸运地找到$(item)复杂的地狱锻造部件$()，它可以用来将你现有的$(item)符文$()的力量加倍。这就像在一个地方拥有两个$(blood)血祭坛$()！"
+        }
+    ]
+}

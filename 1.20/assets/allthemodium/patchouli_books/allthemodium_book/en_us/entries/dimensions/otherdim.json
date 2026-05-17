@@ -1,0 +1,12 @@
+{
+    "name": "异界",
+    "icon": "allthemodium:other_vibranium_ore",
+    "category": "allthemodium:dimensions",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "text",
+            "text": "异界是一个非常敌对的维度。要传送到该维度，在下界使用$(l:dimensions/teleport_pad)传送垫$(/c)。关于这个地方知之甚少，但它似乎是猪灵来源之地，在任何地表有树木覆盖的生物群系中都有巨大的地下城市，以及充满怪物和战利品的地牢和古老金字塔。"
+        }
+    ]
+}

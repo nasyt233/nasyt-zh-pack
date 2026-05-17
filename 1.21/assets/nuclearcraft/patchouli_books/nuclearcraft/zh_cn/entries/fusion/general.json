@@ -1,0 +1,164 @@
+{
+  "name": "基本信息",
+  "icon": "nuclearcraft:fusion_core",
+  "category": "nuclearcraft:fusion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "$(thing)聚变反应堆$()通过将粒子聚合在一起产生相当可观的能量。它还可以将冷却液煮沸，而冷却液必须持续供应，以冷却反应堆功能方块。"
+    },
+    {
+      "anchor": "reactor_design",
+      "type": "text",
+      "text": "更大的反应堆中的等离子可以达到更高的温度。而且反应室越大，就能容纳更多燃油并产生更多能量。"
+    },
+    {
+      "anchor": "casing",
+      "type": "blocks/2",
+      "header": "反应堆外壳",
+      "block1": "nuclearcraft:fusion_reactor_casing",
+      "block2": "nuclearcraft:fusion_reactor_casing_glass",
+      "text": "用于在 $(item)聚变核心$() 周围建造环形结构（反应室）的反应堆外壳方块。"
+    },
+    {
+      "anchor": "toroidal_section",
+      "header": "环面截面",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "C": "nuclearcraft:fusion_reactor_casing",
+          "G": "nuclearcraft:fusion_reactor_casing_glass"
+        },
+        "pattern": [
+          [
+            "   ",
+            "C G",
+            "   "
+          ],
+          [
+            "C G",
+            " 0 ",
+            "C G"
+          ],
+          [
+            "   ",
+            "C G",
+            "   "
+          ]
+        ],
+        "symmetrical": true,
+        "visualize": false
+      },
+      "text": "你可以使用任意外壳方块，或将它们组合起来建造环形截面。该截面的中心必须留空。"
+    },
+    {
+      "anchor": "controller",
+      "type": "blocks/1",
+      "header": "反应堆核心",
+      "block": "nuclearcraft:fusion_core",
+      "text": "没有控制器，反应堆多方块结构将无法成型。它的 GUI 会显示反应堆的信息，例如相关组件统计数据的平均值。"
+    },
+    {
+      "anchor": "connector",
+      "type": "blocks/1",
+      "header": "聚变连接器",
+      "block": "nuclearcraft:fusion_reactor_connector",
+      "text": "$(item)聚变连接器$()用于连接聚变核心和环形反应室。它们会传输燃料、冷却液和能量。"
+    },
+    {
+      "anchor": "function_blocks",
+      "type": "patchouli:text",
+      "header": "功能性方块",
+      "text": "$(thing)聚变反应仓$()需要两种功能方块：电磁铁和 RF 增幅器。这些方块运行时需要消耗一些能量，并且需要冷却液来降温。它们必须放置在环形反应仓结构的角落。"
+    },
+    {
+      "anchor": "electormagnets",
+      "type": "blocks/2",
+      "header": "电磁铁",
+      "block1": "nuclearcraft:basic_electromagnet,nuclearcraft:bscco_electromagnet,nuclearcraft:magnesium_diboride_electromagnet,nuclearcraft:niobium_tin_electromagnet,nuclearcraft:niobium_titanium_electromagnet",
+      "block2": "nuclearcraft:basic_electromagnet_slope,nuclearcraft:bscco_electromagnet_slope,nuclearcraft:magnesium_diboride_electromagnet_slope,nuclearcraft:niobium_tin_electromagnet_slope,nuclearcraft:niobium_titanium_electromagnet_slope",
+      "text": "$(item)电磁铁$()用于维持反应室中的等离子。更大的电磁场意味着更好的等离子稳定性和截面面积。这也意味着更少的等离子热量损失。"
+    },
+    {
+      "anchor": "rf_amplifiers",
+      "type": "blocks/1",
+      "header": "RF增幅器",
+      "block": "nuclearcraft:basic_rf_amplifier,nuclearcraft:bscco_rf_amplifier,nuclearcraft:magnesium_diboride_rf_amplifier,nuclearcraft:niobium_tin_rf_amplifier,nuclearcraft:niobium_titanium_rf_amplifier",
+      "text": "$(item)RF增幅器$()用于通过射频波（如微波）提高等离子体的能量。换句话说，就是给等离子体加热。"
+    },
+    {
+      "anchor": "simple_reactor",
+      "header": "简易反应堆",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "W": "nuclearcraft:fusion_reactor_casing",
+          "G": "nuclearcraft:fusion_reactor_casing_glass",
+          "C": "nuclearcraft:fusion_core",
+          "N": "nuclearcraft:fusion_reactor_connector",
+          "E": "nuclearcraft:basic_electromagnet",
+          "M": "nuclearcraft:basic_rf_amplifier",
+          "P": "nuclearcraft:fusion_reactor_core_proxy"
+        },
+        "pattern": [
+          [
+            "           ",
+            " GGGGGGGGG ",
+            " GEEEEEEEG ",
+            " GE     EG ",
+            " GE PPP EG ",
+            " GE PPP EG ",
+            " GE PPP EG ",
+            " GE     EG ",
+            " GEEEEEEEG ",
+            " GGGGGGGGG ",
+            "           "
+          ],
+          [
+            " GGGGGGGGG ",
+            "G         G",
+            "G WWWWWWW G",
+            "G W  N  W G",
+            "G W PPP W G",
+            "G WNPPPNW G",
+            "G W PPP W G",
+            "G W  N  W G",
+            "G WWWWWWW G",
+            "G         G",
+            " GGGGGGGGG "
+          ],
+          [
+            " MMMMMMMMM ",
+            "MGGGGGGGGGM",
+            "MG       GM",
+            "MG       GM",
+            "MG  PPP  GM",
+            "MG  PCP  GM",
+            "MG  PPP  GM",
+            "MG       GM",
+            "MG       GM",
+            "MGGGGGGGGGM",
+            " MMMMMMMMM "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "symmetrical": true
+      },
+      "text": "这是一个简单的反应堆设计。很适合从低温反应开始。"
+    }
+  ]
+}

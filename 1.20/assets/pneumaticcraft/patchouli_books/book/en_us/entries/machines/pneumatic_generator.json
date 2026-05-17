@@ -1,0 +1,27 @@
+{
+    "name": "气动发电机",
+    "icon": "pneumaticcraft:pneumatic_generator",
+    "category": "pneumaticcraft:machines",
+    "flag": "pneumaticcraft:pneumaticGeneratorEnabled",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "气动发电机可将$(l:base_concepts/pressure)压缩空气/$转化为$(thing)工业时代2 EU/$。作为二级机械，其最低工作气压为15巴。默认效率40%，可通过$(ttcolor)$(t:参见'I:pneumaticGeneratorEfficiency')配置文件调整/$。$(p)未安装$(l:base_concepts/upgrades#speed)速度升级/$时输出32 EU/游戏刻；安装一级升级后输出128 EU/游戏刻；两级升级后输出512 EU/游戏刻。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:pneumatic_generator",
+            "text": "空气消耗量(毫升/游戏刻)计算公式:$(p)$(formula)输出速率 / E * 400/$$(p)其中$(formula)E/$为效率百分比。例如默认效率40%、输出32EU/游戏刻时:空气消耗量 = $(formula)32 / 40 * 400 = 320毫升/游戏刻/$。"
+        },
+        {
+            "type": "text",
+            "text": "影响效率的关键因素是发电机的$(l:base_concepts/heat)温度/$。必须对发电机进行$(thing)冷却/$，否则效率将随温度上升而下降，直至完全停止产气。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成气动发电机",
+            "recipe": "pneumaticcraft:pneumatic_generator"
+        }
+    ]
+}

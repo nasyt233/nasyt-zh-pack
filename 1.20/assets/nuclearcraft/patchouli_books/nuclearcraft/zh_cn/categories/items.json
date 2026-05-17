@@ -1,0 +1,6 @@
+{
+  "name": "物品",
+  "description": "$(l)这一行当的工具。",
+  "icon": "nuclearcraft:geiger_counter",
+  "sortnum": 1
+}

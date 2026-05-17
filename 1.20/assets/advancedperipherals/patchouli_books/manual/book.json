@@ -1,0 +1,9 @@
+{
+    "name": "高级外设",
+    "landing_text": "本手册提供了关于本模组添加的所有外设的基本信息。$(p)更多信息请参见 $(9)$(l:https://docs.advanced-peripherals.de/)官方文档$(/l)$()。",
+    "book_texture": "patchouli:textures/gui/book_blue.png",
+    "model": "advancedperipherals:book",
+    "creative_tab": "advancedperipheralstab",
+    "version": 1,
+    "use_resource_pack": true
+}

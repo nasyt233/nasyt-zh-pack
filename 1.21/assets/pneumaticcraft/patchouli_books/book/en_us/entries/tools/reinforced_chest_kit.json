@@ -1,0 +1,17 @@
+{
+    "name": "强化箱子升级套件",
+    "icon": "pneumaticcraft:reinforced_chest_kit",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)强化箱子升级套件/$ 是一个便利工具，让你可以将任何木箱就地升级为 $(l:machines/reinforced_chest)强化箱子/$，保留箱子中的物品。只需 $(thing)潜行+右键单击/$ 升级套件对准任何木箱即可升级。$(p)注意:你会将使用升级套件的 $(item)木箱/$ 作为物品掉落收回。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作强化箱子升级套件。$(p)注意:强化箱子必须完全空置。",
+            "recipe": "pneumaticcraft:reinforced_chest_kit"
+        }
+    ]
+}

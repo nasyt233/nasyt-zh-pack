@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": [ 15, 9999 ],
+    "description": "支持1.19~1.21版本\n本材质包由 NAS油条 整合+汉化 制作"
+  }
+}

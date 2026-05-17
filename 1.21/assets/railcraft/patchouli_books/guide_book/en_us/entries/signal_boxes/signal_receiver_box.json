@@ -1,0 +1,11 @@
+{
+    "name": "信号接收箱",
+    "icon": "railcraft:signal_receiver_box",
+    "category": "railcraft:signal_boxes",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此箱子可与任意控制器配对。配对后可通过操作界面选择触发红石电流的信号特征。若毗邻信号控制箱放置，亦会将信号特征传输至控制箱。"
+        }
+    ]
+}

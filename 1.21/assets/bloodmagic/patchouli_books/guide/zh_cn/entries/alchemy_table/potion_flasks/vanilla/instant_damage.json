@@ -1,0 +1,29 @@
+{
+  "name": "瞬间伤害",
+  "icon": "minecraft:iron_sword",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)瞬间伤害$()每级会对目标造成 6 点$(thing)魔法伤害$()。如果目标是$(thing)亡灵$()，则会改为每级恢复 6 点生命值。$(br2)它可由$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/instant_health)瞬间治疗$()或$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/poison)毒药$()药水制成。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "来自生命值的伤害",
+      "a.recipe": "bloodmagic:flask/health_to_harm",
+      "b.heading": "来自中毒的伤害",
+      "b.recipe": "bloodmagic:flask/poison_to_harm",
+      "c.heading": "瞬间伤害 II",
+      "c.recipe": "bloodmagic:flask/potency_harm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "加入 $(l:bloodmagic:alchemy_table/potions#average_potions)标准催化剂$() 还能进一步增强你的药水效果。"
+    },
+    {
+      "type": "bloodmagic:crafting_flask",
+      "heading": "瞬间伤害 III",
+      "recipe": "bloodmagic:flask/potency_average_harm"
+    }
+  ]
+}

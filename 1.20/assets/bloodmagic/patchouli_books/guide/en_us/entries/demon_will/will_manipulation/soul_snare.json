@@ -1,0 +1,27 @@
+{
+    "name": "初识意志",
+    "icon": "bloodmagic:soulsnare",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Soul Snare",
+            "recipe": "bloodmagic:altar/soul_snare",
+            "text": "$(item)灵魂陷阱$()是开启$(blood)血魔法$()中$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()体系的钥匙。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "使用$(item)陷阱$()十分简单:制作大量陷阱投掷至$(thing)敌对生物$()身上，当白色粒子效果环绕目标时即可击杀。目标死亡时将掉落$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()。需注意，抢夺附魔可增加$(raw)意志$()掉落量。收集足够数量后，便可制作$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活体剑$()与$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔洛斯宝石$()——它们将大幅提升$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()收集效率。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/demon_will/snare_particles.png"
+            ],
+            "title": "骷髅陷阱",
+            "border": true,
+            "text": "被陷阱击中的骷髅周身浮现白色粒子效果。"
+        }
+    ]
+}

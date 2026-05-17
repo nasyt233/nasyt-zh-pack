@@ -1,0 +1,17 @@
+{
+    "name": "飞马座DHD",
+    "icon": "sgjourney:pegasus_dhd",
+    "sortnum": 5,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "飞马座DHD",
+            "type": "patchouli:crafting",
+            "recipe": "sgjourney:pegasus_dhd"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "飞马座DHD可使用高级水晶，但无法使用普通水晶。"
+        }
+    ]
+}

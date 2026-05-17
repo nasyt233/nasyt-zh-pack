@@ -1,0 +1,25 @@
+{
+  "name": "转位符文",
+  "icon": "bloodmagic:dislocationrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)转位符文$()可使祭坛与外部储罐之间泵送 $(blood)生命源质$() 时进出祭坛的流速按乘算提高 +20%"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_displacement"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_displacement_2",
+      "text": "有了从 $(l:bloodmagic:dungeons/endless_realm)恶魔领域$() 掠夺来的 $(item)下界合金碎片$() 和 $(item)复杂狱锻部件$()，你就能将 $(item)转位符文$() 的力量翻倍，使流速按乘算方式每个符文额外提高 40%。"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/displacement",
+      "text": "如果你改变主意了，你可以在 ARC 中撤销该配方。"
+    }
+  ]
+}

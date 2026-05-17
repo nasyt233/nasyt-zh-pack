@@ -1,0 +1,456 @@
+{
+  "name": "更新日志",
+  "icon": "minecraft:map",
+  "category": "bloodmagic:utility",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "截至目前所有 $(6)血魔法$() 的更新日志，按从新到旧排序。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.7",
+      "text": "已修复：$(li)最近对$(l:bloodmagic:alchemy_array/sigil/holding)集合印记$()逻辑的更改导致其有时会变成其所持有的印记之一。现在，$(thing)集合印记$()在持有$(thing)印记方面表现更佳，尤其是$(l:bloodmagic:alchemy_array/sigil/lava)熔岩印记$()和$(l:bloodmagic:alchemy_array/sigil/water)水之印记$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.6",
+      "text": "新增：$(li)$(l:alchemy_array/living_equipment/living_tomes)强化手册$()若持有相同的升级或降级效果，现在可在合成网格中合并，以将其点数相加。$(li)$(l:bloodmagic:utility/commands)命令$()用于操控玩家的$(l:bloodmagic:altar/soul_network)灵魂网络$()。$(li2)目前使用“bloodmagic network <username> <add/query/reset/set> [amount]”来读取或写入玩家的LP。$(li2)$(thing)Add$()用于添加指定数量，$(thing)Query$()返回当前数值，$(thing)Reset$()将其设为0，$(thing)Set$()将其设为指定数量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)ARC$()的输入储罐现在可通过将$(thing)桶$()或其他流体容器放入输入桶槽来排空。它还会尽可能多地转移流体，而非每次仅转移一桶。$(li)ARC储罐现在可直接在世界中交互。操作顺序为：填充输入储罐 > 排空输出储罐 > 排空输入储罐 > 打开GUI。$(li)$(l:bloodmagic:alchemy_array/sigil/ice)冻湖印记$()现已可合成。$(li2)默认情况下，这是三级配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该配方使用浮冰、雪块、雪球和水制作$(item)霜之试剂$()，再配合一块灌输石板即可制作印记本身。$(li2)激活时效果等同于冰霜行者附魔。$(li)$(item)弱$()与$(item)饱和泰乌$()在搭建$(l:bloodmagic:utility/incense_altar)熏香祭坛$()时现在计入宁静度。$(li)$(item)蛙明灯的各种变种$()现在可替代$(item)荧石$()用于祭坛。$(li)bloodmagic-common.toml 中新增了所有印记LP消耗的配置选项。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增社区翻译！目前我们已部署简体中文（zh_CN），感谢Rain-Flying的贡献。如果你想为整合包贡献新语言或改进现有翻译，请加入我们的$(l:https://discord.gg/VtNrGrs)Discord$()！$(li)方块保护兼容性（如ftbchunks等）。$(l:bloodmagic:demon_will/demonic_items/explosive_charges)挖掘炸药$()、$(l:bloodmagic:rituals/ritual_list/ritual_magnetic)磁力仪式$()以及其他影响或修改方块的功能现在会尊重队伍和领地权限。服务器管理员们，欢呼吧！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为$(l:bloodmagic:alchemy_array/sigil/water)水之印记$()添加了支持水logged 的功能，并修复了水之印记与$(l:bloodmagic:alchemy_array/sigil/lava)熔岩印记$()在某些边界情况下会删除方块的问题"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修复：$(li)当$(thing)农业工艺$()未安装时，若$(l:bloodmagic:rituals/ritual_list/ritual_harvest)丰收之月$()仪式在其范围内检测到方块实体，会导致世界崩溃的问题。$(li2)如果你的世界已受此影响，请前往'forge-server.toml'并将'removeErroringBlockEntities'设为'true'。启动世界并确认其正常运行后，再将此项改回false。（详见.toml文件中的警告说明）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)飞行$()药水效果现在在玩家饮用$(item)牛奶$()（或以其他方式提前结束效果）时能正确清除。$(li)$(l:bloodmagic:rituals/ritual_list/ritual_crafting)铁砧律动$()此前未验证配方有效性便直接产出结果，现已加入配方检查，因此你现在确实需要提供正确的输入材料。$(li)$(l:bloodmagic:demon_will/item_routing/composite_item_filter)组合物品过滤器$()此前无法工作，现已修复。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)显然$(thing)Oculus$()会将_s视为“着色器”并自动从纹理图中移除此类条目。不幸的是，我们所有的$(steadfast)坚固$()变种方块名称均以_s结尾。因此我们已将其重命名为_steadfast。$(li)$(l:bloodmagic:altar/soul_network)血之魔力珠$()在出生点保护期间使用时不会损耗耐久。现在它会像其他献祭物品一样，先移除无敌状态再生效。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)改进了狱火锻炉的物品自动化交互。更多详情请$(l:bloodmagic:demon_will/will_manipulation/soul_forge)点击此处$()$(li)$(thing)MagiChem$()中完全生长的簇已被添加至 geode_harvestable 标签，从而开箱即用地兼容$(l:bloodmagic:rituals/ritual_list/ritual_geode)晶洞丰穰仪式$()，而无需额外的数据包。芽块早已包含在 forge:budding 标签中，而该标签本身已是 geode_acceleratable 的一部分。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)已为 forge:storage_blocks/hellforged 添加了对应的方块与物品标签，并将其归入 forge:storage_blocks 标签下$(li)修复了在看向实体时打开编辑 HUD 位置界面导致的崩溃问题$(li)$(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)柔软覆层$()不再清空$(item)潜影盒$()（或其他方块实体）中的内容"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:alchemy_array/sigil/teleposition)传送印记$()现在点击非$(l:bloodmagic:utility/teleposer)传输机$()方块时也能传送你。此外，当它位于$(l:bloodmagic:alchemy_array/sigil/holding)集持印记$()内部时，也会检查自身是否设置了目的地。$(li)$(l:bloodmagic:rituals/ritual_diviner)仪式推测杖$()和$(l:bloodmagic:rituals/ritual_tinkerer)工匠台$()现在即使在看向（非主仪式石）方块时也能进行切换。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增了一项检查，防止炼金矩阵复制物品$(li)bloodmagic:geode_harvestable 现在添加的是 forge:clusters 标签而非具体方块，这意味着$(l:bloodmagic:rituals/ritual_list/ritual_geode)晶洞丰穰仪式$()现在能真正与其配合使用$(li)该仪式现在使用了一个虚拟玩家，因此赛特斯石英现在会正常掉落，而不会因掉落生成时未传入实体而被清除"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.5",
+      "text": "$(li)“缺少配方序列化器”导致玩家无法加入服务器。现已找到并把它放回了它该在的位置"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.4",
+      "text": "系好安全带，这次可真够劲爆的……新增：$(li)一个新仪式！$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_geode)晶洞丰饶仪式$()会加快附近$(thing)芽生方块$()的生长，并自动收获它们的晶体，使其掉落在地上。$(li)更多$(thing)配置选项$()！$(li2)可调整献祭/自我牺牲每颗心提供的 LP"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li3)特定生物每颗心伤害提供的 LP 也可以更多或更少$(li3)特定生物也可以被加入 $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)苦难之井$() 的黑名单（如果你想允许手动献祭它们）$(li2)$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()的总升级点数现在也可以进行配置（标准版和进化版均可）$(li2)为新的 $(l:bloodmagic:rituals/ritual_list/ritual_geode)晶洞仪式$() 添加了配置选项$(li)在 1.21 中还会有更多这类内容"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:demon_will/item_routing/standard_item_filter)过滤器$()现在有了用于复制或清除其设置的配方$(li)$(l:bloodmagic:rituals/ritual_list/ritual_harvest)丰收之月$()现在支持更多内容了！$(li2)原版：竹子、海带、甘蔗、仙人掌和藤蔓（包括普通、扭曲和垂泪藤）$(li2)模组：$(l:https://github.com/AgriCraft/AgriCraft)农业工艺$()、$(l:https://github.com/BlakeBr0/MysticalAgriculture)神秘农业$()$(li)$(l:bloodmagic:rituals/ritual_list/ritual_green_grove)Green Grove$()仪式和$(l:bloodmagic:alchemy_array/sigil/grove)印记$()现在也支持$(thing)农业工艺$()（并且还能充当一种[非常不-]天然的除草剂！）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)改进了 JEI 中的配方，以更好地显示 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$()、$(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 和 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 的需求（带工具提示）$(li2)$(thing)炼金术桌$()会在工具提示中显示某个配方所需的 LP$(li2)$(thing)狱火锻炉$()会在工具提示中显示所需和消耗的 $(raw)意志$()$(li2)$(thing)血之祭坛$()会显示所需等级和 LP$(li2)它们都会在箭头下方显示“信息”，提示玩家将鼠标悬停查看"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)狱火锻炉$() 现在会在你的意志不足以合成配方时弹出一个小旗帜$(li)为 $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)沉灵之悔$() 仪式添加了一些错误信息，以涵盖一些常见问题$(li2)降级会因 $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)训练手镯$() 而被阻止，或因箱子中的关键物品/升级点数不足，或者未放置箱子而失败"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为 $(l:bloodmagic:utility/life_essence_bucket)生命源质桶$() 添加了发射器行为$(li2)现在你可以在 Minecraft 里搬运人了！$(li)$(l:bloodmagic:alchemy_table/anointments)受魔$() 现在可以在 $(thing)锻造台$() 中添加了，适用于双手武器以及其他无法按预期方式施加受魔的情况。$(li)重做了 $(l:bloodmagic:rituals/ritual_list/ritual_meteor)坠星标位$() 仪式中的 $(thing)AE2陨石$()，使其生成 $(thing)石英母岩方块$()（如果你运气够好，甚至还会生成无瑕的！）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为所有$(l:bloodmagic:dungeons/demon_stone)地牢装饰方块$()添加了配方，以及它们对应属性变体的配方。现在你也能利用这种凶悍的红色地牢美学了！$(li)添加了一些功能性地牢方块，包括$(l:bloodmagic:dungeons/dungeon_eye)地牢之眼$()、$(l:bloodmagic:dungeons/dungeon_emitter)地牢发射器$()、$(l:bloodmagic:dungeons/dungeon_alternator)地牢切换器$()以及$(l:bloodmagic:dungeons/spike_trap)碾压钉刺板$()。$(li)为路由节点添加了$(l:bloodmagic:demon_will/item_routing/upgrades)速度升级$()。现在你不仅能移动更多物品，还能让它们移动得更快！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为$(l:bloodmagic:utility/hydration)水化单元$()新增了更多用途，包括让铜变得更恶心，以及让混凝土粉末没那么“粉末”了。$(li)发射器现在可以投掷$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂投网$()$(li)$(l:bloodmagic:demon_will/demonic_items/sentient_tools)灵智工具$()现在新增了两个更高的等级，分别会在达到 2k 和 4k $(raw)意志$()时解锁，进一步提升它们的属性，使其与$(l:bloodmagic:demon_will/demonic_items/sentient_sword)灵智之剑$()保持一致。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修复：$(li)$(l:bloodmagic:dungeons/mimics)拟态方块$()在未被指定要拟态的方块时，现在也能正确渲染$(li)为 $(thing)转位柱顶$()添加了模型$(li)修复了 $(l:bloodmagic:dungeons/endless_realm)地牢仪式$() 与某些优化模组（如 Better Chunk Loading）之间的交互问题，该问题会导致地牢无法正常运作。$(li)修复了 $(l:bloodmagic:rituals/ritual_list/ritual_placer)填充机领域$() 的崩溃问题$(li)修复了 $(thing)血之祭坛$() 的复制漏洞"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:utility/lava_crystal)熔岩晶体$()在 $(l:bloodmagic:utility/alchemical_reaction_chamber)ARC$() 的熔炉模式中使用时不再失去绑定。$(li2)未绑定的 $(thing)熔岩晶体$() 也不再是 $(thing)ARC$() 的免费燃料来源了。抱歉！$(li2)此外，物品在 $(thing)ARC$() 中使用时也不会出现负耐久了。$(li)当比较器测量你的灵魂网络填充量时，其红石信号强度也不再会 > 15。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)修复了在某些 WALIA/TOP 风格模组下，将比较器放在$(thing)血之祭坛$()旁边或看向其时导致的崩溃。$(li)$(l:bloodmagic:alchemy_array/sigil/suppression)抑液印记$()不再会让$(thing)幽冥方块$()到处残留$(li2)此前这会导致崩溃，并可能造成世界损坏$(li2)可使用“setblock”将所有残留的幽冥方块变为空气方块来修复$(li)dummmmmmy 模组中的假人默认已被加入黑名单，献祭时提供 0 LP。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)修复了在安装 $(thing)饰品$() 时，穿戴 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 死亡导致刷屏日志/崩溃的问题$(li)$(thing)增强符文$() 现在可以被正确地开采了。$(li)修复了激活内含未绑定焦点的 $(l:bloodmagic:utility/teleposer)传输机$() 时发生的崩溃。$(li)$(thing)ARC$() 现在在使用有耐久度的物品时会遵循“不可破坏”标签。$(li2) 这也包括 $(thing)永恒之石$()！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)现在，使用 $(l:bloodmagic:alchemy_array/sigil/seer)先知印记$() / $(l:bloodmagic:alchemy_array/sigil/divination)占卜印记$() / 等配置 HUD 时，将会正确保存你的更改$(li)补上了一些缺失的名称，例如 $(l:bloodmagic:utility/life_essence_bucket)生命源质桶$()$(li)$(l:bloodmagic:dungeons/tau_fruit)血命果 / 饱满血命果$() 现在会正常生长了（不再需要骨粉）$(li)重新实现了 $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/spectral_sight)灵视$() 药水效果$(li)$(thing)血之祭坛$() 结构现在对何为“实心方块”的判定更加宽松"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用于支撑你的荧石/血之石方块。$(li2)现在楼梯、墙、栅栏柱，甚至成叠的告示牌都可以做到这一点。$(li)LP 在单人模式下有时无法稳定保存$(li)$(l:bloodmagic:alchemy_table/anointments/fortune_anointment)福尔图娜精华$() / $(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)柔软覆层$() 不再吞掉 $(thing)潜影盒$()$(li)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#fungal_charge)真菌充能$() 的合成配方不再使用空标签"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:demon_will/demonic_items/sentient_tools#scythe)感知镰刀$()现在正式变得比以前更“镰刀”了 20%。（而且也被标记为镰刀了！）$(li)重新调整了 $(l:bloodmagic:rituals/ritual_list/ritual_green_grove)绿树林$() 的 $(steadfast)坚固意志$() 升级，现在应当会在收获时正确补种种子。$(li)修复了 $(l:bloodmagic:demon_will/item_routing/standard_item_filter)过滤名单$() 无法正确保存物品数量的问题$(li)$(l:bloodmagic:demon_will/demonic_items/explosive_charges)爆破炸弹$()现在在手持状态下破坏方块时不再丢失其祝圣$(li)$(raw)储存在区块 $(thing)灵气$()中的 $()意志，现在也不会在区块卸载时丢失了。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.3",
+      "text": "$(li)更新了音乐唱片的描述，以正确署名 $(l:https://www.youtube.com/watch?v=lVwp8Z8eFYc)Firel$()。$(li)添加了 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/gilded)镀金$() 活体护甲升级，装备后会安抚猪灵。可通过直接向猪灵给予金锭来进行训练。$(li)更新了死于 $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)苦难之井$() 或 $(l:bloodmagic:altar/blood_altar#knife)血祭刀$() 时的死亡消息。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)已注销 $(l:bloodmagic:alchemy_array/sigil/suppression)幽冥方块$() 的物品注册。$(li2)别再把测试世界里的奇怪东西到处乱放了！;-;$(li)修改了一些杂项 $(thing)饰品$() 内容。$(li)移除了献祭伤害会使动量停止这一设定。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.2",
+      "text": "$(li)已修复 $(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)柔软覆层$() 和 $(l:bloodmagic:alchemy_table/anointments/fortune_anointment)福尔图娜精华$()；掉落物被虚空销毁不再属于“终极价格”的一部分！$(li)已修复 $(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$() 文本框，使其能够被正确编辑。$(li2)功能已更新；现在当过滤器中选中了物品时，可以右键点击文本框将过滤器设为“全部”。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)更新了饰品的实现。$(li)修复了指南手册未在创造模式物品栏和 JEI 中显示的问题。$(li)移除了一些无用的日志刷屏。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.1",
+      "text": "$(li)修复了导致该模组无法在服务器上运行的崩溃。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.0",
+      "text": "$(li)初步更新至 MC 1.20.x！预计会有一些内容损坏。你可以感谢/责怪 chonky 发布了这个版本！$(li)饰品/鞘翅渲染检查不再专门检查 ItemLivingArmor。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.6",
+      "text": "$(li)更改了 $(l:bloodmagic:alchemy_array/sigil/holding)集持印记$() 的渲染方式，使其能够在手中显示当前选中的印记。$(li)新增了一个$(thing)新音乐唱片$()，可在 $(l:bloodmagic:dungeons/endless_realm#mines)钢铁史莱姆矿洞$() 中获得！$(li)修改了若干纹理，并相应调整了 $(thing)增强符文$() 的配方。$(li)修复了 $(l:bloodmagic:rituals/ritual_list/ritual_harvest)黄月$() 仪式，使其能够与 $(thing)下界疣正常配合。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)修改了 $(l:bloodmagic:rituals/ritual_list/ritual_meteor)坠星标位$() 的配方框架，以便更好地创建自定义配方。$(li2)现在还支持流体了！$(li)为 $(l:bloodmagic:rituals/ritual_list/ritual_crushing)敲击铁砧的节奏$() 仪式（自动合成仪式）添加了 Patchouli 文档。$(li2)抱歉花了这么久。这真的很难，好吗？——Wrince"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.5",
+      "text": "$(li)修复了 $(thing)钓鱼竿$()，现在它终于能正常工作了。$(li)别问。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.4",
+      "text": "$(li)完成了 $(l:bloodmagic:dungeons/endless_realm)永域之途$() 仪式，它能让你进入规模更大的恶魔地牢！$(li2)$(thing)永域$()是一座庞大且程序化生成的地下城，里面满是装满战利品的箱子，以及攻击力极强的怪物！$(li2)那些成功穿越其众多房间的人，或许能找到 $(l:bloodmagic:dungeons/demonite)恶魔金属锭$()，一种矿石，能够"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在其他任何地方都找不到。$(li2)目前，这些地下城有两个截然不同的区域：$(li3)“入口区域”，其中有各种各样的战利品和怪物 $(li3)“隐藏矿区”，其中蕴藏着丰富的$(thing)恶魔合金矿$()，可用于高级炼金术，并将$(l:bloodmagic:altar/blood_altar)血之祭坛$()强化到阶段5。你可以在入口区域找到“领工钥匙”后进入这里。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)如果你在地牢中探索得足够深入，偶尔可能会形成一种“空间扭曲”；这会将房间内的一扇门变成通往稀有地牢房间的门。$(li)未来还会为地牢加入更多房间、房间类型以及特殊房间（最终（很快（tm）））！$(li)新增了$(l:bloodmagic:dungeons/demonite)恶魔合金矿$()，可将其加工成狱锻矿砂和狱锻锭。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)添加了更高级的$(l:bloodmagic:alchemy_table/anointments)涂药$()，可提供更长的持续时间（XL）或更强的效果（III）。$(li)添加了“标准增时催化剂”和“标准增效催化剂”，可在炼金药水瓶中进一步强化药水效果。$(li)添加了更强力的$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$()工具，其速度更快且耐久更高，优于先前的工具。$(li2)狱锻共鸣器 $(li2)狱锻爆炸单元 $(li2)高级切削油"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)这些工具在使用时还会提高额外产出的几率。例如，中级切削油每份粗铁可产出 1.5 倍铁砂，而高级切削油可产出 1.67 倍。$(br2)$(li)新增了升级爆破炸弹，并调整了先前版本的威力。$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge_2)增强固形炸药$() - 可破坏 7x7x7 的方块立方体区域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge_tunneling)凿隧固形炸药$() - 可破坏一组 5x5x20 的长条方块。$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#controlled_charge_2)增强可控炸药$() - 可破坏最多 8x64 个同类方块。$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge_2)增强采伐炸药$() - 可破坏最多 8x64 个原木，并清除相连的树叶。$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#fungal_charge_2)增强真菌炸药$() - 可破坏最多 8x64 个与主世界和下界大型蘑菇相关的方块。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增了 $(l:bloodmagic:dungeons/endless_realm#hellforged_parts)狱锻部件$()，只能通过在 $(l:bloodmagic:dungeons/endless_realm#mines)隐藏矿井$() 中搜刮战利品获得。$(li2)可用于强化 $(l:bloodmagic:altar/blood_rune)鲜血符文$()，使对应符文的效果翻倍。$(li)在 $(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$() 中使用 $(l:bloodmagic:utility/ore_processing#resonator)共振仪$() 时，$(l:bloodmagic:utility/ore_processing#corrupted_dust)腐化微尘$() 的产出率提高了。$(li2)$(thing)腐化之尘$() 可用于提高目标矿石的产量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为$(l:bloodmagic:alchemy_array/sigil/divination)占卜$()和 $(l:bloodmagic:alchemy_array/sigil/seer)先知$()印记新增了一项功能：潜行并激活印记时，会打开一个 GUI，你可以在其中拖动各个 HUD 元素并保存它们的新位置。 $(li)新增了新的涂油效果：$(li2)$(l:bloodmagic:alchemy_table/anointments/weapon_repair_anointment)修复之剂$()，会在工具使用时略微修复受损工具。$(li2)$(l:bloodmagic:alchemy_table/anointments/voiding_anointment)虚空精华$()，会摧毁被开采的普通方块。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)还调整了 $(l:bloodmagic:alchemy_table/anointments/hidden_knowledge_anointment)矿工之秘$()，使其仅对会提供经验的方块生效，并且只有在提供额外经验时才会被消耗。$(li)更新了数个与原版矿物处理相关的纹理。$(li)修复了 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 在制作完成后的延迟问题。祭坛完成一次制作到尝试开始下一次制作之间的延迟现为 30 tick。$(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/body_builder)强劲身躯$()，使其现在能够被正常获取。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)修复了 $(thing)下界疣$() 在 $(l:bloodmagic:rituals/ritual_list/ritual_harvest)收获仪式$() 中的处理方式。$(li)修复了 $(l:bloodmagic:demon_will/demonic_items/sentient_tools#scythe)感知镰刀$()，它不再像纸糊的一样了。现在也终于会造成伤害了！$(li)现在允许感知镰刀在附魔时获得 $(thing)锋利$() 附魔。$(li)将 $(l:bloodmagic:rituals/ritual_list/ritual_feathered_knife)羽刀仪式$() 修改为会与 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/tough_palms)坚韧手掌$() 活体升级发生交互。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增了 $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)紫水晶投掷匕首$()，其伤害与 $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#iron_throwing_dagger)铁投掷匕首$() 相同。$(li2)可在 $(l:bloodmagic:utility/alchemical_reaction_chamber)ARC$() 中与 $(l:bloodmagic:alchemy_table/potions)滞留型炼金药水瓶$() 组合，为投出的匕首附加 $(thing)药水效果$()。$(li)新增了重做后的仪式 $(l:bloodmagic:rituals/ritual_list/ritual_crafting)跳动铁砧的韵律$()，可自动合成原版配方。强化后，还可简化 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 和 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 配方的自动化。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)已修改 $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)沉灵之悔$()，使其会考虑当前持有的任意 $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)训练手镯$()。$(li)已重做 $(l:bloodmagic:utility/incense_altar)黑曜石路径$() 的配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.3",
+      "text": "$(li)修复了 $(l:bloodmagic:alchemy_table/anointments/fortune_anointment)福尔图娜精华$()，使其在特定条件下能够正确应用额外的 $(thing)时运$() 效果。$(li)修复了 $(l:bloodmagic:utility/teleposer)传输机$() 的一个崩溃问题，此问题会导致 $(thing)方块实体$() 无法移动。$(li)添加了铜矿砂烧炼为铜锭的配方，以及所有粉的高炉配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.2",
+      "text": "$(li)这次是真的修复了游戏内指南。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.1",
+      "text": "$(li)修复了游戏内指南，使配方能够正确加载。$(li)修复了非合成类$(thing)炼金矩阵$()。$(li)修复了$(l:bloodmagic:rituals/ritual_list/ritual_meteor)坠星标位$()和$(l:bloodmagic:rituals/ritual_list/ritual_magnetic)磁引仪式$()，使其遵循当前世界的建筑高度限制。$(li)修改了部分纹理，例如$(thing)矿石碎片$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.0",
+      "text": "$(li)1.18.2 的首次发布。$(li)调整了 $(l:bloodmagic:utility/alchemical_reaction_chamber)ARC$()，使其纹理会根据所使用的工具以及其是否处于激活状态而变化。$(li)由于基础矿石现在会掉落 $(thing)原材料$()，因此重新平衡了部分配方。$(li)添加了铜矿石处理。$(li)为 $(l:bloodmagic:rituals/ritual_list/ritual_harvest)丰收之月$() 添加了对 $(thing)发光浆果$() 和 $(thing)莓丛$() 的处理。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "已知问题：$(li)游戏内指南在少数地方存在问题，主要是在查看模组配方时，例如 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 合成。$(li)$(l:bloodmagic:utility/life_essence_bucket)生命源质$()方块浸没在液体中时不会正确显示覆盖层。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.11",
+      "text": "$(li)重制并实装了 $(l:bloodmagic:alchemy_table/potions)药水烧瓶$() 系统！和之前的版本有很大不同，所以请务必查看指南。$(li)新增的（以及旧有的）非原版药水效果包括：$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)弹跳$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/gravity)重力$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/grounded)沉重$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/heavy_heart)沉重之心$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/passive)被动$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/spectral_sight)灵视$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/hard_cloak)硬化斗篷$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/obsidian_cloak)黑曜石斗篷$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)飞行$()$(li)修复了 $(l:bloodmagic:rituals/ritual_list/ritual_condor)Reverence of the Condor$() 仪式导致的服务器崩溃问题。$(li)重新实装了 $(l:bloodmagic:utility/teleposer)传输机$()。好耶！$(li)重新实装了 $(l:bloodmagic:alchemy_array/sigil/teleposition)传送印记$()。$(li)重新实装了 $(l:bloodmagic:alchemy_array/sigil/suppression)抑液印记$()。$(li)重新实装了 $(l:bloodmagic:demon_will/will_manipulation/aura#pylon)恶魔导能塔$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)添加了 $(l:bloodmagic:demon_will/will_manipulation/will_catalysts)意志催化剂$()，可应用于 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔意志晶簇$()，大幅提升其生长速度。$(li)修改了 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$()，使其能够在制作过程中使用 $(l:bloodmagic:demon_will/will_manipulation/aspected_will)属性意志$()。$(li)修改了 $(l:bloodmagic:rituals/ritual_diviner)仪式推测杖$()，使其可以通过在空中左键点击来反向循环切换仪式列表。$(li)添加了一个新物品，$(l:bloodmagic:demon_will/item_routing/upgrades)基础路由逻辑升级$()，可提高 $(l:bloodmagic:demon_will/item_routing/routing_nodes)主控路由节点$() 系统的总吞吐量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)重制了数个仪式：$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_felling)伐林仪式的崩溃$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_sphere_create)新月的黎明$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_full_stomach)盛宴之歌$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_speed)速度仪式$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_jump)高跳仪式$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_placer)铺设仪式$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)恶魔入侵$()（已重制）$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_grounding)罪人的重担$()（由“接地仪式”更名）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_meteor)坠星标位$()（新流星系统！哦哦，亮晶晶的~！）$(li)新增了一个仪式，$(l:bloodmagic:rituals/ritual_list/ritual_yawning_void)虚空之地的哈欠$()。可用于彻底清除大范围内的方块。$(li)调整了 $(l:bloodmagic:demon_will/item_routing/filter_parts)框架零件$() 的配方，让它们更便宜了。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.10-32",
+      "text": "$(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)经验晶$()生命升级的配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.10",
+      "text": "$(li)修复了导致某些类型的配方无法加载的服务端问题。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.9",
+      "text": "$(li)已补上了几个 $(thing)束灵盔甲降级手册$() 缺失的配方。$(li2)是的，Way 确实是个瞎子。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.8",
+      "text": "$(li)将 $(thing)帕秋莉$() 设为必需前置库。$(li)重新实现了 $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)铅魂苦修仪式$()。其运作方式与之前略有不同。$(li)重新实现了以下束灵盔甲降级：$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/storm_trooper)风暴骑兵$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/battle_hungry)战斗饥渴$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/quenched)淬火之躯$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/melee_decrease)钝拙之刃$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/dig_slowdown)弱化挖掘$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/slow_heal)病变$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)残废手臂$()$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/speed_decrease)疲瘸双腿$() $(li)重新实现了$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/repair)修复$() $(li)新增了以下束灵盔甲强化/弱化：$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)经验晶$()（提高束灵盔甲的护甲值和护甲韧性）$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/swim_decrease)混凝土鞋$()（降低游泳速度）$(li)降低了$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)固形炸药$()的硬度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "已知问题：在某些情况下，$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()胸甲会出现服务器与客户端不同步的问题。当通过 Shift 点击将该物品从玩家的胸甲槽中移出时会发生；不按 Shift 正常点击时则不会发生。$(li)这只会导致客户端的物品栏中出现一个幽灵物品，不会以其他方式影响该护甲的性能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.7",
+      "text": "$(li)又修复了一个与$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()有关的崩溃。这次也许真的修好了！"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.6",
+      "text": "$(li)将$(l:bloodmagic:dungeons/tau_fruit)Tau 植物$()的作用范围扩大到了以植物为中心的 3x1x3 区域，使饱和版本更容易种植。$(li)修复了$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()在特定条件下导致崩溃的问题。$(li)修复了$(l:bloodmagic:altar/blood_altar#knife)血祭刀$()，使其会正确兼容墓碑模组和其他在死亡时触发的效果。$(li)修复了$(l:bloodmagic:altar/blood_altar#dagger_of_sacrifice)献祭刀$()，使其同样会正确处理死亡事件。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.5",
+      "text": "$(li)修复了在服务器上使用 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 时的客户端崩溃。$(li)使 $(l:bloodmagic:alchemy_array/sigil/water)水之印记$() 在下界中无法使用（使用时仍会消耗 LP）。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.4",
+      "text": "$(li)修复了从 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 中移除最高等级升级时出现的 bug。$(li)修复了 $(item)物品过滤器$() 数量在客户端与服务器之间不同步的问题。$(li)现在当 $(l:bloodmagic:alchemy_table/anointments)物品涂覆强化$() 在 $(item)工具$() 上失效时，会有声音和视觉提示。$(li)在 $(l:bloodmagic:alchemy_table/alchemy_table#errors)Alchemy Table GUI$() 中加入了警告标识，会在 LP 不足或血之宝珠未绑定/等级不符时进行提示。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)已添加 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/elytra)活动铠甲鞘翅升级$()！不包含鞘翅。$(li)已为 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 添加 $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)训练手镯$()！现在你可以训练自己想要的升级了！$(li)已将 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 的耐久度提高到钻石级别，但允许除胸甲外的所有部件损坏。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.3",
+      "text": "$(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$() 现在对带有“耐久”附魔的工具消耗的耐久更少。耐久会以 $(br)(1/(unbreakingLevel+1)) 的概率被消耗。$(li)修复了 ARC 的流体能力。$(li)现在 $(item)过滤名单$() 的文本框只能接受数字。同时还允许使用“Delete”键删除文本字段中的值。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.2",
+      "text": "$(li)重新实装了$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$()！$(li)为某些物品添加了 Curios 支持 $(li)添加了使用对应印记制作水桶和熔岩桶的配方（以及一些在炼金术桌中使用印记的其他用途） $(li)修复了$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/gift_of_ignis)焰火之礼$()在未着火时不会减少冷却时间的问题。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)允许 $(l:bloodmagic:alchemy_array/sigil/divination)占卜印记$() 和 $(l:bloodmagic:alchemy_array/sigil/seer)先见印记$() 的 HUD 元素在副手以及 $(l:bloodmagic:alchemy_array/sigil/holding)集持印记$() 中正常生效。现在 $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)恶魔灵气测量仪$() 也可以在副手中生效了（至于你为什么会把它放在副手里，我也说不上来）。$(li)添加了配置项！好耶！$(li)添加了仪式“$(l:bloodmagic:rituals/ritual_list/ritual_zephyr)和风之唤$()”。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.1-16",
+      "text": "$(li)修复了 $(l:bloodmagic:demon_will/demonic_items/throwing_daggers)投掷匕首$()，使其会按正确的类型生效。$(li)修复了 $(l:bloodmagic:alchemy_array/sigil/magnetism)磁引印记$() 的范围，使其以玩家为中心。$(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)束灵盔甲强化$()“坚韧”，使其现在可以获得了。现在你总算能因为真正的原因受伤了！$(li)修复了由 $(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)束灵进化$() 导致的 NPE 崩溃。如果玩家装备了一个新合成的，就会发生崩溃"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br)在已激活的仪式中时的整套活动铠甲。$(li)添加了 $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)灵域测量仪$() 的配方。 $(li)更改了 $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)活动升级秘典$() 的行为：$(li2)$(item)秘典$() 现在会尝试应用其所包含的 $(thing)EXP$()（而非等级），无论当前等级或 $(item)秘典$() 等级如何。 $(li2)如果来自 $(item)秘典$() 的 $(thing)EXP$() 会使你超过 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 的点数上限，则 $(thing)EXP$() 只会添加到该 $(thing)活动升级$() 所能达到的最大可能值减一为止。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(thing)经验$()会从$(item)手册$()中虹吸并应用到$(item)活动铠甲$()上，剩余的$(thing)经验$()不会丢失。$(li2)如果$(item)活动升级手册$()上剩余的$(thing)经验$()不足以满足其对应升级至少提升一级所需的数量，则$(item)手册$()会被销毁。$(li)含水方块现在会被熏香祭坛计作“水”。$(li)$(l:bloodmagic:altar/blood_rune/aug_capacity_rune)增容符文$()使用它们之前的公式（书中的描述再次准确了）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)修复了 $(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$() 的复制漏洞。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.0-15",
+      "text": "$(li)大幅重做了该模组的进度。你不再以制作 $(l:bloodmagic:demon_will/will_manipulation/soul_snare)诱捕器$() 开始，而是改为先合成 $(l:bloodmagic:altar/blood_altar)血之祭坛$()。这些改动已记录在指南中，你可以跟着其中的 $(l:bloodmagic:utility/getting_started)开始上手吧$() 条目进行！$(li)将提示文本改成了灰色，以便更容易与物品名称区分开来。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)添加了 $(l:bloodmagic:alchemy_array/holding)集持印记$()。$(li)修改了 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$() 的合成方式，你不再需要将上一级的魂石放入魂石槽中。$(li2)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 现在会优先从合成台中的魂石抽取意志，而被消耗魂石中所有未使用的意志都会转移到合成出的魂石中。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)已更改 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 的 GUI。请查看更新后的部分。$(li)修复了 $(l:bloodmagic:alchemy_table/anointments/looting_anointment)掠夺闪芒$() 未正确应用抢夺等级的问题。$(li)还修复了由 $(l:bloodmagic:alchemy_table/anointments/bow_power_anointment)铁尖$() 导致的 NPE 崩溃，并修复了一些因模组使用 ItemUsedFinish 事件而导致的崩溃。$(li)修复了 $(l:bloodmagic:blood_altar/blood_altar)血之祭坛$() 无法输入流体的问题。早该如此了，Way！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增了新的$(l:bloodmagic:demon_will/demonic_items/explosive_charges)爆破炸弹。$()$(li2)$(item)真菌炸弹$()，对巨型蘑菇和下界蘑菇非常有用。$(li2)$(item)可控炸药$()，它只会摧毁与其放置所在方块相同的方块。$(li)新增了可将少数特定受魔效果应用于炸弹的能力。一次只能对一枚炸弹应用一种。$(li2)$(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)柔软覆层$()$(li2)$(l:bloodmagic:alchemy_table/anointments/fortune_anointment)福尔图娜精华$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_table/anointments/smelting_anointment)缓燃之油$()$(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()，使你无法再使用升级册来突破点数上限。$(li2)修复了 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/strong_legs)壮实双腿$()，它不再运行“CrunchyLegs.exe”程序——因此，你在同一高度跳跃时不再会受到摔落伤害。移除了壮实双腿对摔落伤害的直接减免。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为血法师的进攻手段新增了两种$(l:bloodmagic:demon_will/demonic_items/throwing_daggers)投掷匕首$()。$(li2)$(item)铁投掷匕首$()$(li2)$(item)针筒投掷匕首$()$(li)重构了这份指南，使其炫酷度 +2。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.6-11",
+      "text": "$(li)重新实装了 $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)苦难之井$()。$(li)新增了几种名为“$(l:bloodmagic:alchemy_table/anointments)涂抹物$()”的物品！这些物品可以为你的工具和武器提供临时增益，例如精准采集、更高伤害等等！你可以在本书的实用工具章节中查看它们。包括：$(li2)磨砺油 $(li2)柔软覆层 $(li2)福尔图娜精华 $(li2)圣水"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)矿工之秘 $(li2)迅捷溶剂 $(li2)铁尖 $(li2)掠夺闪芒 $(li2)缓燃之油 $(li)使 $(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)固形炸药$() 和 $(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)采伐炸药$() 可以投掷。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.5-10",
+      "text": "修复了 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 在卸载时崩溃的问题，并将 $(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)白昼阵列$() 的配方调整为使用 $(item)煤炭$() 而非 $(item)时钟$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.4-9",
+      "text": "$(li)新增了两种新的 $(l:bloodmagic:demon_will/demonic_items/explosive_charges)炸藥$()：$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)固形炸药$()，放置后会破坏一个 5x5x5 的区域。$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)采伐炸药$()，最多可以砍倒一棵含有 128 个原木的树。$(li)（这两种炸藥都会掉落所有受影响的方块，并且不会对环境或实体造成进一步伤害。）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)新增了新的炼金矩阵：$(li2)$(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)两种矩阵$()，可将当前的昼夜更替切换为白天和夜晚。配方暂定。$(li)修复了以下$(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)束灵盔甲强化$()，现在可以获得了：$(li2)阅历 $(li2)强劲身躯"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.3-8",
+      "text": "$(li)更新了 $(item)血染知书$()——写得非常棒！特别感谢 $(fire)VT-14$() 和 $(raw)Wrincewind$() 长时间付出的努力，让这本书比我所能做到的还要更好！$(li)修复了 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 在附魔后立即制作并穿上时会导致崩溃的问题。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.2-7",
+      "text": "重新加入了 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()。目前只有少数几种$(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)升级$()，且没有降级。$(li)箭芒消涣 $(li)轻柔落地 $(li)坚韧 $(li)壮实双腿（现在可以在跳跃时通过潜行暂时停用） $(li)健康 $(li)阅历 $(li)冲撞击打 $(li)坚韧手掌 $(li)飞毛腿 $(li)抗毒"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)焰火之礼 $(li)矮人之力 $(li)强劲身躯 $(br2)重做了以下仪式: $(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)结晶共鸣$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)碎晶裂纹$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_harvest)丰收之月$() (主要是原版作物) $(li)$(l:bloodmagic:rituals/ritual_list/ritual_animal_growth)牧养仪式$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_green_grove)绿丛仪式$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_ellipse)椭球的焦点$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)净灵之音$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)进化仪式$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.1-6",
+      "text": "$(li)使用所有对应的方块重新实现了 $(l:bloodmagic:utility/incense_altar)熏香祭坛$()。$(li)为 $(l:bloodmagic:utility/incense_altar)熏香祭坛$() 和 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 添加了指南条目，也加入了其他一些杂项条目。$(li)修复了客户端上 $(l:bloodmagic:alchemy_array/sigil/grove)绿丛印记$() 的一个与服务器相关的崩溃问题。$(li)为 $(l:bloodmagic:utility/alchemical_reaction_chamber#ore_processing)矿物处理$() 添加了 $(item)远古残骸$()。$(li)重新加入了其他 $(l:bloodmagic:demon_will/demonic_items/sentient_tools)Sentient Tool$() 类型（还有一种正在制作中）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)添加了几个暂时还无法使用的未完成物品——它们是我正在为阶段4加入的 D*$)@ D*#@(@* 系统的一部分。$(li)添加了 API——它仍在不断调整中，所以预计很快就会发生变化！$(li)可能忘了什么重要的东西。$(li)修复了一个与 $(l:bloodmagic:utility/lava_crystal)熔岩水晶$() 有关的崩溃问题，此前在服务器上使用它会让客户端直接炸掉。不，那并不是它原本的用途！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)为仪式加入了 $(l:bloodmagic:rituals/ritual_tinkerer)仪式调整器$()。$(li)再次加入了“$(l:bloodmagic:utility/book_experience)经验手册$()”——可存储经验值。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.0-3",
+      "text": "$(li)修复了 Will Handler 会导致严重卡顿的问题。$(li)重新实现了一些……原本没有被正确实现的配方。其中包括 $(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$() 中的 $(l:bloodmagic:alchemy_table/alchemy_table#cutting_fluid)Cutting Fluid$() 配方。哎呀！$(li)降低了 $(l:bloodmagic:altar/blood_altar#blank_rune)空白符文$() 的成本，将其中一个 $(l:bloodmagic:altar/slates)空白石板$() 替换为 $(item)平滑石$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.0-1",
+      "text": "$(item)Minecraft 1.16.3$() 的首次更新！按理说它也应该适用于 1.16.4，不过它是基于 1.16.3 构建的。$(br2)这个版本我最贴切的描述是“早期 alpha”——许多系统已经就位并能正常运行，但也明显缺少一些内容。这意味着这些系统之后要么会被彻底重做，要么会在之后从之前的 MC 版本重新实装，或者"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "将不会被加入，以便为另一个系统腾出空间。$(br2)当前这个版本的血魔法中暂时缺少的一些内容有：$(li)$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$()，为了修复一些客户端与服务器的 bug，它需要被彻底重写。$(li)若干仪式。这个版本中确实有仪式，但只有少数几个。大多数仪式都会被重新加入。$(li)$(l:bloodmagic:utility/incense_altar)熏香祭坛$()。它很快就会被重新实现。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)物品路由系统。可能需要重做？而且还得用上一大堆杀虫剂，因为我听说里面有些 bug。$(li)等级5——目前旧版本里能归到 T5 的内容还不多，所以暂时禁用了，等我完全决定好通往它的升级路线再说。虽然我不会透露太多，但这会涉及恶魔。还有 *^$%@)$#。$(li)等级6——为什么现在还有人问这个？"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以及其他我没有特别提到的系统和物品。$(br2)目前正在试验和/或调整的值得注意的新内容：$(li)$(item)血魔法指南$()！它正在被完全重写，目前使用的是模组帕秋莉！$(strike)这是 Vazkii 制作的一款相当不错的模组$() 目前还处于编写的早期阶段，不过现在的计划是让它纯粹用于提供信息——这也是我暂时放弃基于叙事写法的主要原因"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "指南是，我需要某种游戏内指南，向玩家介绍模组中所有全新且改进的系统。而构建一套完整的叙事会让这种东西推进得很慢。$(li)那就是 $(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$()！这是一个多用途方块，可以处理矿石，并且是达到等级4不可或缺的一环。它仍在平衡调整中，因此非常欢迎你对此提出任何反馈。$(br2)希望你会喜欢这个模组！$(br)                - WayofTime"
+    }
+  ]
+}

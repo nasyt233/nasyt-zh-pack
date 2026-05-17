@@ -1,0 +1,36 @@
+{
+    "name": "蜂箱超频器",
+    "icon": "modularbees:modular_beehive_overclocker",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "蜂箱超频器",
+            "text": "使用蜂箱超频器可大幅提升蜜蜂产出效率。需消耗能量与电极工作，高级电极提供更高速度加成。$(br)多重超频器同时运行时速度加成叠加，两个下界合金电极(x25)可使蜜蜂工作效率提升50倍。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_overclocker",
+            "text": "$(o)绝对安全"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "电极",
+            "text": "共分四个等级:$(li)铜电极:1.2倍$(li)铁电极:1.5倍$(li)金电极:2.8倍$(li)下界合金电极:5倍"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:electrode_copper",
+            "recipe2": "modularbees:electrode_iron"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:electrode_gold"
+        },
+        {
+            "type": "patchouli:smithing",
+            "recipe": "modularbees:electrode_netherite"
+        }
+    ]
+}

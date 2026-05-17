@@ -1,0 +1,16 @@
+{
+    "name": "蒸汽轮机",
+    "icon": "railcraft:steam_turbine",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "是否曾面临蒸汽过剩却无处可用的困境？蒸汽轮机可解此忧——这台2x3x2结构的强力设备(结构与粉碎机相同)能将蒸汽转化为电力。$(br2)运行需安装涡轮转子，持续使用数日(现实时间)后，可通过原版修复机制合并两个转子进行修复。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "蒸汽轮机",
+            "multiblock_id": "railcraft:steam_turbine"
+        }
+    ]
+}

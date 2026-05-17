@@ -1,0 +1,12 @@
+{
+    "name": "经典星门功能",
+    "icon": "sgjourney:classic_stargate",
+    "sortnum": 8,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

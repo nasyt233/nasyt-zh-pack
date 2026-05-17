@@ -1,0 +1,63 @@
+{
+    "name": "遥控器",
+    "icon": "pneumaticcraft:remote",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "使用遥控器，你可以创建自己的GUI来远程控制 $(l:tools/drone)无人机/$ 或 $(l:machines/universal_sensor)通用传感器/$，通过 $(l:programming/variables#global)全局变量/$ 操作。注意，使用 $(item)通用传感器/$，你可以用 $(item)遥控器/$ 创建无线红石！$(p)要开始创建自己的GUI， $(thing)潜行+右键单击/$ $(item)遥控器/$ 以打开编辑器窗口。"
+        },
+        {
+            "type": "text",
+            "text": "填充窗口的操作方式类似于在$(l:programming/programmer)程序员/$中编程:只需将右侧面板中的控件拖拽至左侧主面板。$(p)复制控件时，$(thing)中键点击/$并拖拽现有控件。编辑控件属性时，$(thing)右键单击/$该控件。例如对于按钮，将弹出以下窗口:"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/remote_button.png"
+            ],
+            "text": "在此窗口中可配置按钮的外观与行为。"
+        },
+        {
+            "type": "text",
+            "text": "以下属性适用于$(italic)所有/$控件:$(li)$(thing)文本/$ - 控件上显示的文本$(li)$(thing)悬浮提示/$ - 悬停时显示的提示信息$(li)$(thing)启用变量/$ - 通过关联$(l:programming/coordinate_operator)变量/$控制控件显示状态。为X/Y/Z字段赋值后，仅当关联变量等于指定值时才会显示该控件。"
+        },
+        {
+            "type": "text",
+            "title": "标签控件",
+            "anchor": "label",
+            "text": "此控件仅用于显示文本信息(含可选悬浮提示)。标签虽无法$(italic)修改变量/$，但可通过语法$(thing)$#全局变量名/$ $(italic)显示/$变量值，便于调试。$(p)标签控件除默认字段外无其他配置项。"
+        },
+        {
+            "type": "text",
+            "title": "按钮控件",
+            "text": "按下按钮时将设定关联变量的值。$(li)$(thing)变量名称/$ - 关联的$(l:programming/variables#global)全局变量/$。$(li)$(thing)设定值/$ - 按下按钮时赋予关联变量的X/Y/Z值。$(li)$(thing)宽度/高度/$ - 按钮尺寸。"
+        },
+        {
+            "type": "text",
+            "title": "复选框控件",
+            "text": "勾选复选框时，关联变量的X值设为1，否则设为0。$(li)$(thing)变量名称/$ - 关联的$(l:programming/variables#global)全局变量/$。"
+        },
+        {
+            "type": "text",
+            "title": "下拉菜单控件",
+            "text": "此控件将关联变量的X值设为所选元素的索引号。$(li)$(thing)下拉元素/$ - 逗号分隔的文本标签列表。$(li)$(thing)变量名称/$ - 关联的$(l:programming/variables#global)全局变量/$。$(li)$(thing)排序/$ - 勾选时列表元素按字母序排列，否则保持原始顺序。"
+        },
+        {
+            "type": "text",
+            "title": "示例",
+            "text": "通过编辑器GUI左侧的$(thing)Pastebin/$按钮导入$(l:https://pastebin.com/4yxKG5Jc)此布局/$。$(p)这将添加三个复选框，用于设定全局变量$(thing)signal1， signal2及signal3/$。$(p)放置三个$(l:machines/universal_sensor)通用传感器/$并施加压力。在每个$(item)传感器/$中放入$(l:base_concepts/upgrades#dispenser)发射器升级组件/$。从每个$(item)传感器/$引出红石线路(间隔放置以分隔线路)。"
+        },
+        {
+            "type": "text",
+            "title": "示例(续)",
+            "text": "在每个$(item)传感器/$的GUI界面中:$(li)选择$(thing)发射器/$按钮$(li)选择$(thing)世界/$$(li)选择$(thing)全局变量/$$(li)在$(thing)变量名称/$文本框中分别输入'signal1'、'signal2'和'signal3'。$(p)现在，$(thing)右键点击/$你的$(item)遥控器/$，尝试勾选/取消每个复选框。相应的$(item)传感器/$将发出对应的红石信号:这就是无线红石！"
+        },
+        {
+            "type": "crafting",
+            "text": "合成遥控器",
+            "recipe": "pneumaticcraft:remote"
+        }
+    ]
+}

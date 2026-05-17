@@ -1,0 +1,32 @@
+{
+    "name": "先知符印",
+    "icon": "bloodmagic:seersigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)先知符印$() 是 $(l:bloodmagic:alchemy_array/sigil/divination)占卜符印$(/l) 的更高级形式。除了显示绑定玩家的 $(l:bloodmagic:altar/soul_network)灵魂网络$(/l) 中的 LP 数量外，当查看 $(l:bloodmagic:altar/blood_altar)血祭坛$(/l) 时，它还会显示更多信息。$(br2)与 $(item)占卜符印$() 类似，它也可以用于编辑你的 GUI。(更多信息请参见占卜符印条目)"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Sight Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_sight",
+            "array.heading": "Seer's Sigil",
+            "array.recipe": "bloodmagic:array/seersigil",
+            "array.text": "$(italic)When seeing all is not enough"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "从上至下依次为:$(li)当前$(l:bloodmagic:altar/blood_altar)血之祭坛$(/l)的等级 $(li)祭坛当前血液存量及总容量(默认10，000mb，可通过$(l:bloodmagic:altar/blood_rune/capacity_rune)扩容符文$()与$(l:bloodmagic:altar/blood_rune/aug_capacity_rune)强效扩容符文$()提升) $(li)当前合成进度(若有) $(li)每刻LP消耗——合成时祭坛每刻消耗的LP量 $(li)已放置的$(l:bloodmagic:altar/blood_rune/charging_rune)充能符文$()当前存储的LP总量"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/seer_sigil_info.png"
+            ],
+            "title": "先见之印显示界面",
+            "border": true,
+            "text": "当你注视血之祭坛时，先见之印将显示此界面"
+        }
+    ]
+}

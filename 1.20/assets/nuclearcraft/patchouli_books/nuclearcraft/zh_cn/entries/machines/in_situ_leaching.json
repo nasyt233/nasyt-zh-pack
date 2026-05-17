@@ -1,0 +1,27 @@
+{
+  "name": "原位浸出",
+  "icon": "nuclearcraft:leacher",
+  "category": "nuclearcraft:machines",
+  "sortnum": 2,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "blocks/1",
+      "block": "nuclearcraft:leacher",
+      "text": "这是从矿石中获取资源而无需开采它们的完美方法。在这种方法中，你将酸液泵入地下，酸液会溶解矿物，而矿石过滤器会将溶液抽回地表。"
+    },
+    {
+      "anchor": "modes",
+      "type": "blocks/1",
+      "block": "nuclearcraft:analyzer",
+      "text": "浸取机有 2 种工作模式。第一种模式需要已分析的地图。在此模式下，它会从地下抽取真实资源。第二种模式需要带有矿脉信息的研究报告。使用分析仪分析区块，如果该区块包含矿物矿脉，它就会将这条信息写入研究报告。通过这种方法，它会从深幽地底获取资源。浸取机必须放置在矿脉所在的准确区块中。"
+    },
+    {
+      "anchor": "placement",
+      "type": "blocks/2",
+      "block1": "nuclearcraft:leacher",
+      "block2": "nuclearcraft:pump",
+      "text": "放置矿石过滤器方块，它会高亮显示气体泵的放置位置。放置完所有方块后，放入数据源，并提供一些酸液和能量。它就会开始浸出。"
+    }
+  ]
+}

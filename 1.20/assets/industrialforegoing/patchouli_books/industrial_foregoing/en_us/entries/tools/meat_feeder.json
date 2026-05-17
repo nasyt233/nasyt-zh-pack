@@ -1,0 +1,17 @@
+{
+    "name": "肉食喂养器",
+    "icon": "industrialforegoing:meat_feeder",
+    "category": "industrialforegoing:tools",
+    "sortnum": 1,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "置于背包时，肉食喂养器将使用内部储存的液态肉自动喂养玩家。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:meat_feeder"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "空气炮",
+    "icon": "pneumaticcraft:air_cannon",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)空气炮/$可将物品远距离空中投射，使用$(l:base_concepts/pressure)压缩空气/$作为推进剂。$(p)需配合$(l:tools/gps_tool)GPS工具/$瞄准(瞄准后可拆除工具重复利用)。$(p)$(#f00)红石脉冲/$可触发发射。"
+        },
+        {
+            "type": "text",
+            "title": "升级模块",
+            "text": "安装$(l:base_concepts/upgrades#dispenser)分发器升级模块/$时，$(item)空气炮/$对特定物品(如TNT或火焰弹)表现类似原版$(item)发射器/$。$(p)安装$(l:base_concepts/upgrades#entity_tracker)实体追踪升级模块/$后，$(item)空气炮/$将不再发射物品，而是触发时弹射最近实体(包括您自己！)。"
+        },
+        {
+            "type": "crafting",
+            "text": "空气炮合成配方",
+            "recipe": "pneumaticcraft:air_cannon"
+        }
+    ]
+}

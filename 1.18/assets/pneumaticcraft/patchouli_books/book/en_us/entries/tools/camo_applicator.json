@@ -1,0 +1,21 @@
+{
+    "name": "伪装施加器",
+    "icon": "pneumaticcraft:camo_applicator[pneumaticcraft:air=30000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)伪装施加器/$可用于伪装以下$(pncr)方块:$(li)$(l:tubes/pressure_tubes)压力管道/$$(li)$(l:machines/pneumatic_door)气动门基座/$$(li)$(l:machines/elevators)电梯基座与呼叫器/$$(li)$(l:machines/charging_station)充电站/$$(li)$(l:machines/heat_pipe)热导管/$$(p)$(thing)右键点击/$任意实体方块可将其外观复制到施加器，$(thing)潜行+右键点击/$则清除已复制的方块。"
+        },
+        {
+            "type": "text",
+            "text": "接着$(thing)右键点击/$任意可伪装方块(见上文)可施加或移除伪装。$(p)施加伪装需消耗物品栏中对应的实体方块(但移除伪装时会返还)。$(p)用镐等合适工具破坏伪装方块可直接解除伪装，此时伪装层会被剥离。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成伪装施加器",
+            "recipe": "pneumaticcraft:camo_applicator"
+        }
+    ]
+}

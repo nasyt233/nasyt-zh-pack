@@ -1,0 +1,42 @@
+{
+    "name": "基因收集",
+    "icon": "productivebees:gene",
+    "category": "productivebees:genetics",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "装瓶机配合活塞可封装蜂宝。将蜂宝置于中央拉动拉杆，确保装瓶机内有空瓶。将封装蜂宝投入离心机可分离有用物质与杂质。"
+        },
+        {
+            "type": "multiblock",
+            "name": "蜜蜂装瓶器",
+            "multiblock": {
+                "mapping": {
+                    "P": "minecraft:piston[facing=down]",
+                    "B": "productivebees:bottler[has_bottle=true]"
+                },
+                "pattern": [
+                    [
+                        "P"
+                    ],
+                    [
+                        " "
+                    ],
+                    [
+                        "B"
+                    ],
+                    [
+                        "0"
+                    ]
+                ],
+                "symmetrical": true,
+                "offset": [
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "enable_visualize": false
+        }
+    ]
+}

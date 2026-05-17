@@ -1,0 +1,25 @@
+{
+    "name": "GPS区域工具",
+    "icon": "pneumaticcraft:gps_area_tool",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)GPS区域工具/$是$(l:tools/gps_tool)GPS工具/$的进阶版本，可存储$(italic)两个/$世界坐标。$(thing)右键点击/$方块设置首个坐标($(#f00)P1/$)，$(thing)左键点击/$设置第二个坐标($(#0f0)P2/$)。$(p)潜行时滚动鼠标滚轮可快速调整坐标；调整对象为最后点击的坐标点。"
+        },
+        {
+            "type": "text",
+            "text": "潜行状态下右键或左键点击空气可标记'活动'坐标而不存储；该坐标可通过鼠标滚轮调整。$(p)在空中$(thing)右键/$或$(thing)左键点击/$可打开GUI界面输入精确方块坐标；点击对应的$(#f00)P1/$或$(#0f0)P2/$按钮。$(p)在GUI中还可修改工具的$(thing)区域类型/$，预览不同配置下的区域范围。"
+        },
+        {
+            "type": "text",
+            "text": "$(item)GPS区域工具/$支持$(l:programming/variables#global)全局变量/$(与基础$(l:tools/gps_tool#variables)GPS工具/$相同)，但可使用$(italic)两个/$变量。$(p)在$(l:programming/programmer)编程器/$中，用$(item)GPS区域工具/$$(thing)左键点击/$编程区背景可创建新的$(l:programming/area)区域/$拼图模块；$(thing)左键点击/$现有区域拼图模块则用此工具设置更新。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成GPS区域工具",
+            "recipe": "pneumaticcraft:gps_area_tool"
+        }
+    ]
+}

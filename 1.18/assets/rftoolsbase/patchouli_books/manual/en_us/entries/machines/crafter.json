@@ -1,0 +1,15 @@
+{
+    "name": "合成器",
+    "icon": "rftoolsutility:crafter3",
+    "category": "rftoolsbase:category_rftoolsutility_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "合成器可自动合成方块与物品。顶级版本支持最多8种配方$(br2)设有26个原料输入槽与4个成品输出槽"
+        },
+        {
+            "type": "text",
+            "text": "通过R键可$(l)锁定$()槽位内容，使输入/输出槽仅容纳特定物品。按F键可解除锁定$(br2)$(5)注能$()可降低该机器能耗$(br2)合成器支持$(l:rftoolsbase:tools/filtermodule)过滤模块$(/l)"
+        }
+    ]
+}

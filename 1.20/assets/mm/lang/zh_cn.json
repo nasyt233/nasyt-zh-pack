@@ -1,0 +1,18 @@
+{
+  "config.jade.plugin_mm.controller_progress": "进度",
+  "item.mm.debug_tool": "调试工具",
+  "tab.mm.main": "精湛机械",
+  "tab.mm.structures": "MM 结构",
+  "mm.structure.piece.states.display_key": "高级",
+  "item.mm.priority_setter": "优先级设定器",
+  "item.mm.priority_setter.tooltip.line1": "优先级: %s / 10",
+  "item.mm.priority_setter.tooltip.line2": "右击：+1",
+  "item.mm.priority_setter.tooltip.line3": "Shift+右击（空中）: 重置为 0",
+  "item.mm.priority_setter.tooltip.line4": "Shift+右击（端口）：应用到端口",
+  "item.mm.priority_setter.message.set": "优先级已设为 %s",
+  "item.mm.priority_setter.message.reset": "优先级已重置为 0",
+  "item.mm.priority_setter.message.apply_success": "端口优先级已设为 %s",
+  "message.mm.no_permission": "你没有权限修改这个端口",
+  "tooltip.mm.port_priority": "端口优先级：%s",
+  "jei.mm.not_used": "将不会被使用。"
+}

@@ -1,0 +1,19 @@
+{
+    "name": "速度升级",
+    "category": "modularrouters:upgrades",
+    "icon": "modularrouters:speed_upgrade",
+    "pages": [
+        {
+            "type": "text",
+            "text": "默认情况下，一个 $(l:router/modular_router)路由器/$ 每20个服务器刻滴答一次，或每秒一次。在每个刻滴答时，每个安装的模块按从左到右的顺序执行。$(p)如果你需要路由器运行得更快，添加 $(thing)速度升级/$；每个速度升级减少刻间隔2个服务器刻，最低至每2个服务器刻(或每秒10次)。"
+        },
+        {
+            "type": "text",
+            "text": "基础刻速率、每个升级的刻增加和硬性最小刻速率都可以在模块的配置中配置(config/modularrouters-common.toml)。$(p)出于性能原因，$(l:upgrades/stack)堆叠升级/$ 应优先于速度升级；明智地使用速度升级，只在绝对需要最大物品传输速率时使用。$(p)善待你的服务器(tm)。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:speed_upgrade"
+        }
+    ]
+}

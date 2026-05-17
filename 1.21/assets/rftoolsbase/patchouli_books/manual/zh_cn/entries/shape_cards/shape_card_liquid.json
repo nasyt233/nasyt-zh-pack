@@ -1,0 +1,12 @@
+{
+  "name": "流体卡片",
+  "icon": "rftoolsbuilder:shape_card_liquid",
+  "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "流体卡片可供建筑机用于放置流体。"
+    }
+  ]
+}

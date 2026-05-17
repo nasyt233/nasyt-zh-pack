@@ -1,0 +1,12 @@
+{
+    "name": "育种室",
+    "icon": "productivebees:breeding_chamber",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:breeding_chamber",
+            "text": "在此装置中可安全培育蜜蜂。需提供双亲蜜蜂、对应育种物品、能源及装载后代的空蜂箱。可通过加速升级组件缩短培育时间。"
+        }
+    ]
+}

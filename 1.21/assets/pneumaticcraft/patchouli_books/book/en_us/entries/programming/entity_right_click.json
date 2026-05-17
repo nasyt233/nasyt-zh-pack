@@ -1,0 +1,19 @@
+{
+    "name": "右键点击实体组件",
+    "icon": "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$将对指定$(l:programming/area)区域/$内每个实体$(thing)右键点击/$其第一格物品栏物品(仅限一次)。可用于剪羊毛、挤牛奶、繁殖动物等！$(p)请注意:连接至此组件的所有$(l:programming/area)区域/$组件必须使用$(thing)立方体/$区域类型——这是唯一支持的形状。但通过区域白名单/黑名单功能仍可创建不同形状。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png"
+            ],
+            "text": "$(italic)戳一下/$"
+        }
+    ]
+}

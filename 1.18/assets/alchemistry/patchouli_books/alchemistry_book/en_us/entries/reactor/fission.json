@@ -1,0 +1,22 @@
+{
+    "name": "核裂变概览",
+    "icon": "alchemistry:fission_chamber_controller",
+    "category": "alchemistry:reactor_category",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "text",
+            "text": "裂变反应堆可分裂维系元素的基础结构。除氢元素外，所有元素均可通过裂变多方块结构进行分裂。配方详见JEI。$(br2)$(o)摘自沃伦教授笔记:从暴躁的烈焰人身上掉落的棒子启发我制造了新机器。$()$(br2)裂变反应堆为5x5x5立方结构，顶部、底部及角柱均采用反应堆外壳。中央有三个裂变核心方块，墙壁由反应堆外壳或反应堆玻璃填充。但若缺少裂变室控制器、能量输入及物品输入/输出方块，整个反应室将处于惰性状态。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "alchemistry:fission_chamber_controller",
+            "text": "虽非核心部件，但室控制器是裂变反应堆的心脏。该机器控制核心内所有反应过程，可接收能量并配置物品输入输出端口。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "alchemistry:fission_core",
+            "text": "裂变反应发生于核心及其周边空间。物品置入核心后，原子被分裂产生实验所需元素。"
+        }
+    ]
+}

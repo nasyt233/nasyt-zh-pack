@@ -1,0 +1,37 @@
+{
+  "name": "修复之剂",
+  "icon": "bloodmagic:weapon_repair_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "修复之剂",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment",
+      "text": "在使用工具时修复受损工具 1 点耐久。$(br2)有效物品：工具、剑。$(br2)可应用于：常规维护 I（256 格）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "修复之剂 L",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_l",
+      "text": "这种升级版的涂覆强化持续时间延长了四倍。$(br2)效果：定期维护 I（1024 格）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "修复药膏 II",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_2",
+      "text": "这种升级版的涂覆强化会在工具每受到 1 点伤害时修复 2 点耐久。如果这样做会浪费部分修复加成，则不会触发。$(br2)适用：常规维护 II（256 格）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "修复之剂 XL",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_xl",
+      "text": "这种升级版的涂覆强化持续时间延长了十六倍。$(br2)效果：定期维护 I（4096 格）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "修复之剂 III",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_3",
+      "text": "这种升级版的涂覆强化会在工具每受到 1 点耐久损耗时，修复 3 点耐久。如果这样做会浪费部分修复加成，则不会触发。$(br2)适用：定期维护 III（256 方块）"
+    }
+  ]
+}

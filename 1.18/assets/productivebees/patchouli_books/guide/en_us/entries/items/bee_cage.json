@@ -1,0 +1,21 @@
+{
+    "name": "捕蜂笼",
+    "icon": "productivebees:bee_cage",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:bee_cage",
+            "text": "捕蜂笼用于捕捉/运输蜜蜂。右击蜜蜂即可捕获，地面右击可释放。$(br2)外出探索时务必随身携带，以备遇见稀有蜂种。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:bee_cage",
+            "text": "游戏初期易获取"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "在有效花植上释放蜜蜂会将其授粉点设于该方块。潜行状态下在蜂箱/蜂巢释放则设其为蜜蜂归属点。"
+        }
+    ]
+}

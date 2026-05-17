@@ -1,0 +1,15 @@
+{
+  "name": "多功能工具",
+  "icon": "nuclearcraft:multitool",
+  "category": "nuclearcraft:items",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "multitool",
+      "type": "items/1",
+      "header": "多功能工具",
+      "item": "nuclearcraft:multitool",
+      "text": "$(item)多功能工具$()可用于以多种方式与多方块结构交互并进行配置。强烈建议你随身携带一个。"
+    }
+  ]
+}

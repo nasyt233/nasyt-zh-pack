@@ -1,0 +1,29 @@
+{
+    "name": "模拟器",
+    "icon": "rftoolsutility:analog",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)模拟器$()能根据A、B输入端的比较结果对输入信号执行运算。$(br2)右键点击方块打开其图形界面，其中显示输出端(O)、输入端(I)及两侧输入端(A)和(B)。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Analog",
+            "recipe": "rftoolsutility:analog",
+            "text": "图形界面示意图及说明见下页。"
+        },
+        {
+            "type": "text",
+            "text": "[待办:此处添加模拟器图形界面]"
+        },
+        {
+            "type": "text",
+            "text": "模拟器示意图下方设有三种判定条件:A等于B、A小于B、A大于B。$(br2)所有条件下均可对输入信号执行基础运算，实现信号强度倍增或叠加。例如:可将输入强度翻倍后再增加10点。"
+        },
+        {
+            "type": "text",
+            "text": "若需分割信号或削减数值，可分别乘以小于1的系数或添加负数。例如:强度乘以'0.5'等同于除以二，添加'-10'等同于扣除10点。$(br2)因处理红石信号之故，超过15或低于0的数值将分别限制为满强度信号或无信号。$(br2)$(i)数学很有趣，不是吗？$()"
+        }
+    ]
+}

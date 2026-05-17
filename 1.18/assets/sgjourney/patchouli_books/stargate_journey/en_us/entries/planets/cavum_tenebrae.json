@@ -1,0 +1,12 @@
+{
+    "name": "卡瓦姆·特内布雷",
+    "icon": "minecraft:deepslate_diamond_ore",
+    "sortnum": 5,
+    "category": "sgjourney:planets",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "一颗因过于靠近黑洞而受潮汐力挤压的行星。"
+        }
+    ]
+}

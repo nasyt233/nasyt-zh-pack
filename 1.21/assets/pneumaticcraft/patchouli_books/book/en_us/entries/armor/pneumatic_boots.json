@@ -1,0 +1,52 @@
+{
+    "name": "气动靴子",
+    "icon": "pneumaticcraft:pneumatic_boots",
+    "category": "pneumaticcraft:armor",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)气动靴子/$ 是四件 $(thing)气动盔甲/$ 部件之一。$(p)靴子提供内置的跌落保护，消耗少量空气(与抵消的跌落伤害成正比)。$(p)你还免费获得1格台阶辅助(无空气消耗)。注意:这是台阶辅助，不是自动跳跃，并且是可切换功能。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pneumatic_boots",
+            "text": "制作气动靴子"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:jet_boots_upgrade_1",
+            "text": "如果你曾梦想无忧无虑地在空中翱翔(除了剩余的压力)，那么 $(l:base_concepts/upgrades#jet_boots_1)喷气靴升级/$ 就是为你准备的。喷气靴升级有5个等级，提供逐渐加快的飞行速度和更大的空气消耗。"
+        },
+        {
+            "type": "text",
+            "title": "喷气靴(续)",
+            "text": "当升级激活时，只需按住 $(k:pneumaticcraft.boots.jet_boots) 键即可朝你注视的方向推进。$(p)$(thing)喷气靴/$ 是空气的 $(bold)重度/$ 用户；强烈建议在你的靴子(和 $(l:armor/pneumatic_chestplate)胸甲/$，安装 $(l:base_concepts/upgrades#charging)充能升级/$)上添加多个 $(l:base_concepts/upgrades#volume)容量升级/$。$(p)尽可能使用 $(l:machines/aerial_interface)空中接口/$，并在基地建立良好的充能基础设施。"
+        },
+        {
+            "type": "text",
+            "title": "喷气靴(续)",
+            "text": "拥有$(l:base_concepts/upgrades#jet_boots_3)喷气靴升级:三级/$或更高等级，你还可以使用$(thing)建造模式/$，该模式允许更创意风格(但较慢)的飞行控制和提升的空中挖掘速度。$(p)这可以通过装甲GUI(并绑定到一个切换键)来开启和关闭。"
+        },
+        {
+            "type": "text",
+            "title": "喷气靴(续)",
+            "text": "拥有$(l:base_concepts/upgrades#jet_boots_4)喷气靴升级:四级/$或更高等级，你还可以使用$(thing)飞行稳定器/$，当你松开推进键时，它会立即让你停止(消耗的空气量与你当时的速度成正比)。$(p)与建造模式类似，这也可以通过装甲GUI(并绑定到一个切换键)来开启和关闭。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:dispenser_upgrade",
+            "text": "通过在靴子上添加最多4个$(l:base_concepts/upgrades#dispenser)分配器升级/$，你将获得执行$(bold)气动踢击/$的能力。这会对实体(不仅仅是活体实体！)造成中等伤害，同时施加重击退效果，消耗少量空气。$(p)按下$(thing)$(k:pneumaticcraft.boots.kick)/$来踢击。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:flippers_upgrade",
+            "text": "安装了$(l:base_concepts/upgrades#flippers)脚蹼升级/$后，你将获得游泳速度的中等提升。这不会消耗额外空气，因此在水中是比喷气靴更经济的替代品。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:stomp_upgrade",
+            "text": "安装了$(l:base_concepts/upgrades#stomp)践踏升级/$并激活后，你可以对敌人造成毁灭性打击。如果你以足够快的速度撞击地面以至于受到伤害(即使该伤害被靴子吸收)，附近的生物也会受伤，伤害量与你到达的速度成正比。这会为每个受伤的生物消耗一些空气。"
+        }
+    ]
+}

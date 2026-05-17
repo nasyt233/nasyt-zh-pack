@@ -1,0 +1,44 @@
+{
+    "name": "屋顶阶梯与半砖",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:roofs",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/stairs.png"
+            ],
+            "text": "积雪覆盖的屋顶阶梯/半砖"
+        },
+        {
+            "type": "spotlight",
+            "title": "屋顶台阶与楼梯",
+            "item": "merrymaking:roof_acacia_stairs",
+            "text": "屋顶台阶与楼梯是特殊的方块，会随时间变化覆盖积雪。$(br2)它们包含所有原版木质颜色，以及石砖、磨制黑石砖和深板岩砖变种。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": " $(br2)合成屋顶台阶与楼梯时，在工作台中将原版台阶或楼梯与屋顶瓦组合。$(br2)屋顶瓦配方如下:"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:roof_tiles"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:roof_jungle_stairs",
+            "recipe2": "merrymaking:roof_bamboo_slab"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "下雪时，台阶和楼梯会随时间自动变为积雪版本。$(br2)若身处无雪环境，无需担心:用雪球砸击可手动改变状态。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/change.png"
+            ],
+            "text": "经雪球改造的屋顶楼梯"
+        }
+    ]
+}

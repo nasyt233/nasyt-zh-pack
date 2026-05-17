@@ -1,0 +1,12 @@
+{
+  "name": "模块化存储器",
+  "icon": "rftoolsstorage:modular_storage",
+  "category": "rftoolsbase:category_rftoolsstorage_modularstorage",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "模块化存储器方块是一种强大的被动容器，最多可存储 500 组物品（前提是装入合适的存储模块）"
+    }
+  ]
+}

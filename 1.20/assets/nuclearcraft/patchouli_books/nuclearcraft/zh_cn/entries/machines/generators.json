@@ -1,0 +1,40 @@
+{
+  "name": "发电机设备",
+  "icon": "nuclearcraft:solar_panel_basic",
+  "category": "nuclearcraft:machines",
+  "sortnum": 1,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "这些机器产生的能量相对较少，但操作也很简单。"
+    },
+    {
+      "anchor": "solar_panel",
+      "type": "blocks/4",
+      "header": "太阳能板",
+      "block1": "nuclearcraft:solar_panel_basic",
+      "block2": "nuclearcraft:solar_panel_advanced",
+      "block3": "nuclearcraft:solar_panel_du",
+      "block4": "nuclearcraft:solar_panel_elite",
+      "text": "$(item)太阳能板$()会在白天以特定速率产生能量。"
+    },
+    {
+      "anchor": "rtg",
+      "type": "blocks/4",
+      "header": "放射性热电发电机",
+      "block1": "nuclearcraft:americium_rtg",
+      "block2": "nuclearcraft:californium_rtg",
+      "block3": "nuclearcraft:plutonium_rtg",
+      "block4": "nuclearcraft:uranium_rtg",
+      "text": "$(item)衰变产能器$()会从相邻放射性方块的衰变中产生能量。"
+    },
+    {
+      "anchor": "steam_turbine",
+      "type": "blocks/1",
+      "header": "蒸汽涡轮",
+      "block": "nuclearcraft:steam_turbine",
+      "text": "$(item)蒸汽涡轮$()利用反应堆产生的蒸汽发电。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "name": "物品没收模块",
+    "icon": "mffs:confiscation_module",
+    "category": "mffs:interdiction_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:confiscation_module",
+            "link_recipe": true,
+            "text": "$(5)物品没收模块$()是$(l:mffs:machines/interdiction_matrix)禁止矩阵$()的可选组件，赋予其自动收缴玩家物品的能力。当玩家进入禁止矩阵作用范围时，系统将扫描其物品栏并没收所有违禁品。此规则适用于携带、穿戴或存储在物品栏中的所有物品。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:confiscation_module",
+            "text": "合成$(5)物品没收模块$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "过滤模式",
+            "text": "通过$(l:mffs:machines/interdiction_matrix)禁止矩阵$()图形界面底部的过滤模式设置及9个关联槽位可配置模块行为。过滤模式有两种状态:禁止(默认)与允许。$(br2)没收物品将输送至$(l:mffs:machines/interdiction_matrix)禁止矩阵$()相邻的容器中。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "禁止模式",
+            "text": "当切换按钮显示'禁止'时，$(l:mffs:machines/interdiction_matrix)禁止矩阵$()会将9个(红色)槽位视为违禁品清单。仅清单内物品会被没收，玩家可保留其他物品。若所有槽位为空，矩阵将默认没收玩家所有物品。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "允许模式",
+            "text": "若切换按钮显示'允许'，矩阵会将9个(绿色)槽位视为许可物品清单。非清单内物品均会被没收。当所有槽位为空时，$(l:mffs:machines/interdiction_matrix)禁止矩阵$()将默认允许所有物品且不执行没收。"
+        }
+    ]
+}

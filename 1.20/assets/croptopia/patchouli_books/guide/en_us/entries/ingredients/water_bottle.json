@@ -1,0 +1,12 @@
+{
+    "name": "水瓶",
+    "icon": "croptopia:water_bottle",
+    "category": "croptopia:ingredients",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:shaped_water_bottle",
+            "text": "水瓶食谱。这些与原版的水瓶不同，因为原版水瓶实际上是未酿造的药剂。"
+        }
+    ]
+}

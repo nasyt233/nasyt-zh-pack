@@ -1,0 +1,6 @@
+{
+    "name": "恶魔物品",
+    "description": "从实用器具到致命武器，恶魔意志为初阶血巫师解锁了大量强力工具",
+    "icon": "bloodmagic:soulsword",
+    "parent": "bloodmagic:demon_will"
+}

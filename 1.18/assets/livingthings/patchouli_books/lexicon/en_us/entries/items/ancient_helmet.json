@@ -1,0 +1,16 @@
+{
+    "name": "远古头盔(Ancient Helmet)",
+    "icon": "livingthings:ancient_helmet",
+    "category": "livingthings:item_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(br)$(bold)获取方式:$()$(br)由远古烈焰人掉落。"
+        },
+        {
+            "type": "spotlight",
+            "item": "livingthings:ancient_helmet",
+            "text": "$(br)$(bold)用途:$()$(li)穿戴时添加防火效果"
+        }
+    ]
+}

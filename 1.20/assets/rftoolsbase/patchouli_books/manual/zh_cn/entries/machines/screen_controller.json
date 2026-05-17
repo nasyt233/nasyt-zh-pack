@@ -1,0 +1,11 @@
+{
+  "name": "屏幕控制器",
+  "icon": "rftoolsutility:screen_controller",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "pages": [
+    {
+      "type": "text",
+      "text": "使用屏幕控制器，你可以为附近的$(l:rftoolsutility:machines/screen)屏幕$(/l)供能。在 GUI 中使用“扫描”按钮，可连接到 32x32x32 范围内的所有屏幕。$(br2)$(5)对这台机器进行注能$()可提高该范围。"
+    }
+  ]
+}

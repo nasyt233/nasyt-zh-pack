@@ -1,0 +1,12 @@
+{
+    "name": "蜜蜂罐",
+    "icon": "productivebees:jar_oak",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:jar_oak",
+            "text": "用这个精美的玻璃容器向世界展示你的蜜蜂收藏，它非常适合容纳蜜蜂。使用漏斗或管道插入一个$(l:items/bee_cage)蜜蜂笼$(/l)，里面装有您选择的蜜蜂。"
+        }
+    ]
+}

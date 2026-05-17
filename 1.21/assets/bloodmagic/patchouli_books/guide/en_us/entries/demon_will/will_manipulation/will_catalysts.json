@@ -1,0 +1,67 @@
+{
+    "name": "意志催化剂",
+    "icon": "bloodmagic:rawcatalyst",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "若说$(raw)恶魔意志$()有何缺陷，那便是收集过程缓慢而枯燥。即便装备近乎满蓄能的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔洛斯宝石$()和附有$(thing)抢夺III$()且经$(l:bloodmagic:alchemy_table/anointments/looting_anointment)掠夺者辉光II$()强化的$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活体剑$()，仍需手动操作。与其耗费天才精力奔波剿杀蜘蛛骷髅，不如另寻他法。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "所幸此过程可完全自动化，让你腾出时间扩张邪恶帝国(若你偏好务农，亦可继续种植甜菜)。$(br2)第一步是获取$(l:bloodmagic/demon_will/will_manipulation/crystallized_will)意志结晶$()。任何类型皆可——无论是$(raw)原始$()、$(steadfast)坚毅$()、$(destructive)毁灭$()、$(vengeful)复仇$()或$(corrosive)腐蚀$()意志，只要集齐四颗同类型结晶即可。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Raw Crystal Cluster",
+            "a.recipe": "bloodmagic:soulforge/raw_crystal_block",
+            "b.heading": "Steadfast Cluster",
+            "b.recipe": "bloodmagic:soulforge/steadfast_crystal_block",
+            "c.heading": "Destructive Cluster",
+            "c.recipe": "bloodmagic:soulforge/destructive_crystal_block"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Vengeful Cluster",
+            "a.recipe": "bloodmagic:soulforge/vengeful_crystal_block",
+            "b.heading": "Corrosive Cluster",
+            "b.recipe": "bloodmagic:soulforge/corrosive_crystal_block"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "获得结晶簇后，将其置于任意区块中，注入对应类型的意志静待生长。新晶簇将如$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔晶化器$()表面般增生。$(br2)甚至可利用$(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)晶簇绽裂仪式$()自动化开采增生晶簇，并通过$(l:bloodmagic:rituals/ritual_list/ritual_zephyr)西风召唤仪式$()自动收集产物结晶。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "借助基础的$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点系统$()，你甚至能将多余的水晶回输至$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔坩埚$()，形成完全自动化且净收益为正的循环。$(br2)但你可能注意到一个问题——该装置效率极低。非常、非常缓慢。每簇水晶需数分钟才生长新晶柱，且生长消耗的意志力几乎等于燃烧所得——平均收益仅约1点意志力/分钟/晶簇。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Raw Will Catalyst",
+            "a.recipe": "bloodmagic:soulforge/raw_catalyst",
+            "b.heading": "Steadfast Will Catalyst",
+            "b.recipe": "bloodmagic:soulforge/steadfast_catalyst",
+            "c.heading": "Destructive Will Catalyst",
+            "c.recipe": "bloodmagic:soulforge/destructive_catalyst"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Vengeful Will Catalyst",
+            "a.recipe": "bloodmagic:soulforge/vengeful_catalyst",
+            "b.heading": "Corrosive Will Catalyst",
+            "b.recipe": "bloodmagic:soulforge/corrosive_catalyst"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "幸运的是，新伙伴$(item)意志催化剂$()可解决此问题。手持催化剂时，对同类型$(thing)水晶簇$()按下[$(k:use)]键即可加速其生长！每个催化剂能将晶柱生长所需意志力从45点降至25点，并提升十倍生长速度。单次催化可持续促进十次晶柱生长，相当于每个催化剂净增益200点意志力。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "你甚至可对水晶簇进行双重催化——但这仅使催化效果持续20次生长(而非10次)，并无额外收益。$(br2)精明的血法师定会意识到，这不过将手动操作难题——持剑清剿怪物——替换为另一项任务——奔波各处对水晶使用催化剂。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "所幸亦有对应仪式！$(l:bloodmagic:rituals/ritual_list/ritual_crystal_catalyst)遗弃之魂的召集$()仪式将自动作用于范围内所有水晶簇。配合若干农场与极其精巧的$(thing)路由节点$()布局，你便能实现全流程自动化... 不过俗话说，这便留给读者自行探索了。"
+        }
+    ]
+}

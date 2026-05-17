@@ -1,0 +1,6 @@
+{
+    "name": "模块",
+    "description": "模块被置入模块化路由器以定义其功能。",
+    "icon": "modularrouters:sender_module_1",
+    "sortnum": 2
+}

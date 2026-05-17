@@ -1,0 +1,22 @@
+{
+    "name": "输出端口",
+    "icon": "bigreactors:reprocessoroutputport",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessoroutputport",
+            "link_recipe": true,
+            "title": "输出端口",
+            "text": "输出端口用于从回收处理器提取处理完成的材料。$(br2)可通过图形界面手动提取，亦可连接管道实现自动输出。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Output Port",
+            "crafting.recipe1": "bigreactors:reprocessor/outputport",
+            "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() yes"
+        }
+    ]
+}

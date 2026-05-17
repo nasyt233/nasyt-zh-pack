@@ -1,0 +1,22 @@
+{
+    "name": "被动式FE能源端口",
+    "icon": "bigreactors:energizerpowerport_fe",
+    "category": "bigreactors:energizer-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:energizerpowerport_fe",
+            "link_recipe": true,
+            "title": "被动式FE能源端口",
+            "text": "被动式FE能源端口支持从能量器中存取能源。$(br2)任何兼容Forge Energy的线缆或机器均可连接此端口。被连接方需具备自主存取能源的能力。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Passive FE Power Port",
+            "crafting.recipe1": "bigreactors:energizer/powerport_fe",
+            "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes"
+        }
+    ]
+}

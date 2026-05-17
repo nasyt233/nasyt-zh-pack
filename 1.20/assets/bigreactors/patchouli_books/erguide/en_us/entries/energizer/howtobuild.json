@@ -1,0 +1,17 @@
+{
+    "name": "如何构建",
+    "icon": "bigreactors:energizercell",
+    "category": "bigreactors:energizer",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "text",
+            "text": "能量发生器是一个3x3x3(最小尺寸)的机器，由外壳方块和其他设备部件组合构建而成，内部完全填充能量单元。$(br2)检查每个能量发生器部件页面以了解每个部件可以放置的位置限制。"
+        },
+        {
+            "type": "zcmultiblock",
+            "multiblock_id": "bigreactors:bookenergizer"
+        }
+    ]
+}

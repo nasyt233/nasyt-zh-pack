@@ -1,0 +1,17 @@
+{
+  "name": "鞘翅",
+  "icon": "minecraft:elytra",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "为你的活动铠甲添加鞘翅。它无法通过训练获得，必须合成 $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)升级册$()。$(br2)这个鞘翅确实会消耗胸甲的耐久度，但消耗速度只有普通鞘翅的一半。$(br2)而且看起来也相当不错。"
+    },
+    {
+      "type": "bloodmagic:crafting_upgrade_array",
+      "a.heading": "鞘翅典籍",
+      "a.recipe": "bloodmagic:array/living_elytra_upgrade",
+      "b.upgrade": "bloodmagic:elytra"
+    }
+  ]
+}

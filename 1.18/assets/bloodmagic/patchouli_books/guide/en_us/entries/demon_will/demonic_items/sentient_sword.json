@@ -1,0 +1,17 @@
+{
+    "name": "通灵剑",
+    "icon": "bloodmagic:soulsword",
+    "category": "bloodmagic:demon_will/demonic_items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)通灵剑$()采集$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()的效率远超$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()。它初始看似羸弱，但其力量源自您携带的意志能量，因此制作$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒魂宝石$()是必备前提。$(br2)注意:与所有$(l:bloodmagic:demon_will/demonic_items/sentient_tools)通灵工具$()相同，此剑可在铁砧上用$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)结晶意志$()修复。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Sentient Sword",
+            "recipe": "bloodmagic:soulforge/sentientsword",
+            "text": "此剑将成为您的得力助手。$(br2)提示:装备时按[$(k:use)]键可更新剑的属性数据——若您近期获取了大量$(raw)意志$()能量，或首次尝试新意志特性时，此操作尤为重要。"
+        }
+    ]
+}

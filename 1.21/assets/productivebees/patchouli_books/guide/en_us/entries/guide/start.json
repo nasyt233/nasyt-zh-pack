@@ -1,0 +1,27 @@
+{
+    "name": "入门指南",
+    "icon": "minecraft:writable_book",
+    "category": "productivebees:guide",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "高产蜜蜂模组基于原版蜜蜂系统，本指南默认您已掌握原版机制。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "除原版蜜蜂外，主世界不同生物群系中隐藏着多种$(l:hives/nests)蜂巢$(/l)。这些独居蜜蜂无法在蜂箱生存，但其基因可用于培育新品种，且外形独特。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "首先需寻找原版蜂巢获取蜂蜜瓶与蜂巢块。蜂蜜瓶用于制作$(l:items/bee_cage)蜜蜂囚笼$(/l)，便于将蜜蜂运送至基地。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "收集足够蜂巢块后，建造$(l:hives/advanced_hives)高级蜂箱$(/l)与$(l:hives/expansion_boxes)扩展箱$(/l)。高级蜂箱可实时观察蜜蜂活动及产物。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "部分蜜蜂仅存于其他维度或需培育获得。使用JEI查询培育配方以确定目标蜜蜂。"
+        }
+    ]
+}

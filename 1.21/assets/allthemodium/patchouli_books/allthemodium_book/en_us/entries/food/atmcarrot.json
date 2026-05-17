@@ -1,0 +1,16 @@
+{
+    "name": "全钍矿胡萝卜",
+    "icon": "allthemodium:allthemodium_carrot",
+    "category": "allthemodium:food",
+    "pages": [
+        {
+            "type": "crafting",
+            "recipe": "allthemodium:allthemodium_carrot",
+            "title": "全钍矿胡萝卜"
+        },
+        {
+            "type": "text",
+            "text": "全钼矿胡萝卜提供40点饥饿值和320点饱和度。该胡萝卜具有以下效果:$(li)快速食用$(li)总是可以食用$(li)吸收X效果持续30秒$(li)再生X效果持续30秒"
+        }
+    ]
+}

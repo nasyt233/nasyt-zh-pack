@@ -1,0 +1,20 @@
+{
+    "name": "畜牧自动化核心",
+    "icon": "advancedperipherals:husbandry_automata_core",
+    "category": "advancedperipherals:metaphysics",
+    "advancement": "advancedperipherals:weak_automata_core",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "畜牧自动化核心",
+            "item": "advancedperipherals:husbandry_automata_core",
+            "text": "消耗3只鸡、3头牛、3只羊后，弱化自动化核心将进化为畜牧自动化核心！$(p)除作为强化版弱化核心外，此灵魂似乎还赋予了与动物互动的能力！"
+        },
+        {
+            "type": "link",
+            "text": "除具备弱化核心功能外，此核心还可与动物互动甚至将其传送至内部！$(p)但请注意:海龟机器人被破坏时，所有储存的动物都将消失。",
+            "url": "https://docs.advanced-peripherals.de/metaphysics/husbandry_automata/",
+            "link_text": "API documentation"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "舞空术",
+  "icon": "minecraft:feather",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)飞行$()会赋予目标一段暂时的、类似创造模式的飞行能力，效果就像他们处于 $(l:bloodmagic:rituals/ritual_list/ritual_condor)神鹫崇敬$() 仪式的范围内一样。等级越高，飞行速度越快。$(br2)它由一个同时包含 $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)悬浮$() 与 $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/levitation)飘浮$() 效果的药瓶制成。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "飞行 (3:00)",
+      "a.recipe": "bloodmagic:flask/suspended_to_flight",
+      "b.heading": "飞行 (8:00)",
+      "b.recipe": "bloodmagic:flask/length_flight",
+      "c.heading": "飞行 II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_flight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "加入 $(l:bloodmagic:alchemy_table/potions#average_potions)标准催化剂$() 还能进一步增强你的药水效果。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "飞行 III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_flight",
+      "b.heading": "飞行 (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_flight"
+    }
+  ]
+}

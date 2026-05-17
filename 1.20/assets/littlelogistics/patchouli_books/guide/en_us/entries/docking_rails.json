@@ -1,0 +1,23 @@
+{
+    "name": "停靠轨道",
+    "icon": "littlelogistics:locomotive_dock_rail",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "停靠轨道分机车用与车厢用两类。任何运输系统必须配置机车停靠轨，车厢停靠轨需在其后方直线排列。这些轨道本身不具备传输功能，但会向机车传递货物转运状态及等待指令。也可通过红石信号强制机车等待。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "机车停靠轨",
+            "recipe": "littlelogistics:locomotive_dock_rail",
+            "text": "机车月台仅可向拖船装载物品(橙色/输出模式)，需在轨道旁放置漏斗进行装载。装载方向必须与机车行进方向一致。列车车厢月台说明见下页 >>>"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "列车车厢对接轨道",
+            "recipe": "littlelogistics:car_dock_rail",
+            "text": "列车对接轨道支持向驳船输出(橙色模式)与从驳船输入(蓝色模式)，按住潜行键右击切换模式。在轨道下方放置漏斗可提取资源。"
+        }
+    ]
+}

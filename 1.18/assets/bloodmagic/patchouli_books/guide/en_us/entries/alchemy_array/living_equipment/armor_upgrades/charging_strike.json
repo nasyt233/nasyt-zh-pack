@@ -1,0 +1,15 @@
+{
+    "name": "蓄力重击",
+    "icon": "minecraft:golden_axe",
+    "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "效果:提升疾跑攻击伤害与击退效果，最高+50%。$(br2)训练方式:疾跑时造成伤害。$(br2)最高等级:5"
+        },
+        {
+            "type": "bloodmagic:living_armour_upgrade_table",
+            "upgrade": "bloodmagic:sprint_attack"
+        }
+    ]
+}

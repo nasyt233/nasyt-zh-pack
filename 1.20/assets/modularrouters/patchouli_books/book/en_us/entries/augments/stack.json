@@ -1,0 +1,19 @@
+{
+    "name": "堆叠增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:stack_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个模块可以添加到任何处理 $(italic)物品/$ 的模块上(与 $(italic)方块/$、$(italic)流体/$ 或 $(italic)能量/$ 相对)。$(p)向模块添加堆叠增强会增加它每刻可以处理的物品数量；每个堆叠增强会使物品数量翻倍，最多达到物品的自然堆叠大小(对于大多数物品是64)。"
+        },
+        {
+            "type": "text",
+            "text": "若$(l:router/modular_router)路由器/$同时安装了$(l:upgrades/stack)堆叠升级/$，模块的堆叠增强效果将覆盖前者；例如当路由器配备6个堆叠升级而模块拥有2个堆叠增强时，该模块每刻将处理4个物品而非64个。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:stack_augment"
+        }
+    ]
+}

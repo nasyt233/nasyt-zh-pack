@@ -1,0 +1,214 @@
+{
+    "name": "爆破炸药",
+    "icon": "bloodmagic:shaped_charge",
+    "category": "bloodmagic:demon_will/demonic_items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "采矿伐木对胸无大志者固然可行，但自重的血法师岂能屈尊至此？$(br2)鉴于此，您设计出了这些精妙的爆破装置。只需将其掷向碍事的树木、岩石或其他您希望抹除之物，静待其自爆即可。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "不仅如此，您还可通过$(item)注魔$()为其添加特定材料与微量$(raw)意志$()来增强功能(详见各条目说明)。$(br2)当前可用的注魔效果如下:$(li)时运 - 被破坏的方块受$(thing)时运$()影响 $(li)熔炼 - 被破坏的方块将被$(thing)熔炼$() $(li)精准采集 - 被破坏的方块受$(thing)精准采集$()影响 $(li)虚空处理 - '垃圾'方块将被湮灭而非掉落。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Shaped Charge",
+            "recipe": "bloodmagic:soulforge/shaped_charge",
+            "anchor": "shaped_charge",
+            "text": "$(item)聚能炸药$()将在命中方块的接触面引爆，摧毁5×5×5立方区域，所有方块均会如同被镐采集般掉落。其对黑曜石同样有效，引爆时还会发出令人酣畅的$(o)轰隆$()巨响。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/shaped_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/shaped_charge_smelting",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/shaped_charge_silk_touch"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fortunate",
+            "recipe": "bloodmagic:soulforge/shaped_charge_fortune_1"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Augmented Shaped Charge",
+            "recipe": "bloodmagic:soulforge/aug_shaped_charge",
+            "anchor": "shaped_charge_2",
+            "text": "$(item)强化聚能炸药$()是标准聚能炸药的直接升级版。其将在命中方块的接触面引爆，摧毁7×7×7立方区域，所有方块均会如同被镐采集般掉落，且可注魔获得$(thing)时运II$()效果。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_smelting_l",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/aug_shaped_charge_silk_touch_l"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Fortunate",
+            "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_1_l",
+            "b.heading": "Fortunate II",
+            "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_2_l"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Tunnelling Shaped Charge",
+            "recipe": "bloodmagic:soulforge/shaped_charge",
+            "anchor": "shaped_charge_tunneling",
+            "text": "$(item)隧道聚能炸药$()将在命中方块的接触面引爆，开凿5×5×20的隧道，所有方块均会如同被镐采集般掉落，实为采矿利器。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_smelting_l",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/shaped_charge_deep_silk_touch_l"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Fortunate",
+            "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_1_l",
+            "b.heading": "Fortunate II",
+            "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_2_l"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Deforester Charge",
+            "recipe": "bloodmagic:soulforge/deforester_charge",
+            "anchor": "deforester_charge",
+            "text": "$(item)伐木炸药$()专用于砍伐树木。可作用于原木或树叶，除参天巨树外皆可伐倒，单次最多破坏$(item)两组$()原木(并会清除沿途所有树叶！)。即便是丛林巨树，亦会在数秒内轰然倒塌。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/deforester_charge_smelting",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/deforester_charge_silk_touch"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fortunate",
+            "recipe": "bloodmagic:soulforge/deforester_charge_fortune_1"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Deforester Charge II",
+            "recipe": "bloodmagic:soulforge/deforester_charge_2",
+            "anchor": "deforester_charge_2",
+            "text": "$(item)二级伐木爆破弹$()与标准伐木爆破弹类似，用于摧毁木材与树木。最多可破坏8组原木，并清除所有相连的树叶。非常适合在您钟爱的深色橡木森林或丛林中开辟出整洁的空地。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/deforester_charge_2_smelting_l",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/deforester_charge_2_silk_touch_l"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Fortunate",
+            "a.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_1_l",
+            "b.heading": "Fortunate II",
+            "b.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_2_l"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Controlled Charge",
+            "recipe": "bloodmagic:soulforge/vein_charge",
+            "anchor": "controlled_charge",
+            "text": "$(item)精准爆破弹$()仅会摧毁$(thing)与其落点方块材质相同$()的方块。它将以落点为中心向外扩散，最多摧毁3组方块。与其他爆破弹相同，所有被破坏的方块均会掉落。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/vein_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/vein_charge_smelting",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/vein_charge_silk_touch"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fortunate",
+            "recipe": "bloodmagic:soulforge/vein_charge_fortune_1"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Controlled Charge II",
+            "recipe": "bloodmagic:soulforge/vein_charge_2",
+            "anchor": "controlled_charge_2",
+            "text": "$(item)二级精准爆破弹$()效果与$(item)精准爆破弹$()完全一致，但单次最多可摧毁8组方块。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/vein_charge_2_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/vein_charge_2_smelting_l",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/vein_charge_2_silk_touch_l"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Fortunate",
+            "a.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_1_l",
+            "b.heading": "Fortunate II",
+            "b.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_2_l"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fungal Charge",
+            "recipe": "bloodmagic:soulforge/fungal_charge",
+            "anchor": "fungal_charge",
+            "text": "$(item)真菌爆破弹$()用于砍伐主世界与下界的巨型蘑菇。尽管单次爆破难以达到上限，但其最多可破坏$(item)3组方块$()。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/fungal_charge_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/fungal_charge_smelting",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/fungal_charge_silk_touch"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fortunate",
+            "recipe": "bloodmagic:soulforge/fungal_charge_fortune_1"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Fungal Charge II",
+            "recipe": "bloodmagic:soulforge/fungal_charge",
+            "anchor": "fungal_charge_2",
+            "text": "$(item)二级真菌爆破弹$()用于砍伐主世界与下界的巨型蘑菇，单次最多可摧毁8组蘑菇类方块。$(br2)您真的需要这种爆破弹吗？"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_soulforge",
+            "a.heading": "Voiding",
+            "a.recipe": "bloodmagic:soulforge/fungal_charge_2_voiding",
+            "b.heading": "Heated Tool",
+            "b.recipe": "bloodmagic:soulforge/fungal_charge_2_smelting_l",
+            "c.heading": "Soft Touch",
+            "c.recipe": "bloodmagic:soulforge/fungal_charge_2_silk_touch_l"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Fortunate",
+            "a.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_1_l",
+            "b.heading": "Fortunate II",
+            "b.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_2_l"
+        }
+    ]
+}

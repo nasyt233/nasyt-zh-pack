@@ -1,0 +1,11 @@
+{
+    "name": "蜜蜂百科全书",
+    "landing_text": "蜂类学浅析。$(br2)这里有蜂趣双关",
+    "version": 1,
+    "creative_tab": "productivebees:productivebees",
+    "use_resource_pack": true,
+    "nameplate_color": "444444",
+    "model": "productivebees:book",
+    "book_texture": "productivebees:textures/gui/patchouli/beep.png",
+    "show_progress": false
+}

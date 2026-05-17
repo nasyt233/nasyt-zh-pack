@@ -1,0 +1,26 @@
+{
+    "name": "控制器",
+    "icon": "bigreactors:energizercontroller",
+    "category": "bigreactors:energizer-parts",
+    "read_by_default": true,
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:energizercontroller",
+            "link_recipe": true,
+            "title": "控制器",
+            "text": "控制器是你与能量发生器的主要接口。$(br2)右键点击控制器以打开其图形用户界面，从那里你可以开启或关闭能量发生器，检查机器中有多少能量，并查看能量如何流入和流出。"
+        },
+        {
+            "type": "crafting-text",
+            "text": "如果你将鼠标悬停在界面中的控件上，将显示一个工具提示，提供该控件的额外信息或解释文本。$(br2)",
+            "title": "控制器",
+            "recipe": "bigreactors:energizer/controller"
+        },
+        {
+            "type": "part_usage",
+            "text": "$(l)必需:$() 至少需要一个$(br)$(l)有效位置:$() 任何垂直面(不在框架上)$(br)$(l)图形界面:$() 是"
+        }
+    ]
+}

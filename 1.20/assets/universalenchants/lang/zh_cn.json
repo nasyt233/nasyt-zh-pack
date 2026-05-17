@@ -1,0 +1,4 @@
+{
+  "commands.enchant.remove.success.single": "已从 %s 的物品中移除魔咒 %s",
+  "commands.enchant.remove.success.multiple": "已从 %s 个实体身上移除魔咒 %s"
+}

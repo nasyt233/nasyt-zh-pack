@@ -1,0 +1,30 @@
+{
+    "name": "模板",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:misc",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:left_diag_template",
+            "text": "模板用于定义灯饰/花环方块合成时的左右形态。模板可重复使用且合成后保留。模板配方需绿色染料和纸张，适用于灯饰与花环。模板配方如下:"
+        },
+        {
+            "type": "crafting",
+            "title": "斜向模板",
+            "recipe": "merrymaking:left_diag_template",
+            "recipe2": "merrymaking:right_diag_template"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直模板",
+            "recipe": "merrymaking:left_vert_template",
+            "recipe2": "merrymaking:right_vert_template"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直转角模板",
+            "recipe": "merrymaking:left_corner_template",
+            "recipe2": "merrymaking:right_corner_template"
+        }
+    ]
+}

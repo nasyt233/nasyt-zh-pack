@@ -1,0 +1,25 @@
+{
+  "name": "缓燃之油",
+  "icon": "bloodmagic:smelting_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "缓燃之油",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment",
+      "text": "利用高温冶炼采集的方块。$(br2)有效物品：工具、剑、炸药。$(br2)适用：高温工具 I（256 个方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "缓燃之油 L",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment_l",
+      "text": "这种升级版的涂覆强化持续时间延长了四倍。$(br2)适用：高温工具 I（1024 方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "缓燃之油 XL",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment_xl",
+      "text": "这种升级版涂覆强化的持续时间延长了十六倍。$(br2)效果：高温工具 I（4096 格）"
+    }
+  ]
+}

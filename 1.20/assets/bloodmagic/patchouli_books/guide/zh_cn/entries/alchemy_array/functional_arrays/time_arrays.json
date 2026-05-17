@@ -1,0 +1,20 @@
+{
+  "name": "昼/夜阵列",
+  "icon": "minecraft:clock",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "基于时间的阵列器是一种简单明了的阵列器，用于控制一天中的时间。阵列开始改变时间时，物品就会被消耗。这些配方只是临时的，未来还会更改。$(br2)白天阵列会将一天中的时间推进到下一次破晓。夜晚阵列会将一天中的时间推进到下一次日落。"
+    },
+    {
+      "type": "bloodmagic:2x_functional_array",
+      "a.heading": "新的黎明",
+      "a.recipe": "bloodmagic:array/day",
+      "a.image": "sunarray.png",
+      "b.heading": "真正的暮色",
+      "b.recipe": "bloodmagic:array/night",
+      "b.image": "moonarray.png"
+    }
+  ]
+}

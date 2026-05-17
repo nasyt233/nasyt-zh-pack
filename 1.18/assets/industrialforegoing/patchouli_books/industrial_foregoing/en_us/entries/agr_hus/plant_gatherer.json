@@ -1,0 +1,21 @@
+{
+    "name": "植物收集机",
+    "icon": "industrialforegoing:plant_gatherer",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "sortnum": 1,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于$(6)砍伐$()树木和$(6)收获$()作物的机器。每次操作会产生少量$(l:agr_hus/sludge)污泥$()。$(br2)若植物收集机在工作区域内开始采伐树木，将持续采收与基础原木方块相连的所有原木或树叶。"
+        },
+        {
+            "type": "text",
+            "text": "植物收集机收获时会破坏作物(即使该植物可通过右键点击收获)。但若提供微量以太，机器将自动重新种植。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:plant_gatherer"
+        }
+    ]
+}

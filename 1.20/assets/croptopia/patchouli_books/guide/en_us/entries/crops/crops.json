@@ -1,0 +1,11 @@
+{
+    "name": "植物",
+    "icon": "croptopia:eggplant_seed",
+    "category": "croptopia:crops",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "农作物遍布世界各地，它们会在特定生物群系中生成。2.0.0版本后，作物生成机制改为由数据包决定，不再依赖生物群系'类别'，而是依据生物群系名称。若需为模组生物群系添加特定作物，请在我的GitHub页面提交issue"
+        }
+    ]
+}

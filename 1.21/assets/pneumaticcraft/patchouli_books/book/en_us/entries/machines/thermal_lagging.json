@@ -1,0 +1,22 @@
+{
+    "name": "热力绝缘",
+    "icon": "pneumaticcraft:thermal_lagging",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "如您所知，$(pncr)使用$(l:base_concepts/heat)热量/$的机器暴露时会向空气散失热量。虽然可用任何非空气、非导热的方块覆盖，但$(thing)热力绝缘/$特别适合机器隔热。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:thermal_lagging",
+            "text": "$(thing)热力绝缘/$具有特殊属性:可$(italic)穿透点击/$后方方块，如同绝缘层不存在。$(p)但持有$(item)镐/$、$(item)扳手/$或处于$(thing)潜行/$状态时，可选中绝缘层本身进行拆除等操作。"
+        },
+        {
+            "type": "crafting",
+            "text": "制作热力绝缘",
+            "recipe": "pneumaticcraft:thermal_lagging"
+        }
+    ]
+}

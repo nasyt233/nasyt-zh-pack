@@ -1,0 +1,108 @@
+{
+    "name": "等级与入门",
+    "icon": "bloodmagic:sacrificialdagger",
+    "category": "bloodmagic:utility",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(blood)血魔法 3$()的进度系统仍在重制中，其初期阶段与$(blood)血魔法 2$()存在显著差异。$(br2)我们仍在调整引导内容，但需等待进度系统最终定型。在此先简要介绍$(blood)血魔法 3$()的基础流程:"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:altar",
+            "title": "血之祭坛(一级)",
+            "text": "首要步骤是建造$(l:bloodmagic:altar/blood_altar)血之祭坛$()与$(l:bloodmagic:altar/blood_altar#knife)献祭匕首$()。通过自我献祭生成$(blood)生命能量$()(LP)。$(br2)用这些$(blood)生命能量$()制作$(l:bloodmagic:altar/soul_network)虚弱血之宝珠$()、若干$(l:bloodmagic:altar/slates)空白石板$()及少量$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:alchemytable",
+            "title": "炼金台(一级)",
+            "text": "炼金台(一级)"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:arcaneashes",
+            "title": "炼金阵列(一级)",
+            "text": "将$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术灰烬$()置于地面可构成$(thing)炼金阵列$()。按[$(k:use)]使用键可向阵列放入2个$(item)物品$()，用于合成$(item)新物品$()(如$(l:bloodmagic:alchemy_array/sigil/divination)探知印记$())或执行$(thing)特定功能$()(例如$(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)昼夜转换$())。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:soulforge",
+            "title": "地狱火熔炉(一级)",
+            "text": "$(l:bloodmagic:demon_will/will_manipulation/soul_forge)地狱火熔炉$()需消耗$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()运作。初始$(raw)意志$()可通过$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()获取，但建议升级为$(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()。该$(item)熔炉$()用于制作$(raw)恶魔意志$()相关物品(如$(l:bloodmagic:demon_will/will_manipulation/soul_gem)恶魔宝石$()与$(l:bloodmagic:demon_will/demonic_items/sentient_tools)感知工具$())及消耗品(如$(l:bloodmagic:demon_will/demonic_items/explosive_charges)爆破弹$()和$(l:bloodmagic:demon_will/demonic_items/throwing_daggers)飞刀$())。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:daggerofsacrifice",
+            "title": "二级阶段",
+            "text": "此时可制作$(l:bloodmagic:altar/blood_altar#dagger_of_sacrifice)献祭匕首$()猎杀生物获取更多$(blood)生命能量$()。可为$(item)血之祭坛$()添加各类$(item)升级符文$()，并解锁更多$(item)印记$()。你应继续专注于$(l:bloodmagic:altar/blood_altar)祭坛$()的升级。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:alchemy_flask",
+            "title": "药剂制作(第二级)",
+            "text": "如果建造你的$(l:bloodmagic:altar/blood_altar)祭坛$()变得乏味，你需要一些消遣，为什么不试试新可用的$(l:bloodmagic:alchemy_table/potions)药剂制作$()系统？你将能够制作$(thing)炼金烧瓶$()或$(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)淬毒紫晶投掷匕首$()，并为它们注入数十种效果。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:ritualdiviner",
+            "title": "第三级",
+            "text": "到这时，你将有能力创建一些基本的$(l:bloodmagic:rituals/ritual_basics)仪式$()和$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()。这种护甲非常多功能，但你需要努力解锁其全部潜力。此时，你应该考虑升级你的$(l:bloodmagic:altar/blood_altar)祭坛$()和你的$(l:bloodmagic:rituals/ritual_diviner)仪式占卜器$()来解锁更强大的$(thing)仪式$()。怎么做到？你说？"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:simplekey",
+            "title": "地牢探险(第三级)",
+            "text": "通过执行$(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)隐秘领域边缘$()，就是这样！这将让你有限地访问$(thing)恶魔领域$()，并希望获得$(l:bloodmagic:dungeons/tau_fruit)Tau果实$()，它可以培育成$(thing)饱和Tau$()，然后在$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应室$()中转化为$(item)虚弱血碎片$()。这些可以用来制作第四级祭坛、更强大的$(l:bloodmagic:alchemy_table/anointments)涂油$()和$(l:bloodmagic:alchemy_table/potions#average_potions)药剂催化剂$()。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:duskscribetool",
+            "title": "第四级",
+            "text": "在第四级，你将获得$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式占卜器[黄昏]$(/l)的访问权，并随之而来的是大量更高级的$(thing)仪式$()，允许实现诸如$(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)自动化你的LP供应$()、在你的基地内$(l:bloodmagic:rituals/ritual_list/ritual_condor)无限创造模式飞行$()，甚至$(l:bloodmagic:rituals/ritual_list/ritual_meteor)从天堂召唤一个充满好物的毁灭性陨石$()！"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:upgradetome",
+            "title": "更好的护甲(第四级)",
+            "text": "到这时，你可能已经摆弄过$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()，但相对较低的点数上限可能开始让你感到不适。有了$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式占卜器[黄昏]$(/l)，你现在可以前所未有地增强你的护甲。首先，$(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)活体进化仪式$()将让你将点数上限从100提高到300。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "若仍不满足，可使用$(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)净化灵魂之声$()剥离装备附魔。这些典籍可誊写入$(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)训练手镯$()，或重新施加于护甲，确保仅强化所需升级项。$(br2)多余的$(thing)升级典籍$()可留存作为$(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)铅魂之忏$()仪式的燃料。此仪式能为护甲施加$(thing)降级$()效果。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "虽代价高昂(且伴随严重惩罚)，其负向点数消耗将提供更多空间强化升级项。$(br2)追求极致坚韧与生命，不介意行动迟缓？尝试组合$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/body_builder)健体$() V、$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)光辉$() V、$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/healthy)强健$() X 与$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/tough)坚韧$() X，并搭配$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/dig_slowdown)铅镐$() X 及$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/speed_decrease)迟缓之足$() X。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "更倾向高速探索？或许不在意副手削弱？$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/strong_legs)强肢$() X、$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/quick_feet)迅足$() X 配合$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)残臂$() 或契合需求。$(br2)想随时切换方案？制备多件胸甲轮换使用！数十种升级与降级效果，自由混搭发掘心仪组合。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:vengefulcrystal",
+            "title": "定向意志(四阶)",
+            "text": "建议研究$(l:bloodmagic:rituals/ritual_tinkerer)仪式调试器$()及各类$(l:bloodmagic:demon_will/will_manipulation/aspected_will)意志属性$()，探索如何优化现有仪式，改变$(l:bloodmagic:demon_will/demonic_items/sentient_tools)活体工具$()与$(l:bloodmagic:demon_will/demonic_items/sentient_sword)武器$()的运作机制。但欲更进一步，需深入$(thing)恶魔领域$()..."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:mineentrancekey",
+            "title": "恶魔领域(四阶)",
+            "text": "通过施行$(l:bloodmagic:rituals/ritual_list/ritual_standard_dungeon)无尽领域通途$()仪式，可正式进入$(thing)恶魔领域$()，直面其中珍宝与恐怖。务必全副武装！深入探索或可发现丰富$(l:bloodmagic:dungeons/demonite)魔晶矿脉$()，可合成方块用作祭坛顶石，配合$(item)大法师血珠$()使用。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:ingot_hellforged",
+            "title": "五阶",
+            "text": "此为最高阶。此刻你已掌握$(blood)血魔法$()的全部精髓。继续深入恶魔领域搜寻稀有珍宝，或有机缘寻得$(item)精锻地狱部件$()，配合$(item)下界合金碎片$()可使祭坛符文效力倍增！"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:barrier",
+            "title": "第六阶？",
+            "text": "想啥呢？听着，即便在1.12版本，这也只是为整合包作者预留的未实装内容。你跑太远了，翻回上一页。"
+        }
+    ]
+}

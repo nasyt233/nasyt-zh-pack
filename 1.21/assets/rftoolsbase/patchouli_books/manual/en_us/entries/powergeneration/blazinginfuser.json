@@ -1,0 +1,16 @@
+{
+    "name": "烈焰灌注机",
+    "icon": "rftoolspower:blazing_infuser",
+    "category": "rftoolsbase:category_rftoolspower_powergeneration",
+    "sortnum": 26,
+    "pages": [
+        {
+            "type": "text",
+            "text": "经$(l:rftoolspower:powergeneration/blazingagitator)烈焰搅拌器$(/l)处理的烈焰棒，可通过灌注整组催化剂进一步强化。注:灌注后的烈焰棒不可再用于搅拌器辅助强化其他烈焰棒"
+        },
+        {
+            "type": "text",
+            "text": "催化剂(整组增益效果):$(br2)$(li)$(item)红石$() 能量+40%$(li)$(item)荧石$() 能量+10%，时间+30%$(li)$(item)石英$() 时间+40%$(li)$(item)维度碎片$() 能量+60%，时间+60%$(li)$(item)下界之星$() 能量+120%，时间+120%$(li)$(item)恶魂之泪$() 能量+80%，时间+80%"
+        }
+    ]
+}

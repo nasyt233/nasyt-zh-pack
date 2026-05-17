@@ -1,0 +1,18 @@
+{
+    "name": "节点路由器",
+    "icon": "bloodmagic:noderouter",
+    "category": "bloodmagic:demon_will/item_routing",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)节点路由器$()用于将节点连接成网络。其功能简单直接——只需在瞄准节点时按住[$(k:sneak)]和[$(k:use)]键，再对16格内的另一节点重复此操作。这两个节点即建立连接。若需取消选择节点，对任意其他方块按[$(k:use)]键。详见$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$()条目。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Node Router",
+            "recipe": "bloodmagic:soulforge/node_router",
+            "text": "$(italic)一根略带魔力的棍子。$()"
+        }
+    ]
+}

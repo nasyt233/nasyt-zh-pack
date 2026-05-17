@@ -1,0 +1,22 @@
+{
+    "name": "电源端口",
+    "icon": "bigreactors:fluidizerpowerport",
+    "category": "bigreactors:fluidizer-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:fluidizerpowerport",
+            "link_recipe": true,
+            "title": "电源端口",
+            "text": "电源端口允许你提供流体化器所需的能量。$(br2)任何兼容Forge能量的电缆或发电机都可以连接到电源端口。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Power Port",
+            "crafting.recipe1": "bigreactors:fluidizer/powerport",
+            "usage.text": "$(l)Mandatory:$() at least one is required$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

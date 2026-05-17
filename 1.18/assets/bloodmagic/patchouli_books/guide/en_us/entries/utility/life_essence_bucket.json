@@ -1,0 +1,17 @@
+{
+    "name": "生命精华桶",
+    "icon": "bloodmagic:life_essence_bucket",
+    "category": "bloodmagic:utility",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(blood)生命精华$()在$(l:bloodmagic:altar/blood_altar)血之祭坛$()中固然重要——可用于合成或注入$(l:bloodmagic:altar/soul_network)血之宝珠$()以驱动$(thing)仪式$()，但若想在$(l:bloodmagic:utility/incense_altar)熏香祭坛$()周围挖掘注满生命精华的护城河呢？所幸提取$(blood)生命精华$()并非难事:将$(item)桶$()置于$(l:bloodmagic:altar/blood_altar)血之祭坛$()中，静候数秒即可注满。$(blood)1点生命值(LP)$()=1毫巴(mb)，故$(blood)1000点生命值$()足以注满整只$(item)桶$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Bucket of Life",
+            "recipe": "bloodmagic:altar/bucket_life",
+            "text": "$(italic)这绝对不是血液。若是血液早该凝固了。$(br2)...为何用这种眼神看我？$()"
+        }
+    ]
+}

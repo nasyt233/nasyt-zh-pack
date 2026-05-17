@@ -1,0 +1,12 @@
+{
+  "name": "高级",
+  "icon": "minecraft:nether_star",
+  "category": "rftoolsbase:category_rftoolscontrol_advanced",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "杂项 @todo"
+    }
+  ]
+}

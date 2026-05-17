@@ -1,0 +1,11 @@
+{
+    "name": "蜂巢蜜脾",
+    "icon": "minecraft:honeycomb",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "高级蜂箱产出的资源蜜脾可放入离心机提取资源。$(br)蜜脾亦可压缩成块便于存储。"
+        }
+    ]
+}

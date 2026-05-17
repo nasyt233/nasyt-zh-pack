@@ -1,0 +1,15 @@
+{
+  "name": "QNP",
+  "icon": "nuclearcraft:qnp",
+  "category": "nuclearcraft:items",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "qnp",
+      "type": "items/1",
+      "header": "QNP",
+      "item": "nuclearcraft:qnp",
+      "text": "$(item)QNP$()是一种高级多功能工具，可以挖掘任何方块，并拥有多种模式，例如：3x3、3x3x3、5x5、矿脉和单方块。需要能量。"
+    }
+  ]
+}

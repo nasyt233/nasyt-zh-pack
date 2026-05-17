@@ -1,0 +1,13 @@
+{
+  "block.compacter.compacter": "打包机",
+  "block.compacter.cobbler": "鞋匠",
+  "itemGroup.compacter": "打包机",
+  "compacter.recurse.enabled": "循环打包启用",
+  "compacter.recurse.disabled": "循环打包禁用",
+  "compacter.craftmode.two_three": "先尝试 2x2 合成表",
+  "compacter.craftmode.three_two": "优先尝试 3x3 合成",
+  "compacter.craftmode.three_only": "仅尝试 3x3 合成表",
+  "compacter.craftmode.two_only": "仅尝试 2x2 合成表",
+  "compacter.craftmode.one_only": "单物品模式 (1x1)",
+  "compacter.craftmode.hollow": "空心模式（3x3，不含中心）"
+}

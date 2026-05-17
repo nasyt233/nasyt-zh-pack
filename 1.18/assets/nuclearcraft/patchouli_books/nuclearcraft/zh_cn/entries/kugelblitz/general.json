@@ -1,0 +1,256 @@
+{
+  "name": "基本信息",
+  "icon": "nuclearcraft:chamber_terminal",
+  "category": "nuclearcraft:kugelblitz",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "$(thing)库格尔闪电$()——这是一种由光的能量形成的黑洞，而不是由大质量恒星坍缩形成的。根据爱因斯坦的相对论，能量和质量可以相互转化，这一点可由方程 $$(m = \\frac{E}{c^2})$$ 表示。这意味着，只要将光束集中到足够高的程度，就能产生强大到足以形成黑洞的引力场。"
+    },
+    {
+      "anchor": "concept",
+      "type": "text",
+      "text": "$(thing)库格尔闪电腔室$()是一个对称的 11x11x11 球形多方块结构。它用于在同一时刻从 6 个面同时使用 $(thing)EXPL$() 激光爆发来制造黑洞。"
+    },
+    {
+      "anchor": "corners",
+      "type": "blocks/1",
+      "header": "角点",
+      "block": "nuclearcraft:neutronium_frame",
+      "text": "中子素框架，主要用于腔室的角落。它是一种框架方块，用于支撑整个结构。"
+    },
+    {
+      "anchor": "wall1",
+      "type": "blocks/1",
+      "header": "墙",
+      "block": "nuclearcraft:event_horizon_stabilizer",
+      "text": "稳定器可尽可能让腔室内的黑洞保持稳定。它需要放置在腔室的墙壁中。"
+    },
+    {
+      "anchor": "wall2",
+      "type": "blocks/2",
+      "header": "能量与转化",
+      "block1": "nuclearcraft:quantum_flux_regulator",
+      "block2": "nuclearcraft:quantum_transformer",
+      "text": "处理仓可以利用黑洞蒸发能量和量子场来获取能量，并将一种物品转化为另一种物品。更多的咒波调节器可提供更高的能量输出功率。更多的量子变压器可提高转化速度。"
+    },
+    {
+      "anchor": "port",
+      "type": "blocks/1",
+      "header": "腔室端口",
+      "block": "nuclearcraft:chamber_port",
+      "text": "反应堆舱端口用于将物品、流体和能量传入和传出反应堆。该端口也可用于红石控制和计算机。"
+    },
+    {
+      "anchor": "evaporation",
+      "type": "text",
+      "header": "蒸发和摄食",
+      "text": "黑洞在蒸发过程中会损失质量。要为黑洞提供供给，你需要输入 Subliquid Matter。若黑洞的质量过低，它就会蒸发；若质量过高，它就会坍缩。"
+    },
+    {
+      "anchor": "quantum_transformation",
+      "type": "text",
+      "header": "量子转化",
+      "text": "在 JEI 中，你可以查看哪些物品可以通过量子变换过程产出。这些产物也可以作为输入。要开始变换，你需要找到正确的量子频率。玩家必须自行找出哪些物品可以通过量子变换过程产出。变换配对与世界之种绑定。"
+    },
+    {
+      "anchor": "simple_reactor",
+      "header": "简易反应堆",
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "mapping": {
+          "N": "nuclearcraft:neutronium_frame",
+          "E": "nuclearcraft:event_horizon_stabilizer",
+          "F": "nuclearcraft:quantum_flux_regulator",
+          "T": "nuclearcraft:quantum_transformer",
+          "P": "nuclearcraft:photon_concentrator",
+          "C": "nuclearcraft:chamber_port[facing=west]",
+          "X": "nuclearcraft:chamber_terminal[facing=west]",
+          "0": "nuclearcraft:black_hole",
+          " ": "minecraft:air"
+        },
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "   FTETF   ",
+            "   TEEET   ",
+            "   EEPEE   ",
+            "   TEEET   ",
+            "   FTETF   ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "   NNNNN   ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "   NNNNN   ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "   NNNNN   ",
+            "  N     N  ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            "  N     N  ",
+            "   NNNNN   ",
+            "           "
+          ],
+          [
+            "   FTETF   ",
+            "  N     N  ",
+            " N       N ",
+            "F         F",
+            "T         T",
+            "E         E",
+            "T         T",
+            "F         F",
+            " N       N ",
+            "  N     N  ",
+            "   FTETF   "
+          ],
+          [
+            "   TEEET   ",
+            "  N     N  ",
+            " N       N ",
+            "T         T",
+            "E         E",
+            "E         E",
+            "E         E",
+            "T         T",
+            " N       N ",
+            "  N     N  ",
+            "   TEEET   "
+          ],
+          [
+            "   EEPEE   ",
+            "  N     N  ",
+            " N       N ",
+            "E         E",
+            "E         E",
+            "P         P",
+            "E         E",
+            "E         E",
+            " N       N ",
+            "  N     N  ",
+            "   EEPEE   "
+          ],
+          [
+            "   TEEET   ",
+            "  N     N  ",
+            " N       N ",
+            "T         T",
+            "E         E",
+            "E         E",
+            "E         E",
+            "T         T",
+            " N       N ",
+            "  N     N  ",
+            "   TEEET   "
+          ],
+          [
+            "   FTETF   ",
+            "  N     N  ",
+            " N       N ",
+            "F         F",
+            "T         T",
+            "E         E",
+            "T         T",
+            "F         F",
+            " N       N ",
+            "  N     N  ",
+            "   FTETF   "
+          ],
+          [
+            "           ",
+            "   NNNNN   ",
+            "  N     N  ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            " N       N ",
+            "  N     N  ",
+            "   NNNNN   ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "   CNXNC   ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "  N     N  ",
+            "   NNNNN   ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "   FTETF   ",
+            "   TEEET   ",
+            "   EEPEE   ",
+            "   TEEET   ",
+            "   FTETF   ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "symmetrical": true
+      },
+      "text": "这是一个简单的反应堆设计。它有 1 个燃料单元、1 条辐照线。这是一个很好的反应堆入门设计。这个反应堆最适合使用的燃料是 HEU-235。"
+    },
+    {
+      "anchor": "planner",
+      "type": "text",
+      "header": "设计考量",
+      "text": "在设计反应堆时，建议使用$(l:https://github.com/ThizThizzyDizzy/nc-reactor-generator/releases)反应堆模拟器$()。反应堆模拟器可以协助你设计反应堆，提供有关设计规则、热量控制和预计输出的反馈。"
+    }
+  ]
+}

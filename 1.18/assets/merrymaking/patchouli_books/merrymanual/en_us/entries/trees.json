@@ -1,0 +1,67 @@
+{
+    "name": "圣诞树",
+    "icon": "merrymaking:christmas_tree_spruce",
+    "category": "merrymaking:trees",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "小型云杉树",
+            "item": "merrymaking:christmas_tree_spruce",
+            "text": "装饰圣诞树前，需先寻找并砍伐小型云杉树。它们生长于寒冷生物群系，云杉树叶有时会掉落其树苗。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/small_spruce.png"
+            ],
+            "text": "小型云杉树"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "获得树木后，可保持原样或用白色染料染成积雪圣诞树。$(br2)接着需合成树架放置树木:"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:snowy_christmas_tree",
+            "recipe2": "merrymaking:tree_stand"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/trees_stands.png"
+            ],
+            "text": "树架上的圣诞树"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "现在可以装饰圣诞树了。$(br2)树饰包括:$(li)灯串 $(li)装饰球 $(li)甜浆果花环 $(li)树顶装饰$(br2)灯串与装饰球有纯白与亮彩色两种选择，树顶装饰可选择星星或蝴蝶结。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "圣诞树分三层，每层可安装一组灯串、一组装饰球和一组甜浆果花环。用树顶装饰点击顶部区域可将装饰置于树顶。移除/更换树顶装饰需直接与其交互。$(br2)将物品放入对应树层即可装饰。手持空手点击已放置物品可将其移除。"
+        },
+        {
+            "type": "crafting",
+            "title": "装饰球",
+            "recipe": "merrymaking:ornaments_white",
+            "recipe2": "merrymaking:ornaments_multi"
+        },
+        {
+            "type": "patchouli:smelting",
+            "title": "甜浆果花环",
+            "recipe": "merrymaking:dried_berries_smelting"
+        },
+        {
+            "type": "crafting",
+            "title": "甜浆果花环",
+            "recipe": "merrymaking:tree_garland"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/tree_with_presents.png"
+            ],
+            "text": "装饰完成的圣诞树"
+        }
+    ]
+}

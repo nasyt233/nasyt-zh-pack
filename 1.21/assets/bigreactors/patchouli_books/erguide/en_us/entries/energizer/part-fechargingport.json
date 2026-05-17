@@ -1,0 +1,26 @@
+{
+    "name": "FE充电端口",
+    "icon": "bigreactors:energizerchargingport_fe",
+    "category": "bigreactors:energizer-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:energizerchargingport_fe",
+            "link_recipe": true,
+            "title": "FE充电端口",
+            "text": "FE充电端口允许你使用存储在能量发生器中的能量来为使用锻造能源 $(l:bigreactors:misc/powersystem)能量系统$(/l) 的物品充电。$(br2)打开端口的图形界面，并将你想要充电的物品插入中心的输入槽中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当物品的能量缓冲槽充满后，该物品将自动移至界面输出槽供您收取。$(br2)若因故需中断充能流程，按下弹出按钮可立即将物品移至输出槽。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "FE Charging Port",
+            "crafting.recipe1": "bigreactors:energizer/chargingport_fe",
+            "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes"
+        }
+    ]
+}

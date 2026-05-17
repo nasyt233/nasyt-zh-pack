@@ -1,0 +1,20 @@
+{
+    "name": "幼年末影龙(Baby Enderdragon)",
+    "icon": "livingthings:baby_ender_dragon_spawn_egg",
+    "category": "livingthings:hostile_mobs_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "对紫颂果情有独钟的半危险性生物！$(br)驯服后将跟随玩家。$(br2)$(bold)生命值:$()5颗心$(br2)$(bold)驯服物品:$()$(li)紫颂果"
+        },
+        {
+            "type": "entity",
+            "entity": "livingthings:baby_ender_dragon",
+            "rotate": false,
+            "scale": 0.6,
+            "default_rotation": 45,
+            "offset": 0.2,
+            "text": "将龙蛋置于紫珀柱顶端即可孵化。"
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "矿工之秘",
+  "icon": "bloodmagic:hidden_knowledge_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "矿工之秘",
+      "recipe": "bloodmagic:alchemytable/hidden_knowledge_anointment",
+      "text": "掉落经验的方块在成功采集时会额外掉落经验。每个方块额外掉落 +2 经验。额外经验掉落时会被消耗。$(br2)有效物品：工具、剑。$(br2)适用于：矿工之秘 I（256 个掉落经验的方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "矿工之秘 L",
+      "recipe": "bloodmagic:alchemytable/hidden_knowledge_anointment_l",
+      "text": "这个升级版的涂覆强化持续时间延长了四倍。$(br2)适用：矿工之秘 I（1024 个掉落经验的方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "矿工之秘 II",
+      "recipe": "bloodmagic:alchemytable/hidden_knowledge_anointment_2",
+      "text": "这种涂覆强化的升级版本会将增益提高到每个方块 +4 经验。$(br2)可应用于：矿工之秘 II（256 个掉落经验的方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "矿工之秘 XL",
+      "recipe": "bloodmagic:alchemytable/hidden_knowledge_anointment_xl",
+      "text": "这个升级版的涂覆强化持续时间延长了十六倍。$(br2)适用：矿工之秘 I（4096 个掉落经验的方块）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "矿工之秘 III",
+      "recipe": "bloodmagic:alchemytable/hidden_knowledge_anointment_3",
+      "text": "这种升级版的涂覆强化将产出提升至每个方块 +6 经验。$(br2)适用：矿工之秘 III（256 个掉落经验的方块）"
+    }
+  ]
+}

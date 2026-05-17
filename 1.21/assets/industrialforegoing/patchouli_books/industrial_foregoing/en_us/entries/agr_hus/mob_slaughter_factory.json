@@ -1,0 +1,17 @@
+{
+    "name": "生物屠宰厂",
+    "icon": "industrialforegoing:mob_slaughter_factory",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "sortnum": 9,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "一种用于将生物和动物加工成$(l:agr_hus/meat)液态肉$()与$(l:agr_hus/pink_slime)粉红史莱姆$()的机器。被此机器杀死的生物不会产生掉落物或经验值。$(br2)被动生物比非被动生物产出更多粉红史莱姆。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:mob_slaughter_factory"
+        }
+    ]
+}

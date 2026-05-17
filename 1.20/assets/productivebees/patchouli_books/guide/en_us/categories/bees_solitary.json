@@ -1,0 +1,6 @@
+{
+    "name": "独居蜂",
+    "description": "独居蜂生成于主世界的独居蜂巢。$(br2)$(l:hives/nests)蜂巢详解$(/l)",
+    "icon": "productivebees:oak_wood_nest",
+    "parent": "productivebees:bees"
+}

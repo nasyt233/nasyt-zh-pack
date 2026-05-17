@@ -1,0 +1,20 @@
+{
+  "name": "虚拟模仿者",
+  "icon": "bloodmagic:ethereal_mimic",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:mimic": 0,
+    "bloodmagic:ethereal_mimic": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)虚拟模仿者$()是一种能够轻松伪装成任何其他方块外观、同时却完全没有实体的方块。它们非常适合用来隐藏陷坑陷阱和秘密入口。留心观察，你或许能在$(l:bloodmagic:dungeons/endless_realm)永域$()中找到它们。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:ethereal_mimic",
+      "text": "只需用任意其他方块右击已放置的拟箱怪，即可让它变成该方块的外形。"
+    }
+  ]
+}

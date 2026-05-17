@@ -1,0 +1,57 @@
+{
+    "name": "仪式占卜器",
+    "icon": "bloodmagic:ritualdiviner",
+    "category": "bloodmagic:rituals",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "构建仪式是项精细活；即便拥有正确的$(item)元素铭刻工具$()，也不能随意乱刻符文指望生效。所幸$(item)仪式占卜器$()能解决此问题。$(br2)手持时[按住潜行键]并[使用]或[攻击]空地方可双向循环切换可用仪式。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "也可按[使用键]调整已完成仪式的朝向。此操作仅影响少数非对称仪式(例如$(l:bloodmagic:rituals/ritual_list/ritual_speed)速度仪式$())，因多数仪式具对称性。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:ritual_diviner_0",
+            "text": "注视$(item)主仪式石$()时轻点[使用键]，占卜器便会用携带的$(item)仪式石$()构建当前选定仪式。简直像魔法般便捷！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "仪式占卜器可清除可替换方块(如高草、积雪等)，但无法破坏石头或泥土等实体方块。故施工前需确保区域畅通，否则$(l:bloodmagic:rituals/activation_crystals)活化水晶$()将无法正常工作。$(br2)需注意:基础占卜器仅能构建初级仪式。若想发挥其全部潜能，需用$(dusk)暮色元素铭刻工具$()升级。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:ritual_diviner_1",
+            "anchor": "dusk",
+            "text": "与元素铭刻工具不同，仪式占卜器及其暮色版本永无损耗。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "基础仪式占卜器需全套$(item)元素铭刻工具$()制作，故要求三级$(l:bloodmagic:altar/blood_altar)血祭坛$()。$(br2)四类基础元素铭刻工具可在祭坛制作，每件消耗$(blood)1，000 LP$()(详见后页)。暮色仪式占卜器则需四级祭坛制造两件暮色元素铭刻工具，单件成本$(blood)2，000 LP$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "这些工具亦可手动铭刻符文，但因效率低下且精度有限，建议仅作装饰用途。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Inscription Tool: Air",
+            "a.recipe": "bloodmagic:altar/air_tool",
+            "b.heading": "Inscription Tool: Fire",
+            "b.recipe": "bloodmagic:altar/fire_tool"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Inscription Tool: Water",
+            "a.recipe": "bloodmagic:altar/water_tool",
+            "b.heading": "Inscription Tool: Earth",
+            "b.recipe": "bloodmagic:altar/earth_tool"
+        },
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Inscription Tool: Dusk",
+            "recipe": "bloodmagic:altar/dusk_tool"
+        }
+    ]
+}

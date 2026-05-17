@@ -1,0 +1,57 @@
+{
+    "name": "基础无人机教程 #1",
+    "icon": "minecraft:knowledge_book",
+    "category": "pneumaticcraft:programming",
+    "priority": "true",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "在本教程中，我们将设置一个简单程序，让 $(l:tools/drone)无人机/$ 挖掘一个区域。开始前，您需要:"
+        },
+        {
+            "type": "text",
+            "text": "$(li)一个 $(l:programming/programmer)编程器/$(当然)$(li)(如果您不在创造模式)一个与编程器相邻的 $(item)箱子/$，其中包含至少六个 $(l:programming/puzzle_pieces)拼图碎片/$ $(li)一个 $(item)箱子/$ 或任何其他容器，包含任意类型的 $(item)铲子/$ $(li)一个基本的 $(l:tools/gps_tool)GPS工具/$ $(li)$(l:tools/gps_area_tool)GPS区域工具/$"
+        },
+        {
+            "type": "text",
+            "text": "打开 $(l:programming/programmer)编程器/$ GUI。在右侧，您会看到一个 $(thing)托盘/$ 的 $(ttcolor)$(t:在GUI中拼图碎片的虚拟表示被称为编程小部件)编程小部件/$。这些有多个页面；您可以通过托盘下方的箭头按钮翻页，或者按 $(thing)空格/$ 或 $(thing)Tab/$ 键展开托盘。$(p)展开时，托盘上方会出现一个文本字段，您可以在其中输入 $(thing)过滤器/$ 来搜索小部件。现在在那里输入'start':您会看到只有一个部件没有被 $(7)灰显/$。"
+        },
+        {
+            "type": "text",
+            "text": "现在将那个 $(l:programming/start)开始/$ 小部件拖到主编程区域。它会显示一个 $(4)红色边框/$，表示有问题:鼠标悬停以查看。$(p)对，下面没有连接的小部件——我们现在将通过创建程序来解决这个问题。$(p)找到一个 $(l:programming/inventory_import)从库存导入/$ 小部件并将其拖到 $(thing)开始/$ 小部件的正下方。"
+        },
+        {
+            "type": "text",
+            "text": "若将其放置得足够近，它会自动'吸附'到$(thing)起始/$部件底部。注意连接器如何像拼图般契合——故称$(thing)拼图部件/$。$(p)接着拖拽一个$(l:programming/area)区域/$部件连接到$(thing)导入/$部件右侧($(ttcolor)$(t:右侧部件为白名单；左侧部件为黑名单)而非左侧/$)，再拖拽一个$(l:programming/item_filter)物品过滤器/$部件同样连接到$(thing)导入/$部件右侧。请再次确保它们'吸附'衔接。"
+        },
+        {
+            "type": "text",
+            "text": "你会注意到$(thing)区域/$部件初始带有$(4)红色边框/$，因其尚未定义范围。手持$(item)GPS工具/$，对存放先前放置的$(item)铲子/$的$(item)箱子/$执行$(thing)潜行+右键点击/$操作，可见目标位置高亮显示。$(p)现在在编程器界面中，用光标悬停$(item)GPS工具/$对$(thing)区域/$部件执行$(thing)左键点击/$:该位置数据即被复制到$(thing)区域/$部件！"
+        },
+        {
+            "type": "text",
+            "text": "现在配置$(thing)物品过滤器/$:$(thing)右键点击/$打开选项界面。点击$(bold)搜索物品.../$按钮，在搜索框输入'铲子'。选择先前放入箱子的铲子类型，按$(thing)Esc键/$关闭搜索框。$(p)返回$(thing)物品过滤器/$窗口，确保'物品耐久度'处于$(italic)未勾选/$状态，以匹配部分磨损的铲子。再次按$(thing)Esc键/$:返回主界面。"
+        },
+        {
+            "type": "text",
+            "text": "至此我们已指令无人机从箱子取铲；现在让它开始挖掘！$(p)拖拽$(l:programming/dig)挖掘/$部件吸附到$(thing)导入/$部件底部。$(p)再拖拽一个$(thing)区域/$部件吸附到$(thing)挖掘/$部件右侧。"
+        },
+        {
+            "type": "text",
+            "text": "定义待挖掘区域:手持$(thing)GPS区域工具/$，$(thing)右键点击/$某方块作为区域一角，再$(thing)左键点击/$对角方块。因无人机使用铲子，建议选择泥土/沙地区域。$(p)确保高亮区域为$(thing)实心立方体/$——默认即如此，也可在空中$(thing)左/右键点击/$工具打开配置界面定义形状。"
+        },
+        {
+            "type": "text",
+            "text": "返回编程器界面，手持$(thing)GPS区域工具/$对连接在$(thing)挖掘/$部件上的$(thing)区域/$部件执行$(thing)左键点击/$。如前所述，其设置将被复制到区域部件。$(p)此时应无红色高亮报错:恭喜，你已编写出有效程序！"
+        },
+        {
+            "type": "text",
+            "text": "最后取用$(l:tools/drone)无人机/$，确保其已在$(l:machines/charging_station)充能站/$完成充能。将无人机物品放入编程器界面右上角插槽，点击$(thing)⟶(导出)/$按钮(可在左侧文本框命名无人机)。$(p)你将听到提示音，无人机程序已载入！"
+        },
+        {
+            "type": "text",
+            "text": "现在只需部署无人机:在箱子附近$(thing)右键点击/$地面，即可观察其开始工作！"
+        }
+    ]
+}

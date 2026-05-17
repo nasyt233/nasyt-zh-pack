@@ -1,0 +1,57 @@
+{
+    "name": "模块化蜂箱核心",
+    "icon": "modularbees:modular_beehive_core",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "模块化蜂箱核心",
+            "text": "模块化蜂箱多方块结构的控制中枢，为3x3x3立方体结构。$(br)可用功能部件替换任意蜂箱结构框以提升性能。$(br)模块化蜂箱禁止方块共享。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "模块化蜂箱",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "XXX",
+                        "XXX",
+                        "XXX"
+                    ],
+                    [
+                        "XXX",
+                        "X0X",
+                        "XCX"
+                    ],
+                    [
+                        "XXX",
+                        "XXX",
+                        "XXX"
+                    ]
+                ],
+                "mapping": {
+                    "X": "modularbees:modular_beehive_part",
+                    "0": "modularbees:modular_beehive_part",
+                    "C": "modularbees:modular_beehive_core[facing=east]"
+                },
+                "symmetrical": true
+            },
+            "enable_visualize": false
+        },
+        {
+            "type": "patchouli:text",
+            "title": "特性",
+            "text": "模块化蜂箱内置模拟升级，蜜蜂不会离开蜂箱。$(br)为优化性能，蜜蜂在模块化蜂箱内不会繁殖或执行世界转换配方，但通过升级可极速产出蜂巢和蜂蜜。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_beehive_core",
+            "recipe2": "modularbees:modular_beehive_part"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:scented_plank"
+        }
+    ]
+}

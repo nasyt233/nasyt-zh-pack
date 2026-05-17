@@ -1,0 +1,31 @@
+{
+    "name": "Forge充电端口",
+    "icon": "bigreactors:reinforced_turbinechargingportfe",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinechargingportfe",
+            "link_recipe": true,
+            "title": "Forge充电端口",
+            "text": "Forge充电端口允许你使用涡轮机中存储的能量来充电使用Forge能量$(l:bigreactors:misc/powersystem)能量系统$(/l)的物品。$(br2)打开端口的图形界面，并将你想要充电的物品插入中央的输入槽中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "一旦物品能量缓冲区充满，物品将自动移动到界面输出槽供您收集。$(br2)如果因任何原因需要停止充电过程，请按下弹出按钮立即将物品移动到输出槽。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:turbine/basic/chargingfe",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:turbine/reinforced/chargingfe"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意面(不在框架上)$(br)$(l)变体:$() 全部$(br)$(l)图形界面:$() 是"
+        }
+    ]
+}

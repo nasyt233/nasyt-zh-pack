@@ -1,0 +1,16 @@
+{
+    "name": "蜂巢头盔",
+    "icon": "productivebees:bee_nest_diamond_helmet",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:bee_nest_diamond_helmet",
+            "text": "将蜂巢压合于钻石头盔会使其变得黏糊糊。巢中蜜蜂将逐渐熟悉你，危难时甚至护你周全。佩戴时其他蜜蜂也会感知善意而不主动攻击。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:bee_nest_helmet"
+        }
+    ]
+}

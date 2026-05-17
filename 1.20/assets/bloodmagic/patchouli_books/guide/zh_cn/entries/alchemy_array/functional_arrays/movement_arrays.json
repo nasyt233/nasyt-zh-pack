@@ -1,0 +1,20 @@
+{
+  "name": "移动阵列",
+  "icon": "minecraft:feather",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "移动阵列是一对能将玩家、生物、物品等朝特定方向抛出的阵列。其中一个会将物体水平抛出，另一个则会将物体垂直抛出。"
+    },
+    {
+      "type": "bloodmagic:2x_functional_array",
+      "a.heading": "速度阵列",
+      "a.recipe": "bloodmagic:array/movement",
+      "a.image": "movementarray.png",
+      "b.heading": "上升气流阵列",
+      "b.recipe": "bloodmagic:array/updraft",
+      "b.image": "updraftarray.png"
+    }
+  ]
+}

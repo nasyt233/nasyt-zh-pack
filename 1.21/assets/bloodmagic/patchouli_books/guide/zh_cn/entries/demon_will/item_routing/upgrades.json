@@ -1,0 +1,27 @@
+{
+  "name": "升级",
+  "icon": "bloodmagic:mastercore",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "目前，路由网络有两种可用升级。$(br2)首先，$(item)基础路由逻辑升级$()会提高每次操作传输的物品总数。（每秒一次，但请见下页。）默认情况下，网络每次会传输 16 个物品，而每个此升级都会将该上限提高 8 个。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "基础路由逻辑升级",
+      "recipe": "bloodmagic:soulforge/master_node_upgrade",
+      "text": "这些升级最多可堆叠至 16 个，使每秒传输物品的总量达到 144 个。请注意，如果需要同时传输多种不同物品，这个总量可以分摊到多个物品堆中。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "第二种升级是 $(item)基础路由速度升级$()，它会提高物品传输的速率。默认速率为每 20 tick（1 秒）执行一次操作，但每个速度升级都会将其缩短 1 tick，最多安装 19 个升级后即可达到每 tick 执行一次。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "基础路由速度升级",
+      "recipe": "bloodmagic:soulforge/master_node_upgrade_speed",
+      "text": "$(italic)它们能堆叠到 19 个？感觉……$(underline)不对劲$()$(italic)，总觉得哪里怪怪的，但要么这样，要么就得修改宇宙规则，让一切每秒跳动 65 次，而那只会让人们更不高兴。$()"
+    }
+  ]
+}

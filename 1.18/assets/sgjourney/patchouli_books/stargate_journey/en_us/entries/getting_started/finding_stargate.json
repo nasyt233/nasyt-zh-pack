@@ -1,0 +1,20 @@
+{
+    "name": "寻找星际之门",
+    "icon": "minecraft:filled_map",
+    "sortnum": 2,
+    "category": "sgjourney:getting_started",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "与考古学家村民交易直至解锁最终大师级交易——查帕'ai地图。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "地图上的X标记位置，向下挖掘找到内部封存着埋藏星际之门的结构。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "埋藏星际之门顶部应有一个刻有阿比多斯地址的碑文(右键点击可获得数字串形式的地址)。随身携带，后续需要用到。"
+        }
+    ]
+}

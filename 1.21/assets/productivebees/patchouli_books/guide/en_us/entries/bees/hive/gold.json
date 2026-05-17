@@ -1,0 +1,19 @@
+{
+    "name": "金蜜蜂",
+    "icon": "minecraft:gold_ingot",
+    "read_by_default": true,
+    "category": "productivebees:bees_hive",
+    "flag": "productivebees:gold",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "金蜜蜂",
+            "text": "由一只$(l:bees/wild/crystalline)水晶蜜蜂$(/l)和一只$(l:bees/solitary/mason)石匠蜂$(/l)繁殖而来。",
+            "anchor": "gold"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:gold'}"
+        }
+    ]
+}

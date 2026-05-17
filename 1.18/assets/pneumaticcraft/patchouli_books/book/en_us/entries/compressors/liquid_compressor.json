@@ -1,0 +1,17 @@
+{
+    "name": "流体压缩机",
+    "icon": "pneumaticcraft:liquid_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)流体压缩机/$是能生产$(l:base_concepts/pressure)压缩空气/$的简易设备。其通过燃烧液体燃料运作；具体可用燃料及效率请查看设备GUI中的$(bold)可用燃料/$标签页。注意:此标签页包含熔岩等高温流体。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成$(item)流体压缩机/$",
+            "recipe": "pneumaticcraft:liquid_compressor"
+        }
+    ]
+}

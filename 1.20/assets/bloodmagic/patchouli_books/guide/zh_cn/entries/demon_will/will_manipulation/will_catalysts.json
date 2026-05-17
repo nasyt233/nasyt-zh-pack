@@ -1,0 +1,67 @@
+{
+  "name": "意志催化剂",
+  "icon": "bloodmagic:rawcatalyst",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "如果说 $(raw)恶魔意志$() 有什么缺点，那就是收集它的过程既缓慢又繁琐。即使你拥有一颗几乎装满的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()，再加上一把附有 $(thing)抢夺III$()、并进一步获得了 $(l:bloodmagic:alchemy_table/anointments/looting_anointment)掠夺闪芒 II$() 加成的 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)灵智之剑$()，这依然是个需要手动进行的过程，而比起到处乱窜去拍死蜘蛛、砍杀骷髅，你的聪明才智显然还有更好的用处。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸运的是，这个过程可以完全自动化，这样你就能腾出更多时间来扩张你的邪恶帝国了。（或者，如果你愿意的话，回去种甜菜也行。）$(br2)第一步是先弄到一些 $(l:bloodmagic/demon_will/will_manipulation/crystallized_will)意志晶体$()。我们可以使用任意一种——$(raw)原始$()、$(steadfast)坚固$()、$(destructive)破坏$()、$(vengeful)复仇$()或 $(corrosive)腐蚀$() 意志都可以，只要我们有 4 个同种晶体即可。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "原生意志晶簇",
+      "a.recipe": "bloodmagic:soulforge/raw_crystal_block",
+      "b.heading": "稳固晶簇",
+      "b.recipe": "bloodmagic:soulforge/steadfast_crystal_block",
+      "c.heading": "破坏簇",
+      "c.recipe": "bloodmagic:soulforge/destructive_crystal_block"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "复仇晶簇",
+      "a.recipe": "bloodmagic:soulforge/vengeful_crystal_block",
+      "b.heading": "腐蚀晶簇",
+      "b.recipe": "bloodmagic:soulforge/corrosive_crystal_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "获得这个晶簇后，只需将其放置在任意区块中，为该区块提供对应类型的意志，然后等待即可。最终，新的尖塔就会生长出来，就像长在 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔结晶坛$() 上方的晶簇一样。$(br2)你甚至可以用 $(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)碎晶裂纹$() 仪式来自动破坏这些额外生成的尖塔，再用 $(l:bloodmagic:rituals/ritual_list/ritual_zephyr)和风之唤$() 收集产出的晶体。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "通过一个基础的$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点系统$()，你甚至可以将这些多余的水晶重新送回$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔坩埚$()中，从而形成一个完全自动化且有净收益的循环。$(br2)不过，你可能已经注意到一个小问题了——这套装置很慢，非常非常慢。每块水晶每隔几分钟才会长出一个新的尖塔，而生成它所需的意志几乎和你燃烧它所获得的一样多——平均下来，大约是每个尖塔每分钟 1 点意志。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "原始意志催化剂",
+      "a.recipe": "bloodmagic:soulforge/raw_catalyst",
+      "b.heading": "坚定意志催化剂",
+      "b.recipe": "bloodmagic:soulforge/steadfast_catalyst",
+      "c.heading": "毁灭意志触媒",
+      "c.recipe": "bloodmagic:soulforge/destructive_catalyst"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "复仇意志催化剂",
+      "a.recipe": "bloodmagic:soulforge/vengeful_catalyst",
+      "b.heading": "腐蚀意志催化剂",
+      "b.recipe": "bloodmagic:soulforge/corrosive_catalyst"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸运的是，这时我们的新朋友——$(item)意志催化剂$()——就派上用场了。手持其中一种催化剂时，只需在同类型的$(thing)晶簇$()上按下 [$(k:use)]，就能涡轮加速它的生长！每个催化剂都能将长成一根尖塔所需的意志从 45 降到仅 25，同时使生长速度提升十倍。每次充能可供十根尖塔的生长使用，因此每个催化剂净赚 200 点意志。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你甚至可以给你的簇进行双倍剂量处理——不过这只会让效果持续 20 次生长，而不是 10 次，并且没有其他好处。$(br2)当然，精明的血法师会意识到，这只是把一个手动操作的问题——拿着剑到处跑去敲怪物——换成了另一个问题——拿着催化剂到处跑去敲水晶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸运的是，也有对应的仪式！$(l:bloodmagic:rituals/ritual_list/ritual_crystal_catalyst)孤魂集会$()会自动将催化剂施加给其范围效果内的所有晶体。只要配上几个农场，再加上一套非常非常巧妙的 $(thing)路由节点$() 布置，你就能把整套流程从头到尾全部自动化……不过正如他们所说，这部分就留给读者自己练习吧。"
+    }
+  ]
+}

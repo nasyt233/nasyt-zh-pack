@@ -1,0 +1,19 @@
+{
+    "name": "汗蜂",
+    "icon": "productivebees:spawn_egg_sweat_bee",
+    "read_by_default": true,
+    "sortnum": 13,
+    "category": "productivebees:bees_solitary",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "汗蜂",
+            "text": "[赤腹集蜂]",
+            "anchor": "sweat"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:sweat_bee"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "积熔器",
+  "icon": "thermal_extra:device_lava_gen",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "积熔器是由热力附加添加的一种设备，在接触 2 个熔岩源方块时会生成熔岩。$(br2)积熔器会以 10mb/t 的速率生成熔岩。在下界中，它会以 40mb/t 的速率生成熔岩。"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal_extra:crafting/device_lava_gen",
+      "title": "积熔器"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "拓展兼容性",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)整合套件$(/l)"
+    }
+  ]
+}

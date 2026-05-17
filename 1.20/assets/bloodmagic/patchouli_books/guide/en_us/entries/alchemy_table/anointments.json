@@ -1,0 +1,17 @@
+{
+    "name": "涂油",
+    "icon": "bloodmagic:melee_anointment",
+    "category": "bloodmagic:alchemy_table",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)涂油$()本质上是为你的工具、武器甚至$(l:bloodmagic:demon_will/demonic_items/explosive_charges)炸药$()准备的$(item)药水$()。通过一手拿着$(item)涂油$()按下[$(k:use)]键，如果可能，它会应用到另一只手的物品上。并非所有涂油都适用于所有装备！$(br2)与$(item)药水$()不同，$(item)涂油$()没有时间限制；相反，它们会随着工具或武器的使用而逐渐消耗。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Slate-infused Vial",
+            "recipe": "bloodmagic:alchemytable/slate_vial",
+            "text": "一个坚固的小瓶，可以容纳其他无法容纳的混合物。"
+        }
+    ]
+}

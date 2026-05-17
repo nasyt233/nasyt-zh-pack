@@ -1,0 +1,21 @@
+{
+    "name": "智能箱子升级套件",
+    "icon": "pneumaticcraft:smart_chest_kit",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)智能箱子升级套件/$可便捷地将任意木箱或$(l:machines/reinforced_chest)强化箱子/$就地升级为$(l:machines/smart_chest)智能箱子/$，并保留箱内物品。只需对目标箱子$(thing)潜行右键点击/$升级套件即可完成升级。"
+        },
+        {
+            "type": "text",
+            "text": "$(p)注意:对$(item)强化箱子/$使用升级套件时，原箱子会作为物品掉落；对$(item)木箱/$使用时，原木箱会作为物品掉落。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成智能箱子升级套件。$(p)请注意:被升级的智能箱子必须完全清空且未进行过配置。",
+            "recipe": "pneumaticcraft:smart_chest_kit"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "计时器",
+    "icon": "rftoolsutility:timer",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "计时器是能重复发送红石脉冲的简易门电路。可设置任意延迟值，因此适用于超长延时场景"
+        },
+        {
+            "type": "text",
+            "text": "该计时器的特殊之处在于:当输入端接收到红石脉冲时会立即重启。因此若持续输入脉冲，该方块将永不输出脉冲。利用此特性，可将其作为检测特定活动超时的装置"
+        }
+    ]
+}

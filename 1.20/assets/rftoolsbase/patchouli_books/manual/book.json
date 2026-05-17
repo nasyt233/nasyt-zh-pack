@@ -1,0 +1,11 @@
+{
+    "name": "技术指南",
+    "landing_text": "本手册是您了解McJty所有内容的指南，从RF工具套件到XNet、深层共振，甚至更多！$(br)如果您发现漏洞，请在此报告。$()",
+    "creative_tab": "rftoolsbase",
+    "dont_generate_book": true,
+    "custom_book_item": "rftoolsbase:manual",
+    "show_progress": false,
+    "book_texture": "rftoolsbase:textures/manual/book_techguide.png",
+    "use_resource_pack": true,
+    "version": 1
+}

@@ -1,0 +1,11 @@
+{
+    "name": "信号区块测绘仪",
+    "icon": "railcraft:signal_block_surveyor",
+    "category": "railcraft:tools",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此测绘工具用于配对两个区块信号以创建信号区块。启动测绘需右击首个区块信号，抵达另一端信号再次右击即完成配对。若信号区块有效，屏幕将显示配对成功提示；若失败则显示具体原因。"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "name": "可编程控制器",
+    "icon": "pneumaticcraft:programmable_controller",
+    "category": "pneumaticcraft:programming",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$的功能可通过可编程控制器实现。在$(l:programming/programmer)编程器/$编写程序后，可保存至$(item)无人机/$或$(l:components/network_components#network_api)网络接口/$。将其中任一物品放入$(item)可编程控制器/$，在充足$(l:base_concepts/pressure)压力/$供应下，控制器将如同在$(item)无人机/$上般执行程序。"
+        },
+        {
+            "type": "text",
+            "text": "不过，有一些区别:$(li)一个 $(item)可编程控制器/$ 使用一个 $(item)无人机/$ 的微型版本——一个 $(thing)微型无人机/$。它不是一个真实的实体，因此不涉及路径查找，并且 $(thing)微型无人机/$ 可以穿墙移动。这有好处，因为它对服务器更友好，总体上更可靠。$(li)当执行程序时，$(item)可编程控制器/$ 将以10毫升/刻的速度消耗空气(而无人机只消耗1毫升/刻)。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(item)可编程控制器/$ 无法执行以下部件:计算机块、实体攻击、无人机条件:实体、实体导出、实体导入、传送、待机、自毁。$(p)$(item)可编程控制器/$ 通常最适合大型应用，例如挖掘大区域或建造大型结构。"
+        },
+        {
+            "type": "text",
+            "title": "接口物品/流体",
+            "text": "$(thing)微型无人机/$ 收集的任何物品或流体可以通过 $(item)可编程控制器/$ 方块的侧面进行接口。$(p)默认情况下，“无人机“有一个库存槽位和一个16000mB的储罐。库存大小可以通过添加 $(l:base_concepts/upgrades#inventory)库存升级/$(最多35个)来增加，每个升级也会增加储罐大小1000mB。"
+        },
+        {
+            "type": "text",
+            "title": "接口(续)",
+            "text": "默认情况下，$(item)可编程控制器/$ 的顶部和侧面可用于接口物品，底部可用于插入或移除可编程物品，但这可以通过 $(bold)侧面配置/$ GUI选项卡进行调整。$(p)$(item)可编程控制器/$ 的所有面始终可用于接口流体。"
+        },
+        {
+            "type": "text",
+            "title": "充电物品",
+            "text": "可编程控制器能够 $(thing)充电/$ 微型无人机持有的物品，即无人机库存槽位0中的物品。这包括可加压物品如 $(l:tools/jackhammer)冲击钻/$，以及使用 $(thing)Forge能量/$ 的物品。使用可编程控制器自身缓冲的空气和/或FE来完成此操作。充电默认禁用；通过控制器的GUI启用($(thing)持有物品充电/$ 侧面选项卡)。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成可编程控制器",
+            "recipe": "pneumaticcraft:programmable_controller"
+        }
+    ]
+}

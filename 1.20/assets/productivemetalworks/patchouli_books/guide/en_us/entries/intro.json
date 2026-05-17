@@ -1,0 +1,71 @@
+{
+    "category": "productivemetalworks:intro",
+    "icon": "productivemetalworks:black_foundry_controller",
+    "name": "铸造厂系统",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "欢迎使用高效金属加工模组。本模组灵感源自匠魂冶炼厂，您将发现诸多相似之处与部分差异。请注意:本模组仅提供铸造系统，不包含工具制作功能。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "建造铸造厂需使用耐火砖，该材料通过烧制耐火黏土获得。首先需制作焦黑砖作为基础材料，可通过染色获得不同颜色的变种。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "铸造厂必备组件:$(br)* 铸造厂控制器$(br)* 铸造厂储罐$(br)* 加热线圈$(br)* 铸造厂排液口$(br)* 耐火砖或铸造厂窗$(br)* 铸造盆与铸造台"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "multiblock": {
+                "mapping": {
+                    "A": "productivemetalworks:casting_table",
+                    "B": "productivemetalworks:liquid_heating_coil[attached=true]",
+                    "C": "productivemetalworks:black_foundry_controller[facing=east,attached=true]",
+                    "D": "productivemetalworks:black_foundry_drain[facing=east]",
+                    "P": "productivemetalworks:foundry_tap[facing=south]",
+                    "Q": "productivemetalworks:foundry_tap[facing=east]",
+                    "S": "productivemetalworks:casting_basin",
+                    "T": "productivemetalworks:black_foundry_tank[facing=east]",
+                    "W": "productivemetalworks:black_fire_bricks"
+                },
+                "pattern": [
+                    [
+                        " WWW ",
+                        "W   W",
+                        "W   W",
+                        "W   W",
+                        " WWW ",
+                        "     "
+                    ],
+                    [
+                        " WWW ",
+                        "W   W",
+                        "W 0 W",
+                        "W   W",
+                        " TCDP",
+                        "   Q "
+                    ],
+                    [
+                        "     ",
+                        " BBB ",
+                        " BBB ",
+                        " BBB ",
+                        "    A",
+                        "   S "
+                    ]
+                ]
+            },
+            "multiblock_id": "foundry",
+            "name": "3x3基础铸造厂"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "核心差异在于:铸造厂底层必须铺设加热线圈以实现熔炼功能。多方块结构的边角部件为可选组件。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(br)默认设置下，铸造厂熔炼原始矿石效率为1.3倍，实际熔炼速率取决于所用燃料类型。"
+        }
+    ]
+}

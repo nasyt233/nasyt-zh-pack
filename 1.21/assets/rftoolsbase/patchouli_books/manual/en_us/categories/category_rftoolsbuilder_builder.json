@@ -1,0 +1,7 @@
+{
+    "name": "建造者",
+    "description": "建造者是一个非常多功能化的方块，用于建造、挖掘或收集。",
+    "parent": "rftoolsbase:category_rftoolsbuilder",
+    "icon": "rftoolsbuilder:builder",
+    "sortnum": 20
+}

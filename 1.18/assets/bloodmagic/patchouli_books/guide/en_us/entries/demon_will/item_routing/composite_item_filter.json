@@ -1,0 +1,29 @@
+{
+    "name": "复合物品过滤器",
+    "icon": "bloodmagic:itemrouterfiltercomposite",
+    "category": "bloodmagic:demon_will/item_routing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)复合物品过滤器$()本身无功能，但与其他类型$(item)过滤器$()组合时，可将该过滤器的规则应用于自身。$(br2)例如:同时使用附魔过滤器的'任意附魔'规则和标签过滤器的'forge:swords'标签，即可仅允许附魔剑通过。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "与$(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准物品过滤器$()类似，它具有数量选择器及允许/拒绝功能。留空数量默认为'全部'。当与其他过滤器组合时，界面将显示额外按钮。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_alchemy_table",
+            "a.heading": "Composite Item Filter",
+            "a.recipe": "bloodmagic:alchemytable/composite_router_filter",
+            "b.heading": "Adding A Tag Filter",
+            "b.recipe": "bloodmagic:alchemytable/filter/composite_tag_filter"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_alchemy_table",
+            "a.heading": "Adding An Enchant Filter",
+            "a.recipe": "bloodmagic:alchemytable/filter/composite_enchant_filter",
+            "b.heading": "Adding A Mod Filter",
+            "b.recipe": "bloodmagic:alchemytable/filter/composite_mod_filter"
+        }
+    ]
+}

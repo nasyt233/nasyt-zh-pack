@@ -1,0 +1,31 @@
+{
+    "name": "Forge能源充电端口",
+    "icon": "bigreactors:reinforced_reactorchargingportfe",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorchargingportfe",
+            "link_recipe": true,
+            "title": "Forge能源充电端口",
+            "text": "Forge充电端口允许您利用$(l:bigreactors/passive)被动冷却$(/l)反应堆储存的能量，为使用Forge能源$(l:bigreactors/powersystem)供能系统$(/l)的物品充电。$(br2)打开端口图形界面，将待充电物品放入中央输入槽。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当物品能量缓冲充满后，将自动移至界面输出槽供收取。$(br2)若需中止充电，按弹出按钮可立即将物品移至输出槽。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/chargingfe",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/chargingfe"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)是否必需:$() 否$(br)$(l)有效位置:$() 任意面(非框架)$(br)$(l)变体类型:$() 全部$(br)$(l)图形界面:$() 有"
+        }
+    ]
+}

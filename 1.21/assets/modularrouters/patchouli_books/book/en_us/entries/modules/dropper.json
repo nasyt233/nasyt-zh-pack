@@ -1,0 +1,15 @@
+{
+    "name": "投掷器模块",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:dropper_module",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个模块尝试从路由器的缓冲区中掉落一个物品作为世界中的物品实体。掉落物将位于路由器旁边，在模块的$(l:intro/modules#direction)配置方向/$。物品实体将以零速度放置，不像原版的$(item)投掷器/$那样给物品添加烦人的随机速度。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:dropper_module"
+        }
+    ]
+}

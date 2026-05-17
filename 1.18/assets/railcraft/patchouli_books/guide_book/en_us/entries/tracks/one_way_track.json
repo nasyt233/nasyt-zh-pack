@@ -1,0 +1,11 @@
+{
+    "name": "单向轨道",
+    "icon": "railcraft:iron_one_way_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "未充能时，其行为与普通轨道相同。但当获得充能时，会逆转所有与轨道箭头方向相反的矿车动量。当然部分动量会损失。"
+        }
+    ]
+}

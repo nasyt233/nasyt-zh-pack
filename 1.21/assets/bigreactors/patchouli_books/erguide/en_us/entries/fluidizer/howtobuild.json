@@ -1,0 +1,17 @@
+{
+    "name": "建造规范",
+    "icon": "bigreactors:fluidizersolidinjector",
+    "category": "bigreactors:fluidizer",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "text",
+            "text": "流体转化机为3x3x3(最小尺寸)结构，需由外壳方块与其他设备部件组合建造。$(br)机器所有表面(框架除外)可用玻璃替代外壳方块。$(br2)各部件可放置位置限制详见对应部件说明页。"
+        },
+        {
+            "type": "zcmultiblock",
+            "multiblock_id": "bigreactors:bookfluidizer"
+        }
+    ]
+}

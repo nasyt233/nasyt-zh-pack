@@ -1,0 +1,12 @@
+{
+    "name": "蒸米饭",
+    "icon": "croptopia:beef_jerky",
+    "category": "croptopia:snacks",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:steamed_rice",
+            "text": "制作蒸米饭的配方。"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "jingle_bells": {
+        "sounds": [
+            {
+                "name": "merrymaking:jingle_bells",
+                "stream": true
+            }
+        ]
+    },
+    "christmas_disc_1": {
+        "sounds": [
+            {
+                "name": "merrymaking:christmas_disc_1",
+                "stream": true
+            }
+        ]
+    },
+    "christmas_disc_2": {
+        "sounds": [
+            {
+                "name": "merrymaking:christmas_disc_2",
+                "stream": true
+            }
+        ]
+    }
+}

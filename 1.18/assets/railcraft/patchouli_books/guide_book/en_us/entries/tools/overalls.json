@@ -1,0 +1,15 @@
+{
+    "name": "工装裤",
+    "icon": "railcraft:overalls",
+    "category": "railcraft:tools",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "铁路工程师怎能没有工装裤？我们深以为然！$(br2)虽防护性能有限，但至少能避免你沦为轨道上那些警示标志所示的压扁硬币。虽原理未明，但可断言其能提升操作灵活性与列车感知力。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "既可减轻机车损伤，又能抵御电流伤害(需消耗耐久度)。"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "name": "编辑告示牌组件",
+    "icon": "pneumaticcraft:textures/progwidgets/edit_sign_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此组件将连接的$(l:programming/area)区域/$内所有$(item)告示牌/$及/或$(l:machines/aphorism_tile)箴言瓷砖/$的文本，替换为连接的$(l:programming/text)文本/$组件所指定内容。$(p)每个连接的$(thing)文本/$组件代表一行；连接多个$(thing)文本/$组件可设置多行信息。"
+        },
+        {
+            "type": "text",
+            "title": "变量",
+            "text": "通过在文本中插入$(thing)$<变量名>/$可引用$(l:programming/variables)变量/$值，例如:$(p)  $(formula)计数器:$counter/$$(p)若$(thing)counter/$变量设为$(thing)x=1，y=2，z=3/$，则显示为$(thing)计数器:1， 2， 3/$。此处亦可使用$(l:programming/variables#special)特殊/$与$(l:programming/variables#global)全局变量/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/edit_sign_piece.png"
+            ],
+            "text": "$(italic)编辑告示牌组件/$"
+        }
+    ]
+}

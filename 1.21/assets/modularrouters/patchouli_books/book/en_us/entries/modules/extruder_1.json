@@ -1,0 +1,31 @@
+{
+    "name": "挤出器模块 Mk1",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:extruder_module_1",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个模块在模块的配置方向上延伸和收回一排方块(从路由器的缓冲区)。$(p)默认情况下，当路由器有红石信号时，模块延伸方块；当路由器没有信号时，收回方块。但可以添加红石增强来定制这种行为。"
+        },
+        {
+            "type": "text",
+            "text": "使用这个模块，可以建造大型延伸桥梁和门道。(如果你曾经在1.7.10中使用过Tinker's Mechworks模组的Tinker's Drawbridge，功能会很熟悉)。$(li)另见$(l:upgrades/camouflage)伪装升级/$，可能有助于隐藏路由器。$(li)默认范围(即可放置的方块数量)是12，但可以通过$(l:augments/range_up)范围提升增强/$增加到24。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)如果在方块延伸时改变模块的方向，可能会让路由器有点混乱。在这种情况下，破坏并替换路由器会有帮助。$(li)如果在方块延伸时破坏路由器，它不会记住，你需要手动移除那些方块。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)如果你有多个路由器安装了挤出器模块(例如用于宽门或桥梁)，你可能会发现$(l:upgrades/sync)同步升级/$有用，以确保它们都在同一刻运行。$(li)挤出器(像$(l:modules/placer)放置器/$一样)也可以在耕地上种植作物种子，并在相邻的丛林原木上种植可可豆。"
+        },
+        {
+            "type": "text",
+            "text": "需特别注意:用于合成此模块的$(l:modules/breaker)破坏者模块/$会将其采集等级(及附魔属性)转移至本模块。因此，若希望挤出机模块能破坏$(item)黑曜石/$，请务必使用由$(item)钻石镐/$合成的破坏者模块！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:extruder_module_1"
+        }
+    ]
+}

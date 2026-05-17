@@ -1,0 +1,49 @@
+{
+    "name": "稳定模块",
+    "icon": "mffs:stabilization_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:stabilization_module",
+            "link_recipe": true,
+            "text": "$(5)稳定模块$()可以用于$(l:mffs:machines/projector)力场投影仪$()，将力场结晶化为固体形式。与创建一个在关闭时消失的能量力场屏障不同，投影仪会用玩家提供的真实方块替换力场。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "通过这种方式，$(5)稳定模块$()使得能够产生一个力场模式的精确物理复制品，该复制品在投影仪停用后仍然存在。由于力场是使用实际方块构建的，其耐久度对应于方块的耐久度。然而，只要投影仪有足够的能量供应和足够的替换方块，如果结构被破坏，它会持续再生。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "稳定(置换)过程需要更多的$(l:mffs:getting_started/fortron)福通$()能量，并且比正常的力场投影慢；但如果与投影仪的$(l:mffs:projector_modes/custom_mode)$(2)自定义模式$()功能结合使用，其可想象的应用几乎是无限的。例如，玩家可以创建一个结构，每当$(2)苦力怕$()试图炸毁它时，它会自动修复。向投影仪添加$(l:mffs:upgrade_modules/speed_module)$(5)速度模块$()允许同时稳定多个方块。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:stabilization_module",
+            "text": "合成$(5)稳定模块$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "用法",
+            "text": "$(li)在$(l:mffs:machines/projector)力场投影仪$()旁边放置一个箱子(任何一侧)，并确保它包含构建力场所需的方块。$(li)将稳定模块插入投影仪的矩阵槽位。设置力场如你所愿，然后激活投影仪。$(li)投影仪将按箱子中出现的顺序消耗方块。如果一个箱子包含不同方块的混合物，目标结构也将由方块混合物组成。$()"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/stabilization_module.png"
+            ],
+            "border": true,
+            "title": "投影",
+            "text": "一个力场投影仪使用$(5)稳定模块$()稳定一堵墙。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "自定义模式用法",
+            "text": "与$(l:mffs:machines/projector)力场投影仪$()的其他可用模式不同，$(l:mffs:projector_modes/custom_mode)$(2)自定义模式$()物品存储了它分析的每个方块的精确位置和类型。因此，$(l:mffs:projector_modes/custom_mode)$(2)自定义模式$()的稳定过程工作方式不同。投影仪不会按方块出现的顺序消耗它们并将它们置换到任意位置；而是只取匹配原始模式的方块类型。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每个方块都根据其类型和位置精确放置。如果投影仪耗尽复制模式所需的匹配方块类型，它将暂停，直到提供这些方块。"
+        }
+    ]
+}

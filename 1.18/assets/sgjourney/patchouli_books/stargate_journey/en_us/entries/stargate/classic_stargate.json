@@ -1,0 +1,21 @@
+{
+    "name": "经典星门",
+    "icon": "sgjourney:classic_stargate",
+    "sortnum": 7,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "经典星门",
+            "type": "patchouli:image",
+            "images": [
+                "sgjourney:textures/gui/patchouli/classic_stargate.png"
+            ],
+            "text": "拥有39个符号的第零代星门。"
+        },
+        {
+            "title": "特性",
+            "type": "patchouli:text",
+            "text": "此星门支持手动拨号。"
+        }
+    ]
+}

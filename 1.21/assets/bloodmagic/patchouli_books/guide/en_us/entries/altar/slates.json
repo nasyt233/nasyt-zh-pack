@@ -1,0 +1,36 @@
+{
+    "name": "血之石板层级",
+    "icon": "bloodmagic:blankslate",
+    "category": "bloodmagic:altar",
+    "extra_recipe_mappings": {
+        "bloodmagic:blankslate": 1,
+        "bloodmagic:reinforcedslate": 1,
+        "bloodmagic:infusedslate": 2,
+        "bloodmagic:demonslate": 2
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l:bloodmagic:altar/blood_altar)血之祭坛$(/l)主要用以制造$(item)血之石板$()。每级石板均需前一级石板作为原料，且要求祭坛等级逐级提升。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Blank Slate",
+            "a.recipe": "bloodmagic:altar/slate",
+            "b.heading": "Reinforced Slate",
+            "b.recipe": "bloodmagic:altar/reinforcedslate"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_altar",
+            "a.heading": "Imbued Slate",
+            "a.recipe": "bloodmagic:altar/imbuedslate",
+            "b.heading": "Demonic Slate",
+            "b.recipe": "bloodmagic:altar/demonicslate"
+        },
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Ethereal Slate",
+            "recipe": "bloodmagic:altar/etherealslate"
+        }
+    ]
+}

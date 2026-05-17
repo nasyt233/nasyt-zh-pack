@@ -1,0 +1,33 @@
+{
+    "name": "GPS工具",
+    "icon": "pneumaticcraft:gps_tool",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)GPS工具/$是用于$(thing)右键点击/$方块存储坐标的物品。该数据在$(pncr)多处使用；详见下页。$(p)在空中$(thing)右键点击/$GPS工具可打开GUI直接调整坐标。$(p)潜行时滚动鼠标滚轮可沿玩家朝向轴快速调整坐标。"
+        },
+        {
+            "type": "text",
+            "anchor": "variables",
+            "title": "链接全局变量",
+            "text": "$(l:programming/variables#global)全局变量/$是进阶版$(l:base_concepts/drone)无人机/$功能，需通过$(l:programming/coordinate_operator)坐标运算符/$访问。$(p)在空中$(thing)右键点击/$GPS工具可输入变量名称。$(p)此后该$(thing)全局变量/$将追踪GPS工具选定的坐标值，用于编写使用动态区域的$(thing)无人机程序/$。"
+        },
+        {
+            "type": "relations",
+            "entries": [
+                "pneumaticcraft:machines/air_cannon",
+                "pneumaticcraft:machines/universal_sensor",
+                "pneumaticcraft:programming/programmer",
+                "pneumaticcraft:tools/amadron_tablet"
+            ],
+            "text": "使用GPS工具的机器与工具"
+        },
+        {
+            "type": "crafting",
+            "text": "合成GPS工具",
+            "recipe": "pneumaticcraft:gps_tool"
+        }
+    ]
+}

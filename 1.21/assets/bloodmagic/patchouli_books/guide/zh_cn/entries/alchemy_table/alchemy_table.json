@@ -1,0 +1,102 @@
+{
+  "name": "炼金术桌",
+  "icon": "bloodmagic:alchemytable",
+  "category": "bloodmagic:alchemy_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)炼金术桌$()使用来自$(l:bloodmagic:altar/soul_network)灵魂网络$(/l)的 $(blood)LP$() 来合成物品。所使用的 $(thing)灵魂网络$() 以及可用配方的等级，由插入 GUI 右侧的 $(item)血晶球$() 决定。$(br2)$(item)炼金术桌$()可用于合成少量 $(6)血魔法$() 组件，同时也为一些原版物品提供了替代配方。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:alchemy_table",
+      "text": "在本书中（或在 $(thing)JEI$() 中）查看 $(item)炼金术桌$() 配方时，请将鼠标悬停在带有“LP”标签的箭头上，以查看时间、$(blood)LP$() 消耗量和等级信息。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_gui.png"
+      ],
+      "title": "炼金术桌 GUI",
+      "border": true,
+      "text": "可以使用这些按钮将物品插入炼金术桌或从中提取物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)炼金术桌$()的右侧有一排按钮。按顺序分别是：$(bold)下$()、$(bold)上$()、$(bold)北$()、$(bold)南$()、$(bold)西$()和 $(bold)东$()。要使用它们，先点击炼金术桌中的任意一个槽位。（这里我们选中了中央的“成品物品”槽位作为演示。）接着，点击这六个按钮中的任意一个，来切换是否允许$(item)炼金术桌$()从这一面接受$(item)漏斗$()、管道或其他此类外部装置的影响。要返回工作台的正常功能，"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "只需再次点击该槽位即可取消选择。槽位中显示的图标表示它是在接收输入还是提供输出。在示例图片中，我们只允许管道从中央槽位的 $(bold)下$()方槽位中提取，尝试从其他方向提取物品都不会成功。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_orb_error.png",
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_soul_error.png"
+      ],
+      "title": "炼金术桌错误",
+      "anchor": "errors",
+      "border": true,
+      "text": "当出现问题时，炼金术桌会告诉你。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "配方无法在炼金术桌中生效，最常见的两个原因如下：$(li)$(bold)宝珠错误$()：相关槽位中没有放入血晶球，或者你尝试使用的宝珠等级不足以制作此配方。$(li)$(bold)灵魂网络错误$()：该宝珠的等级符合要求，但你要么还没有将其绑定到自己身上（手持时右键），要么你的灵魂网络中没有足够的 LP。$(br2)以下页面记录了当前可在炼金术桌中使用的若干配方。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "草方块",
+      "a.recipe": "bloodmagic:alchemytable/grass_block",
+      "b.heading": "皮革",
+      "b.recipe": "bloodmagic:alchemytable/leather_from_flesh",
+      "c.heading": "面包",
+      "c.recipe": "bloodmagic:alchemytable/bread"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "粘土",
+      "a.recipe": "bloodmagic:alchemytable/clay_from_sand",
+      "b.heading": "字符串",
+      "b.recipe": "bloodmagic:alchemytable/string",
+      "c.heading": "蜘蛛网",
+      "c.recipe": "bloodmagic:alchemytable/cobweb"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "植物油",
+      "a.recipe": "bloodmagic:alchemytable/plantoil_from_wheat",
+      "b.recipe": "bloodmagic:alchemytable/plantoil_from_carrots",
+      "c.recipe": "bloodmagic:alchemytable/plantoil_from_taters"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "植物油容器",
+      "a.recipe": "bloodmagic:alchemytable/plantoil_from_beets",
+      "b.heading": "煤矿砂",
+      "b.recipe": "bloodmagic:alchemytable/sand_coal",
+      "c.heading": "炸药粉",
+      "c.recipe": "bloodmagic:alchemytable/explosive_powder"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "燧石",
+      "a.recipe": "bloodmagic:alchemytable/flint_from_gravel",
+      "b.heading": "硝石",
+      "b.recipe": "bloodmagic:alchemytable/saltpeter",
+      "c.heading": "火药",
+      "c.recipe": "bloodmagic:alchemytable/gunpowder"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "熔岩桶",
+      "a.recipe": "bloodmagic:alchemytable/sigil_lava_bucket",
+      "b.heading": "水桶",
+      "b.recipe": "bloodmagic:alchemytable/sigil_water_bucket"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:alchemy_array/sigil/lava)熔岩$()和$(l:bloodmagic:alchemy_array/sigil/water)水之印记$()在这两种配方中都不会被消耗。更重要的是，在任何炼金术桌配方中，$(item)水之印记$()都可以替代$(water)水桶$()使用。"
+    }
+  ]
+}

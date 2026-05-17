@@ -1,0 +1,7 @@
+{
+  "name": "活化装备",
+  "description": "有了些许 $(item)奥术粉灰$() 和一把这种全新的 $(item)束缚试剂$()，一个充满防护与实用性的全新天地已在你面前展开。$(br)点击下方图标以查看所有词缀的列表。",
+  "icon": "bloodmagic:livinghelmet",
+  "parent": "bloodmagic:alchemy_array",
+  "sortnum": 2
+}

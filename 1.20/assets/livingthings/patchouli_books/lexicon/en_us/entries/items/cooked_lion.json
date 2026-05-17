@@ -1,0 +1,16 @@
+{
+    "name": "熟狮肉",
+    "icon": "livingthings:cooked_lion",
+    "category": "livingthings:item_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(br)$(bold)获取方式:$()$(br)可通过熔炼生狮肉获得"
+        },
+        {
+            "type": "spotlight",
+            "item": "livingthings:cooked_lion",
+            "text": "$(br)$(bold)用途:$()$(li)可食用"
+        }
+    ]
+}

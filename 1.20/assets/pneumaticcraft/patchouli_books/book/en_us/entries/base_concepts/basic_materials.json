@@ -1,0 +1,38 @@
+{
+    "name": "基础材料",
+    "icon": "pneumaticcraft:ingot_iron_compressed",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)不会在地下生成额外矿石。起步阶段仅需$(item)铁锭/$，将其转化为$(item)压缩铁锭/$后可用于模组内多种合成配方。$(p)制作方法:将$(item)铁锭/$扔至地面，引燃附近爆炸物。$(item)TNT/$即可生效，其他爆炸物同样适用。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/compressed_iron.png"
+            ],
+            "text": "$(italic)      后撤躲避/$"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "compressed_iron_ingot",
+            "item": "pneumaticcraft:ingot_iron_compressed",
+            "text": "警告:作为爆炸的副作用，你将损失大约20%的铁锭。为避免此问题，你也可以在$(l:manufacturing/pressure_chamber)压力室/$中合成$(item)压缩铁锭/$。然而，要合成$(thing)压力室/$本身，你需要一些$(item)压缩铁锭/$，因此初始损失是不可避免的。"
+        },
+        {
+            "type": "pneumaticcraft:pressure_chamber",
+            "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_ingot"
+        },
+        {
+            "type": "crafting",
+            "anchor": "compressed_iron_block",
+            "recipe": "pneumaticcraft:compressed_iron_block_from_ingot",
+            "text": "$(item)压缩铁块/$是一种优秀的$(l:base_concepts/heat)热导体/$，可用于提供更多面来将$(l:machines/heat_sink)散热片/$连接到产热机器上。然而，也请参见$(l:machines/heat_pipe)热管/$。"
+        },
+        {
+            "type": "pneumaticcraft:pressure_chamber",
+            "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_block"
+        }
+    ]
+}

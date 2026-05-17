@@ -1,0 +1,5 @@
+{
+    "name": "RFTools控制模组",
+    "description": "RFTools控制模组提供图形化编程界面实现自动化任务",
+    "icon": "rftoolscontrol:processor"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "灵智工具",
+  "icon": "bloodmagic:soulpickaxe",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()已被证明是一次极为成功的尝试。你不禁开始好奇，若对其他工具进行类似处理，又会产生怎样的反应…… $(br2)请注意，这些工具和 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$()一样，都可以在铁砧中使用 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)晶化意志$()进行修复。 $(br2)我们有提过，感知工具和武器都非常容易附魔吗？"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "感知之镐",
+      "recipe": "bloodmagic:soulforge/sentientpickaxe",
+      "text": "这把镐会随着意志提升而变强，能够轻松开采石头。没有意志为其提供力量时，它只比制作它所用的 $(item)铁镐$() 稍强一些；但只要有一颗足够充盈的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()，你预见它甚至会超越 $(item)下界合金镐$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)感知镰刀$()与它的铁制对应物相比，是一种略有不同的工具。将意志灌注其中后，它已蜕变为一把可怕的武器。尽管它速度缓慢，威力也不如其他武器，但它大范围的挥击会对范围内的所有敌人造成完整伤害，使其成为群体控制的绝佳选择。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "感知镰刀",
+      "recipe": "bloodmagic:soulforge/sentientscythe",
+      "anchor": "scythe",
+      "text": "和镐子一样，如果没有 Will 为你的镰刀提供力量，它就会显得相对迟钝且难以驾驭；不过，只要 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$() 足够充能，你就能预见它会成为一件极具破坏力的工具。$(br)我们有提过它依然也能当锄头用吗？"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与 $(item)感知之镐$() 类似，$(item)感知之斧$() 相比对应的铁斧也有了显著提升。此外，它的伤害输出还获得了大幅强化，对于那些不介意其笨重特性的人来说，这会是一把令人畏惧的武器。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "感知之斧",
+      "recipe": "bloodmagic:soulforge/sentientaxe",
+      "text": "和镐一样，如果没有意志为你的斧头提供力量，它只比制作它所用的 $(item)铁斧$() 略好一点；不过，如果有一颗装满了足够意志的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()，你预见它甚至会超越 $(item)下界合金斧$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与 $(item)感知之镐$() 类似，$(item)感知之锹$() 即使没有额外的 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$() 为其提供力量，相比对应的铁制工具也有显著提升。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "感知之锹",
+      "recipe": "bloodmagic:soulforge/sentientshovel",
+      "text": "和镐子一样，在没有意志为你的锹提供力量时，它只比合成它所用的 $(item)铁锹$()略好一点；不过，只要 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()足够充能，你预见它甚至会超越 $(item)下界合金锹$()。"
+    }
+  ]
+}

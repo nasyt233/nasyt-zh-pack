@@ -1,0 +1,16 @@
+{
+    "name": "凋灵建造机",
+    "icon": "industrialforegoing:wither_builder",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于生成凋灵的机器。当提供能量、$(6)3个凋灵骷髅头$()和$(6)4个灵魂沙$()时，将在工作区域完整搭建凋灵生成结构。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:wither_builder"
+        }
+    ]
+}

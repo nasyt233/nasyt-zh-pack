@@ -1,0 +1,27 @@
+{
+    "name": "Forge流体端口",
+    "icon": "bigreactors:reinforced_reactorfluidport_forge_passive",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorfluidport_forge_passive",
+            "link_recipe": true,
+            "title": "流体接口",
+            "text": "流体接口允许你从$(l:bigreactors/active)主动冷却反应堆$(/l)中注入或提取流体。$(br2)该接口仅接受并输出原版流体，且仅限有效的$(l:bigreactors/coolantsystem)冷却剂或蒸汽$(/l)。$(br2)可使用$(l:bigreactors/wrench)扳手$(/l)切换接口的输入/输出模式。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Reinforced (Passive)",
+            "recipe1": "bigreactors:reactor/reinforced/passivefluidport_forge",
+            "title2": "Reinforced (Active)",
+            "recipe2": "bigreactors:reactor/reinforced/activefluidport_forge"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意表面(非框架)$(br)$(l)变体:$() 强化型$(br)$(l)图形界面:$() 无$(br)$(l)扳手:$() 可用$(l:bigreactors:misc/wrench)扳手$(/l)切换接口模式。"
+        }
+    ]
+}

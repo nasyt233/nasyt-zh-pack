@@ -1,0 +1,17 @@
+{
+  "name": "尖刺阵列",
+  "icon": "minecraft:iron_ingot",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "尖刺阵列是一个相当简单、用途单一的阵列。当生物踏入阵列时，就会受到整整一颗心的伤害。这很适合用于怪物陷阱，或者让你的基地对玩家来说变得更“尖刺”一点。"
+    },
+    {
+      "type": "bloodmagic:functional_array",
+      "heading": "尖刺阵列",
+      "recipe": "bloodmagic:array/spike",
+      "image": "spikearray.png"
+    }
+  ]
+}

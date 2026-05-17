@@ -1,0 +1,13 @@
+{
+    "name": "飞鱼籽",
+    "icon": "sushigocrafting:tobiko",
+    "category": "sushigocrafting:world",
+    "sortnum": 2,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "通过捕鱼可获得飞鱼籽。"
+        }
+    ]
+}

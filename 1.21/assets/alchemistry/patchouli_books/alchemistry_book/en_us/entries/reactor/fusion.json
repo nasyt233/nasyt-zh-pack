@@ -1,0 +1,22 @@
+{
+    "name": "聚变概述",
+    "icon": "alchemistry:fusion_chamber_controller",
+    "category": "alchemistry:reactor_category",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "text",
+            "text": "聚变反应堆能将两种元素融合生成新元素。输出元素由两种输入元素的原子序数之和决定。配方详见JEI。$(br2)$(o)摘自沃伦教授笔记:聚变需利用恒星物质及下界深处特有元素。通过对裂变反应堆组件进行改造，我研制出更强大的反应堆——它能将两种元素融合为新元素，其原子序数为两者之和。通过精妙运用裂变与聚变，如今我能将任意元素转化为其他任何元素。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "alchemistry:fusion_chamber_controller",
+            "text": "聚变室核心控制器掌控元素融合过程，可接收能量并配置物品输入输出端口。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "alchemistry:fusion_core",
+            "text": "二合一的反应区域:在反应堆核心及周边空间，物品被置入核心后高速碰撞，将小元素融合成大元素以供其他实验使用。"
+        }
+    ]
+}

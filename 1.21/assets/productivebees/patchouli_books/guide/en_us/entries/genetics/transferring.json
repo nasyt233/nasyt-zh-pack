@@ -1,0 +1,15 @@
+{
+    "name": "基因转移",
+    "icon": "productivebees:gene",
+    "category": "productivebees:genetics",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "要将基因转移至蜜蜂，需将基因与蜂蜜糖结合。喂食蜂蜜糖后，蜜蜂将根据基因纯度获得新属性的概率。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "可通过合并两个相同基因或在糖上添加更多同种基因来提高基因纯度。"
+        }
+    ]
+}

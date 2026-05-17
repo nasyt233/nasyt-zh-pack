@@ -1,0 +1,16 @@
+{
+    "name": "发送模块 Mk1",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:sender_module_1",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此模块尝试将路由器缓存中的物品发送至模块$(l:intro/modules#direction)设定方向/$的容器:$(li)目标容器最远距离8格(使用$(l:augments/range_up)距离增强/$可达16格)$(li)目标容器$(italic)必须/$严格位于X/Y/Z轴直线上$(li)路由器到目标$(italic)必须/$有清晰视线；不透光方块会阻挡，但玻璃、栅栏、铁栏杆等可穿透。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:sender_module_1",
+            "recipe2": "modularrouters:sender_module_1_alt"
+        }
+    ]
+}

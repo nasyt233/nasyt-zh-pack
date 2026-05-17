@@ -1,0 +1,23 @@
+{
+    "name": "破坏器模块",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:breaker_module",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此模块尝试破坏一个方块，该方块位于模块 $(l:intro/modules#direction)配置方向/$ 的 $(l:router/item_router)路由器/$ 相邻位置。$(p)大多数方块是可破坏的，但任何具有不可破坏硬度的方块(例如原版 $(item)基岩/$ 或 $(item)末地传送门/$)无法被破坏，流体方块也不能被破坏。如果方块被破坏，其主掉落物将自动插入物品路由器的缓冲区中(如果可能)。"
+        },
+        {
+            "type": "text",
+            "text": "破坏者模块可以用任何类型的镐(包括模组镐)合成，但用于合成模块的镐决定了其采集等级。例如，如果你用 $(item)铁镐/$ 创建一个破坏者模块，它将无法破坏 $(item)黑曜石/$。$(p)此外，所用镐上的任何 $(thing)附魔/$ 都会被记录在模块中($(thing)精准采集/$ 和 $(thing)时运/$ 特别有用)。"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下，破坏者模块的过滤器作用于 $(thing)会掉落的物品/$，而不是方块本身。例如，过滤 $(item)石头/$ 不会破坏石头，除非模块启用了 $(thing)精准采集/$。在这种情况下，你应该过滤 $(item)圆石/$。$(p)你可以通过模块界面设置模块以 $(thing)方块/$ 匹配；这有助于区分两者都不掉落物品的方块，例如 $(item)冰/$ 和 $(item)浮冰/$。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:breaker_module"
+        }
+    ]
+}

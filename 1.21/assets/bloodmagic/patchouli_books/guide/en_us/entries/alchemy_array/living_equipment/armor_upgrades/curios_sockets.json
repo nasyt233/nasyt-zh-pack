@@ -1,0 +1,18 @@
+{
+    "name": "镶孔附魔",
+    "icon": "bloodmagic:soulsnare",
+    "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+    "flag": "mod:curios",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "为玩家添加可容纳兼容$(6)血魔法$()物品的$(thing)活体护甲镶孔$()饰品栏位。$(br2)此升级需合成获得。默认每本$(l:bloodmagic:alchemy_array/living_equipment/living_tomes)活体魔典$()增加一个栏位。"
+        },
+        {
+            "type": "bloodmagic:crafting_upgrade_alchemy_table",
+            "a.heading": "Socketed Tome",
+            "a.recipe": "bloodmagic:alchemytable/curios_upgrade",
+            "b.upgrade": "bloodmagic:curios_socket"
+        }
+    ]
+}

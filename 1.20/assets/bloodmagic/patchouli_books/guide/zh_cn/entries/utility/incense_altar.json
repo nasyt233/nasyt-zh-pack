@@ -1,0 +1,112 @@
+{
+  "name": "熏香祭坛",
+  "icon": "bloodmagic:incensealtar",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)熏香祭坛$()是一种多方块结构，可用于提升你在 $(l:bloodmagic:altar/blood_altar)血之祭坛$()进行自我牺牲时的效果。站在你的装置附近时，$(item)熏香祭坛$()会根据该区域的总 $(thing)宁静$()来平复你的灵魂，使你获得的 $(blood)LP$() 显著增加。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:incense_altar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)熏香祭坛$()的基础 1 级搭建只需要祭坛本身；将它放在任意位置即可（你可能会想先搭一个 3x3 的方块平台，这在之后会很有帮助），并保持在祭坛 5 格半径范围内。$(br2)当祭坛运作时，它会从顶部释放出火焰粒子，并转化你的 $(l:bloodmagic:altar/blood_altar#knife)血祭刀$()。当你的刀开始发光后，在 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 附近按住并松开右键，就会一次性献祭你 90% 的生命值。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/utility/incense_altar1.png"
+      ],
+      "title": "基本设置",
+      "border": true,
+      "text": "展示铺路石之前的 3x3 方块方阵的基础布局。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，根据该区域的总 $(thing)宁静$() 值，你向 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 添加的 $(blood)LP$() 还会获得额外加成。手持 $(l:bloodmagic:alchemy_array/sigil/divination)占卜印记$(/l) 或 $(l:bloodmagic:alchemy_array/sigil/seer)先知印记$() 对着 $(item)熏香祭坛$() 悬停时，将显示该装置的总 $(thing)宁静$() 值（上方数字）以及献祭时获得的百分比加成（下方数字）。当你进行献祭时，系统会取你通常获得的 $(blood)LP$()，并将其乘以 (1 + bonus/100)。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/utility/incense_altar2.png"
+      ],
+      "title": "熏香 HUD",
+      "border": true,
+      "text": "香薰 HUD，默认位于左上角，显示 +20% 的自我献祭加成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "“但是，怎么才能提高这个加成呢？”答案是，提高周围区域的 $(thing)宁静$()！……这话可能有点含糊。$(br2)要提高该区域的 $(thing)宁静$()，你必须从你的 $(item)熏香祭坛$() 向外铺设道路。这些道路需要由 3 格宽的一组 $(item)铺路石$() 方块构成，例如 $(item)木制路面$()，并从那 3x3 的实心参考方块组向东南西北四个方向延伸。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:path/path_wood",
+      "recipe2": "bloodmagic:path/path_woodtile"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:path/path_stone",
+      "recipe2": "bloodmagic:path/path_stonetile"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:path/path_wornstone",
+      "recipe2": "bloodmagic:path/path_wornstonetile"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:path/path_obsidian",
+      "recipe2": "bloodmagic:path/path_obsidiantile"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每一圈新的路径方块都遵循一组规则：$(li)同一圈上的所有路径方块必须位于相同的 y 高度。$(li)下一圈路径方块的高度相比前一圈上下浮动不得超过 5 格。$(li)与路径方块所在圈层同高，或高出最多两格的方块都会计入总 $(thing)宁静$()——这些方块在图片中以玻璃方块标示。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/utility/incense_altar.png"
+      ],
+      "title": "熏香祭坛",
+      "border": true,
+      "text": "具有不同小径朝向的熏香祭坛。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外：$(li)每种铺路石的效果都只能在一定距离内生效：木制路面最多只能从中心向外延伸三环，石径最多五环，碎石路面最多七环，而黑曜石径最多九环。$(bn2)  当然，显而易见，并不是任何方块都能计入你的 $(thing)宁静$()。可不是什么破圆石都行，不！我们需要作物、泥土，甚至……熔岩？"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有多个方块类别会计入总 $(thing)宁静$()。不分先后顺序，它们分别是：植物、作物、树木、土、水、火和熔岩。$(item)熏香祭坛$()会检查其范围内的所有方块（范围由路径方块设定），并统计每种类型各自提供了多少总 $(thing)宁静$()。完成后，它会对每种类型的 $(thing)宁静$() 取平方根，再将结果相加，从而计算出总 $(thing)宁静$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这意味着，对于游戏后期的配置，最好拥有许多不同类型的$(thing)宁静$()。虽然其他模组可能会添加它们自己的内容，并且后续还会加入更多，但会对 $(thing)宁静$() 产生贡献的方块有：熔岩、水（包括大多数含水方块）、生命源质、下界岩、泥土、耕地、马铃薯、胡萝卜、小麦、下界疣、甜菜、树叶、原木、火焰和草。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/utility/incense_altar3.png"
+      ],
+      "title": "熏香祭坛搭建",
+      "border": true,
+      "text": "拥有多种不同层级的游戏后期熏香祭坛搭建方案。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当然，你的搭建可以按你的喜好做得更陡或更平缓（在合理范围内，如本条目前文所述）。$(br2) 需要注意的是，$(thing)宁静加成$()会受到你的祭坛大小的限制（也因此受你所使用的路径等级限制）。具体上限如下：$(li) 无路径：20%。$(li) 木制路面：60%。$(li) 石径：120%。$(li) 碎石路面：200%。$(li) 黑曜石路径：300%。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/utility/incense_altar4.png"
+      ],
+      "title": "熏香祭坛搭建",
+      "border": true,
+      "text": "一个非常简单的 $(item)熏香祭坛$() 布置。注意混用不同的小径方块（可选）。"
+    }
+  ]
+}

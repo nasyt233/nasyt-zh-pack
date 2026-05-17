@@ -1,0 +1,18 @@
+{
+    "name": "粘液蜂",
+    "icon": "minecraft:slime_ball",
+    "read_by_default": true,
+    "category": "productivebees:bees_wild",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "粘液蜂",
+            "text": "生活在沼泽生物群系中的粘液巢穴中。粘液蜜蜂偏好授粉沼泽地区的花朵，但也会使用其他生物群系的花朵。",
+            "anchor": "slimy"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:slimy'}"
+        }
+    ]
+}

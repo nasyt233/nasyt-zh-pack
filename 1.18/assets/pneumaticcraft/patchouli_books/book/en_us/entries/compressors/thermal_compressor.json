@@ -1,0 +1,49 @@
+{
+    "name": "热力压缩机",
+    "icon": "pneumaticcraft:thermal_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)热力压缩机/$通过利用水平方向两侧的$(l:base_concepts/heat)温差/$产生$(l:base_concepts/pressure)压缩空气/$。温度梯度越大，产气量越高。$(p)注意:仅靠$(l:machines/vortex_tube)涡流管/$驱动此压缩机无效，将导致净压力损失。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/thermal_compressor.png"
+            ],
+            "border": "true",
+            "text": "$(italic)使用熔岩与浮冰制造温差的热力压缩机/$"
+        },
+        {
+            "type": "text",
+            "text": "$(item)热力压缩机/$南北向与东西向端面各自形成独立热回路(但南北与东西向互不连通)，因此单台压缩机可建立两组独立温差系统。$(p)热量会在连通端自动均衡，需采取额外措施维持有效温差。"
+        },
+        {
+            "type": "text",
+            "title": "应用场景",
+            "text": "$(item)热力压缩机/$主要适用于三种场景:$(li)回收$(item)涡流管/$$(italic)单侧/$的余热(或冷能)。通常涡流管仅利用热端或冷端，另一侧通过$(l:machines/heat_sink)散热器/$排放，而热力压缩机可将废弃热能/冷能转化为气压。"
+        },
+        {
+            "type": "text",
+            "title": "应用场景(续)",
+            "text": "$(li)利用如$(l:compressors/advanced_air_compressor)高级空气压缩机/$等先进压缩机产生的废热。通常您会使用一个或多个$(l:tools/heat_sink)散热片/$将热量排放到大气中，但通过热力压缩机，也可将部分废热转化为压力能。"
+        },
+        {
+            "type": "text",
+            "title": "应用场景(续)",
+            "text": "$(li)若您能获取大量天然热/冷物质(如$(l:base_concepts/heat_sources)熔岩或其他模组的方块/$)，可利用其产生压力。通常还需自动化部署/移除热源及耗尽源；$(l:tools/drone)无人机/$或许多模组解决方案可实现此操作。"
+        },
+        {
+            "type": "text",
+            "title": "红石控制",
+            "text": "该压缩机可被$(#f00)红石信号/$控制:若禁用，压力生成将停止，且南北向与东西向端面的热阻大幅提升(仍有微量热传导，但远低于运行状态)。当无需压力时(如管道网络已完全加压)，此特性可用于蓄存温差热能。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成$(item)热力压缩机/$",
+            "recipe": "pneumaticcraft:thermal_compressor"
+        }
+    ]
+}

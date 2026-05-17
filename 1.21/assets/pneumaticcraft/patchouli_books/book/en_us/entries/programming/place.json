@@ -1,0 +1,34 @@
+{
+    "name": "放置组件",
+    "icon": "pneumaticcraft:textures/progwidgets/place_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$会将其物品栏中的方块放置到世界中。它将从距离最近的位置开始，在指定$(l:programming/area)区域/$内放置方块。$(p)可通过$(thing)右键点击/$组件控制放置顺序:设定$(item)无人机/$是否按层放置方块，以及采用从上至下还是从下至上的顺序。"
+        },
+        {
+            "type": "text",
+            "title": "随机放置方块",
+            "text": "通常$(item)无人机/$会按物品栏顺序放置方块(从第一格开始)。注意无人机默认仅单格物品栏，但可使用$(l:base_concepts/upgrades#inventory)物品栏升级/$扩容)。$(p)勾选$(thing)随机放置方块/$选项后，$(item)无人机/$将从物品栏随机选取方块放置。"
+        },
+        {
+            "type": "text",
+            "title": "限制放置次数",
+            "text": "通过$(thing)右键点击/$可限制最大放置次数。例如设为1时，$(item)无人机/$仅放置一个方块即完成操作。$(p)未设置限制时，组件将在无法继续放置方块时完成。"
+        },
+        {
+            "type": "text",
+            "title": "过滤机制",
+            "text": "最后，可通过连接$(l:programming/item_filter)物品过滤器/$组件指定$(item)无人机/$物品栏内允许放置的方块。连接$(italic)右侧/$设置允许列表，连接$(italic)左侧/$设置拒绝列表。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/place_piece.png"
+            ],
+            "text": "$(italic)放置组件/$"
+        }
+    ]
+}

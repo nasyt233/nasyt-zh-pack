@@ -1,0 +1,21 @@
+{
+  "name": "区域定位工具",
+  "icon": "pneumaticcraft:gps_area_tool",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)区域定位工具/$是$(l:tools/gps_tool)定位工具/$的高级版本，可以在世界中存储 $(italic)两个/$坐标。对方块（或空气）$(thing)左键点击/$可更改第一个坐标，$(thing)右击/$可更改第二个坐标。对空气进行 $(thing)右/$键或 $(thing)左键点击/$时，你可以在 GUI 中配置这些位置。此外，你还可以更改$(thing)区域类型/$，从而以不同的配置预览该区域。"
+    },
+    {
+      "type": "text",
+      "text": "$(item)区域定位工具/$和基础的 $(l:tools/gps_tool#variables)定位工具/$ 一样，也支持 $(l:programming/variables#global)全局变量/$。$(p)在 $(l:programming/programmer)编程器/$ 中，用 $(item)区域定位工具/$ 对编程区域背景执行 $(thing)左键点击/$，即可创建一个新的 $(l:programming/area)区域/$ 编程拼图；或者对现有的 $(l:programming/area)区域/$ 编程拼图执行 $(thing)左键点击/$ 以覆盖它。"
+    },
+    {
+      "type": "crafting",
+      "text": "合成区域定位工具",
+      "recipe": "pneumaticcraft:gps_area_tool"
+    }
+  ]
+}

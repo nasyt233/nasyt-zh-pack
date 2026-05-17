@@ -1,0 +1,11 @@
+{
+    "name": "缓冲轨",
+    "icon": "railcraft:iron_buffer_stop_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "需要一个时尚的书挡来装饰你的铁路线吗？那么这个轨道就是为你准备的！它是完美的末端盖，防止矿车从轨道末端滚落。矿车在这里不会弹开或爆炸！"
+        }
+    ]
+}

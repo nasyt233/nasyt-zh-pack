@@ -1,0 +1,17 @@
+{
+    "name": "内部原理",
+    "icon": "bigreactors:basic_reactorfuelrod",
+    "category": "bigreactors:reactor",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "反应堆如何$(l:bigreactors/passive)产生能量$(/l)或$(l:bigreactors/active)汽化冷却剂$(/l)？$(br2)答案是热量。$(br2)辐照$(l:bigreactors/reactants)燃料$(/l)产生高温，$(l:bigreactors/moderators)减速剂$(/l)吸收部分辐射并将热量从$(l:bigreactors/part-fuelrod)燃料棒$(/l)传导至$(l:bigreactors/part-casing)外壳$(/l)。$(br2)最终正是外壳热量用于产能或汽化$(l:bigreactors/coolantsystem)冷却剂$(/l)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "将热量从$(l:bigreactors/part-fuelrod)燃料棒$(/l)导出是反应堆设计的关键环节，$(l:bigreactors/moderators)减速剂$(/l)在其中起核心作用。需特别说明:辐射沿垂直于$(l:bigreactors/part-fuelrod)燃料棒$(/l)堆轴线的方向全方位传播。$(br2)$(italic)请注意:尽管本说明已足够助您建造最佳反应堆，但实际内部过程远比此简化描述复杂。$()"
+        }
+    ]
+}

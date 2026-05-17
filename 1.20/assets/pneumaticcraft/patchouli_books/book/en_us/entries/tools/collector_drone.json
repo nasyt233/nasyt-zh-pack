@@ -1,0 +1,37 @@
+{
+    "name": "收集无人机",
+    "icon": "pneumaticcraft:collector_drone[pneumaticcraft:air=120000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_chamber",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)收集无人机/$是$(l:tools/drone)无人机/$的特殊非编程型号，需部署在储物箱等库存方块$(italic)表面/$或$(italic)相邻位置/$。它会收集附近物品并存入该容器。"
+        },
+        {
+            "type": "spotlight",
+            "title": "自动充能",
+            "item": "pneumaticcraft:charging_station",
+            "text": "与所有无人机相同，它们需要$(l:base_concepts/pressure)气压/$运作。若气压不足，会自动寻找$(l:tools/drone#charging)装有分发器升级的充电站/$。"
+        },
+        {
+            "type": "text",
+            "title": "物品过滤",
+            "text": "$(thing)收集无人机/$具备基础物品过滤功能。若部署在库存方块$(italic)表面/$，将过滤该容器内已有物品；若部署在容器$(italic)旁边/$的地面(或空容器上)，则$(italic)不会/$过滤物品。$(p)修改过滤设置需用扳手拆卸并重新部署无人机。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)采集无人机/$的默认工作范围为以放置点为中心的17x17x17立方体区域。可通过添加最多16个$(l:base_concepts/upgrades#range)范围升级模块/$扩大此范围。"
+        },
+        {
+            "type": "entity",
+            "entity": "pneumaticcraft:collector_drone",
+            "offset": -0.3
+        },
+        {
+            "type": "crafting",
+            "text": "采集无人机制作配方",
+            "recipe": "pneumaticcraft:collector_drone"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "name": "弱化自动化核心",
+    "icon": "advancedperipherals:weak_automata_core",
+    "category": "advancedperipherals:metaphysics",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "弱化自动化核心",
+            "item": "advancedperipherals:weak_automata_core",
+            "text": "弱化自动化核心是将海龟机器人升级为强大自动化设备的改造模块！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:weak_automata_core"
+        },
+        {
+            "type": "link",
+            "text": "它为海龟机器人提供以下能力:$(li)使用工具挖掘方块；$(li)手持物品或空手点击方块；$(li)吸取周围全部或特定物品；$(li)侦测周围物品；$(li)检测视线内的方块或海龟机器人；$(li)通过库存内的RF物品充能",
+            "url": "https://docs.advanced-peripherals.de/metaphysics/weak_automata/",
+            "link_text": "API documentation"
+        },
+        {
+            "type": "text",
+            "text": "但弱效核心仅是玄学研究的开端！空构体已准备接纳生物的灵魂碎片。看来你需要尝试向灵魂投喂不同生物以获得进阶变种。$(li)$(l:metaphysics/end_automata_core)末影自动核心$(li)$(l:metaphysics/husbandry_automata_core)畜牧自动核心"
+        }
+    ]
+}

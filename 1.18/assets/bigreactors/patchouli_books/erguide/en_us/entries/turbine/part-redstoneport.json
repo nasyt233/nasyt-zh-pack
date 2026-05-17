@@ -1,0 +1,39 @@
+{
+    "name": "红石端口",
+    "icon": "bigreactors:reinforced_turbineredstoneport",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbineredstoneport",
+            "link_recipe": true,
+            "title": "红石端口",
+            "text": "红石端口允许您使用红石自动化您的涡轮机。$(br2)打开端口图形界面进行配置。然后您可以选择三种输入设置(监听红石信号)和四种输出设置(发射红石信号)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)输入设置$()$(br2)当接收到红石信号时执行以下操作之一$(br2)$(li)$(o)开/关:$() 根据接收到的信号开启或关闭涡轮机$(li)$(o)感应线圈:$() 接合或分离感应线圈$(li)$(o)流速:$() 改变涡轮机内部蒸汽的最大流速"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)输出设置$()$(br2)当满足以下任一条件时发射红石信号:$(br2)$(li)$(o)转子转速:$()涡轮转子转速高于、低于或介于给定值$(li)$(o)冷却剂量:$()涡轮内冷却剂量高于、低于或介于给定值$(li)$(o)蒸汽量:$()涡轮内蒸汽量高于、低于或介于给定值"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(o)储能值:$()内部能量缓冲区储存的能量高于、低于或介于给定值。$(br2)通常需要两个或更多红石端口实现涡轮全自动化。$(br2)复杂自动化方案请参阅$(l:bigreactors:turbine/part-computerport)计算机端口$(/l)。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:turbine/basic/redstoneport",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:turbine/reinforced/redstoneport"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需组件:$()否$(br)$(l)有效位置:$()任意表面(非框架)$(br)$(l)变体类型:$()全部$(br)$(l)图形界面:$()是"
+        }
+    ]
+}

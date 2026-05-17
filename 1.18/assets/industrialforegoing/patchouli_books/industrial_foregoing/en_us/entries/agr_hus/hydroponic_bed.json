@@ -1,0 +1,17 @@
+{
+    "name": "水培床",
+    "icon": "industrialforegoing:hydroponic_bed",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "sortnum": 16,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "该机械结合能量与$(6)水$()(下界作物需$(6)熔岩$())可加速作物生长。$(br2)注入微量$(l:resource_production/ether_gas)以太气体$()将大幅提升生长速度并实现自动补种。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:hydroponic_bed"
+        }
+    ]
+}

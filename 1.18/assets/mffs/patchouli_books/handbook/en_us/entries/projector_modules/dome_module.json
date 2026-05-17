@@ -1,0 +1,18 @@
+{
+    "name": "穹顶模块",
+    "icon": "mffs:dome_module",
+    "category": "mffs:projector_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:dome_module",
+            "link_recipe": true,
+            "text": "$(5)穹顶模块$()置于$(l:mffs:machines/projector)力场发射器$()物品栏时，会切除发射器Y坐标高度以下的所有投影方块，形成穹顶结构。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:dome_module",
+            "text": "$(5)穹顶模块$()合成配方"
+        }
+    ]
+}

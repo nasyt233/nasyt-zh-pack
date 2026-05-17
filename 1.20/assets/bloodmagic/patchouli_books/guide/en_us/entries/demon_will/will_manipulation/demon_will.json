@@ -1,0 +1,30 @@
+{
+    "name": "恶魔意志",
+    "icon": "bloodmagic:basemonstersoul",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "extra_recipe_mappings": {
+        "bloodmagic:basemonstersoul": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "建造$(l:bloodmagic:altar/blood_altar)血之祭坛$()后，需收集若干$(item)恶魔意志$()。获取方式有二:$(br)$(li)用$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()击中生物，待白色粒子效果显现时击杀$(li)用$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活体剑$()击杀敌对生物$(br)因模组初阶阶段尚未持有$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活体剑$()，"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "故需使用$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂陷阱$()。$(br2)$(item)恶魔意志$()是$(blood)血魔法$()的核心循环资源，用于驱动$(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火熔炉$()。$(br2)根据$(blood)血魔法$()设定，$(raw)恶魔意志$()是恶魔将意志灌注至亡者或怪物躯壳后形成的残留效应。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/demon_will/demon_will.png"
+            ],
+            "title": "恶魔意志",
+            "border": true
+        },
+        {
+            "type": "patchouli:text",
+            "text": "获得$(raw)意志$()后，可在$(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火熔炉$()中锻造实用工具。若背包空间紧张，$(l:bloodmagic:demon_will/will_manipulation/soul_gem)塔尔塔洛斯宝石$()可解决此问题。"
+        }
+    ]
+}

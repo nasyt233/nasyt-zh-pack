@@ -1,0 +1,7 @@
+{
+    "name": "流体处理器部件",
+    "description": "流体处理器由下列部件构成。$(br2)除玻璃(可替代设备四面垂直面的外壳方块)和注入器外，其余均为必需部件。$(br2)注入器的类型与数量将决定其$(l:bigreactors:fluidizer/operational_mode)运作模式$(/l)。",
+    "icon": "bigreactors:fluidizercontroller",
+    "parent": "bigreactors:fluidizer",
+    "sortnum": 5
+}

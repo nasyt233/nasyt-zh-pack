@@ -1,0 +1,6 @@
+{
+    "name": "血魔法效果",
+    "description": "这些效果唯有真正的血巫师方能炼制",
+    "icon": "bloodmagic:simplecatalyst",
+    "parent": "bloodmagic:alchemy_table/potion_flasks"
+}

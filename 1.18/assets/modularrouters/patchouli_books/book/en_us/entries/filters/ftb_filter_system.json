@@ -1,0 +1,16 @@
+{
+    "name": "FTB过滤系统",
+    "category": "modularrouters:filters",
+    "icon": "ftbfiltersystem:smart_filter",
+    "flag": "|mod:ftbfiltersystem",
+    "pages": [
+        {
+            "type": "text",
+            "text": "FTB过滤系统是功能强大的模组，通过直观界面实现多类型过滤条件的创新组合。若已安装该模组(阅读本文时即已安装)，可将模组中的$(item)智能过滤器/$置于模块过滤槽，实现精准物品过滤。"
+        },
+        {
+            "type": "text",
+            "text": "限制:安装状态下无法配置FFS智能过滤器，需将过滤器物品置于背包内方可重新配置。"
+        }
+    ]
+}

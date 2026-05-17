@@ -1,0 +1,7 @@
+{
+  "name": "编程器",
+  "description": "编程器是你实际编写程序所需的主要方块",
+  "parent": "rftoolsbase:category_rftoolscontrol",
+  "icon": "rftoolscontrol:programmer",
+  "sortnum": 10
+}

@@ -1,0 +1,12 @@
+{
+    "name": "红石",
+    "icon": "minecraft:redstone",
+    "sortnum": 0,
+    "category": "sgjourney:interfacing",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待处理"
+        }
+    ]
+}

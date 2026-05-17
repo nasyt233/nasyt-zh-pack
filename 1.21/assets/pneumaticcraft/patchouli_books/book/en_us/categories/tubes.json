@@ -1,0 +1,6 @@
+{
+    "name": "压力管与模块",
+    "description": "压力管是在$(pncr)中输送压缩空气的通道。",
+    "icon": "pneumaticcraft:pressure_tube",
+    "sortnum": 2
+}

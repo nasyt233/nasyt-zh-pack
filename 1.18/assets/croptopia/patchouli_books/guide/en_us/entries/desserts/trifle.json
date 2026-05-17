@@ -1,0 +1,12 @@
+{
+    "name": "水果奶油蛋糕",
+    "icon": "croptopia:trifle",
+    "category": "croptopia:desserts",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:shaped_trifle",
+            "text": "水果奶油蛋糕的配方。"
+        }
+    ]
+}

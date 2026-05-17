@@ -1,0 +1,6 @@
+{
+  "name": "机器",
+  "description": "$(l)像一台运转良好的机器。",
+  "icon": "nuclearcraft:manufactory",
+  "sortnum": 1
+}

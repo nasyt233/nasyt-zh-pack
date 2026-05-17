@@ -1,0 +1,35 @@
+{
+    "name": "栅栏与门",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:fences",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/fence.png"
+            ],
+            "text": "装饰橡木栅栏！"
+        },
+        {
+            "type": "spotlight",
+            "item": "merrymaking:oak_picket_fence",
+            "text": "尖桩栅栏是一种特殊的装饰性栅栏方块。它配有同款栅栏门，且拥有所有原版木材的颜色变种。$(br2)这些精美的栅栏可用绿植和灯饰装点，为节日增添气氛。"
+        },
+        {
+            "type": "text",
+            "text": "若要装饰尖桩栅栏，请在工作台中将其与任意类型的水平花环组合。$(br2)尖桩栅栏门可搭配您选择的圣诞花环进行装饰。"
+        },
+        {
+            "type": "crafting",
+            "title": "尖桩栅栏",
+            "recipe": "merrymaking:oak_picket_fence",
+            "recipe2": "merrymaking:cherry_picket_fence_gate"
+        },
+        {
+            "type": "crafting",
+            "title": "装饰型尖桩栅栏",
+            "recipe": "merrymaking:jungle_wreath_lights_multi_fence",
+            "recipe2": "merrymaking:birch_wreath_fence_gate"
+        }
+    ]
+}

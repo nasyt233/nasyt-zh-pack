@@ -1,0 +1,17 @@
+{
+    "name": "能量监视器",
+    "icon": "rftoolspower:power_monitor",
+    "category": "rftoolsbase:category_rftoolspower_monitor",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "此逻辑方块的输入端需朝向$(thing)能量方块$()放置。其图形界面可设定发出$(thing)红石信号$()的能量范围。$(br2)当能量水平高于最小百分比且低于最大百分比时，将触发红石信号。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Power Monitor",
+            "recipe": "rftoolspower:power_monitor"
+        }
+    ]
+}

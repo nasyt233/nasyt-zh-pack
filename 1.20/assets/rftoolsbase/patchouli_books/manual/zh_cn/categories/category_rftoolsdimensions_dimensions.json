@@ -1,0 +1,7 @@
+{
+  "name": "创建维度",
+  "description": "要创建维度，你需要刻录器和维度构建器",
+  "parent": "rftoolsbase:category_rftoolsdimensions",
+  "icon": "rftoolsdim:dimension_builder",
+  "sortnum": 20
+}

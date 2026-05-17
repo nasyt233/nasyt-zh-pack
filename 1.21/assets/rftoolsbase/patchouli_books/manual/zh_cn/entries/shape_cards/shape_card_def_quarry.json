@@ -1,0 +1,12 @@
+{
+  "name": "采掘卡片",
+  "icon": "rftoolsbuilder:shape_card_quarry",
+  "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "采掘卡片为建筑机定义一个形状。除了形状之外，你还可以指定要虚空化某些方块。这种塑形卡片有几种变体（清除/不清除、时运和精准采集）。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "炼金法阵",
+    "description": "炼金法阵是简单的效果，源于使用$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术灰烬$(/l)在地面上绘制的圆圈。它们易于建造，在游戏早期和后期应用中都非常有用。",
+    "icon": "bloodmagic:arcaneashes",
+    "sortnum": 2
+}

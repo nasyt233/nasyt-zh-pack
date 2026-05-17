@@ -1,0 +1,23 @@
+{
+    "name": "物品拾取组件",
+    "icon": "pneumaticcraft:textures/progwidgets/item_pick_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$会拾取世界中的物品实体并放入其物品栏。请注意，任何连接到此组件的$(l:programming/area)区域/$组件必须使用$(thing)立方体/$区域类型(这是唯一支持的形状)。但可通过多个区域的允许列表/拒绝列表创建更复杂的形状。"
+        },
+        {
+            "type": "text",
+            "text": "可添加$(l:programming/item_filter)物品过滤器/$组件限制可拾取的物品(记住，拒绝列表过滤器需放置在$(thing)左侧/$)。$(p)当无人机物品栏无法容纳更多符合过滤条件的掉落物品，或无可拾取物品时，该组件执行完成。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/item_pick_piece.png"
+            ],
+            "text": "$(italic)挖矿！挖矿！挖矿！/$"
+        }
+    ]
+}

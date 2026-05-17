@@ -1,0 +1,27 @@
+{
+    "name": "转子叶片",
+    "icon": "bigreactors:reinforced_turbinerotorblade",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinerotorblade",
+            "link_recipe": true,
+            "title": "转子叶片",
+            "text": "转子叶片是$(l:bigreactors:turbine/rotor)转子$(/l)的终末组件，负责驱动旋转。$(br2)仅可垂直安装于$(l:bigreactors:turbine/part-rotorshaft)转轴$(/l)方块旁，或沿远离转轴方向连接现有叶片。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:turbine/basic/blade",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:turbine/reinforced/blade"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需组件:$()是$(br)$(l)有效位置:$()涡轮内部，需连接其他叶片或转轴方块$(br)$(l)变体类型:$()全部$(br)$(l)图形界面:$()无"
+        }
+    ]
+}

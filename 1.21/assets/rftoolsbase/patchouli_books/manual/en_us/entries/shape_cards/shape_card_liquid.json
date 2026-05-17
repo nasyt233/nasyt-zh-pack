@@ -1,0 +1,12 @@
+{
+    "name": "液体卡片",
+    "icon": "rftoolsbuilder:shape_card_liquid",
+    "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+    "sortnum": 40,
+    "pages": [
+        {
+            "type": "text",
+            "text": "液体卡片可用于由建造者放置液体。"
+        }
+    ]
+}

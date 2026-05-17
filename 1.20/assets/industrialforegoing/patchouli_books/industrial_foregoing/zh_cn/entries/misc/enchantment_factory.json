@@ -1,0 +1,17 @@
+{
+  "name": "魔咒工厂",
+  "icon": "industrialforegoing:enchantment_factory",
+  "category": "industrialforegoing:misc",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "这台机器在提供大量的$(l:agr_hus/essence)精华液$()和一件物品后，会为该物品附上等级为 $(6)30$() 的魔。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:enchantment_factory"
+    }
+  ]
+}

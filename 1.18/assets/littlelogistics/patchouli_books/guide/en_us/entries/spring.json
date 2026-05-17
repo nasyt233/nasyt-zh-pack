@@ -1,0 +1,12 @@
+{
+    "name": "载具锁链",
+    "icon": "littlelogistics:spring",
+    "category": "littlelogistics:items",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:spring",
+            "text": "用于连接船只或矿车车厢。按顺序右键点击载具可组成列车。列车仅允许一艘拖船/机车头且不可形成闭环。载具间距过远时连接将断开。"
+        }
+    ]
+}

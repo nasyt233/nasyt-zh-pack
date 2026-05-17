@@ -1,0 +1,16 @@
+{
+    "name": "拖船航线",
+    "icon": "littlelogistics:tug_route",
+    "category": "littlelogistics:items",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:tug_route",
+            "text": "此物品存储拖船航线。置于拖船航线槽位时，拖船将从0号节点开始按顺序航行。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "在任意坐标处右键可向航线末端添加节点(不可插入中间)。在现有节点位置右键可删除。主手持有时将以光束标示节点位置。"
+        }
+    ]
+}

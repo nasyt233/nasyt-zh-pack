@@ -1,0 +1,20 @@
+{
+    "name": "植物油",
+    "icon": "pneumaticcraft:vegetable_oil_bucket",
+    "category": "pneumaticcraft:renewables",
+    "advancement": "pneumaticcraft:tp_plant",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)植物油/$可在$(l:manufacturing/thermopneumatic_processing_plant)热力气压处理厂/$中通过压榨各类$(thing)种子/$或$(thing)农作物/$获取。种子通常比成熟作物出油率更高。生产$(l:renewables/biodiesel)生物柴油/$必需此原料。"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/vegetable_oil_from_seeds"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/vegetable_oil_from_crops"
+        }
+    ]
+}

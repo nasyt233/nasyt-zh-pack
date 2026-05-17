@@ -1,0 +1,16 @@
+{
+  "name": "活体装备升级",
+  "icon": "bloodmagic:upgradetome",
+  "priority": true,
+  "category": "bloodmagic:alchemy_array/living_equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "穿着这件新的盔甲时，你感觉到它在不断成长，并试图协助你完成它见过你进行的各种任务。$(br2)它似乎能够在多个方面发挥作用，但它的成长是有限的，试图同时面面俱到只会徒劳无功。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "也许准备多套专门化的装备会是个好主意？当然，如果你不想只获得一些零零散散、方向性很差的收益，那就必须对它进行精心训练。$(br2)幸运的是，你已经设计出一种$(l:rituals/ritual_list/ritual_upgrade_remove)仪式$()来辅助训练，还有$(l:rituals/ritual_list/ritual_armour_evolve)另一种仪式$()能够赋予你的护甲更强的成长能力。"
+    }
+  ]
+}

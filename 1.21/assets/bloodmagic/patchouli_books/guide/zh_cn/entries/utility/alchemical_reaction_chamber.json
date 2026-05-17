@@ -1,0 +1,51 @@
+{
+  "name": "炼金反应炉",
+  "icon": "bloodmagic:alchemicalreactionchamber",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)炼金反应炉$()，简称 ARC，可以作为$(thing)熔炉$()使用，提供一种$(l:bloodmagic:utility/ore_processing)三倍矿$()的方式，还能还原$(l:bloodmagic:altar/soul_network)血之宝珠$()、$(item)下界合金$()和$(item)增强符文$()。目前，它也是获取$(blood)虚弱气血碎片$()的唯一途径，具体来说可从$(l:bloodmagic:dungeons/tau_fruit)饱满血命果$()中获得。$(br)在 ARC 中使用的大多数工具都会随着时间推移而损耗，不过可以通过附魔耐久或经验修补来弥补。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:arc"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "血色逆转器",
+      "recipe": "bloodmagic:soulforge/sanguine_reverter",
+      "anchor": "blood_shard",
+      "text": "$(item)血气还原器$()用于制造 $(blood)虚弱气血碎片$()，并将 $(l:bloodmagic:altar/soul_network)血气宝珠$()、$(item)下界合金$() 和 $(item)增强符文$()还原为其合成输入物品。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "虚弱气血碎片",
+      "a.recipe": "bloodmagic:arc/weakbloodshard_tau",
+      "b.heading": "还原虚弱气血宝珠",
+      "b.recipe": "bloodmagic:arc/reversion/weak_blood_orb",
+      "c.heading": "还原学徒宝珠",
+      "c.recipe": "bloodmagic:arc/reversion/apprentice_blood_orb"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "还原魔法师法球",
+      "a.recipe": "bloodmagic:arc/reversion/magician_blood_orb",
+      "b.heading": "还原主控球",
+      "b.recipe": "bloodmagic:arc/reversion/master_blood_orb",
+      "c.heading": "还原下界合金",
+      "c.recipe": "bloodmagic:arc/reversion/netherite_ingot"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "还原增强符文",
+      "recipe": "bloodmagic:arc/reversion/speed",
+      "text": "所有增强符文都可以用这种方式还原——这只是一个演示。"
+    },
+    {
+      "type": "patchouli:text",
+      "heading": "自动化",
+      "text": "如果你想自动化 ARC，也许是作为 $(l:bloodmagic:utility/ore_processing)三倍矿$()流程的一部分，那么你需要知道它和 $(item)熔炉$() 一样是 $(thing)分面的$()。工具只能从顶部插入或取出，输入从侧面进入，输出则从底部取出。放置你的 $(item)漏斗$() 或 $(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$() 时，请记住这一点。"
+    }
+  ]
+}

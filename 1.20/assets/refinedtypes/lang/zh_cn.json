@@ -1,0 +1,5 @@
+{
+    "gui.refinedtypes.network_energizer.redstone_mode_help": "当该设备处于非活动状态时,存储网络将不会消耗能量磁盘中的能量来维持其运行.",
+    "block.refinedtypes.network_energizer": "网络充能器",
+    "item.refinedtypes.network_energizer.help": "自动消耗网络中能量磁盘储存的能量以维持网络运行."
+}

@@ -1,0 +1,27 @@
+{
+  "name": "你的第一份意志",
+  "icon": "bloodmagic:soulsnare",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "灵魂投网",
+      "recipe": "bloodmagic:altar/soul_snare",
+      "text": "$(item)灵魂投网$()是你进入$(blood)血魔法$()中$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()部分的入口。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用 $(item)诱捕陷阱$() 很简单——多合成一些，然后把它们扔向 $(thing)敌对生物$()。它们周围会出现白色粒子效果，这时就可以上前击杀了。死亡后，它们会掉落 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()。在你问之前，没错，抢夺附魔会提高掉落的 $(raw)意志$() 数量。收集到几个之后，你就可以着手为自己合成一把 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)感知之剑$() 和一个 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()——这些都会让收集 $(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$() 变得容易得多。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/snare_particles.png"
+      ],
+      "title": "对骷髅施加束缚",
+      "border": true,
+      "text": "被诱捕陷阱击中后带有白色粒子的骷髅。"
+    }
+  ]
+}

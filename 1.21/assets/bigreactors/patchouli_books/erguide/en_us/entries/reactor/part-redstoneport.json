@@ -1,0 +1,43 @@
+{
+    "name": "红石端口",
+    "icon": "bigreactors:reinforced_reactorredstoneport",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorredstoneport",
+            "link_recipe": true,
+            "title": "红石端口",
+            "text": "红石端口允许你使用红石自动化你的反应堆。$(br2)打开端口的图形界面进行配置。然后你可以选择三种输入设置(监听红石信号)和六种输出设置(发射红石信号)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)输入设置$()$(br2)当接收到红石信号时，执行以下操作之一$(br2)$(li)$(o)开/关:$() 根据接收到的信号开启或关闭反应堆$(li)$(o)排出废物:$() 将废物排出到出口模式的访问端口$(li)$(o)控制棒插入:$() 设置反应堆中所有控制棒的插入百分比。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(bold)输出设置$()$(br2)当满足以下条件之一时，发射红石信号$(br2)$(li)$(o)外壳热量:$() 反应堆外壳的热量高于、低于或在给定温度之间$(li)$(o)核心热量:$() 反应堆核心的热量高于、低于或在给定温度之间$(li)$(o)燃料丰度:$() 燃料丰度百分比高于、低于或在给定值之间"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(o)燃料量:$() 可用燃料量高于、低于或在给定值之间$(li)$(o)废物量:$() 可用废物量高于、低于或在给定值之间。$(li)$(o)存储能量:$() 内部能量缓冲器中存储的能量量高于、低于或在给定值之间。$(li)$(o)冷却剂量:$() 涡轮中的冷却剂量高于、低于或在给定值之间"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(o)蒸汽量:$() 涡轮中的蒸汽量高于、低于或在给定值之间$(br2)通常你需要两个或更多红石端口来完全自动化一个反应堆。$(br2)对于更复杂的自动化，查看$(l:bigreactors:reactor/part-computerport)计算机端口$(/l)。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/redstoneport",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/redstoneport"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任何面(不在框架上)$(br)$(l)变体:$() 所有$(br)$(l)图形界面:$() 是"
+        }
+    ]
+}

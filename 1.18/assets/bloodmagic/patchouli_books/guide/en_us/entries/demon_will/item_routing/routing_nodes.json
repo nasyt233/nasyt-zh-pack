@@ -1,0 +1,86 @@
+{
+    "name": "路由节点",
+    "icon": "bloodmagic:masterroutingnode",
+    "category": "bloodmagic:demon_will/item_routing",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "手动搬运物品或许适合某些人，但我们是血法师。更重要的是，我们掌控着$(raw)恶魔意志$()！定有更高效的处理方式。$(br2)因此您成功研发了$(thing)路由节点$()。这些节点能根据指令以魔法形式在空中传输、分类和过滤物品，提供强大的物流解决方案。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)路由节点网络$()包含三大核心组件:$(item)输入节点$()、$(item)输出节点$()和$(item)主路由节点$()。$(br2)每个网络需且仅需1个$(item)主路由节点$()，网络中其他节点必须能通过直接或间接路径连接至主节点。$(br2)输入与输出节点可分别从任何可访问容器的方块中提取或存入物品。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Master Routing Node",
+            "recipe": "bloodmagic:soulforge/master_routing_node",
+            "text": "主节点未来可接受升级，目前仅作为网络'大脑'承担控制与调度功能。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(item)主路由节点$()固然重要，但若缺少另两类节点则难以发挥作用。$(br2)$(item)输入路由节点$()负责将物品吸入网络，$(item)输出路由节点$()负责导出物品，而基础款$(item)路由节点$()用于扩展网络覆盖范围。因输入/输出节点当前功能相同，下文将着重讲解输入路由节点(除非特别注明)。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Routing Node",
+            "recipe": "bloodmagic:soulforge/routing_node",
+            "text": "单独作用有限，但可将$(thing)路由网络$()延伸至单次连接16格范围之外。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_soulforge",
+            "a.heading": "Input Routing Node",
+            "a.recipe": "bloodmagic:soulforge/input_routing_node",
+            "b.heading": "Output Routing Node",
+            "b.recipe": "bloodmagic:soulforge/output_routing_node"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当你放置一个输入节点或输出节点时，它会自动连接到$(thing)所有相邻的容器$()，但如果没有在至少一个侧面的槽位中放置某种$(item)过滤器$()，它将不会做任何事情。例如，你可以在一个$(item)熔炉$()顶部使用一个设置为$(item)铁矿石$()的$(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准物品过滤器$()，在熔炉侧面设置第二个过滤器为煤炭，并在下方设置一个输入节点为铁锭。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/routing/node_demo.png"
+            ],
+            "border": true,
+            "text": "世界中的一个输出节点。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/routing/node_gui_right.png"
+            ],
+            "border": true,
+            "text": "一旦我们设置好节点，让我们打开节点界面。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "在右边，我们有基本方向 - $(bold)下$()、$(bold)上$()、$(bold)北$()、$(bold)南$()、$(bold)西$()和$(bold)东$()。你会注意到一些按钮上出现一个小方块图片，代表节点那一侧的内容。界面会在面对附加容器的侧面打开，如果没有容器存在，则向下打开。按钮本身遵循玩家面对的方向，所以顶部按钮是'前进'，左侧按钮是'左'，等等。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/routing/node_gui_left.png"
+            ],
+            "border": true
+        },
+        {
+            "type": "patchouli:text",
+            "text": "在左边，你会看到一个空间，用于为选定的侧面插入一个过滤器，以及一个优先级。数字越大 = 越重要。$(br2)节点每侧可以有一个过滤器 - 所以我们将选择想要的侧面，并把过滤器放进去。(有关过滤器的更多信息，请参见'过滤器入门')"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "一旦你的输入节点和输出节点设置好，并通过一个$(l:bloodmagic:demon_will/item_routing/node_router)节点路由器$()在一个包含恰好一个$(item)主路由节点$()的网络中连接起来，并且两者都在正确的侧面插入了物品过滤器，你应该就可以开始了！物品将根据优先级和过滤器中的规则进行路由。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/routing/network_demo.png"
+            ],
+            "border": true,
+            "text": "节点不必直接连接到$(item)主路由节点$()，只需连接到网络中的任何节点即可。"
+        }
+    ]
+}

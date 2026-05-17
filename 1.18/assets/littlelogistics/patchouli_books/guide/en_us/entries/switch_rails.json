@@ -1,0 +1,23 @@
+{
+    "name": "切换轨道",
+    "icon": "littlelogistics:switch_rail",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此类切换轨道需红石信号触发转向，与探测轨道配合效果最佳。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "道岔轨道",
+            "recipe": "littlelogistics:switch_rail",
+            "text": "可在直行与左/右转间切换"
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "三向岔轨",
+            "recipe": "littlelogistics:tee_junction_rail",
+            "text": "可在左转与右转间切换"
+        }
+    ]
+}

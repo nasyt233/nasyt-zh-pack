@@ -1,0 +1,34 @@
+{
+  "name": "活体装备基础",
+  "icon": "bloodmagic:reagentbinding",
+  "category": "bloodmagic:alchemy_array/living_equipment",
+  "extra_recipe_mappings": {
+    "bloodmagic:reagentbinding": 1,
+    "bloodmagic:livinghelmet": 3,
+    "bloodmagic:livingplate": 3,
+    "bloodmagic:livingleggings": 3,
+    "bloodmagic:livingboots": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "要制作 $(item)活体装备$()，你首先需要 $(item)铁护甲$()（如果你愿意，也可以叫它 $(item)铁套装$()），一些 $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术粉末$()，以及一些 $(item)束缚试剂$()。你还至少需要一个 $(br)$(l:bloodmagic:demon_will/will_manipulation/soul_gem)普通地狱魂石$()，以容纳所需的 $(item)恶魔意志$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "束缚试剂",
+      "recipe": "bloodmagic:alchemytable/reagent_binding",
+      "text": "$(italic)它紧紧依附着我……$() $(br2)$(br2)$(item)活体装备$() 的耐久度相当于 $(item)钻石护甲$()，并且可以在 $(thing)铁砧$() 中使用更多 $(thing)束缚试剂$() 进行修复。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与其他任何炼金矩阵一样，手持$(item)奥术粉灰$()并看向一个方块时，按下[$(k:use)]，然后使用$(item)束缚试剂$()。接着放入你的$(item)铁头盔$()、$(item)铁胸甲$()、$(item)铁护腿$()或$(item)铁靴子$()，后退几步，欣赏这场表演吧。$(br2)活体装备一开始等同于铁制装备，但它拥有$(thing)升级点数$()，只要谨慎使用，就能将其朝特定方向培养。它初始有 100 点，但或许有办法突破这一限制……"
+    },
+    {
+      "type": "bloodmagic:crafting_array",
+      "heading": "绑定仪式",
+      "recipe": "bloodmagic:array/living_helmet",
+      "text": "它确实活过来了……而且还在向你学习。你最好小心教给它什么。$(br2)当你看着它时，按住 [$(k:sneak)]，就能更仔细地查看它目前已经学到了什么。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "形状卡片",
+    "description": "形状卡片是代表特定形状的物品。它们可以被建造者和护盾投影仪使用。",
+    "parent": "rftoolsbase:category_rftoolsbuilder",
+    "icon": "rftoolsbuilder:shape_card_def",
+    "sortnum": 10
+}

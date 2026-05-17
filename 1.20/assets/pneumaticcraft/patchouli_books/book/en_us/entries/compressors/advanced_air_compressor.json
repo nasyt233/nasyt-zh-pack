@@ -1,0 +1,17 @@
+{
+    "name": "高级空气压缩机",
+    "icon": "pneumaticcraft:advanced_air_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)高级空气压缩机/$ 是 $(l:base_concepts/pressure_tiers)第2级/$ 版本的 $(l:compressors/air_compressor)空气压缩机/$，最大安全压力为20巴。它生成 $(ttcolor)$(t:这可以通过安装速度升级来增加)基础/$ 50毫升空气/刻，并且可以用 $(l:base_concepts/upgrades#speed)速度升级/$ 升级。$(p)然而，这个压缩机必须 $(l:base_concepts/heat)冷却/$，因为随着温度升高，其效率会下降，直到完全不生成空气。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成 $(item)高级空气压缩机/$",
+            "recipe": "pneumaticcraft:advanced_air_compressor"
+        }
+    ]
+}

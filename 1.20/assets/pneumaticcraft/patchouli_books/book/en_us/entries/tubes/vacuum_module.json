@@ -1,0 +1,27 @@
+{
+    "name": "真空模块",
+    "icon": "pneumaticcraft:vacuum_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)真空模块/$功能等同于$(l:machines/vacuum_pump)真空泵/$——提供负压——但结构更紧凑。与仅能水平放置的完整真空泵不同，该模块可安装在垂直管道上。$(p)其优势在于小型化；劣势在于速度和容积方面的升级潜力较为有限。"
+        },
+        {
+            "type": "text",
+            "title": "安装方式",
+            "text": "真空模块属于$(thing)内联/$模块。将其安装在需要产生真空的管道末端。当宽端/绿端输入至少2 bar压力时，模块将开始运转，从窄端/红端连接的管道中抽取空气。$(p)施加$(#f00)红石信号/$会阻止模块运行。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:module_expansion_card",
+            "text": "$(l:tubes/module_expansion_card)模块扩展卡/$可提升模块速度，效果约等同于为真空泵添加4个$(l:base_concepts/upgrades#speed)速度升级/$。与添加速度升级类似，此举会伴随效率降低(体现在空气消耗量增加的负面效果)。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成一个真空模块",
+            "recipe": "pneumaticcraft:vacuum_module"
+        }
+    ]
+}

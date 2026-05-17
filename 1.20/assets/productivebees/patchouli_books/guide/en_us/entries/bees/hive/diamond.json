@@ -1,0 +1,19 @@
+{
+    "name": "钻石蜂",
+    "icon": "minecraft:diamond",
+    "read_by_default": true,
+    "category": "productivebees:bees_hive",
+    "flag": "productivebees:diamond",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "钻石蜂",
+            "text": "由$(l:bees/wild/ender)末影蜂$(/l)与$(l:bees/hive/lapis)青金石蜂$(/l)杂交培育。",
+            "anchor": "diamond"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:diamond'}"
+        }
+    ]
+}

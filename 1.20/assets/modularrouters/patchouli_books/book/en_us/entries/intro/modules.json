@@ -1,0 +1,50 @@
+{
+    "name": "模块",
+    "icon": "modularrouters:breaker_module",
+    "category": "modularrouters:intro",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)模块/$ 被插入到一个 $(l:intro/modular_router)模块化路由器/$ 中，并告诉路由器该做什么。有20种不同的模块类型，每种都有特定的功能。然而，所有模块都有一些共同特征:$(li)所有模块都有9个 $(thing)过滤槽/$ 来控制模块将处理哪些物品。$(li)许多模块有一个定义的 $(thing)方向/$，相对于路由器的朝向。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)一些模块有额外的设置用于配置模块特定的功能。$(p)所有这些都可以在模块的界面中配置，你可以通过 $(thing)右键点击/$ 手中的模块来访问它。$(p)你也可以在路由器的界面中配置已安装的模块，方法是悬停在它上面时按下 $(4)$(bold)[$(k:modularrouters.configure)]/$，或者在界面中 $(thing)中键点击/$ 模块，而不需要从路由器中移除它。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "modularrouters:textures/patchouli/module_gui.png"
+            ],
+            "text": "$(italic)模块界面:请参阅后续页面以了解界面的每个部分的描述/$",
+            "border": true
+        },
+        {
+            "type": "text",
+            "title": "1. 过滤槽",
+            "anchor": "filter",
+            "text": "有九个过滤槽，你可以插入任何物品或方块的幽灵副本。模块只有在路由器的 $(thing)缓冲区/$ 中的物品与模块的过滤器中的物品匹配时才会操作(如果是白名单；如果是黑名单则相反)。"
+        },
+        {
+            "type": "text",
+            "anchor": "direction",
+            "title": "2. 方向选择器",
+            "text": "大多数模块在定义的方向上操作，相对于路由器的朝向。在这里你可以定义方向。$(p)一些模块(例如 $(l:modules/sender2)发送器 Mk2/$)直接瞄准远处的方块，因此没有可定义的方向。在这种情况下，方向选择器将是空白的。"
+        },
+        {
+            "type": "text",
+            "title": "3. 过滤控制",
+            "text": "这里有多个按钮控制:$(li)白名单 vs. 黑名单$(li)是否匹配物品耐久度(对于有耐久的物品)$(li)是否匹配物品NBT，例如附魔$(li)是否通过 $(l:https://minecraft.gamepedia.com/Tag)物品标签/$ 匹配$(p)这里还有一个按钮控制 $(l:router/termination)终止行为/$，这在单独的页面中解释。"
+        },
+        {
+            "type": "text",
+            "title": "4. 增强",
+            "text": "每个模块有四个 $(thing)增强/$ 槽位，可以插入增强(模块特定的升级)。$(p)可以插入这里的增强取决于模块类型；并非每个模块类型都接受每种增强类型。"
+        },
+        {
+            "type": "text",
+            "title": "5. 额外设置",
+            "text": "一些模块有一些额外的配置选项。例如，之前显示的 $(l:modules/detector)探测器模块/$ 有选项来设置红石输出等级，以及输出信号应该是弱或强红石信号。$(p)当模块有这些选项时，它们显示在界面的右侧。"
+        }
+    ]
+}

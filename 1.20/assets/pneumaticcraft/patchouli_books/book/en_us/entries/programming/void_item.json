@@ -1,0 +1,19 @@
+{
+    "name": "虚空物品组件",
+    "icon": "pneumaticcraft:textures/progwidgets/void_item_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此操作将立即永久销毁无人机物品栏中的物品——务必谨慎！强烈建议配合$(l:programming/item_filter)物品过滤器/$使用。启用过滤器后，仅允许通过的物品会被销毁。$(p)当$(item)无人机/$物品栏中不再存在适用物品时，该组件执行完毕。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/void_item_piece.png"
+            ],
+            "text": "$(italic)反正我也不想要/$"
+        }
+    ]
+}

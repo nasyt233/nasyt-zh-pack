@@ -1,0 +1,29 @@
+{
+    "name": "合成部件",
+    "icon": "pneumaticcraft:textures/progwidgets/craft_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(l:tools/drone)无人机/$将使用其物品栏内的物品进行合成。配置合成配方时，需按配方图案将$(l:programming/item_filter)物品过滤器/$置于合成部件右侧。$(p)无需严格使用9个$(thing)物品过滤器/$:只要形成有效配方图案即可运作。"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下合成部件会尝试最大量合成；可通过部件GUI中的$(thing)使用次数/$设置限制。$(p)建议为$(item)无人机/$安装$(l:base_concepts/upgrades#dispenser)物品栏升级/$以扩展存储空间。"
+        },
+        {
+            "type": "text",
+            "flag": "mod:jei",
+            "title": "JEI集成功能",
+            "text": "可通过JEI快速配置合成部件的物品过滤器；详见$(l:programming/programmer#jei)此页面/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/craft_piece.png"
+            ],
+            "text": "$(italic)合成部件/$"
+        }
+    ]
+}

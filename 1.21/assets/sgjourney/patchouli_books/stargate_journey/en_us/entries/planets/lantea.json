@@ -1,0 +1,12 @@
+{
+    "name": "兰提亚",
+    "icon": "sgjourney:pegasus_stargate",
+    "sortnum": 6,
+    "category": "sgjourney:planets",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "海洋星球，亚特兰蒂斯城的远古安息之地。"
+        }
+    ]
+}

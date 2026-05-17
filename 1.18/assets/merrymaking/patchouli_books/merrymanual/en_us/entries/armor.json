@@ -1,0 +1,78 @@
+{
+    "name": "丑毛衣盔甲",
+    "icon": "merrymaking:red_santa_hat_leather",
+    "category": "merrymaking:armor",
+    "pages": [
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/ugly_armor.png"
+            ],
+            "text": "一套丑圣诞盔甲"
+        },
+        {
+            "type": "spotlight",
+            "item": "merrymaking:red_ugly_christmas_sweater",
+            "title": "丑毛衣盔甲",
+            "text": "这套令人愉悦的俗气节日主题盔甲有2种颜色，但可混搭穿着。$(br2)帽子和毛衣(头盔与胸甲)有几率从穿着它们的生物身上掉落。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "该盔甲分为多个层级，可通过锻造台升级。$(br2)$(li)层级1(皮革):合成获得或掉落获取 $(li)层级2(铁):在锻造台升级 $(li)层级3(钻石):在锻造台升级 $(li)层级4(下界合金):在锻造台升级"
+        },
+        {
+            "type": "spotlight",
+            "item": "merrymaking:iron_upgrade_smithing_template",
+            "title": "锻造模板",
+            "text": "要将盔甲升级至层级2或更高，您需要特殊的锻造模板。这些模板可在主世界各处的箱子中找到，并可通过以下配方复制:"
+        },
+        {
+            "type": "crafting",
+            "title": "模板复制",
+            "recipe": "merrymaking:iron_upgrade_template_dupe",
+            "recipe2": "merrymaking:diamond_upgrade_template_dupe"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "“红色“款圣诞丑毛衣盔甲使用皮革与红色羊毛合成。$(br2)“绿色“款使用皮革与绿色羊毛合成。$(br2)层级1部件的合成配方如下:"
+        },
+        {
+            "type": "crafting",
+            "title": "头盔",
+            "recipe": "merrymaking:red_santa_hat_leather",
+            "recipe2": "merrymaking:reindeer_antlers_leather"
+        },
+        {
+            "type": "crafting",
+            "title": "胸甲",
+            "recipe": "merrymaking:red_ugly_sweater_leather",
+            "recipe2": "merrymaking:green_ugly_sweater_leather"
+        },
+        {
+            "type": "crafting",
+            "title": "护腿",
+            "recipe": "merrymaking:plaid_pants_leather",
+            "recipe2": "merrymaking:striped_pants_leather"
+        },
+        {
+            "type": "crafting",
+            "title": "靴子",
+            "recipe": "merrymaking:reindeer_slippers_leather",
+            "recipe2": "merrymaking:santa_slippers_leather"
+        },
+        {
+            "type": "patchouli:smithing",
+            "title": "层级2升级示例",
+            "recipe": "minecraft:iron_santa_hat_smithing",
+            "recipe2": "minecraft:iron_green_sweater_smithing",
+            "text": "层级2的锻造配方需使用铁质升级锻造模板。"
+        },
+        {
+            "type": "patchouli:smithing",
+            "title": "层级3升级示例",
+            "recipe": "minecraft:iron_plaid_leggings_smithing",
+            "recipe2": "minecraft:diamond_reindeer_slippers_smithing",
+            "text": "层级3的锻造配方需使用钻石升级锻造模板。"
+        }
+    ]
+}

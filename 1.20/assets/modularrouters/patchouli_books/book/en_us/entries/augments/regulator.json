@@ -1,0 +1,27 @@
+{
+    "name": "调节器增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:regulator_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个增强允许精确控制可以发送到或从库存中拉取多少物品，或者路由器的缓冲区。$(p)当模块有调节器增强时，你会在其GUI中看到一个额外的数字文本框，你可以在其中配置一个限制。这个限制根据特定模块的不同而有不同的解释:"
+        },
+        {
+            "type": "text",
+            "text": "$(li)对于发送器 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$ / $(l:modules/sender_3)Mk3/$ 模块和 $(l:modules/player)玩家模块/$(在插入模式下)，模块只会在库存中已有该物品的数量少于配置数量时发送物品到库存。$(li)对于拉取器 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$ 和 $(l:modules/player)玩家模块/$(在提取模式下)，模块只会在库存中该物品的数量多于配置数量时从库存拉取物品。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)对于 $(l:modules/dropper)投掷器/$、$(l:modules/flinger)弹射器/$、$(l:modules/placer)放置器/$ 和 $(l:modules/void)虚空/$ 模块，模块只会在路由器的缓冲区中该物品的数量多于配置数量时运行。$(li)对于 $(l:modules/breaker)破坏器/$ 和 $(l:modules/vacuum)真空/$ 模块，模块只会在路由器的缓冲区中该物品的数量少于配置数量时运行。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)对于流体 $(l:modules/fluid)Mk1/$ / $(l:modules/fluid_2)Mk2/$ 模块，限制可以是目标储罐容量的百分比或mB中的绝对量(在GUI中可选择)，而不是物品数量。当拉取流体时，模块只会在目标中有 $(italic)更多/$ 流体比配置量时运行；当推送流体时，它只会在有 $(italic)更少/$ 流体比配置量时运行。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:regulator_augment"
+        }
+    ]
+}

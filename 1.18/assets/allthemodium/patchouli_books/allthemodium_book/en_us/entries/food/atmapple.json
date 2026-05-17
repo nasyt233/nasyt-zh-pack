@@ -1,0 +1,16 @@
+{
+    "name": "全钍矿苹果",
+    "icon": "allthemodium:allthemodium_apple",
+    "category": "allthemodium:food",
+    "pages": [
+        {
+            "type": "crafting",
+            "recipe": "allthemodium:allthemodium_apple",
+            "title": "全钍矿苹果"
+        },
+        {
+            "type": "text",
+            "text": "全钍矿苹果提供20点饥饿值和80点饱和度。该苹果具有以下效果:$(li)快速食用$(li)随时可食用$(li)吸收X效果持续30秒$(li)再生X效果持续30秒"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "name": "磁力符印",
+    "icon": "bloodmagic:sigilofmagnetism",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "激活时，将玩家的物品拾取范围增加到 7 格。手持符印，按住 [$(k:sneak)] 键并按下 [$(k:use)] 键来切换开关。$(br2)激活时每 5 秒消耗 50 $(blood)LP$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Magnetism Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_magnetism",
+            "array.heading": "Sigil of Magnetism",
+            "array.recipe": "bloodmagic:array/magnetismsigil"
+        },
+        {
+            "type": "patchouli:text",
+            "flag": "mod:curios",
+            "text": "由于你安装了 $(thing)Curios API$()，你可以将此 $(item)符印$() 装备为饰品。如果你想同时佩戴更多饰品，考虑使用 $(l:bloodmagic:alchemy_array/sigil/holding)持有符印$()，或为你的 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$(/l) 使用 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)插槽升级$()。"
+        }
+    ]
+}

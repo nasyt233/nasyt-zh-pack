@@ -1,0 +1,6 @@
+{
+    "name": "秘术奥秘",
+    "description": "为秘法新星提供神秘学整合。新增$(thing)神秘学$()与$(thing)秘法新星$()的兼容性与互通性，并包含多项便利性优化。",
+    "icon": "occultism:ritual_dummy/custom_ritual",
+    "sortnum": 1000
+}

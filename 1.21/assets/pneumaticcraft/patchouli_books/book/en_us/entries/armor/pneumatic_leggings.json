@@ -1,0 +1,37 @@
+{
+    "name": "气动护腿",
+    "icon": "pneumaticcraft:pneumatic_leggings",
+    "category": "pneumaticcraft:armor",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)气动护腿/$是四件套$(thing)气动装甲/$的组成部分之一。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:pneumatic_leggings",
+            "text": "合成气动护腿"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:speed_upgrade",
+            "text": "除缩短装甲初始化时间外，护腿中的$(l:base_concepts/upgrades#speed)速度升级/$有更重要作用:以极低$(l:base_concepts/pressure)空气消耗/$提升$(thing)奔跑速度/$。最多可安装4级速度升级。"
+        },
+        {
+            "type": "text",
+            "title": "速度升级(续)",
+            "text": "通过装甲GUI可即时调节加速效果，无需寻找$(l:machines/charging_station)充能站/$更换升级模块即可改变移速。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:jumping_upgrade_1",
+            "text": "$(l:base_concepts/upgrades#jumping_1)跳跃升级/$以微量空气消耗增强跳跃能力。共分4个等级。$(p)跳跃时按住$(thing)$(k:key.sneak)/$可降低跳跃高度至单级升级效果。"
+        },
+        {
+            "type": "text",
+            "title": "跳跃升级(续)",
+            "text": "通过装甲GUI可即时调节跳跃高度，无需寻找$(l:machines/charging_station)充能站/$更换升级模块。"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "生狮肉",
+    "icon": "livingthings:lion",
+    "category": "livingthings:item_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(br)$(bold)获取方式:$()$(br)可由狮子掉落"
+        },
+        {
+            "type": "spotlight",
+            "item": "livingthings:lion",
+            "text": "$(br)$(bold)用途:$()$(li)可食用$(li)可熔炼成熟狮肉"
+        }
+    ]
+}

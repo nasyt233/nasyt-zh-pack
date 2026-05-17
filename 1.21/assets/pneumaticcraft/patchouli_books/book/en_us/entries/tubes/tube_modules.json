@@ -1,0 +1,34 @@
+{
+    "name": "管道模块",
+    "icon": "minecraft:book",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)管道模块/$是可附着于$(l:tubes/pressure_tubes)压力管道/$的组件，可安装在管道侧面或以$(thing)内联/$形式接入管道。$(p)使用$(l:tools/pneumatic_wrench)气动扳手/$执行$(thing)潜行+右键点击/$可移除已安装模块。"
+        },
+        {
+            "anchor": "inline",
+            "type": "text",
+            "title": "内联模块",
+            "text": "$(thing)内联模块/$具有特殊特性:$(li)单条压力管道仅能安装一个内联模块。$(li)安装内联模块的管道不可附加其他模块。$(li)带内联模块的管道仅能在两端连接:即内联模块的两个端口。$(li)内联模块$(italic)仅能/$安装在压力管道的开口端。"
+        },
+        {
+            "type": "relations",
+            "entries": [
+                "pneumaticcraft:tubes/safety_module",
+                "pneumaticcraft:tubes/pressure_gauge_module",
+                "pneumaticcraft:tubes/flow_detector_module",
+                "pneumaticcraft:tubes/air_grate_module",
+                "pneumaticcraft:tubes/regulator_module",
+                "pneumaticcraft:tubes/charging_module",
+                "pneumaticcraft:tubes/logistics_module",
+                "pneumaticcraft:tubes/redstone_module",
+                "pneumaticcraft:tubes/thermostat_module",
+                "pneumaticcraft:tubes/vacuum_module"
+            ]
+        }
+    ]
+}

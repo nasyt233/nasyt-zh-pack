@@ -1,0 +1,19 @@
+{
+    "name": "水晶蜂",
+    "icon": "minecraft:quartz",
+    "read_by_default": true,
+    "category": "productivebees:bees_wild",
+    "flag": "productivebees:crystalline",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "水晶蜂",
+            "text": "生活在下界中的下界石英巢穴中。水晶蜂偏好授粉含有或由下界石英制成的物品。",
+            "anchor": "crystalline"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:crystalline'}"
+        }
+    ]
+}

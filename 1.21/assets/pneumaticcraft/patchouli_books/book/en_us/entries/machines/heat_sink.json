@@ -1,0 +1,30 @@
+{
+    "name": "散热片",
+    "icon": "pneumaticcraft:heat_sink",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)散热片/$是用于消除$(l:base_concepts/heat)热量/$的方块。$(p)注意:温度高于60°C或低于-60°C的散热片接触时会伤害玩家！$(p)$(item)散热片/$仅能消散直接接触方块的热量。需连接多个散热片时，使用$(l:machines/heat_pipe)热导管/$可提供更多散热面。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/heat_sinks.png"
+            ],
+            "border": "true",
+            "text": "$(italic)配备多个散热片的$(l:compressors/advanced_liquid_compressor)高级液体压缩机/$"
+        },
+        {
+            "type": "text",
+            "title": "主动冷却",
+            "text": "您可以通过将$(item)散热器/$放置在$(l:tubes/air_grate_module#active_cooling)通风栅格模块/$的作用范围内来提升其效率。当您将模块安装到$(l:tubes/pressure_tubes)压力管道/$上时，其作用范围会显示出来。使用多个通风栅格模块可叠加冷却效果。"
+        },
+        {
+            "type": "crafting",
+            "text": "散热器的合成配方",
+            "recipe": "pneumaticcraft:heat_sink"
+        }
+    ]
+}

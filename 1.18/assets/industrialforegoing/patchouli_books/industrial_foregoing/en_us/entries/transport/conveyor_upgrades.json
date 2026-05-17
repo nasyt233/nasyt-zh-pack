@@ -1,0 +1,51 @@
+{
+    "name": "传送带升级",
+    "icon": "industrialforegoing:conveyor_extraction_upgrade",
+    "category": "industrialforegoing:transport",
+    "sortnum": 1,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_extraction_upgrade",
+            "title": "提取",
+            "text": "从库存中提取物品和流体。它也可以从玩家库存中提取物品。$(br2)需要提取的物品和流体可以在GUI中过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_insertion_upgrade",
+            "title": "插入",
+            "text": "将物品和流体插入库存。它有两种模式:插入接触传送带的物品或插入直接接触升级的物品。$(br2)需要插入的物品和流体可以在GUI中过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_detection_upgrade",
+            "title": "检测",
+            "text": "检测传送带顶部的物品和实体。$(br2)需要检测的物品和实体可以在GUI中过滤。实体可以使用包含实体的MIB进行过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_bouncing_upgrade",
+            "title": "弹跳",
+            "text": "弹射传送带顶部的物品和实体。垂直和水平强度可以在GUI中更改。$(br2)需要弹射的物品和实体可以在GUI中过滤。实体可以使用包含实体的MIB进行过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_dropping_upgrade",
+            "title": "掉落",
+            "text": "将传送带顶部的物品和实体直接掉落到下方。$(br2)需要掉落的物品和实体可以在GUI中过滤。实体可以使用包含实体的MIB进行过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_blinking_upgrade",
+            "title": "传送",
+            "text": "传送传送带顶部的物品和实体。垂直和水平距离可以在GUI中更改。$(br2)需要传送的物品和实体可以在GUI中过滤。实体可以使用包含实体的MIB进行过滤。"
+        },
+        {
+            "type": "spotlight",
+            "item": "industrialforegoing:conveyor_splitting_upgrade",
+            "title": "分裂",
+            "text": "根据GUI中定义的比率分裂传送带顶部的物品和实体。它需要在所有需要分配的方向上有升级。"
+        }
+    ]
+}

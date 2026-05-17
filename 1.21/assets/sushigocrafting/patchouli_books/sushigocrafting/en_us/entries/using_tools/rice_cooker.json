@@ -1,0 +1,17 @@
+{
+    "name": "电饭煲",
+    "icon": "sushigocrafting:rice_cooker",
+    "category": "sushigocrafting:using_tools",
+    "sortnum": 2,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "可烹煮符合$(6)罗杰叔叔$()标准米饭的机器。需准备米、水及燃料。$(br2)熟米将在输出槽自动合并，无需担心重量值问题。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "sushigocrafting:rice_cooker"
+        }
+    ]
+}

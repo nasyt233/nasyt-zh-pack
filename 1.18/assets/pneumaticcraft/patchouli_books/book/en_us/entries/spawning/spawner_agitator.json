@@ -1,0 +1,23 @@
+{
+    "name": "刷怪器扰动器",
+    "icon": "pneumaticcraft:spawner_agitator",
+    "category": "pneumaticcraft:spawning",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "放置于原版$(item)刷怪笼/$上时可实现$(thing)持续扰动/$:$(li)无玩家邻近时仍持续生成生物$(li)防止玩家离开区域后已生成实体消失$(p)怪物农场必备良品！$(p)持$(l:logistics/logistics_configurator)物流配置器/$或另一个扰动器$(thing)潜行右击/$可移除。"
+        },
+        {
+            "type": "text",
+            "flag": "mod:apotheosis",
+            "title": "神化",
+            "text": "$(thing)神化/$模组(除其他功能外)为原版刷怪笼添加了强大的自定义功能。其对刷怪笼内部机制的改动较大，导致刷怪笼 agitation 器无法完全与之交互。由于您安装了神化模组，刷怪笼 agitation 器的功能仅限于防止玩家远离时生物消失；若需实现无玩家临近时生物生成，请使用神化模组的功能。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成刷怪笼 agitation 器",
+            "recipe": "pneumaticcraft:spawner_agitator"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "尤尼塔斯",
+    "icon": "sgjourney:sulfur_sand",
+    "sortnum": 3,
+    "category": "sgjourney:planets",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "被硫磺沙沙漠覆盖的星球。"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "有序处理配方",
+  "category": "packagedauto:recipe",
+  "icon": "minecraft:brewing_stand",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)有序处理配方/$是一种会保留原料顺序的处理配方类型。$(p)编码时，输出会被排序并堆叠。$(p)解包时，物品会按编码顺序插入相邻容器，并且只会插入空槽位。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 102
+}

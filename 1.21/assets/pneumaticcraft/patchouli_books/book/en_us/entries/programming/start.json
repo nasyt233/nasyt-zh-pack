@@ -1,0 +1,19 @@
+{
+    "name": "启动组件",
+    "icon": "pneumaticcraft:textures/progwidgets/start_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)启动组件/$是程序的初始组件，$(l:programming/flow_control)程序执行/$由此开始。$(p)该组件$(italic)必须存在/$且仅能存在一个。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/start_piece.png"
+            ],
+            "text": "$(italic)叫我麦洛德/$"
+        }
+    ]
+}

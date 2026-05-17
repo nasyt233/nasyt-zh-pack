@@ -1,0 +1,15 @@
+{
+    "name": "全钼矿矿石",
+    "icon": "allthemodium:allthemodium_ore",
+    "category": "allthemodium:ore",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "allthemodium:allthemodium_ore",
+            "title": "全钼矿矿石",
+            "link_recipe": false,
+            "text": "全钼矿矿石在深暗生物群系的洞穴墙壁和天花板生成。你也可以在170Y以上的山地高处常见生成。它还可以在采矿维度Y -59到Y 20之间随处找到。也在其他维度的深板岩层洞穴中。"
+        }
+    ]
+}

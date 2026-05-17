@@ -1,0 +1,139 @@
+{
+  "name": "处理机器",
+  "icon": "nuclearcraft:manufactory",
+  "category": "nuclearcraft:machines",
+  "sortnum": 0,
+  "pages": [
+    {
+      "anchor": "intro",
+      "type": "text",
+      "text": "这些机器通常利用能量来处理材料，将一种材料转换为另一种。"
+    },
+    {
+      "anchor": "manufactory",
+      "type": "blocks/1",
+      "header": "小制造机",
+      "block": "nuclearcraft:manufactory",
+      "text": "$(item)小制造机$()是一台用途广泛的机器，主要用于处理材料。"
+    },
+    {
+      "anchor": "separator",
+      "type": "blocks/1",
+      "header": "同位素分离器",
+      "block": "nuclearcraft:isotope_separator",
+      "text": "$(item)分离器$()可将材料分离为其组成部分。"
+    },
+    {
+      "anchor": "decay_hastener",
+      "type": "blocks/1",
+      "header": "衰变加速器",
+      "block": "nuclearcraft:decay_hastener",
+      "text": "$(item)衰变加速器$()会强制放射性材料发生衰变，从而形成不同的同位素或材料。衰变过程中会释放辐射。"
+    },
+    {
+      "anchor": "fuel_reprocessor",
+      "type": "blocks/1",
+      "header": "燃料再处理机",
+      "block": "nuclearcraft:fuel_reprocessor",
+      "text": "$(item)燃料再处理机$()可从耗尽的燃料中提取材料，使你能够从耗尽的燃料中分离出有用的物质。"
+    },
+    {
+      "anchor": "alloy_furnace",
+      "type": "blocks/1",
+      "header": "合金熔炼炉",
+      "block": "nuclearcraft:alloy_smelter",
+      "text": "$(item)合金熔炼炉()可将基础金属熔炼成合金。"
+    },
+    {
+      "anchor": "fluid_infuser",
+      "type": "blocks/1",
+      "header": "流体注入器",
+      "block": "nuclearcraft:fluid_infuser",
+      "text": "$(item)流体注入器$()可向材料中注入流体。"
+    },
+    {
+      "anchor": "melter",
+      "type": "blocks/1",
+      "header": "熔炼炉",
+      "block": "nuclearcraft:melter",
+      "text": "$(item)微缩冶炼炉$()可将材料熔化为液体。"
+    },
+    {
+      "anchor": "supercooler",
+      "type": "blocks/1",
+      "header": "超冷却机",
+      "block": "nuclearcraft:supercooler",
+      "text": "$(item)超冷却机$()可降低流体的温度。"
+    },
+    {
+      "anchor": "electrolyzer",
+      "type": "blocks/1",
+      "header": "电解机",
+      "block": "nuclearcraft:electrolyzer",
+      "text": "$(item)电解机$()可将流体分解为其组成部分。"
+    },
+    {
+      "anchor": "assembler",
+      "type": "blocks/1",
+      "header": "装配器",
+      "block": "nuclearcraft:assembler",
+      "text": "$(item)装配器$()将组件组合成复杂的产品。"
+    },
+    {
+      "anchor": "ingot_former",
+      "type": "blocks/1",
+      "header": "金属成型机",
+      "block": "nuclearcraft:ingot_former",
+      "text": "$(item)金属成型机$()可将熔融材料制成锭或晶石。"
+    },
+    {
+      "anchor": "pressurizer",
+      "type": "blocks/1",
+      "header": "稳压器",
+      "block": "nuclearcraft:pressurizer",
+      "text": "$(item)压缩机$()在巨大的压力下处理材料。"
+    },
+    {
+      "anchor": "chemical_reactor",
+      "type": "blocks/1",
+      "header": "化学反应器",
+      "block": "nuclearcraft:chemical_reactor",
+      "text": "$(item)化学反应器$()可容纳流体之间的反应，使化学反应得以进行。"
+    },
+    {
+      "anchor": "crystallizer",
+      "type": "blocks/1",
+      "header": "结晶器",
+      "block": "nuclearcraft:crystallizer",
+      "text": "$(item)结晶器$()会从流体中析出固体。"
+    },
+    {
+      "anchor": "fluid_enricher",
+      "type": "blocks/1",
+      "header": "流体富集器",
+      "block": "nuclearcraft:fluid_enricher",
+      "text": "$(item)流体富集器$()会向流体中添加材料。"
+    },
+    {
+      "anchor": "fluid_extractor",
+      "type": "blocks/1",
+      "header": "流体提取机",
+      "block": "nuclearcraft:extractor",
+      "text": "$(item)流体提取机$()可以从材料中提取流体。"
+    },
+    {
+      "anchor": "centrifuge",
+      "type": "blocks/1",
+      "header": "离心机",
+      "block": "nuclearcraft:centrifuge",
+      "text": "$(item)离心机$()可将同位素从流体材料中分离出来。"
+    },
+    {
+      "anchor": "rock_crusher",
+      "type": "blocks/1",
+      "header": "碎石机",
+      "block": "nuclearcraft:rock_crusher",
+      "text": "$(item)碎石机$()会粉碎岩石以产出矿物粉。"
+    }
+  ]
+}

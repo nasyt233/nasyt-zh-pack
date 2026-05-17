@@ -1,0 +1,6 @@
+{
+  "name": "炼金术桌",
+  "description": "作为血魔法师，你的装备中，$(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$()是用途极其广泛的一部分。它可以使矿石产量翻倍，用其他不太有用的物品制作基础材料，甚至还能创造$(l:bloodmagic:alchemy_table/anointments)受魔效果$()！",
+  "icon": "bloodmagic:alchemytable",
+  "sortnum": 1
+}

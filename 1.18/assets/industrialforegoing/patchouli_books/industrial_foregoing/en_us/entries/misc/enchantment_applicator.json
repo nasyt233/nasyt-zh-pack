@@ -1,0 +1,17 @@
+{
+    "name": "附魔施加器",
+    "icon": "industrialforegoing:enchantment_applicator",
+    "category": "industrialforegoing:misc",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "该机器功能与铁砧相同，但使用$(l:agr_husb/essence)精华$()替代经验值。可从顶部储罐获取精华，但消耗量极大。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:enchantment_applicator"
+        }
+    ]
+}

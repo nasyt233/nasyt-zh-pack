@@ -1,0 +1,12 @@
+{
+    "name": "text.sushigocrafting.book.title",
+    "landing_text": "欢迎来到 SushiGoCrafting，这是一个以寿司为核心的深度食物模组！$(br2)您可以在$(l:https://www.patreon.com/buuz135)此处$()成为我的 Patreon 赞助者。",
+    "book_texture": "patchouli:textures/gui/book_green.png",
+    "version": "GRADLE:VERSION",
+    "text_color": "5A5766",
+    "header_color": "48435C",
+    "nameplate_color": "61E786",
+    "progress_bar_color": "EDFFEC",
+    "model": "sushigocrafting:guide_book",
+    "use_resource_pack": true
+}

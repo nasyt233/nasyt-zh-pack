@@ -1,0 +1,16 @@
+{
+    "name": "范围扩展增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:range_up_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个增强可以添加到任何有射程的模块上(发送器 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$、拉取器 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$、挤出器 $(l:modules/extruder_1)Mk1/$ / $(l:modules/extruder_2)Mk2/$、$(l:modules/fluid_2)流体 Mk2/$、$(l:modules/vacuum)真空/$)。$(p)它可以堆叠；每个增强会使模块的射程增加一格。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:range_up_augment",
+            "recipe2": "modularrouters:range_up_from_down"
+        }
+    ]
+}

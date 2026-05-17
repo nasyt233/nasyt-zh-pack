@@ -1,0 +1,17 @@
+{
+  "name": "经验晶",
+  "icon": "minecraft:diamond",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "经验晶",
+      "recipe": "bloodmagic:alchemytable/upgrade_brilliance",
+      "text": "效果：提升你的盔甲防御。最高可达到 +5 盔甲和 +8 强健。$(br2)训练方式：在炼金术桌中合成一本生灵秘典。每本秘典都会增加 1 级经验晶。$(br2)最高等级：5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:diamond_protect"
+    }
+  ]
+}

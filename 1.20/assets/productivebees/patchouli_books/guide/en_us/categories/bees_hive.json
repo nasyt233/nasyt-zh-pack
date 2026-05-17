@@ -1,0 +1,6 @@
+{
+    "name": "群居蜂",
+    "description": "群居蜂(如原版蜜蜂)栖息于蜂巢中生产蜂蜜与资源。它们需居住在$(l:hives/advanced_hives)进阶蜂巢$(/l)才能产出资源蜂脾。多数群居蜂由独居蜂或其他群居蜂杂交培育，部分可通过向蜜蜂投喂特定物品或合成刷怪蛋获得。所有蜜蜂配方与花种需求皆可在JEI中查询。",
+    "icon": "productivebees:adv_breed_bee",
+    "parent": "productivebees:bees"
+}

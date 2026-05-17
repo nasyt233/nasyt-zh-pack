@@ -1,0 +1,37 @@
+{
+  "name": "弓手的抛光剂",
+  "icon": "bloodmagic:bow_velocity_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "弓手的抛光剂",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment",
+      "text": "使射出的箭矢速度提高 50%。这也会按比例提高你的箭矢造成的伤害。还可与原版附魔叠加。$(br2)有效物品：弓、弩。$(br2)适用：狙击 I（256 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "弓手的抛光剂 L",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_l",
+      "text": "这种涂覆强化的升级版本持续时间延长四倍。$(br2)适用：狙击 I（1024 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "弓手的抛光剂 II",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_2",
+      "text": "这个升级版的涂覆强化会将速度提高 100%。$(br2)适用：狙击 II（256 发）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "弓手的抛光剂 XL",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_xl",
+      "text": "这种升级后的涂覆强化持续时间延长了十六倍。$(br2)应用：狙击 I（4096 次射击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "弓手的抛光剂 III",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_3",
+      "text": "这种升级版的涂覆强化会改为将速度提高 150%。$(br2)适用于：狙击 III（256 发）"
+    }
+  ]
+}

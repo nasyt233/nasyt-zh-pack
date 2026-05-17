@@ -1,0 +1,20 @@
+{
+    "name": "火烈鸟",
+    "icon": "livingthings:flamingo_spawn_egg",
+    "category": "livingthings:passive_mobs_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "粉红色鸟类，多数时间保持单腿站立。$(br2)$(bold)生命值:$()5颗心$(br2)$(bold)繁殖物品:$()$(li)生鲑鱼$(li)生鳕鱼"
+        },
+        {
+            "type": "entity",
+            "entity": "livingthings:flamingo",
+            "rotate": false,
+            "scale": 0.8,
+            "default_rotation": 40,
+            "offset": 0.2,
+            "text": "出现于$(bold)沼泽$()及$(bold)河流$()区域"
+        }
+    ]
+}

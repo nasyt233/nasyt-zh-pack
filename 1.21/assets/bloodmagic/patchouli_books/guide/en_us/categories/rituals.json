@@ -1,0 +1,6 @@
+{
+    "name": "仪式",
+    "description": "仪式消耗来自你的$(l:bloodmagic:altar/soul_network)灵魂网络$(/l)的$(blood)生命点$()以执行各种任务。$(br2)有关特定仪式的信息，请点击下方的主仪式石。$(br2)>>>      <<<",
+    "icon": "bloodmagic:ritualdiviner",
+    "sortnum": 4
+}

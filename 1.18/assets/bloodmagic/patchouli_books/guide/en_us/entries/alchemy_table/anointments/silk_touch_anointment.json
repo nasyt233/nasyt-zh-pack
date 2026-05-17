@@ -1,0 +1,25 @@
+{
+    "name": "柔韧涂层",
+    "icon": "bloodmagic:silk_touch_anointment",
+    "category": "bloodmagic:alchemy_table/anointments",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Soft Coating",
+            "recipe": "bloodmagic:alchemytable/silk_touch_anointment",
+            "text": "应用精准采集到收获的方块上。不与原版附魔叠加。$(br2)有效物品:工具、剑、充能物品。$(br2)应用:轻柔之触 I(256个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Soft Coating L",
+            "recipe": "bloodmagic:alchemytable/silk_touch_anointment_l",
+            "text": "此升级版涂油效果持续时间延长四倍。$(br2)应用:轻柔之触 I(1024个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Soft Coating XL",
+            "recipe": "bloodmagic:alchemytable/silk_touch_anointment_xl",
+            "text": "此升级版涂油效果持续时间延长十六倍。$(br2)应用:轻柔之触 I(4096个方块)"
+        }
+    ]
+}

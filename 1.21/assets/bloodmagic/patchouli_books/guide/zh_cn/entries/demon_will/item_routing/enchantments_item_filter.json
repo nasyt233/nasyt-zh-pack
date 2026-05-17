@@ -1,0 +1,30 @@
+{
+  "name": "附魔物品过滤器",
+  "icon": "bloodmagic:itemrouterfilterenchant",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)魔咒物品过滤器$()可让你根据物品拥有（或不拥有）的任意$(thing)魔咒$()来分类物品。它的工作方式与$(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准物品过滤器$()类似，尤其是在数量和允许/拒绝功能方面，但多了几个额外的按钮。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "附魔物品过滤器",
+      "recipe": "bloodmagic:alchemytable/enchant_router_filter",
+      "text": "任意附魔书都可用于这个配方。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/enchant_item_filter_gui.png"
+      ],
+      "title": "魔咒过滤器 GUI",
+      "border": true,
+      "text": "请注意“允许方块”按钮右侧新增的两个按钮。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "第一个按钮可让你选择要匹配附魔物品上的 $(thing)每一附魔$()、$(thing)任何附魔$()，还是 $(thing)某一种特定附魔$()。第二个按钮可让你指定是否要关注等级。（例如：“保护 III”与“保护”）$(br2)如果你将 $(thing)一件未附魔物品$() 放入过滤器中，就可以有效地允许或禁止 $(thing)任何类型的附魔$() 被插入指定容器或从中移除。"
+    }
+  ]
+}

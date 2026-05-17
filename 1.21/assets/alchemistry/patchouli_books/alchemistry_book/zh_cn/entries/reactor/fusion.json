@@ -1,0 +1,22 @@
+{
+  "name": "聚变概览",
+  "icon": "alchemistry:fusion_chamber_controller",
+  "category": "alchemistry:reactor_category",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "text",
+      "text": "聚变反应堆可以让你将两种元素聚变在一起，创造出新的元素。输出结果将由两种输入元素的原子序数之和决定。配方请查看 JEI。$(br2)$(o)摘自沃伦教授的笔记：聚变需要用到一颗星星，以及一些只能在下界深处找到的元素。利用这些材料对裂变反应堆的部件稍作改造后，我就得到了一座更强大的反应堆，能够将两种元素聚变为一种，其原子序数等于两者之和。只要谨慎运用裂变与聚变，我现在几乎可以把任何元素变成另一种元素。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "alchemistry:fusion_chamber_controller",
+      "text": "聚变仓核心控制将元素粉碎在一起的过程。它需要电力，并且可以配备物品输入仓和输出。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "alchemistry:fusion_core",
+      "text": "二合为一之处；在反应堆核心及其周围的空气中。物品会被放置到核心内，并以高速相互撞击，将较小的元素合并成较大的元素，供你的其他实验使用。"
+    }
+  ]
+}

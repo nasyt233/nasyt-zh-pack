@@ -1,0 +1,6 @@
+{
+    "name": "树液采集器兼容",
+    "description": "本模组兼容树液采集器模组，可提取更多树种产物。",
+    "icon": "productivetrees:maple_sap_bucket",
+    "flag": "!mod:treetap"
+}

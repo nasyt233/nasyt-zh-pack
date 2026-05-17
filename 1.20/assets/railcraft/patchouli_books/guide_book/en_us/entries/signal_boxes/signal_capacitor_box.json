@@ -1,0 +1,19 @@
+{
+    "name": "信号电容盒",
+    "icon": "railcraft:signal_capacitor_box",
+    "category": "railcraft:signal_boxes",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此箱子可放置于信号接收箱或信号中继箱旁，当相邻箱子发出红石信号时，它将按预设时长发出红石脉冲。其功能概念类似于红石能量单元(RedPower State Cell)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "右键点击箱子可打开其操作界面。在此界面中，可查看并调整当前红石信号发射时长，另设按钮用于切换'上升沿'与'下降沿'模式。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "上升沿模式:当相邻箱子发出红石信号时，立即按设定时长发出脉冲。下降沿模式:在相邻箱子停止红石信号后，持续保持红石脉冲直至设定时间结束(实现延迟效果)。"
+        }
+    ]
+}

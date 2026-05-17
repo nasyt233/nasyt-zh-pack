@@ -1,0 +1,31 @@
+{
+    "name": "红石与自动化",
+    "icon": "minecraft:redstone",
+    "category": "bloodmagic:altar",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l:bloodmagic:altar/blood_altar)血祭坛$()虽功能强大，但站着等待血之石板合成绝非乐事。幸运的是，物品和$(blood)生命能量$()可通过管道自动输入输出，但需注意几点限制。$(br2)虽然简单$(item)漏斗$()可输入物品，但祭坛不会限制单次输入数量。它会一次性合成64块石板"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "启动时将消耗常规64倍的$(blood)生命源质$()——但若无法快速补充所需$(blood)生命源质$()，便会引发麻烦。$(br2)此外，祭坛不区分输入与输出端口，若无过滤装置，物品将以传输系统最大速率被吸入和排出。或许参考$(l:bloodmagic:demon_will/item_routing/routing_nodes)路由节点$()章节会有所助益..."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "祭坛还支持$(blood)生命源质$()的管道传输，可双向连接外部储罐。任意流体管道接入即可储存多余$(blood)生命源质$()备用。$(br2)注意默认传输速度极慢。若需加速，建议研究$(l:bloodmagic:altar/blood_rune/acceleration_rune)加速符文$()与$(l:bloodmagic:altar/blood_rune/dislocation_rune)置换符文$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "需知这些$(blood)生命源质$()并非直接取自$(l:bloodmagic:altar/blood_altar)祭坛$()本体，而是来自第二个隐藏内部储罐。这个储罐最多可容纳祭坛本身10%的$(blood)生命源质$()，若发现数值不精确或$(blood)生命源质$()莫名消失，多半存于此罐。输入$(blood)生命源质$()时同样受此容量限制。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "可通过侧面的红石比较器读取$(l:bloodmagic:altar/blood_altar)血之祭坛$()中的$(blood)生命精华$()储量，原理类似于原版箱子。$(br2)若在祭坛下方放置$(item)血石砖$()，则比较器将读取祭坛内任意血之宝珠持有者的$(l:bloodmagic:altar/soul_network)灵魂网络$(/l)数值。$(br2)信号强度取决于祭坛内血珠的容量等级，而非该网络的$(blood)LP$()最大值。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "例如:当拥有$(blood)500，000 LP$()时，弱效血之宝珠将显示满储量，而大师血之宝珠仅显示半满。此特性可用于在$(blood)LP$()不足时自动停用特定仪式，避免能量枯竭。$(br2)最后，在祭坛下方放置$(item)红石灯$()可使祭坛在完成合成操作时输出红石信号。"
+        }
+    ]
+}

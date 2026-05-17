@@ -1,0 +1,23 @@
+{
+    "name": "身着滑稽圣诞盔甲的生物",
+    "icon": "merrymaking:mob_in_hat_item",
+    "category": "merrymaking:mobs",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:red_santa_hat",
+            "text": "所有种类的僵尸、骷髅、苦力怕，甚至僵尸猪灵都穿上了丑陋毛衣和圣诞帽，展现节日气氛！$(br2)穿戴盔甲的生物死亡时有随机概率掉落盔甲部件。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "merrymaking:textures/gui/zombie_sweater.png"
+            ],
+            "text": "身穿丑陋毛衣的僵尸。派对就绪！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "注意:此功能可自定义，可在配置文件中禁用。$(br2)生物掉落丑陋盔甲的设定也可在配置文件中关闭。"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "烈焰发电机",
+    "icon": "rftoolspower:blazing_generator",
+    "category": "rftoolsbase:category_rftoolspower_powergeneration",
+    "sortnum": 20,
+    "pages": [
+        {
+            "type": "text",
+            "text": "烈焰发电机可将烈焰棒转化为能量，但需预先通过$(l:rftoolspower:powergeneration/blazingagitator)烈焰搅拌器$(/l)处理。该设备最多支持四根烈焰棒同时供能，持续运转时效率最佳。发电机启动需预热时间才能完全释放烈焰棒潜能"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "name": "农夫蜜蜂",
+    "icon": "minecraft:wheat",
+    "read_by_default": true,
+    "sortnum": 1,
+    "category": "productivebees:bees_worker",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "农夫蜜蜂",
+            "text": "会收获附近的作物并将产品留在地上。它在蜂巢周围4格半径内操作，可通过范围升级增加。如果你有添加右键收获的模组，蜜蜂会执行该操作。"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:farmer_bee"
+        }
+    ]
+}

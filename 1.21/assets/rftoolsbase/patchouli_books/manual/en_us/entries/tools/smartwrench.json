@@ -1,0 +1,16 @@
+{
+    "name": "平板电脑可用于远程访问各种机器。$(5)潜行右键点击$()以打开内部平板GUI，在那里你可以安装最多6个模块。右键点击平板电脑将显示当前模块的GUI。使用$(k:上一个目的地)和$(k:下一个目的地)键，你可以在已安装模块之间切换",
+    "icon": "rftoolsbase:smartwrench",
+    "category": "rftoolsbase:category_tools",
+    "pages": [
+        {
+            "type": "text",
+            "text": "注意:要能够访问远程机器，它必须足够近或区块已加载。如果它被正确区块加载，那么平板电脑也可以从另一个维度工作"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolsbase:smartwrench",
+            "text": "无线路由器"
+        }
+    ]
+}

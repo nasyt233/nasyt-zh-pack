@@ -1,0 +1,11 @@
+{
+    "name": "高速轨道",
+    "icon": "railcraft:high_speed_track",
+    "category": "railcraft:track_type",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此类轨道与普通轨道略有不同。任何在此类轨道上行驶的矿车速度可达普通轨道的2.5倍，但仅限于直线行驶。该速度可配置。此外，若未提前减速就试图驶离轨道，将必然引发爆炸。碰撞事故同样危险。更多信息可在此处查阅。"
+        }
+    ]
+}

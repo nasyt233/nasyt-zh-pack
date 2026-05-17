@@ -1,0 +1,15 @@
+{
+  "name": "利用阵列进行合成",
+  "icon": "bloodmagic:divinationsigil",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(1)炼金合成法阵$()是最简单的法阵形式之一。这些法阵会将$(item)基底物品$()铭刻到$(item)催化剂$()上，并在一段短小而精美的动画后，将两者转化为一个有用的物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "虽然其中一些产物可以用 $(l:bloodmagic:alchemy_array/sigil/divination)非常简单的材料$(/l) 合成，但其他产物则需要经过额外的步骤才能制成有用的物品。"
+    }
+  ]
+}

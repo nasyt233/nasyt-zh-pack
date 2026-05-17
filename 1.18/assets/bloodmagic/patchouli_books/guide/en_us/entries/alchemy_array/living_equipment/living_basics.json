@@ -1,0 +1,34 @@
+{
+    "name": "活体装备基础",
+    "icon": "bloodmagic:reagentbinding",
+    "category": "bloodmagic:alchemy_array/living_equipment",
+    "extra_recipe_mappings": {
+        "bloodmagic:reagentbinding": 1,
+        "bloodmagic:livinghelmet": 3,
+        "bloodmagic:livingplate": 3,
+        "bloodmagic:livingleggings": 3,
+        "bloodmagic:livingboots": 3
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "要创建$(item)活体装备$()，你首先需要$(item)铁甲$()(或$(item)铁甲$()，如果你喜欢)，一些$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)奥术灰烬$()，和一些$(item)绑定试剂$()。你还需要至少一个$(br)$(l:bloodmagic:demon_will/will_manipulation/soul_gem)普通酒石宝石$()来容纳所需的$(item)恶魔意志$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Binding Reagent",
+            "recipe": "bloodmagic:alchemytable/reagent_binding",
+            "text": "$(italic)它紧紧依附着我...$() $(br2)$(br2)$(item)活体装备$()在耐久度上等同于$(item)钻石甲$()，可以在$(thing)铁砧$()中用更多$(thing)绑定试剂$()修复。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "与其他炼金法阵相同，手持$(item)奥术灰烬$()时注视方块并按[$(k:use)]键，随后施加$(item)束缚试剂$()。接着放入你的$(item)铁头盔$()、$(item)铁胸甲$()、$(item)铁护腿$()或$(item)铁靴$()，退后静观其变。$(br2)活体装备初始属性等同于铁质装备，但拥有$(thing)升级点数$()，可通过精心分配定向强化。初始点数为100，但或许存在突破此限制之法..."
+        },
+        {
+            "type": "bloodmagic:crafting_array",
+            "heading": "Ritual of Binding",
+            "recipe": "bloodmagic:array/living_helmet",
+            "text": "它确实具有生命...且正在向你学习。务必谨慎选择传授内容。$(br2)手持装备时长按[$(k:sneak)]可详细检视其当前掌握的能力。"
+        }
+    ]
+}

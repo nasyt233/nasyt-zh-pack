@@ -1,0 +1,11 @@
+{
+    "name": "传感器",
+    "icon": "rftoolsutility:sensor",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该装置可检测其输入面正前方区域(1格/3格/5格范围)内的多种状态，包括方块放置、作物生长阶段、实体数量等。"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "name": "收集资源",
+    "icon": "mffs:steel_compound",
+    "category": "mffs:getting_started",
+    "sortnum": 1,
+    "turnin": "mffs:smelt_steel",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "迈向力场的第一步是找到基础资源。$(br)MFFS组件主要由 $(5)钢锭$() 制成，可以通过两个简单步骤合成。首先，在合成台中制作一些 $(5)钢化合物$()，然后将其熔炼成锭。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:steel_compound",
+            "text": "将一个铁锭与4个煤炭结合，制作钢化合物。"
+        },
+        {
+            "type": "patchouli:smelting",
+            "recipe": "mffs:steel_ingot",
+            "text": "将钢化合物熔炼成钢锭。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:steel_ingot",
+            "link_recipe": true,
+            "text": "这是您在MFFS中最常用的成分之一。它用于合成基础组件，如 $(5)焦点矩阵$() 或 $(2)空白卡片$()，以及力场机器。"
+        }
+    ]
+}

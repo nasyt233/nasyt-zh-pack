@@ -1,0 +1,20 @@
+{
+    "name": "拉取模块 Mk2",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:puller_module_2",
+    "pages": [
+        {
+            "type": "text",
+            "text": "功能类似$(l:modules/puller_1)拉取模块Mk1/$，但可从非相邻容器拉取物品。$(p)容器最远距离12格(使用$(l:augments/range_up)距离增强/$可达24格)；$(italic)无需/$视线直通。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)手持拉取模块Mk2$(thing)潜行右键点击/$方块以选定目标容器，将收到确认信息。$(li)手持已设定目标的拉取模块Mk2时，目标方块将高亮显示。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:puller_module_2",
+            "recipe2": "modularrouters:puller_module_2_x4"
+        }
+    ]
+}

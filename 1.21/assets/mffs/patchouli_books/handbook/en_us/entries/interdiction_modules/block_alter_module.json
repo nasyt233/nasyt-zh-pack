@@ -1,0 +1,18 @@
+{
+    "name": "方块操作模块",
+    "icon": "mffs:block_alter_module",
+    "category": "mffs:interdiction_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:block_alter_module",
+            "link_recipe": true,
+            "text": "$(5)方块操作模块$()是$(l:mffs:machines/interdiction_matrix)禁止矩阵$()的可选组件。该模块使矩阵能阻止玩家放置或破坏方块。当玩家尝试在$(l:mffs:machines/interdiction_matrix)禁止矩阵$()作用区域内破坏或放置方块时，系统将提示其无操作权限并撤销操作。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:block_alter_module",
+            "text": "合成$(5)方块操作模块$()"
+        }
+    ]
+}

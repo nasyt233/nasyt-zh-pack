@@ -1,0 +1,13 @@
+{
+    "name": "农作物",
+    "icon": "sushigocrafting:wasabi_root",
+    "category": "sushigocrafting:world",
+    "sortnum": 3,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "破坏草丛可获得种子。$(br2)除水稻需种植在水下泥土上外，多数作物遵循常规种植方式。"
+        }
+    ]
+}

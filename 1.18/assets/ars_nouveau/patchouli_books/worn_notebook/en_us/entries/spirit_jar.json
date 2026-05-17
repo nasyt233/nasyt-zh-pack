@@ -1,0 +1,23 @@
+{
+    "name": "灵魂罐",
+    "icon": "occultism:book_of_binding_bound_foliot",
+    "category": "ars_nouveau:ars_ocultas",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "神秘学灵体可在$(l:machines/mob_jar)拘灵罐$(/l)内工作。它们保留原始行为且$(thing)不会腐坏$()，是自动化系统的完美选择！$(br2)灵魂罐会自动拾取其周围7x7范围内符合灵体筛选条件的物品(粉碎之灵会自动拾取所有可处理的矿石)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "物品也可通过漏斗或星蟾(任何管道也应有效！)输入拘灵罐。玩家亦可直接对罐右键投放物品。$(br2)罐中灵体会展现默认行为，这意味着$(thing)粉碎之灵$()会自动处理物品并向某个方向抛出产物"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": {
+                "item": "occultism:brush"
+            },
+            "title": "清洁之灵",
+            "text": "罐中清洁之灵具有特殊能力:自动拾取附近物品并推送至相邻容器。这让自动化变得极其简单！"
+        }
+    ]
+}

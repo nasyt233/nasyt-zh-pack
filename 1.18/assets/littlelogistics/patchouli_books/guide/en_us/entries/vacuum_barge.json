@@ -1,0 +1,19 @@
+{
+    "name": "物品收集驳船",
+    "icon": "littlelogistics:vacuum_barge",
+    "category": "littlelogistics:vessels",
+    "pages": [
+        {
+            "type": "patchouli:entity",
+            "entity": "littlelogistics:vacuum_barge",
+            "scale": 0.6,
+            "offset": 0.5,
+            "text": "自动收集半径范围内的物品"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:vacuum_barge",
+            "text": "在物品收集驳船后方连接运输船，因为物品收集驳船自身不提供物品栏空间。"
+        }
+    ]
+}

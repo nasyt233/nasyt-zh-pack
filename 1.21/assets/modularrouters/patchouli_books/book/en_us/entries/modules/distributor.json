@@ -1,0 +1,19 @@
+{
+    "name": "分配器模块",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:distributor_module",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这是 $(l:modules/sender_2)发送者模块 Mk2/$ 的扩展版本，可以向多个目标发送物品。$(thing)潜行右击/$ 一个物品栏以将其添加到分配器模块，并 $(thing)潜行右击/$ 该物品栏再次以移除它。$(p)分配器模块最多可以分配到8个目标。"
+        },
+        {
+            "type": "text",
+            "text": "通过右侧的界面控件，可以额外控制分配策略:$(li)$(bold)轮询/$ - 依次向每个物品栏分配，尽可能均匀$(li)$(bold)随机/$ - 随机选择一个目标$(li)$(bold)最近/$ - 总是填充有空间的最接近目标$(li)$(bold)最远/$ - 总是填充有空间的最远目标"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:distributor_module"
+        }
+    ]
+}

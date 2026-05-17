@@ -1,0 +1,30 @@
+{
+    "name": "训练腕甲",
+    "icon": "bloodmagic:upgradetrainer",
+    "category": "bloodmagic:alchemy_array/living_equipment",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "此新装备虽助力非凡，但其无序成长时而令人...沮丧。为此你研制出$(item)训练腕甲$()以掌控进程。合成后轻按[$(k:use)]键即可启动菜单，精准指定需强化的能力...或需规避的属性。"
+        },
+        {
+            "type": "bloodmagic:crafting_array",
+            "heading": "Training Bracelet",
+            "recipe": "bloodmagic:array/living_trainer",
+            "text": "$(italic)*此处应有训练蒙太奇*$()$(br2)每次仅有一个手镯生效。优先级:副手栏 > 饰品栏(若安装) > 主物品栏(含主手) > 附加物品栏。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/alchemy_array/living_equipment/training_bracelet.png"
+            ],
+            "title": "训练手镯操作界面",
+            "border": false,
+            "text": "训练手镯菜单——可同时追踪最多16种不同升级项。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "手镯可为任意升级项设定等级上限(需持有$(item)活体魔典$())。例如:限定「强健下肢」至3级——达到该等级后不再获取经验。亦可全局禁用/启用未单独设定的技能。若需仅禁用单项，可在「允许其他」模式下将其等级上限设为0。"
+        }
+    ]
+}

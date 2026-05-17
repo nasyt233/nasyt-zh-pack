@@ -1,0 +1,16 @@
+{
+    "name": "福特隆",
+    "icon": "mffs:battery",
+    "category": "mffs:getting_started",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "福特隆是一种能量形式，MFFS机器将其用作动力源。它最初由 $(l:mffs:machines/coercion_deriver)强制驱动器$() 生产和存储，然后通过 $(l:mffs:machines/fortron_capacitor)福特隆电容器$() 传输到其他机器。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "另一个福特隆能量来源是一个仅限创造模式的物品，称为 $(5)无限能量卡$()。它可以直接放入 $(l:mffs:machines/fortron_capacitor)福特隆电容器$()(最左边的物品槽)中，以提供无限的福特隆供应。福特隆可以以液体形式存在。它可以直接从电容器中泵出，并以与水或熔岩相同的方式操作。"
+        }
+    ]
+}

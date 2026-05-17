@@ -1,0 +1,47 @@
+{
+    "name": "无人机",
+    "icon": "pneumaticcraft:drone[pneumaticcraft:air=120000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "无人机是可编程的强力飞行机器人，适用于各类自动化任务。执行任务前需进行编程，为此您还需要$(l:programming/programmer)编程器/$和若干$(l:programming/puzzle_pieces)编程拼图/$。$(p)当放置已编程且$(l:base_concepts/pressure)充压完毕/$的无人机时，它将执行预设程序。"
+        },
+        {
+            "type": "entity",
+            "entity": "pneumaticcraft:drone",
+            "offset": -0.3
+        },
+        {
+            "type": "text",
+            "anchor": "charging",
+            "title": "自动充能",
+            "text": "无人机会智能管理能源:当气压不足时，将暂停主程序并搜寻$(ttcolor)$(t:模组配置中查看'max_drone_charging_station_search_range')80格/$范围内装有$(l:base_concepts/upgrades#dispenser)分发器升级模块/$且气压值≥1条的$(l:machines/charging_station)充能站/$。$(p)找到后，$(item)无人机/$将飞抵该$(item)充能站/$进行充能，直至站点无法提供更多气压。随后$(item)无人机/$将恢复执行主程序。"
+        },
+        {
+            "type": "text",
+            "title": "自动充能(续)",
+            "text": "在多人服务器中，您可能希望仅允许自己的无人机使用特定充能站。可通过$(l:machines/security_station)安全站/$覆盖$(item)充能站/$将其设为私有。$(p)此后仅白名单玩家在$(item)安全站/$授权放置的$(item)无人机/$方可进行充能。"
+        },
+        {
+            "type": "text",
+            "text": "当$(item)无人机/$气压耗尽时，螺旋桨将停止转动并垂直坠落。注意:无人机会承受跌落伤害！被摧毁的$(item)无人机/$将以物品形式掉落。$(p)可通过合成方式将$(item)染料/$与$(item)无人机/$结合进行染色，也可在游戏中手持$(item)染料/$对$(item)无人机/$执行$(thing)右键点击/$直接染色。染色仅改变外观，但有助于快速区分不同无人机。"
+        },
+        {
+            "type": "text",
+            "title": "调试功能",
+            "text": "为何$(item)无人机/$行为异常或完全无响应？您可使用装配$(l:base_concepts/upgrades#dispenser)分发器/$与$(l:base_concepts/upgrades#entity_tracker)实体追踪器/$升级的$(l:armor/pneumatic_helmet)气动头盔/$进行调试。锁定目标无人机并激活$(thing)实体追踪器/$后，按下$(thing)$(k:pneumaticcraft.helmet.debugging.drone)/$键。此时在气动装甲GUI中打开$(thing)无人机调试器/$页面，即可查看该无人机的程序状态(含当前控件及错误信息)。"
+        },
+        {
+            "type": "text",
+            "title": "调试功能(续)",
+            "text": "还有几个小技巧需要注意:$(li)用$(l:tools/gps_tool)GPS工具/$右键点击无人机可使其前往GPS工具存储的方块坐标；可用于测试无人机路径规划。$(li)劫持无人机(在气动头盔中使用$(l:base_concepts/upgrades#security)安全升级/$)会使其暂停程序并飞向你；当程序将其留在难以到达的位置时很有用。再次劫持可恢复程序运行。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成无人机",
+            "recipe": "pneumaticcraft:drone"
+        }
+    ]
+}

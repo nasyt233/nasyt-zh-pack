@@ -1,0 +1,7 @@
+{
+    "name": "变体类型",
+    "description": "反应堆部件存在不同变体，后续页面将逐一说明。$(br2)若某变体无法支持特定部件的功能，则该部件对该变体不可用。",
+    "icon": "bigreactors:basic_reactorpowertapfe_active",
+    "parent": "bigreactors:reactor",
+    "sortnum": 2
+}

@@ -1,0 +1,58 @@
+{
+    "name": "电梯",
+    "icon": "pneumaticcraft:elevator_base",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:plastic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)电梯/$是一种可垂直运输任何实体的机械，包括物品、生物、动物或玩家。$(p)需在底部放置$(item)电梯基座/$。可将多个基座垂直堆叠。$(p)在其上方放置作为支撑结构的$(item)电梯框架/$。"
+        },
+        {
+            "type": "text",
+            "text": "$(item)电梯基座/$数量与$(item)电梯框架/$数量共同决定$(thing)电梯/$可延伸高度。最大高度取以下两者中较低值:$(li)垂直堆叠的$(item)电梯框架/$数量 × 1，或$(li)$(ttcolor)$(t:可在模组配置中修改此倍率 - 参见'I:elevatorBaseBlocksPerBase')垂直堆叠的$(item)电梯基座/$数量 × 6/$"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)电梯/$有两种运作模式:$(li)$(bold)红石控制/$:向任意$(item)电梯基座/$施加$(#f00)红石信号/$可比例调节电梯高度(无信号=0%延伸，满信号=100%延伸)。$(li)$(bold)电梯呼叫器/$:$(l:machines/elevators#caller)电梯呼叫器/$可提供更精确的电梯控制。"
+        },
+        {
+            "type": "text",
+            "title": "多方块结构电梯",
+            "text": "水平并排放置多个$(item)电梯基座/$可建造更大型的$(thing)电梯/$。当所有连接的$(thing)电梯/$顶层基座处于同一高度时，这些$(thing)电梯/$将共享楼层(由$(l:machines/elevators#caller)电梯呼叫器/$定义)、红石输入信号，从而作为单一多方块结构运作。"
+        },
+        {
+            "type": "text",
+            "title": "空气回收",
+            "text": "$(item)电梯基座/$最多可安装四个$(l:base_concepts/upgrades#charging)充能升级/$，使电梯下降时回收已消耗空气(通常下降不消耗空气但也不再生)。$(p)代价是下降速度减缓:安装4个升级时，空气回收率为上升消耗量的60%，但下降速度降低40%。"
+        },
+        {
+            "type": "text",
+            "anchor": "caller",
+            "title": "电梯呼叫器",
+            "text": "毗邻$(item)电梯框架/$放置的$(item)电梯呼叫器/$用于控制$(thing)电梯/$高度。放置$(item)电梯框架/$时将自动计算由其他$(item)电梯呼叫器/$定义的$(thing)楼层/$总数。$(p)可在$(item)电梯基座/$GUI中命名$(thing)楼层/$；楼层名称将显示为每个$(item)电梯呼叫器/$上的按钮，点击可召唤$(thing)电梯/$至该楼层。"
+        },
+        {
+            "type": "text",
+            "title": "电梯呼叫器(续)",
+            "text": "此外，当$(thing)电梯/$停靠楼层时，$(item)电梯呼叫器/$会发出$(#f00)红石信号/$；向呼叫器输入$(#f00)红石脉冲/$可召唤$(thing)电梯/$至该楼层。$(p)最后，可使用$(l:tools/camo_applicator)伪装施加器/$工具将$(item)电梯呼叫器/$伪装成其他方块外观。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/elevator.png"
+            ],
+            "border": "true",
+            "text": "$(italic)配备两个可见电梯呼叫器的3x3电梯/$"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:elevator_base_1",
+            "recipe2": "pneumaticcraft:elevator_frame"
+        },
+        {
+            "type": "crafting",
+            "recipe": "pneumaticcraft:elevator_caller"
+        }
+    ]
+}

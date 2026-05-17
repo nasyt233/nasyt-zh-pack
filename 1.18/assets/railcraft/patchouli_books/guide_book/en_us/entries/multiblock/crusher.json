@@ -1,0 +1,16 @@
+{
+    "name": "粉碎机",
+    "icon": "railcraft:crusher",
+    "category": "railcraft:multiblock",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "岩石粉碎机是3x2x2结构，用于加工各类材料。粉碎机由12个特殊方块构成，这些方块由钢块、活塞和钻石合成。拆解计算，建造一台岩石粉碎机需要3块钢块、12个活塞和12颗钻石。粉碎机不可相邻建造——设备之间必须至少间隔一格方块间距。"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "粉碎机",
+            "multiblock_id": "railcraft:crusher"
+        }
+    ]
+}

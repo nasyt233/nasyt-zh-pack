@@ -1,0 +1,51 @@
+{
+    "name": "空中接口",
+    "icon": "pneumaticcraft:aerial_interface",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)空中接口/$是能直接连接玩家背包的强大设备。当$(l:base_concepts/pressure)气压充足/$时，可像普通容器一样交互。物品不会落入接口内部，而是$(italic)直接/$传送至所属玩家背包。例如，您可在接口上安装$(l:logistics/frames#requester)物流请求框架/$来保持自身常备64根火把。"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下，主背包通过接口任意侧面访问，装备槽位通过顶面/底面访问。但可通过$(bold)侧面配置/$GUI标签页重新设定。$(p)您可将任意面连接至以下选项:$(li)主背包$(li)装备槽位$(li)副手槽位$(li)末影储物空间(与原版$(item)末影箱/$访问方式相同)。"
+        },
+        {
+            "type": "text",
+            "title": "水下呼吸",
+            "text": "显然，既然存在以$(l:base_concepts/pressure)空气/$驱动的玩家连接设备，理应配备必要时的空气传输功能——对吧？以80毫升/刻的消耗为代价，您可在水下无限呼吸。$(p)这比配备$(l:base_concepts/upgrades#scuba)水肺升级/$的$(l:armor/pneumatic_helmet)气动头盔/$效率略高，但不提供水下视野清晰效果。"
+        },
+        {
+            "type": "text",
+            "title": "兼容锻造能源",
+            "text": "$(item)空中接口/$可接收$(thing)锻造能源/$(兼容RF能源及其他模组能源)。其内部缓冲池(100，000容量)储存的能量用于给玩家背包(及装备槽位)中所有可充能物品充电。"
+        },
+        {
+            "type": "text",
+            "title": "自动喂食",
+            "text": "安装$(l:base_concepts/upgrades#dispenser)分发器升级模块/$可使$(item)空中接口/$实现远程自动喂食功能。该接口仅接受食物类物品，且仅在您饥饿值足以完整消耗餐食时生效。注意:当物品栏提供数量大于1的物品堆时，接口将等待您能完全消耗该数量后才投喂。为确保最小单位食物可被利用，请使用$(item)漏斗/$等低速传输装置。"
+        },
+        {
+            "type": "text",
+            "title": "经验处理系统",
+            "text": "$(l:base_concepts/upgrades#dispenser)分发器升级模块/$还支持向$(item)空中接口/$输入/输出$(thing)经验液体/$。存在多种经验液体时，可通过图形界面的$(bold)经验/$标签页选择。此页面同时显示已检测到的可用模组经验液体。$(l:base_concepts/memory_essence)记忆精华/$始终可用。"
+        },
+        {
+            "type": "text",
+            "title": "经验处理系统(续)",
+            "text": "注意:接口无内置液体缓存，直接以您的经验值作为'储罐'。这意味着传输经验液体时，需使用流速高于单点经验值对应液体量的设备。当前所有已知经验液体的流速均为20mB/游戏刻。"
+        },
+        {
+            "type": "text",
+            "title": "自动充能系统",
+            "text": "将$(l:tubes/charging_module)充能模块/$指向$(item)空中接口/$可为物品栏内所有$(l:base_concepts/pressure)可充压物品/$补充能量。$(p)注意:要为穿戴中的$(l:armor/overview)气动盔甲/$充能，充能模块必须指向连接盔甲槽位的接口侧面。"
+        },
+        {
+            "type": "crafting",
+            "text": "空中接口合成配方",
+            "recipe": "pneumaticcraft:aerial_interface"
+        }
+    ]
+}

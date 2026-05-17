@@ -1,0 +1,15 @@
+{
+  "name": "化学挤压机",
+  "icon": "alchemistry:compactor",
+  "category": "alchemistry:compactor_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "压缩机是一种电动机器，可以让你通过压缩其组成材料来制成简单物品。$(br2)$(o)摘自沃伦教授的笔记：最简单的原子操控形式，就是将一种元素或化合物组装成更方便使用的形态：粉末之类的东西。再加些活塞，一切就会被挤压到一起。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "alchemistry:compactor"
+    }
+  ]
+}

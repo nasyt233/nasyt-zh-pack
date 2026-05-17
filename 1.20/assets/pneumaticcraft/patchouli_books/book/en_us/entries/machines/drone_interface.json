@@ -1,0 +1,298 @@
+{
+    "name": "无人机接口",
+    "icon": "pneumaticcraft:drone_interface",
+    "category": "pneumaticcraft:machines",
+    "flag": "|mod:computercraft,mod:opencomputers",
+    "advancement": "pneumaticcraft:printed_circuit_board",
+    "pages": [
+        {
+            "type": "text",
+            "text": "无人机接口是用于与$(l:tools/drone)无人机/$通信的$(thing)ComputerCraft/OpenComputers外设/$。需通过$(l:programming/computer_control)计算机控制拼图/$对$(item)无人机/$进行编程。$(p)当无人机执行计算机控制拼图时，它将尝试连接至该拼图区域内$(ttcolor)$(t:无人机接口每次仅能连接一台无人机)可用/$的$(item)无人机接口/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:drone_interface",
+            "text": "连接成功后，无人机将完全由接口控制；具体而言，由控制计算机通过Lua方法调用接口实现。$(p)无人机接口公开了大量Lua方法，所有方法将在后续页面详细说明。"
+        },
+        {
+            "type": "text",
+            "title": "示例",
+            "text": "一个Lua程序示例:$(br)$(#008)m = peripheral.wrap(“right“)$(br)m.addArea(100， 64， 100， 120， 4， 120， “Filled“)$(br)m.setAction(“dig“)$(br)while not m.isActionDone()$(br)do$(br)  sleep(1)$(br)end$(br)m.clearArea()$(br)m.addArea(80， 65， 80)$(br)m.setAction(“goto“)$(br)-- 等待完成，如上所述$(br)m.setAction(“standby“)$(p)/$使无人机挖掘一个大区域 - 所有在(100，64，100)->(120，4，120)范围内的方块 - 然后返回到(80， 65， 80)并进入待机状态。"
+        },
+        {
+            "type": "text",
+            "title": "示例(续)",
+            "text": "您可能会注意到，与通过$(l:programming/programmer)程序员/$编写无人机程序不同，对面的程序必须显式等待挖掘(和前往)动作完成才能继续。这是因为您的Lua计算机程序运行在单独的线程中，无法直接与世界交互；它只是告诉无人机下一步做什么，并需要询问无人机是否已完成。"
+        },
+        {
+            "type": "text",
+            "title": "abortAction()",
+            "text": "$(#800)abortAction()/$$(p)停止当前运行的动作。"
+        },
+        {
+            "type": "text",
+            "title": "添加区域()",
+            "text": "$(#800)addArea(<x1>，<y1>，<z1>)/$$(p)$(#800)addArea(<x1>，<y1>，<z1>，<x2>，<y2>，<z2>，<areaType>)/$$(p)向无人机的当前存储区域添加一个区域。当使用后一种方法时，x1/y1/z1代表第一个点(即$(l:tools/gps_area_tool)GPS区域工具/$的P1)，而x2/y2/z2代表第二个点，或GPS区域工具的P2。$(p)getAreaTypes()可用于列出有效的区域类型。"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)addBlacklistItemFilter(<物品/方块名称>， <useNBT>， <useModSimilarity>)/$$(p)类似于addWhitelistItemFilter(...)，但用于黑名单物品。",
+            "title": "添加黑名单物品过滤器()"
+        },
+        {
+            "type": "text",
+            "title": "addBlacklistLiquidFilter()",
+            "text": "$(#800)addBlacklistLiquidFilter(<液体名称>)/$$(p)类似于addWhitelistLiquidFilter(...)，但用于黑名单液体。"
+        },
+        {
+            "type": "text",
+            "title": "addBlacklistText()",
+            "text": "$(#800)addBlacklistText(<文本>)/$$(p)向黑名单文本中添加一个文本。用于指定“entity_attack“动作的过滤器，例如。"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)addWhitelistItemFilter(<物品/方块名称>， <useNBT>， <useModSimilarity>)/$$(p)充当另一个部件右侧的$(l:programming/item_filter)物品过滤器/$部件。物品/方块名称是注册名，例如$(thing)气动工艺:压力管/$。'useXXX'都是布尔值，决定将使用哪些过滤器(如在物品过滤器部件GUI中)。",
+            "title": "addWhitelistItemFilter()"
+        },
+        {
+            "title": "addWhitelistLiquidFilter()",
+            "text": "$(#800)addWhitelistLiquidFilter(<液体名称>)/$$(p)充当您已将$l(:programming/liquid_filter)液体过滤器/$部件放在另一个部件右侧。您必须提供流体的注册名(例如$(thing)我的世界:水/$)。",
+            "type": "text"
+        },
+        {
+            "text": "$(#800)addWhitelistText(<文本>)/$$(p)向白名单文本列表中添加一个文本。这将用于指定“entity_attack“动作的实体过滤器，例如。",
+            "type": "text",
+            "title": "addWhitelistText()"
+        },
+        {
+            "title": "clearArea()",
+            "type": "text",
+            "text": "$(#800)clearArea()/$$(p)清除当前存储的区域。"
+        },
+        {
+            "title": "clearBlacklistItemFilter()",
+            "type": "text",
+            "text": "$(#800)clearBlacklistItemFilter()/$$(p)清除所有存储的黑名单物品过滤器。"
+        },
+        {
+            "title": "clearBlacklistLiquidFilter()",
+            "text": "$(#800)clearBlacklistLiquidFilter()/$$(p)清除所有存储的黑名单液体过滤器。",
+            "type": "text"
+        },
+        {
+            "text": "$(#800)clearBlacklistText()/$$(p)清除所有存储的黑名单文本。",
+            "type": "text",
+            "title": "clearBlacklistText()"
+        },
+        {
+            "title": "clearWhitelistItemFilter()",
+            "text": "$(#800)clearWhitelistItemFilter()/$$(p)清除所有存储的白名单物品过滤器。",
+            "type": "text"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)clearWhitelistLiquidFilter()/$$(p)清除所有存储的白名单液体过滤器。",
+            "title": "clearWhitelistLiquidFilter()"
+        },
+        {
+            "title": "clearWhitelistText()",
+            "text": "$(#800)clearWhitelistText()/$$(p)清除所有存储的白名单文本。",
+            "type": "text"
+        },
+        {
+            "title": "evaluateCondition()",
+            "text": "$(#800)evaluateCondition()/$$(p)返回真/假。仅在$(l:programming/conditions)条件/$中使用。根据条件是否满足返回真/假。设置$(#800)setAction()/$后可立即检查无人机条件，但非无人机条件需等待$(#800)isActionDone()/$返回真后，$(#800)evaluateCondition()/$的结果才有效。",
+            "type": "text"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)exitPiece()/$$(p)停止无人机中的$(thing)计算机控制/$组件，允许无人机程序继续执行其程序中的下一个拼图组件。",
+            "title": "exitPiece()"
+        },
+        {
+            "type": "text",
+            "title": "forgetTarget()",
+            "text": "$(#800)forgetTarget()/$$(p)当无人机正在攻击实体目标(使用“entity_attack“动作时)，此指令将停止攻击该目标。"
+        },
+        {
+            "text": "$(#800)getAction()/$$(p)返回表示$(#800)setAction()/$所设动作的字符串。未设置动作时返回$(thing)nil/$。可用于确保仅在非nil时调用$(#800)isActionDone()/$。",
+            "type": "text",
+            "title": "getAction()"
+        },
+        {
+            "title": "getAllActions()",
+            "type": "text",
+            "text": "$(#800)getAllActions()/$$(p)返回当前可选动作表(如$(thing)pneumaticcraft:挖掘/$或$(thing)pneumaticcraft:放置/$)。每个动作直接对应$(l:programming/programmer#ids)编程器/$GUI中的编程组件。$(p)注:以$(thing)pneumaticcraft:/$开头的动作(所有默认动作)，其$(thing)pneumaticcraft:/$前缀可省略。"
+        },
+        {
+            "title": "getAreaTypes()",
+            "text": "$(#800)getAreaTypes()/$$(p)返回所有可能的区域类型表(填充、框架、球体...)",
+            "type": "text"
+        },
+        {
+            "title": "getDronePosition()",
+            "text": "$(#800)getDronePosition()/$$(p)返回无人机的x/y/z坐标。此为历史兼容方法，建议改用新版$(#800)getDronePositionVec()/$方法。",
+            "type": "text"
+        },
+        {
+            "title": "getDronePositionVec()",
+            "text": "$(#800)getDronePosition()/$$(p)返回无人机x/y/z坐标表。可通过.x/.y/.z字段提取值，如$(#800)x坐标 = getDronePosition().x/$。",
+            "type": "text"
+        },
+        {
+            "title": "getUpgrades()",
+            "type": "text",
+            "text": "$(#800)getUpgrades(<升级类型>)/$$(p)获取指定类型已插入的升级数量。$(p)升级名称可通过启用高级信息(F3+H)悬停气动工艺升级物品获取，需去除'_upgrade'后缀。$(p)例如:$(thing)pneumaticcraft:speed_upgrade/$的名称为“speed“。"
+        },
+        {
+            "type": "text",
+            "title": "getVariable()",
+            "text": "$(#800)getVariable(<变量名>)/$$(p)返回此无人机的变量值(x/y/z)。也可获取$(l:programming/variables#global)全局/$变量(#前缀)和$(l:programming/variables#special)特殊/$变量($前缀)。"
+        },
+        {
+            "type": "text",
+            "title": "hideArea()",
+            "text": "$(#800)hideArea()/$$(p)停止在世界中高亮显示存储在无人机中的区域，如 $(#800)showArea()/$ 所示。"
+        },
+        {
+            "type": "text",
+            "title": "isActionDone()",
+            "text": "$(#800)isActionDone()/$$(p)如果当前动作已完成，则返回 true(例如，“goto“ 已到达目标位置，“inventory import“ 无法再导入，“dig“ 已挖掘所有可能的方块...)"
+        },
+        {
+            "type": "text",
+            "title": "isConnectedToDrone()",
+            "text": "$(#800)isConnectedToDrone()/$$(p)如果无人机已连接到此无人机接口，则返回 true(当无人机的程序到达 ComputerCraft 部件并建立连接时)。"
+        },
+        {
+            "type": "text",
+            "title": "removeArea()",
+            "text": "$(#800)removeArea(<x1>，<y1>，<z1>，<x2>，<y2>，<z2>，<areaType>)/$$(p)从当前存储区域中移除一个区域(相当于将该区域加入黑名单)。"
+        },
+        {
+            "type": "text",
+            "title": "setAction()",
+            "text": "$(#800)setAction(<action>)/$$(p)为无人机设置一个要执行的动作。这应该是 $(#800)getAllActions()/$ 返回的动作之一；这些动作直接对应于 $(l:programming/programmer)Programmer/$ GUI 中的编程部件，当按下 F3+H 时，部件工具提示中会显示动作名称。$(p)注意，当前缀是 $(thing)pneumaticcraft:/$ 时，该前缀是可选的。"
+        },
+        {
+            "type": "text",
+            "title": "setBlockOrder()",
+            "text": "$(#800)setBlockOrder(<“closest“/“highToLow“/“lowToHigh“>)/$$(p)设置无人机的放置/挖掘顺序。"
+        },
+        {
+            "type": "text",
+            "title": "设置可窃取()",
+            "text": "$(#800)setCanSteal(<true/false>)/$$(p)当使用“pickup_item“动作时，这控制无人机是否允许偷取它们通常应该忽略的物品，例如在 $(thing)Immersive Engineering/$ 传送带上的物品。$(p)默认值为 'false':无人机不会尝试偷取物品。"
+        },
+        {
+            "type": "text",
+            "title": "setCheckLineOfSight()",
+            "text": "$(#800)setCheckLineOfSight(<true/false>)/$$(p)当使用“entity_attack“动作时，这控制无人机是否攻击其区域内的任何目标，或仅攻击它们有直接视线到的目标。$(p)默认值为 'false'；不检查视线。"
+        },
+        {
+            "type": "text",
+            "title": "setCount()",
+            "text": "$(#800)setCount(<amount>)/$$(p)这配置导入/导出/丢弃动作处理的最大物品数量，也用于条件检查中对比的数量。"
+        },
+        {
+            "type": "text",
+            "title": "setCraftingGrid()",
+            "text": "$(#800)setCraftingGrid(<物品/方块名称>， <物品/方块名称>， ...(9次))/$ $(p)设置合成网格，以便当使用“crafting“动作时，将使用此配方。您需要指定组成配方的所有9个物品；对于空位，提供 $(thing)nil/$。物品命名格式与物品过滤器相同。"
+        },
+        {
+            "type": "text",
+            "title": "setDropStraight()",
+            "text": "$(#800)setDropStraight(<true/false>)/$$(p)当“drop_item“动作是当前动作时，这决定物品是否以随机速度掉落(如原版投掷器)，或直接向下掉落。"
+        },
+        {
+            "type": "text",
+            "title": "setEmittingRedstone()",
+            "text": "$(#800)setEmittingRedstone(<strength>)/$$(p)设置当“emit_redstone“动作是当前动作时，要发射的红石信号强度。"
+        },
+        {
+            "type": "text",
+            "title": "setIsAndFunction()",
+            "text": "$(#800)setIsAndFunction(<true/false>)/$$(p)仅在条件中使用。当为 true 时，所有检查的方块必须满足条件要求(例如 >=10 等)。"
+        },
+        {
+            "type": "text",
+            "title": "setMaxActions()",
+            "text": "$(#800)setMaxActions(<amount>)/$$(p)这设置了在动作被视为“完成“之前对方块执行的最大动作次数。这适用于“放置“、“挖掘“和“右键点击方块“动作。请确保也调用$(#800)setUseMaxActions(true)/$来启用此功能。"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)setOperator(<“=“ / “>=“ / “<=“>)/$$(p)仅在条件中使用。指定条件是检查相等数量(=)、大于或等于数量(>=)还是小于或等于数量(<=)。数量可以使用$(#800)setCount()/$设置。",
+            "title": "setOperator()"
+        },
+        {
+            "title": "setPlaceFluidBlocks()",
+            "type": "text",
+            "text": "$(#800)setPlaceFluidBlocks(<true/false>)/$$(p)仅在“液体导出“动作中使用；当设置为true时，无人机将被允许在世界中放置流体方块。默认值'false'只允许流体导出到流体罐。"
+        },
+        {
+            "title": "setRenameString()",
+            "text": "$(#800)setRenameString(<name>)/$$(p)设置在使用“重命名“动作时无人机将被重命名的名称。",
+            "type": "text"
+        },
+        {
+            "type": "text",
+            "title": "setRequiresTool()",
+            "text": "$(#800)setRequiresTool(<true/false>)/$$(p)这配置了在执行“挖掘“和“收获“动作时无人机是否需要工具。如果没有工具，无人机将不会尝试执行这些动作。"
+        },
+        {
+            "type": "text",
+            "title": "setRightClickType()",
+            "text": "$(#800)setRightClickType(“click_item“ / “click_block“)/$$(p)当当前动作是“右键点击方块“时，这控制无人机是否应该使用其手持物品的点击逻辑(例如使用$(item)打火石/$)，或尝试激活目标方块(例如翻转$(item)拉杆/$)。默认是“click_item“。"
+        },
+        {
+            "type": "text",
+            "title": "setSide()",
+            "text": "$(#800)setSide(<side>， <accessible>)/$$(p)设置特定侧面是否可访问。用于“库存导入“和“库存导出“动作中设置无人机可以访问库存的哪一侧。也用于“放置“动作以确定如何放置方块。"
+        },
+        {
+            "title": "setSides()",
+            "text": "$(#800)setSides(<down>， <up>， <north>， <south>， <east>， <west>)/$$(p)与上述相同，但用一个方法一次性设置所有侧面；此方法接受六个布尔参数。",
+            "type": "text"
+        },
+        {
+            "type": "text",
+            "title": "setSignText()",
+            "text": "$(#800)setSignText(<line1>， <line2>， ...， <lineN>)/$$(p)设置在使用$(thing)编辑告示牌/$动作时将发送到告示牌和格言牌的文本。"
+        },
+        {
+            "title": "setSneaking()",
+            "text": "$(#800)setSneaking(<true/false>)/$$(p)仅在“右键点击方块“动作中使用；这将设置假玩家在右键点击时是否潜行。",
+            "type": "text"
+        },
+        {
+            "type": "text",
+            "text": "$(#800)setUseCount(<true/false>)/$$(p)设置无人机是否有导入/导出/掉落物品的最大数量。如果为true，请确保也调用$(#800)setCount()/$。",
+            "title": "setUseCount()"
+        },
+        {
+            "title": "setUseMaxActions()",
+            "type": "text",
+            "text": "$(#800)setUseMaxActions(<true/false>)/$$(p)设置无人机在命令被视为“完成“之前是否对单个方块执行最大动作次数。适用于“放置“、“挖掘“和“右键点击方块“动作。如果为true，请确保也调用$(#800)setMaxActions()/$。"
+        },
+        {
+            "text": "$(#800)setVariable(<variable name>， <x>， <y>， <z>)/$$(p)为这个无人机设置一个$(l:programming/variables)变量/$到给定的X/Y/Z坐标。可以设置$(l:programming/variables#global)全局变量/$。",
+            "type": "text",
+            "title": "setVariable()"
+        },
+        {
+            "text": "$(#800)setVariable(<变量名>， <布尔值>)/$$(p)为当前无人机设置一个$(l:programming/coordinate_operator)变量/$。'true'等价于传递(1，0，0)，'false'等价于传递(0，0，0)。",
+            "type": "text",
+            "title": "setVariable()"
+        },
+        {
+            "type": "text",
+            "title": "showArea()",
+            "text": "$(#800)showArea()/$$(p)使用编程部件选项GUI中点击$(thing)显示区域/$时相同的区域渲染器展示当前存储区域。$(#800)hideArea()/$可隐藏所有此类区域。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成无人机接口",
+            "recipe": "pneumaticcraft:drone_interface"
+        }
+    ]
+}

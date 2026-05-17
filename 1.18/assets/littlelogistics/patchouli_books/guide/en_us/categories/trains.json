@@ -1,0 +1,5 @@
+{
+    "name": "列车系统",
+    "description": "列车车厢类似矿车，可通过$(l:spring)载具链条$()连接。挂载机车头即可牵引整列火车行进。",
+    "icon": "littlelogistics:steam_locomotive"
+}

@@ -1,0 +1,12 @@
+{
+    "name": "蜂蜜甜点",
+    "icon": "productivebees:honey_treat",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:honey_treat",
+            "text": "喂食激怒的蜜蜂可使其平静，喂食幼蜂加速成长。$(br2)与基因结合可实现蜂种遗传特性转移，详见$(l:genetics/transferring)基因学页面$(/l)"
+        }
+    ]
+}

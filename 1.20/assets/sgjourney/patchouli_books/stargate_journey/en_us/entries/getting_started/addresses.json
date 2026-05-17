@@ -1,0 +1,12 @@
+{
+    "name": "地址",
+    "icon": "sgjourney:sandstone_cartouche",
+    "sortnum": 6,
+    "category": "sgjourney:getting_started",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "待完成"
+        }
+    ]
+}

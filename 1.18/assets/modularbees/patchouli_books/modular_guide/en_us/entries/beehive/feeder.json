@@ -1,0 +1,17 @@
+{
+    "name": "模块化饲喂器",
+    "icon": "modularbees:modular_beehive_feeder",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "模块化饲喂器",
+            "text": "模块化蜂箱中的蜜蜂仅会从饲喂器获取花卉，该装置可容纳9种花卉。$(br)若蜜蜂需要流体花卉，可放置盛装对应流体的桶或储罐。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_feeder"
+        }
+    ]
+}

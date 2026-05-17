@@ -1,0 +1,21 @@
+{
+  "name": "受魔",
+  "icon": "bloodmagic:melee_anointment",
+  "category": "bloodmagic:alchemy_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)涂覆强化$()本质上相当于你的工具、武器，甚至是你的 $(l:bloodmagic:demon_will/demonic_items/explosive_charges)炸药$() 所使用的 $(item)药水$()。手持 $(item)涂覆强化$() 时，按下 [$(k:use)]，如果可以，就会将其应用到你另一只手中的物品上。并非所有涂覆强化都适用于所有装备！$(br2)与 $(item)药水$() 不同，$(item)涂覆强化$() 没有持续时间；相反，它们会随着你的工具或武器的使用而一点点消耗殆尽。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "板岩灌注小瓶",
+      "recipe": "bloodmagic:alchemytable/slate_vial",
+      "text": "一个结实的小瓶，可以盛装原本无法容纳的混合物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也可以使用锻造台，将 $(item)涂覆强化$() 应用于符合条件的物品上。这对双手武器尤其有用，或适用于 $(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)其他你可能会发现自己腾不出足够手来操作的情况$()。在这个过程中，$(item)涂覆强化$() 将充当锻造模板的角色。"
+    }
+  ]
+}

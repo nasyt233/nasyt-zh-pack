@@ -1,0 +1,12 @@
+{
+    "name": "礼物盒",
+    "icon": "merrymaking:present",
+    "category": "merrymaking:present",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:present",
+            "text": "礼物盒可在主世界各处箱子中找到。$(br2)放置时包装颜色随机生成，需用精准采集获取。$(br2)打碎礼物盒将显露内部礼物，礼物价值从极品到“哎呀，你不该这么破费的！“不等。"
+        }
+    ]
+}

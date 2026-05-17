@@ -1,0 +1,19 @@
+{
+    "name": "其他装饰方块",
+    "icon": "merrymaking:quartz_platter",
+    "category": "merrymaking:other",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "石英托盘",
+            "item": "merrymaking:quartz_platter",
+            "text": "以下方块仅作装饰用途，但可用于餐盘合成配方:$(br2)$(li)石英托盘$(li)木质托盘"
+        },
+        {
+            "type": "crafting",
+            "title": "装饰性餐盘",
+            "recipe": "merrymaking:quartz_platter",
+            "recipe2": "merrymaking:empty_tray"
+        }
+    ]
+}

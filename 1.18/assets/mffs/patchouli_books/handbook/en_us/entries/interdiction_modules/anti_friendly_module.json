@@ -1,0 +1,18 @@
+{
+    "name": "反友好生物模块",
+    "icon": "mffs:anti_friendly_module",
+    "category": "mffs:interdiction_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:anti_friendly_module",
+            "link_recipe": true,
+            "text": "$(5)反友好生物模块$()是$(l:mffs:machines/interdiction_matrix)拦截矩阵$()的可选组件。安装后，矩阵将自动侦测进入扫描范围的友好实体(如绵羊、牛和村民)并几乎瞬间消灭。玩家与敌对生物不受影响。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:anti_friendly_module",
+            "text": "合成$(5)反友好生物模块$()。"
+        }
+    ]
+}

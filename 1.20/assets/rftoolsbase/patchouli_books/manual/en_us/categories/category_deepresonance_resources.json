@@ -1,0 +1,7 @@
+{
+    "name": "资源",
+    "description": "矿石与材料",
+    "parent": "rftoolsbase:category_deepresonance",
+    "icon": "deepresonance:spent_filter_material",
+    "sortnum": 20
+}

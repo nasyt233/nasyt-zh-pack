@@ -1,0 +1,17 @@
+{
+    "name": "书本合成配方",
+    "icon": "merrymaking:merrymanual",
+    "category": "merrymaking:book",
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "merrymaking:merrymanual",
+            "text": "若您丢失此书，或因故需另造一本，只需:1本书、1个绿色染料和1根拐杖糖。"
+        },
+        {
+            "type": "crafting",
+            "title": "欢乐制造者手册",
+            "recipe": "merrymaking:merrymanual_recipe"
+        }
+    ]
+}

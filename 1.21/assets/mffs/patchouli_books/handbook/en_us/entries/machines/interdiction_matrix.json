@@ -1,0 +1,27 @@
+{
+    "name": "拦截矩阵",
+    "icon": "mffs:interdiction_matrix",
+    "category": "mffs:machines",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:interdiction_matrix",
+            "link_recipe": true,
+            "text": "$(9)拦截矩阵$()属于MFFS设备体系，可对作用范围内的玩家或实体施加限制。例如可配置为自动消灭进入作用区域的生物或玩家，或阻止未授权玩家操作其他设备。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:interdiction_matrix",
+            "text": "合成$(9)拦截矩阵$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "运作机制",
+            "text": "$(9)拦截矩阵$()的作用空间分为两个逻辑区域:$(bold)执行区$()与$(bold)警戒区$()。执行区范围等于安装的$(l:mffs:upgrade_modules/scale_module)$(5)范围模块$()数量(单位:格)。默认警戒区在执行区边界外再延伸3格(呈同心球状分布)。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当玩家进入$(l:mffs:machines/interdiction_matrix)拦截矩阵$()警戒区时，系统将发送警报提示其进入扫描范围。若玩家不想亲身体验矩阵装载的模块效果，应避免继续靠近。未装载模块时，$(l:mffs:machines/interdiction_matrix)拦截矩阵$()无实际功能。安装$(l:mffs:interdiction_modules)$(5)拦截模块$()后，可构建强力防御体系。"
+        }
+    ]
+}

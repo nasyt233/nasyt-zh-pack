@@ -1,0 +1,11 @@
+{
+    "name": "模拟信号控制器盒",
+    "icon": "railcraft:analog_signal_controller_box",
+    "category": "railcraft:signal_boxes",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "模拟信号控制器盒在红石信号激励时不再仅输出单一信号。它能根据接收的红石强度输出对应信号类型，例如可在GUI中设置为:红石强度5时输出绿色信号，强度0时输出红色信号，强度15时关闭输出。"
+        }
+    ]
+}

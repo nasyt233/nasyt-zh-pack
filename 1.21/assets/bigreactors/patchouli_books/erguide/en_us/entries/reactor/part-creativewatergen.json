@@ -1,0 +1,20 @@
+{
+    "name": "创造模式水源生成器",
+    "icon": "bigreactors:reinforced_reactorcreativewatergenerator",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 12,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorcreativewatergenerator",
+            "link_recipe": true,
+            "title": "水源生成器",
+            "text": "水源生成器是仅创造模式可用的部件，为$(l:bigreactors/active)主动冷却$(/l)反应堆提供持续水源。$(br2)当反应堆启动时，该部件会自动向冷却液储罐供应一桶水。"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)是否必需:$() 否$(br)$(l)有效位置:$() 任意面(非框架)$(br)$(l)变体类型:$() 强化型$(br)$(l)图形界面:$() 无$(br)$(l)创造模式:$() 此部件仅在创造模式可用，无合成配方。"
+        }
+    ]
+}

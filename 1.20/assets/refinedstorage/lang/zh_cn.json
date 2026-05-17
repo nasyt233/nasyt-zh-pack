@@ -1,0 +1,16 @@
+{
+    "text.autoconfig.refinedstorage.option.debug": "调试模式",
+    "text.autoconfig.refinedstorage.option.autocraftingPreviewStyle.tooltip": "选择自动合成预览显示为列表或树状结构",
+    "gui.refinedstorage.autocrafting_preview.zoom": "缩放",
+    "gui.refinedstorage.autocrafting_preview.style.tree": "树状视图",
+    "item.refinedstorage.debug_stick": "调试棒",
+    "gui.refinedstorage.autocrafting_monitor.state.ready": "准备就绪",
+    "gui.refinedstorage.autocrafting_monitor.extracting": "正在提取:%s",
+    "gui.refinedstorage.autocrafting_preview.request_cancelled.craft_subcomponents_and_try_again": "请先制作部分子组件后重试",
+    "text.autoconfig.refinedstorage.option.autocraftingPreviewStyle": "自动合成预览样式",
+    "gui.refinedstorage.autocrafting_preview.request_cancelled.too_many_subcomponents": "需要过多子组件",
+    "gui.refinedstorage.autocrafting_monitor.state.returning_internal_storage": "正在归还内部存储",
+    "gui.refinedstorage.autocrafting_monitor.state.completed": "已完成",
+    "text.autoconfig.refinedstorage.option.debug.tooltip": "在创造模式物品栏中启用网络调试覆盖层和调试棒(需要重启游戏)",
+    "gui.refinedstorage.autocrafting_monitor.state.extracting_initial_resources": "正在提取初始资源"
+}

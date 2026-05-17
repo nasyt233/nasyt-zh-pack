@@ -1,0 +1,6 @@
+{
+  "name": "鲜血符文",
+  "description": "有很多不同的符文。它们都有很酷的效果！试着混搭组合，看看哪种最适合你。",
+  "icon": "bloodmagic:blankrune",
+  "parent": "bloodmagic:altar"
+}

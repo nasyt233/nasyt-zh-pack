@@ -1,0 +1,31 @@
+{
+    "name": "真空陷阱",
+    "icon": "pneumaticcraft:vacuum_trap",
+    "category": "pneumaticcraft:spawning",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)真空陷阱/$是捕获生物并将其精华吸收至$(l:spawning/spawner_core)生成器核心/$的装置，用于后续$(l:spawning/pressurized_spawner)加压生成器/$运作。$(p)使用$(thing)真空陷阱/$需执行下列步骤:"
+        },
+        {
+            "type": "text",
+            "text": "$(li)1. 确保真空陷阱具有-0.5 bar或更低的压力。此处推荐使用$(l:base_concepts/upgrades#volume)容积升级/$。此外，若需移动真空陷阱，请使用扳手拆卸而非镐子破坏，以保留存储的真空。$(li)2. 放入未满的$(l:spawning/spawner_core)刷怪核心/$以接收捕获的生物。$(li)3. 通过$(thing)潜行并右击/$或施加红石信号开启真空陷阱门。"
+        },
+        {
+            "type": "text",
+            "title": "限制条件",
+            "text": "真空陷阱无法捕获:$(li)玩家$(li)无人机$(li)Boss级生物(凋灵、末影龙...)$(li)已驯化动物$(li)原版刷怪笼生成的任何生物$(p)此外，可通过将生物实体ID(如$(thing)minecraft:zombie/$)添加至$(thing)pneumaticcraft:vacuum_trap_blacklisted/$实体类型标签来设置黑名单。"
+        },
+        {
+            "type": "text",
+            "title": "记忆精华",
+            "text": "若真空陷阱储罐含有至少100mB$(l:base_concepts/memory_essence)记忆精华/$，生物吸收效率将大幅提升:单个被捕获生物可为安装的$(thing)刷怪核心/$提供2-4%精华(原为1%)。这意味着填满核心仅需捕获25-50只生物(原需100只)。每次捕获将消耗100mB记忆精华。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成真空陷阱",
+            "recipe": "pneumaticcraft:vacuum_trap"
+        }
+    ]
+}

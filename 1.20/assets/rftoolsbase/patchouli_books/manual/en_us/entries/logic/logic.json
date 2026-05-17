@@ -1,0 +1,20 @@
+{
+    "name": "逻辑门",
+    "icon": "rftoolsutility:logic",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该方块配备三个红石输入端口与一个输出端口。通过GUI界面可将任意输入组合转化为单一输出状态。针对每种输入组合，可设置输出为关闭、开启或保持状态。选择'保持'时，输出将维持切换至当前输入组合前的状态。"
+        },
+        {
+            "type": "text",
+            "text": "[待补充:逻辑门GUI界面截图]"
+        },
+        {
+            "type": "crafting",
+            "heading": "Digit",
+            "recipe": "rftoolsutility:logic"
+        }
+    ]
+}

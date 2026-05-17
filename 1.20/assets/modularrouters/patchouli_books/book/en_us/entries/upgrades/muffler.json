@@ -1,0 +1,19 @@
+{
+    "name": "消音器升级",
+    "category": "modularrouters:upgrades",
+    "icon": "modularrouters:muffler_upgrade",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此升级可用于抑制物品路由器发出的声音和粒子效果，如果嘈杂模块经常在玩家常驻的地方运行，这会很有用。$(li)路由器中一个或多个消音器升级将禁用所有可听效果$(li)两个或更多还将禁用所有粒子效果(光束和飞行物品)"
+        },
+        {
+            "type": "text",
+            "text": "$(li)三个升级还将禁用路由器的活动动画；路由器方块正面的脉动纹理$(p)请注意，所有声音和粒子效果也可以在模组配置中禁用；此升级仅在声音/效果未被禁用时有用。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:muffler_upgrade"
+        }
+    ]
+}

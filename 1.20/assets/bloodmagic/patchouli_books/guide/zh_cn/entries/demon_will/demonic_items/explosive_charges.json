@@ -1,0 +1,214 @@
+{
+  "name": "爆破炸弹",
+  "icon": "bloodmagic:shaped_charge",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对于那些不肯胸怀大志的人来说，挖掘和造林当然也算不错，但凡是有点自尊的血魔法师，谁会堕落到去干那种事呢？$(br2)有鉴于此，你设计出了一些阴险的小装置。只要把它们扔向那些烦人的树木、岩石，或任何你想让其不复存在的东西，然后等它们自行点燃即可。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不仅如此，你还可以用特定材料和少量$(raw)意志$()对它们进行$(item)涂覆强化$()，以提升它们的功能，具体说明见每个词条后方。$(br2)当前可用的涂覆强化如下：$(li)福运——被破坏的方块会受到$(thing)时运$()效果影响。$(li)高温工具——被破坏的方块会被$(thing)冶炼$()。$(li)柔触——被破坏的方块会受到$(thing)精准采集$()效果影响。$(li)虚空诅咒——“垃圾”方块不会掉落为物品，而是会被虚空吞噬。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "固形炸药",
+      "recipe": "bloodmagic:soulforge/shaped_charge",
+      "anchor": "shaped_charge",
+      "text": "$(item)定向炸药$()会摧毁它落点所在方块那一面的一个 5x5x5 立方体区域，掉落其中的所有方块，就如同用镐开采一样。它甚至对黑曜石也有效，而且在此过程中还会发出一声令人无比满足的 $(o)轰隆$()。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_smelting",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/shaped_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "福运",
+      "recipe": "bloodmagic:soulforge/shaped_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "增强固形炸药",
+      "recipe": "bloodmagic:soulforge/aug_shaped_charge",
+      "anchor": "shaped_charge_2",
+      "text": "$(item)增强固形炸药$()是标准固形炸药的直接升级版。它会沿着落点方块所朝向的一侧摧毁一个 7x7x7 的立方体区域，并像用镐开采一样掉落所有方块。它还可以被赋予 $(thing)时运II$()。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_smelting_l",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/aug_shaped_charge_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "福运",
+      "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_1_l",
+      "b.heading": "幸运 II",
+      "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "凿隧固形炸药",
+      "recipe": "bloodmagic:soulforge/shaped_charge",
+      "anchor": "shaped_charge_tunneling",
+      "text": "$(item)凿隧固形炸药$()会朝着它落到的方块那一侧，炸出一条 5x5x20 的隧道，并且会像用镐开采一样掉落其中所有方块。很适合采矿。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_smelting_l",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/shaped_charge_deep_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "福运",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_1_l",
+      "b.heading": "幸运 II",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "采伐炸药",
+      "recipe": "bloodmagic:soulforge/deforester_charge",
+      "anchor": "deforester_charge",
+      "text": "$(item)采伐炸药$()用于砍树。它可以对原木或树叶使用，几乎能放倒除最巨大的树木之外的所有树木，并且一次最多可破坏 $(item)两组$()原木（还会顺带整齐地清除沿途遇到的树叶！）即使是丛林中的巨树，也会在几秒钟内倒下。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_smelting",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/deforester_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "福运",
+      "recipe": "bloodmagic:soulforge/deforester_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "采伐炸药 II",
+      "recipe": "bloodmagic:soulforge/deforester_charge_2",
+      "anchor": "deforester_charge_2",
+      "text": "$(item)采伐炸药 II$()和标准的采伐炸药一样，用于破坏木头和树木。它最多可以破坏 8x64 根原木，并清除所有相连的树叶。非常适合在你看中的任何深色橡树林或丛林里，给自己开辟出一片漂亮的空地。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_2_smelting_l",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/deforester_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "福运",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_1_l",
+      "b.heading": "幸运 II",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "可控炸药",
+      "recipe": "bloodmagic:soulforge/vein_charge",
+      "anchor": "controlled_charge",
+      "text": "$(item)可控炸药$()只会摧毁$(thing)与其落点处方块相同的方块$()。它会从原点开始向外寻觅，最多摧毁 3 组方块。和其他炸药一样，所有开采的方块都会掉落。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_smelting",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/vein_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "福运",
+      "recipe": "bloodmagic:soulforge/vein_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "可控炸药 II",
+      "recipe": "bloodmagic:soulforge/vein_charge_2",
+      "anchor": "controlled_charge_2",
+      "text": "$(item)可控炸药 II$()的行为与$(item)可控炸药$()完全相同，不过它一次最多可摧毁 8 组方块。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_2_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_2_smelting_l",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/vein_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "福运",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_1_l",
+      "b.heading": "幸运 II",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "真菌炸弹",
+      "recipe": "bloodmagic:soulforge/fungal_charge",
+      "anchor": "fungal_charge",
+      "text": "$(item)真菌炸弹$()用于砍倒巨型蘑菇，无论是在主世界还是下界。虽然你几乎不可能在一次使用中达到这个上限，但它最多可以破坏 $(item)三组方块$()。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_smelting",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/fungal_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "福运",
+      "recipe": "bloodmagic:soulforge/fungal_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "真菌炸弹 II",
+      "recipe": "bloodmagic:soulforge/fungal_charge",
+      "anchor": "fungal_charge_2",
+      "text": "$(item)真菌炸弹 II$()用于砍倒主世界和下界中的巨型蘑菇。每次充能最多可摧毁 8 组满满的蘑菇好东西。$(br2)你到底为什么会需要这个？"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "虚空",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_2_voiding",
+      "b.heading": "高温工具",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_2_smelting_l",
+      "c.heading": "柔触",
+      "c.recipe": "bloodmagic:soulforge/fungal_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "福运",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_1_l",
+      "b.heading": "幸运 II",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_2_l"
+    }
+  ]
+}

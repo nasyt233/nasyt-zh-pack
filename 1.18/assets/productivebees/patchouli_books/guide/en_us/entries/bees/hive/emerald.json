@@ -1,0 +1,19 @@
+{
+    "name": "绿宝石蜂",
+    "icon": "minecraft:emerald",
+    "read_by_default": true,
+    "category": "productivebees:bees_hive",
+    "flag": "productivebees:emerald",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "绿宝石蜂",
+            "text": "由$(l:bees/wild/slimy)粘液蜂$(/l)与$(l:bees/hive/diamond)钻石蜂$(/l)杂交培育。",
+            "anchor": "emerald"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:configurable_bee{type:'productivebees:emerald'}"
+        }
+    ]
+}

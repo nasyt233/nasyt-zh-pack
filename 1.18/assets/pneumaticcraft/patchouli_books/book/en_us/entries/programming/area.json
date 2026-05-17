@@ -1,0 +1,31 @@
+{
+    "name": "区域部件",
+    "icon": "pneumaticcraft:textures/progwidgets/area_piece.png",
+    "category": "pneumaticcraft:widget_other",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)区域/$部件仅用作其他部件的参数，以告知它们应应用于哪个区域(可能是一个方块)。要使用此部件，您需要一个$(l:tools/gps_tool)GPS工具/$和/或$(l:tools/gps_area_tool)GPS区域工具/$。$(p)设置区域部件有三种常见方式:"
+        },
+        {
+            "type": "text",
+            "text": "1. $(thing)右键单击/$ $(l:programming/programmer)程序员/$ GUI中的区域部件以打开配置GUI，并在那里设置。您可以使用两个$(thing)GPS/$按钮设置区域的范围(点击打开另一个GUI并从您的物品栏中选择一个$(l:tools/gps_tool)GPS工具/$)，并通过下方的单选按钮选择$(thing)区域类型/$及相关参数。"
+        },
+        {
+            "type": "text",
+            "text": "2. 在世界中设置一个$(l:tools/gps_tool)GPS工具/$或$(l:tools/gps_area_tool)GPS区域工具/$。在$(l:programming/programmer)程序员/$ GUI中，您可以:$(li)$(thing)左键单击/$ $(item)GPS(区域)工具/$于现有的$(thing)区域/$部件上以将工具的设置复制到部件$(li)$(thing)左键单击/$ $(item)GPS工具/$于空编程区域上以创建新的$(l:programming/coordinate)坐标/$部件$(li)$(thing)Shift+左键单击/$ $(item)GPS工具/$于空编程区域上以创建新的$(thing)区域/$部件$(li)$(thing)左键单击/$ $(item)GPS区域工具/$于空编程区域上以创建新的$(thing)区域/$部件。"
+        },
+        {
+            "type": "text",
+            "text": "3. 高级选项:您可以使用$(thing)变量/$，这些变量由$(l:programming/coordinate_operator)坐标操作符/$部件创建。$(l:programming/programmer)程序员/$必须处于$(thing)高级/$模式才能使变量可用；在GPS按钮旁边，您现在还会看到下拉选择字段。您可以在那里选择一个已知的变量名，此区域的相应角落将使用该变量的位置。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/area_piece.png"
+            ],
+            "text": "$(italic)区域部件/$"
+        }
+    ]
+}

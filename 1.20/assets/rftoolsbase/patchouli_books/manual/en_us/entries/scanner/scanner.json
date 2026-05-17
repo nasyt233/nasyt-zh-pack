@@ -1,0 +1,12 @@
+{
+    "name": "存储扫描器",
+    "icon": "rftoolsstorage:storage_scanner",
+    "category": "rftoolsbase:category_rftoolsstorage_scanner",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "存储扫描器是一个强大的方块，可以搜索附近的物品栏并显示其中的物品。还可以访问这些物品并重新存储它们。"
+        }
+    ]
+}

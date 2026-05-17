@@ -1,0 +1,11 @@
+{
+  "name": "物质传输器",
+  "icon": "rftoolsutility:matter_transmitter",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "pages": [
+    {
+      "type": "text",
+      "text": "物质传输器是一种可以将玩家传送到任意其他$(l:rftoolsutility:machines/matter_receiver)物质接收器$(/l)的设备。使用$(l:rftoolsutility:machines/dialing_device)传送控制器$(/l)将物质传输器拨号到某个接收器。$(br2)$(5)对这台机器进行注能$()会降低能耗并提升传送速度。"
+    }
+  ]
+}

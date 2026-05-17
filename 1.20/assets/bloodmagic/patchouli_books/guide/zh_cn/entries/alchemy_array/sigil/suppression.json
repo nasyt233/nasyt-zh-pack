@@ -1,0 +1,19 @@
+{
+  "name": "抑液印记",
+  "icon": "bloodmagic:sigilofsuppression",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当按下 [$(k:use)] 激活 $(item)抑液印记$() 时，它会暂时抹除持有者周围约 6 格半径内的所有液体。在离开相应液体一小段时间后，它会恢复如初，仿佛从未消失过一样。虽然这会让探索下界的熔岩海轻松得多，但在其激活时，要小心别跳进任何深水池里！"
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "抑液试剂",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_suppression",
+      "array.heading": "抑液印记",
+      "array.recipe": "bloodmagic:array/suppressionsigil",
+      "array.text": "$(italic)比虚空印记®更好！"
+    }
+  ]
+}

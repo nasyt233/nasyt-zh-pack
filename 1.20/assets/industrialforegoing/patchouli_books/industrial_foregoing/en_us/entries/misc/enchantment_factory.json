@@ -1,0 +1,17 @@
+{
+    "name": "附魔工厂",
+    "icon": "industrialforegoing:enchantment_factory",
+    "category": "industrialforegoing:misc",
+    "sortnum": 0,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "该机器在提供大量$(l:agr_hus/essence)精华$()和物品时，会为物品施加$(6)30$()级附魔。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:enchantment_factory"
+        }
+    ]
+}

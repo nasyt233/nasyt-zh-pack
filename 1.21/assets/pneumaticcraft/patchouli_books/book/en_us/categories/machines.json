@@ -1,0 +1,6 @@
+{
+    "name": "机械装置",
+    "description": "提供实用功能的机械及其他设备，其中多数需要$(l:base_concepts/pressure)气压/$驱动。",
+    "icon": "pneumaticcraft:vortex_tube",
+    "sortnum": 5
+}

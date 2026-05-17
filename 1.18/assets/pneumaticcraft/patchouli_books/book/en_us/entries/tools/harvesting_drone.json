@@ -1,0 +1,33 @@
+{
+    "name": "收获型无人机",
+    "icon": "pneumaticcraft:harvesting_drone[pneumaticcraft:air=120000]",
+    "category": "pneumaticcraft:tools",
+    "advancement": "pneumaticcraft:pressure_chamber",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)收获型无人机/$是特化的非编程类$(l:tools/drone)无人机/$，将在部署点为中心的17×17×17立方区域内执行$(l:programming/harvest)作物/树木采收/$任务。该无人机$(italic)不会/$拾取采收物。"
+        },
+        {
+            "type": "spotlight",
+            "title": "自动充能",
+            "item": "pneumaticcraft:charging_station",
+            "text": "与所有无人机相同，此类无人机需依赖$(l:base_concepts/pressure)气压/$运作。当气压不足时，会自动寻找$(l:tools/drone#charging)配备分发器升级的充能站/$。"
+        },
+        {
+            "type": "entity",
+            "entity": "pneumaticcraft:harvesting_drone",
+            "offset": -0.3
+        },
+        {
+            "type": "text",
+            "title": "工具使用",
+            "text": "若通过$(thing)潜行+右键点击/$将$(item)收获型无人机/$部署在仅含任意$(item)锄/$的物品栏旁，无人机将使用该锄自动补种作物。未装备锄时不会执行任务。若无需补种功能，可部署在其他任意方块旁。"
+        },
+        {
+            "type": "crafting",
+            "text": "注意:收获型无人机已掌握用锄替代斧伐树的技巧——它们就是如此聪明。",
+            "recipe": "pneumaticcraft:harvesting_drone"
+        }
+    ]
+}

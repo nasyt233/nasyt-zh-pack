@@ -1,0 +1,30 @@
+{
+  "name": "血命果",
+  "icon": "bloodmagic:weak_tau",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:weak_tau": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你可以在 $(l:bloodmagic:dungeons/lobby)简易地牢$() 中找到血命果，之后便可进行种植。作为 $(thing)恶魔领域$() 的原生植物，它的生命周期不幸比朴素的 $(item)马铃薯$() 要复杂一些。$(br2)血命果会根据生长环境成熟为两种变种之一。默认情况下，它会长成 $(item)血命果$()，并可进一步加工成 $(item)血命油$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "血命油",
+      "recipe": "bloodmagic:alchemytable/tau_oil",
+      "text": "$(italic)尝起来像血橙，但又不太一样。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "血命油目前有两种主要用途。它可以将任何 $(l:bloodmagic:alchemy_table/anointments)涂覆强化$() 的持续时间延长至原来的四倍，或者用于合成 $(item)中级切削油$()。其作用与 $(l:bloodmagic:utility/alchemical_reaction_chamber#basic_cutting_fluid)基础切削油$() 类似，但持续时间是其八倍，并提供 25% 的速度加成。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:strong_tau",
+      "link_recipe": "true",
+      "text": "不过，$(item)血命果$()还有另一种更具挑战性的生长方式。如果植株成熟时，上方正站着一只$(thing)生物$()（例如奶牛），它就会汲取该实体的生命值，以满足其黑暗的饥渴。通过这种方式，就能种出$(item)饱满血命果$()。"
+    }
+  ]
+}

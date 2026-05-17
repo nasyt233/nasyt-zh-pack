@@ -1,0 +1,25 @@
+{
+    "name": "流体运输器",
+    "icon": "industrialforegoing:fluid_transporter_type",
+    "category": "industrialforegoing:transport",
+    "sortnum": 0,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "流体运输器可用于在相距1个方块的库存之间运输流体。你需要在提取端和插入端都有一个运输器。$(br2)多种运输器类型可以在同一个方块中，它们有插入模式和提取模式。要更改模式，你需要右键点击中间区域。"
+        },
+        {
+            "type": "text",
+            "text": "你可以使用黑名单和白名单模式在图形用户界面中过滤交互内容。$(br2)要移除升级或传送器，你可以潜行 + 右键点击其中一个传送器。$(br2)在调节模式下，当传送器处于插入模式时，你可以指定一个物品栏可以容纳多少物品/流体。"
+        },
+        {
+            "type": "text",
+            "text": "你可以使用速度附加组件来加快传送器的工作速度，并且通过右键点击传送器的外环，使用效率附加组件来传输更多物品。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:item_transporter_type"
+        }
+    ]
+}

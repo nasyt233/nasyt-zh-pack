@@ -1,0 +1,120 @@
+{
+    "name": "锻砧节奏仪式",
+    "icon": "minecraft:crafting_table",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "锻砧节奏仪式",
+            "multiblock_id": "bloodmagic:crafting",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式占卜器 [暮色]$()来更轻松地建造。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "crafting",
+            "text_overrides": [
+                [
+                    "Item Filter",
+                    "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+                ]
+            ]
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)锻砧节奏仪式$()是一个强大且多功能的仪式，允许你自动合成标准合成配方以及使用你的$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()或$(l:bloodmagic:demon_will/will_manipulation/soul_forge)地狱火熔炉$()(如果适当增强)的配方。然而，它可能有点复杂，因此接下来是一个设置教程。$(br2)每个仪式只能处理一个配方。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "首先，我们需要指定我们希望仪式合成的配方。这通过使用物品过滤器来完成。$(br2)可以使用多种类型的物品过滤器，但仪式一次只接受一个过滤器；任何额外的过滤器将被忽略。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "可接受的过滤器类型:$(li)标准物品过滤器:精确指定每个槽位使用的物品。$(li)标签物品过滤器:使用$(thing)标签$()指定物品类型。例如配方需要任意石材(可兼容安山岩、花岗岩等)时，可在过滤器中输入 forge:stone。$(li)模组物品过滤器:该槽位将使用指定模组的任意物品。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/ritual/autocraft/filter_pickaxe.png"
+            ],
+            "title": "过滤器示例",
+            "border": true,
+            "text": "配置用于自动合成$(item)石镐$()的标准物品过滤器。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "接下来需将物品过滤器放置在仪式结构上。图示使用$(item)物品展示框$()，也可用箱子替代。注意:若在箱内放置多个$(item)过滤器$()，仅首个生效。$(br2)默认输入箱与输出箱位置相同，但可通过$(l:bloodmagic/rituals/ritual_tinkerer)仪式调试器$()调整。此功能对需重复利用组件的配方(如$(l:bloodmagic:altar/soul_network)血之宝珠$())尤为重要。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/ritual/autocraft/default_placement.png",
+                "bloodmagic:images/entries/ritual/autocraft/optional_placement.png"
+            ],
+            "title": "已部署的过滤器",
+            "border": true,
+            "text": "常规布局的过滤器与箱子，以及$(l:bloodmagic/rituals/ritual_tinkerer)调试后$()带独立输入/输出箱的仪式"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "若注入$(steadfast)坚定$()或$(corrosive)腐蚀$()意志，仪式将转为调用已链接的$(l:bloodmagic:demon_will/will_manipulation/soul_forge)炼狱熔炉$()或$(l:bloodmagic:alchemy_table/alchemy_table)炼金台$()进行自动合成。此类配方均为无序合成，但若需两个相同物品，必须在过滤器中重复指定两次。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/ritual/autocraft/catalyst_recipe.png"
+            ],
+            "title": "炼金过滤器",
+            "border": true,
+            "text": "配置用于合成$(l:bloodmagic:alchemy_table/potions)简易催化剂$()的过滤器。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "recipeRange",
+            "text_overrides": [
+                [
+                    "Item Filter",
+                    "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+                ]
+            ],
+            "text": "支持$(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准$()、$(l:bloodmagic:demon_will/item_routing/tag_item_filter)标签$()及$(l:bloodmagic:demon_will/item_routing/mod_item_filter)模组物品过滤器$()。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "inputRange"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "outputRange"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "outputFilterRange",
+            "text_overrides": [
+                [
+                    "filter",
+                    "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+                ]
+            ],
+            "text": "支持$(l:bloodmagic:demon_will/item_routing/standard_item_filter)标准$()、$(l:bloodmagic:demon_will/item_routing/tag_item_filter)标签$()及$(l:bloodmagic:demon_will/item_routing/mod_item_filter)模组物品过滤器$()。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "hellforgedRange"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "steadfast"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "crafting",
+            "page_type": "corrosive"
+        }
+    ]
+}

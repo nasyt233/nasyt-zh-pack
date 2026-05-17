@@ -1,0 +1,29 @@
+{
+  "name": "充能符文",
+  "icon": "bloodmagic:chargingrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)充能符文$()是一种独特的符文升级。当$(l:bloodmagic:altar/blood_altar)血之祭坛$()既未在进行合成，也未在为$(l:bloodmagic:altar/soul_network)血晶球$()充能时，它会从祭坛中虹吸$(blood)LP$()，为内部缓冲充能。下次有物品放入祭坛时，它会瞬间消耗储存的充能，并以 1:1 的比例将其应用于该物品的合成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "血之祭坛每 20 游戏刻进行一次充能刻，每个$(l:bloodmagic:altar/blood_rune/acceleration_rune)促速符文$(/l)可使该间隔减少 1。$(br2)血之祭坛每次充能刻的充能速度为：[$(blood)10LP$() x $(l:bloodmagic:altar/blood_rune/charging_rune)充能符文$() x (1 + $(l:bloodmagic:altar/blood_rune/speed_rune)速度符文$()/10)] $(br2)血之祭坛可容纳的最大充能量为每个$(item)充能符文$()提供 $(blood)1000 LP$()，若该数值大于 1，则还需乘以：[(主血之祭坛储罐的容量)/20000]"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_charging"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_charging_2",
+      "text": "用从 $(l:bloodmagic:dungeons/endless_realm)恶魔领域$() 掠夺来的一些 $(item)下界合金碎片$() 和一些 $(item)复杂狱锻部件$()，你可以让你的 $(item)充能符文$() 的能力翻倍，无论是容量还是速度。"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/charging",
+      "text": "如果你改变主意了，你可以在 ARC 中撤销该配方。"
+    }
+  ]
+}

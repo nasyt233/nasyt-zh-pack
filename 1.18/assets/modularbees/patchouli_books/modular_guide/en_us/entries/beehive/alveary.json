@@ -1,0 +1,17 @@
+{
+    "name": "模块化蜂巢框架",
+    "icon": "modularbees:modular_beehive_alveary",
+    "read_by_default": true,
+    "category": "modularbees:beehive",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "模块化蜂巢框架",
+            "text": "核心蜂箱本身无法容纳蜜蜂，需要借助蜂巢框架来安置所有蜜蜂。$(br)每个蜂巢框架可容纳5只蜜蜂，需使用蜜蜂囚笼将蜜蜂放入其中。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "modularbees:modular_alveary"
+        }
+    ]
+}

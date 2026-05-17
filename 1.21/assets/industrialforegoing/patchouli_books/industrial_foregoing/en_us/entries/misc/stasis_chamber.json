@@ -1,0 +1,17 @@
+{
+    "name": "凝滞舱",
+    "icon": "industrialforegoing:stasis_chamber",
+    "category": "industrialforegoing:misc",
+    "sortnum": 5,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "通电时，该机器会$(6)冻结$()并$(6)治愈$()工作区域内的所有实体。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:stasis_chamber"
+        }
+    ]
+}

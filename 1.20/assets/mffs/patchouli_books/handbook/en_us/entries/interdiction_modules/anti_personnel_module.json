@@ -1,0 +1,18 @@
+{
+    "name": "反人员模块",
+    "icon": "mffs:anti_personnel_module",
+    "category": "mffs:interdiction_modules",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:anti_personnel_module",
+            "link_recipe": true,
+            "text": "$(5)反人员模块$()是$(l:mffs:machines/interdiction_matrix)拦截矩阵$()的可选组件。安装后，矩阵将自动侦测进入作用范围的未授权玩家并几乎瞬间消灭。友好生物与敌对生物不受影响。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:anti_personnel_module",
+            "text": "合成$(5)反人员模块$()。"
+        }
+    ]
+}

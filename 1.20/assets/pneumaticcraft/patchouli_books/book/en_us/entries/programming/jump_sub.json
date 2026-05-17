@@ -1,0 +1,19 @@
+{
+    "name": "跳转子程序控件",
+    "icon": "pneumaticcraft:textures/progwidgets/jump_sub_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此控件功能类似$(thing)跳转/$，区别在于子程序执行完毕后，流程将继续执行连接在$(thing)跳转子程序/$控件底部的控件。$(thing)跳转子程序/$适用于复用通用代码，可通过跳转前赋值变量实现带参子程序调用。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/jump_sub_piece.png"
+            ],
+            "text": "$(italic)跳转子程序控件/$"
+        }
+    ]
+}

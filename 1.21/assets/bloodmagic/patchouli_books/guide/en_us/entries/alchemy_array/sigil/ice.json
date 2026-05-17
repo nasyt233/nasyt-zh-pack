@@ -1,0 +1,14 @@
+{
+    "name": "冰湖符文[尚未实现]",
+    "icon": "bloodmagic:icesigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "extra_recipe_mappings": {
+        "bloodmagic:icesigil": 0
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "[WIP 笔记]$(br)[尚未实现]$(br2)冰霜行者附魔作为符印。"
+        }
+    ]
+}

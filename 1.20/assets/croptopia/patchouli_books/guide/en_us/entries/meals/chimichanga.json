@@ -1,0 +1,12 @@
+{
+    "name": "奇米昌加",
+    "icon": "croptopia:chimichanga",
+    "category": "croptopia:meals",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:chimichanga",
+            "text": "Recipe guide."
+        }
+    ]
+}

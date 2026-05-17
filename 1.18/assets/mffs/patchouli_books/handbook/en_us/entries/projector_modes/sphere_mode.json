@@ -1,0 +1,32 @@
+{
+    "name": "球体模式",
+    "icon": "mffs:sphere_mode",
+    "category": "mffs:projector_modes",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:sphere_mode",
+            "link_recipe": true,
+            "text": "默认情况下，$(2)球体模式$()会将投影仪设置为生成厚度精确为1格的球形力场。每个$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()可使力场尺寸扩大1格。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:sphere_mode",
+            "text": "合成$(2)球体模式$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "力场调整",
+            "text": "向带方向箭头的物品槽添加$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()，每个模块可使力场半径额外扩大1格。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/sphere_mode.png"
+            ],
+            "border": true,
+            "title": "投影效果",
+            "text": "正在投影经过缩放的$(2)球体模式$()力场。"
+        }
+    ]
+}

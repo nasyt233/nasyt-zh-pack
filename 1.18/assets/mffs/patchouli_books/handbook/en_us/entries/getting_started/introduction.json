@@ -1,0 +1,29 @@
+{
+    "name": "介绍",
+    "icon": "minecraft:lectern",
+    "category": "mffs:getting_started",
+    "sortnum": 0,
+    "priority": true,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)模块化力场系统$()(或MFFS)是一个为Minecraft添加 $(3)力场$()、$(5)高科技机器$() 和 $(6)防御措施$() 的模组。厌倦了核爆炸炸毁您的房子，或想阻止他人进入您的秘密基地？别再说了，$(l)我们为您搞定！$()"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/overview.png"
+            ],
+            "border": true,
+            "text": "MFFS力场技术概述"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "力场可用于多种用途，包括:$(li)阻止入侵者进入房屋$(li)构建建筑结构$(li)创建水下基地或气闸室$(li)消灭靠近的生物$(li)在陷阱中捕获敌人$(li)防御弹道导弹$(li)没收玩家物品$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "MFFS还具备配置选项，可$(3)消除对电力的依赖$()，使其能在原版Minecraft或与其他模组组合中使用。MFFS最常见于$(2)多人联机$()世界，但同样能为$(2)单人游戏$()带来诸多优势。"
+        }
+    ]
+}

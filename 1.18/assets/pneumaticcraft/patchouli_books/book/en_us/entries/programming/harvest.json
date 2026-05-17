@@ -1,0 +1,29 @@
+{
+    "name": "收割组件",
+    "icon": "pneumaticcraft:textures/progwidgets/harvest_piece.png",
+    "category": "pneumaticcraft:widget_interact",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "无人机将收割指定$(l:programming/area)区域/$内所有完全成熟的作物或树木。作物方块掉落的物品$(italic)不会/$被自动拾取；需额外添加$(l:programming/pickup_item)拾取物品/$组件，或使用其他收集方式(例如另一架$(item)无人机/$)。$(p)可连接可选$(l:programming/item_filter)物品过滤器/$以限制收割的作物类型(使用作物种子进行过滤)。"
+        },
+        {
+            "type": "text",
+            "title": "工具配置",
+            "text": "可让$(item)无人机/$通过$(l:programming/inventory_import)物品导入/$功能装备$(item)锄/$。装备锄时，作物收割后将自动补种(此举会消耗锄的耐久度)。$(p)通过在组件设置GUI中勾选$(item)需要锄/$选项，可强制$(item)无人机/$仅在携带锄时收割；当锄损坏时，无人机将获取新锄后再继续收割作业。"
+        },
+        {
+            "type": "text",
+            "title": "收割数量限制",
+            "text": "通过$(thing)右击/$$(thing)收割/$组件可将收割操作次数限制为指定数值。$(p)例如设定为1时，$(item)无人机/$每次执行仅收割一个方块，完成后立即执行下一组件。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/harvest_piece.png"
+            ],
+            "text": "$(italic)别动我的地盘/$"
+        }
+    ]
+}

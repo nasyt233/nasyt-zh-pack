@@ -1,0 +1,57 @@
+{
+  "name": "仪式推测杖",
+  "icon": "bloodmagic:ritualdiviner",
+  "category": "bloodmagic:rituals",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "仪式的合成是一项精细的工作；即使你拥有正确的$(item)元素铭文工具$()，也不能随意乱画符文就指望仪式生效。幸运的是，$(item)仪式推测杖$()能帮上忙。$(br2)按住[$(k:sneak)]并按下[$(k:use)]或[$(k:attack)]即可在可用仪式之间双向切换。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你还可以通过按下 [$(k:use)] 来改变完成后的仪式朝向。这样只会影响少数几种仪式，例如 $(l:bloodmagic:rituals/ritual_list/ritual_speed)速移仪式$()，因为大多数仪式都是对称的。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:ritual_diviner_0",
+      "text": "只需在看着 $(item)主仪式石$() 时轻触 [$(k:use)]，占卜器就会用你身上携带的任意 $(item)仪式石$() 搭建当前所选的仪式。简直就像魔法一样！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "仪式推测杖可以破坏可替换的方块（如高草、积雪等），但不能破坏石头或泥土之类的实体方块，所以在开始建造前务必先清理好区域，否则 $(l:bloodmagic:rituals/activation_crystals)Activation Crystal$() 将无法正常发挥作用。$(br2)还需要注意的是，基础仪式推测杖只能创建一些较为基础的仪式。如果你想让你的推测杖发挥最大作用，就必须用 $(dusk)元素铭文工具：薄暮$() 对其进行升级。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:ritual_diviner_1",
+      "anchor": "dusk",
+      "text": "与元素铭文工具不同，仪式推测杖和仪式推测杖【薄暮】永远不会耗尽。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "基础仪式推测杖在制作时需要各一种 $(item)元素铭文工具$()，因此还需要一座 3 级的 $(l:bloodmagic:altar/blood_altar)血之祭坛$(/l)。$(br2)四种基础元素铭文工具都可以在你的祭坛中合成，每个需要 $(blood)1,000 LP$()，具体如后续页面所示。类似地，制作仪式推测杖[薄暮] 需要一座 4 级祭坛来制作两个薄暮元素铭文工具，每个需要花费 $(blood)2,000 LP$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也可以用这些工具手工铭刻符文，但这基本只适合用于装饰，因为这样既缓慢又不够精确。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "元素铭文工具：空气",
+      "a.recipe": "bloodmagic:altar/air_tool",
+      "b.heading": "元素铭文工具：火",
+      "b.recipe": "bloodmagic:altar/fire_tool"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "元素铭文工具：水",
+      "a.recipe": "bloodmagic:altar/water_tool",
+      "b.heading": "元素铭文工具：地",
+      "b.recipe": "bloodmagic:altar/earth_tool"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "元素铭文工具：薄暮",
+      "recipe": "bloodmagic:altar/dusk_tool"
+    }
+  ]
+}

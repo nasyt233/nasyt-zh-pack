@@ -1,0 +1,12 @@
+{
+    "name": "食物压榨机",
+    "icon": "croptopia:food_press",
+    "category": "croptopia:utensils",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:food_press",
+            "text": "食物压榨机的配方"
+        }
+    ]
+}

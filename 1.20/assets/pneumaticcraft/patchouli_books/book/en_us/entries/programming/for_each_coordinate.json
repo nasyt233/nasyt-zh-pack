@@ -1,0 +1,24 @@
+{
+    "name": "遍历坐标组件",
+    "icon": "pneumaticcraft:textures/progwidgets/for_each_coordinate.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此高级组件将遍历指定$(l:programming/area)区域/$内的所有坐标。每次遍历时，会将$(ttcolor)$(t:右键点击组件配置变量)指定变量/$设为当前坐标，并跳转至所连接$(l:programming/text)文本组件/$匹配的$(l:programming/label)标签/$。当子流程执行完毕(即到达程序末端本应返回$(l:programming/start)起始组件/$时)，将返回此组件继续处理下一坐标。"
+        },
+        {
+            "type": "text",
+            "title": "中断循环",
+            "text": "可通过将$(thing)遍历坐标/$组件使用的坐标变量设为超出当前世界建筑高度的任意位置来中断循环。当程序下次跳回$(thing)遍历坐标/$组件时，将检测到此状态并终止后续坐标遍历。$(p)$(italic)由于MC 1.18+版本新增世界高度机制，此行为已变更；(0，0，0)坐标曾被视作无效值(在虚无世界中始终存疑)，新版本中此设定更显矛盾。/$"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/for_each_coordinate.png"
+            ],
+            "text": "$(italic)遍历坐标组件/$"
+        }
+    ]
+}

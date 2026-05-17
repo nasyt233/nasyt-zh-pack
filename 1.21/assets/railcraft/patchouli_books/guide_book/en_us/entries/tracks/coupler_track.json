@@ -1,0 +1,15 @@
+{
+    "name": "耦合器轨道",
+    "icon": "railcraft:iron_coupler_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "这些轨道设计用于创建或分解矿车列车。它们必须由红石供能才能工作。右键点击耦合器轨道会将其切换到解耦模式，反之亦然。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "耦合器轨道可以链接起来，当与列车检测器结合时，连接整个列车。$(br)耦合器轨道有一个额外的模式叫做自动耦合，可以用撬棍配置。这设置一个矿车与它碰撞的下一个矿车耦合。"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "创造模式蒸汽发生器",
+    "icon": "bigreactors:reinforced_turbinecreativesteamgenerator",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinecreativesteamgenerator",
+            "link_recipe": true,
+            "title": "蒸汽发生器",
+            "text": "蒸汽发生器是一个仅在创造模式可用的部件，作为涡轮机的恒定蒸汽源。$(br2)此部件自动向蒸汽流体储罐供应蒸汽，最多达到部件变体允许的最大量，但仅在涡轮机激活时。|6n7p||6n7p|"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意面(不在框架上)$(br)$(l)变体:$() 所有$(br)$(l)图形界面:$() 否$(br)$(l)创造模式:$() 此部件仅在创造模式可用，且没有合成配方。"
+        }
+    ]
+}

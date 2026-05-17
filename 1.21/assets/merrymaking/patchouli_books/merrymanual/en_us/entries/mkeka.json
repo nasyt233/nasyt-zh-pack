@@ -1,0 +1,22 @@
+{
+    "name": "非洲传统垫",
+    "icon": "merrymaking:mkeka",
+    "category": "merrymaking:kwanzaa",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "非洲传统垫",
+            "item": "merrymaking:mkeka",
+            "text": "非洲传统垫具有方向性，可与烛台架、圣杯及玉米互动。$(br2)单个非洲传统垫可容纳:$(li)1个烛台架$(li)至多3个玉米$(li)1个圣杯$(li)1个圣杯与至多3个玉米的组合。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "空手点击即可移除非洲传统垫上的物品。"
+        },
+        {
+            "type": "crafting",
+            "title": "非洲传统垫",
+            "recipe": "merrymaking:mkeka"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "气压等级体系",
+    "icon": "pneumaticcraft:advanced_pressure_tube",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)当前设有三个$(thing)等级/$的气动设备:$(li)$(thing)一级/$机器标称抗压能力为5巴$(li)$(thing)一级半/$机器抗压上限为10巴$(li)$(thing)二级/$机器抗压上限为20巴"
+        },
+        {
+            "type": "text",
+            "text": "1.5级是$(pncr)在MC1.18版本新增的过渡等级，主要用于解锁原二级专属功能:$(li)将工具充气至10巴$(li)获取$(item)钻石钻头/$(实现3×3区域挖掘，此前需$(item)下界合金钻头/$)"
+        },
+        {
+            "type": "text",
+            "title": "表压概念",
+            "text": "注意:$(pncr)中的$(thing)巴/$单位表示$(bold)超出/$标准大气压的压强值，因此0巴为常压状态，-1巴代表真空。该计量方式亦称$(thing)表压/$。"
+        }
+    ]
+}

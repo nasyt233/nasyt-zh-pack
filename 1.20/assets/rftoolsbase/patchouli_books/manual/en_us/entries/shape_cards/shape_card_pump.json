@@ -1,0 +1,12 @@
+{
+    "name": "泵卡片",
+    "icon": "rftoolsbuilder:shape_card_pump",
+    "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+    "sortnum": 50,
+    "pages": [
+        {
+            "type": "text",
+            "text": "泵卡片可用于由建造者泵送采石场。"
+        }
+    ]
+}

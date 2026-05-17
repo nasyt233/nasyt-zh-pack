@@ -1,0 +1,12 @@
+{
+    "name": "拖船导引轨道",
+    "icon": "littlelogistics:guide_rail_tug",
+    "category": "littlelogistics:blocks",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:guide_rail_tug",
+            "text": "需放置在水下，功能类似原版充能轨道。可强制拖船按特定路线行进，对驳船无效。蹲伏右键旋转方向。"
+        }
+    ]
+}

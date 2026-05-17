@@ -1,0 +1,16 @@
+{
+  "name": "导线",
+  "icon": "rftoolsutility:wire",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)导线$()会将$(thing)输入信号$()直接传输到$(thing)输出端$()。简单、直接、无卡顿。不过它只能走直线。$(br2)不过好处是，和所有使用$(l:rftoolsbase:basics/machine_base)机器基座$()制作的方块一样，它也可以放在墙上或天花板上。"
+    },
+    {
+      "type": "crafting",
+      "heading": "导线",
+      "recipe": "rftoolsutility:wire"
+    }
+  ]
+}

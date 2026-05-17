@@ -1,0 +1,7 @@
+{
+    "name": "基础",
+    "description": "关于RF工具的基本信息，包括世界生成细节。",
+    "parent": "rftoolsbase:category_rftoolsbase",
+    "icon": "rftoolsbase:dimensionalshard_overworld",
+    "sortnum": 10
+}

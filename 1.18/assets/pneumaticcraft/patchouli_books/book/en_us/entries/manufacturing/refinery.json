@@ -1,0 +1,52 @@
+{
+    "name": "精炼厂",
+    "icon": "pneumaticcraft:refinery",
+    "category": "pneumaticcraft:manufacturing",
+    "advancement": "pneumaticcraft:oil_bucket",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)精炼厂/$ 是一个多方块机器，它使用 $(l:base_concepts/heat)热量/$ 将 $(l:base_concepts/oil)石油/$ 精炼成各种燃料。它在100°C时开始工作。施加的温度越高，精炼速度越快。可以生产的燃料，从最轻到最重排序:$(li)$(thing)LPG(液化石油气)/$$(li)$(thing)汽油/$$(li)$(thing)煤油/$$(li)$(thing)柴油/$"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)精炼厂/$ 是一个多方块结构:放置一个 $(item)精炼厂控制器/$，然后在控制器上方或旁边堆叠2-4个 $(item)精炼厂输出/$。$(p)不同大小的多方块结构产生不同的产量；给定10mB石油作为输入:$(p)$(bold)2个输出/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)柴油/$ (4mB)$(br)$(bold)3个输出/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)煤油/$ (3mB)$(li)$(thing)柴油/$ (2mB)"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)4个输出/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)汽油/$ (3mB)$(li)$(thing)煤油/$ (3mB)$(li)$(thing)柴油/$ (2mB)$(p)最轻的燃料总是会出现在顶部的 $(item)精炼厂输出/$ 中，最重的在底部。如果你向现有的堆栈添加更多 $(item)精炼厂输出/$，多方块结构会尽力自动重新排列任何现有的输出液体到正确的方块中，以保持系统运行。"
+        },
+        {
+            "type": "text",
+            "text": "所有生产的液体都可以用作 $(l:compressors/liquid_compressor)液体压缩机/$ 的燃料(较轻的燃料质量更好)。$(p)然而，还有两个其他非常重要的用途:$(li)$(thing)LPG/$ 用于制造液体 $(l:components/plastic)塑料/$$(li)$(thing)柴油/$ 用于制造 $(l:components/lubricant)润滑剂/$，用于 $(l:base_concepts/upgrades#speed)速度升级/$。$(p)一个 $(l:manufacturing/thermopneumatic_processing_plant)热风处理厂/$ 用于这两个过程。"
+        },
+        {
+            "type": "text",
+            "title": "比较器支持",
+            "text": "$(item)精炼厂/$ 可以与一个 $(item)比较器/$ 配合工作:当 $(item)精炼厂/$ 有工作时，附加的比较器会输出信号强度15，否则为0。当有 $(thing)石油/$ 需要精炼 $(italic)并且/$ 输出罐中有空间用于精炼产品时，它就有工作。$(p)这可以用于自动化关闭对 $(l:machines/vortex_tube)涡流管/$ 的空气供应，例如，以节省空气。"
+        },
+        {
+            "type": "text",
+            "title": "设置提示",
+            "text": "由于 $(item)精炼厂/$ 是一个有许多面暴露在空气中的多方块结构，如果隔热不好，它会很快失去 $(l:base_concepts/heat)热量/$。因此，强烈建议覆盖多方块结构的所有未使用面以最大化效率。注意，任何不导热的方块都可以使用，包括半固体方块如 $(item)台阶/$ 或 $(item)活板门/$，但特别推荐使用 $(l:machines/thermal_lagging)隔热层/$。"
+        },
+        {
+            "type": "text",
+            "text": "你可以使用$(l:machines/vortex_tube)涡流管/$加热$(item)精炼厂/$，或在任何$(item)精炼厂/$方块旁放置热流体(熔岩...)或热方块(岩浆块...)。注意这些流体和方块会被消耗(其热量将被耗尽)，因此建议建立自动化生产与放置这些资源的系统。"
+        },
+        {
+            "type": "link",
+            "flag": "mod:crafttweaker",
+            "title": "合成调整器",
+            "text": "$(item)精炼厂/$支持$(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$:可添加或移除合成配方。点击下方链接获取详细信息。",
+            "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/Refinery",
+            "link_text": "CraftTweaker Docs"
+        },
+        {
+            "type": "crafting",
+            "text": "精炼厂合成配方",
+            "recipe": "pneumaticcraft:refinery",
+            "recipe2": "pneumaticcraft:refinery_output"
+        }
+    ]
+}

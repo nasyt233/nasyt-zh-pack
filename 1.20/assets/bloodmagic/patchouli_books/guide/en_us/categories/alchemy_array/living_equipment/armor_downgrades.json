@@ -1,0 +1,6 @@
+{
+    "name": "活体护甲降级",
+    "description": "可用活体护甲降级列表。$(br2)点击$(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade#downgrades)这里$()了解它们如何工作的入门指南。",
+    "icon": "bloodmagic:upgradescraps",
+    "parent": "bloodmagic:alchemy_array/living_equipment"
+}

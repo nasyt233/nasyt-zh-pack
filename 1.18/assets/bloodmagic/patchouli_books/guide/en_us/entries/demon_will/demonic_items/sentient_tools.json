@@ -1,0 +1,47 @@
+{
+    "name": "通灵工具",
+    "icon": "bloodmagic:soulpickaxe",
+    "category": "bloodmagic:demon_will/demonic_items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l:bloodmagic:demon_will/demonic_items/sentient_sword)通灵剑$()已被证明取得巨大成功。您是否想过其他工具经过类似改造会产生何种效果...$(br2)注意:这些工具与$(l:bloodmagic:demon_will/demonic_items/sentient_sword)通灵剑$()相同，可在铁砧上用$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)结晶意志$()修复。$(br2)我们是否提及过通灵工具与武器均具备极强的附魔适配性？"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Sentient Pickaxe",
+            "recipe": "bloodmagic:soulforge/sentientpickaxe",
+            "text": "这把镐随意志能量增强而进化，破岩如削泥。无意志驱动时，其性能仅略优于合成原料$(item)铁镐$()；但若配备充能充足的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒魂宝石$()，其效能甚至将超越$(item)下界合金镐$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(item)活化镰刀$()与其铁质原型略有不同。意志的灌注将其转化为可怕的武器。虽然速度较慢且威力不及其他武器，但其大范围挥击可对范围内所有敌人造成全额伤害，是群体控制的绝佳选择。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Sentient Scythe",
+            "recipe": "bloodmagic:soulforge/sentientscythe",
+            "text": "与镐类工具相同，若没有意志驱动，这把镰刀将相对钝拙且难以操控；但若嵌入足够充盈的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()，你预见到它将蜕变为毁灭性工具。$(br)顺便说一句，它依然能当锄头使用不是吗？"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "正如$(item)活化镐$()，$(item)活化斧$()相较其铁质原型有显著提升。此外，其伤害输出获得大幅强化，对于不介意其笨重特性者而言，不失为骇人利器。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Sentient Axe",
+            "recipe": "bloodmagic:soulforge/sentientaxe",
+            "text": "与镐类工具相同，若没有意志驱动，这把斧头仅比锻造原料$(item)铁斧$()略胜一筹；但若嵌入足够充盈的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()，你预见到它甚至能超越$(item)下界合金斧$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "正如$(item)活化镐$()，即便未注入额外$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()，$(item)活化锹$()相较其铁质原型仍有显著改进。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Sentient Shovel",
+            "recipe": "bloodmagic:soulforge/sentientshovel",
+            "text": "与镐类工具相同，若没有意志驱动，这把锹仅比锻造原料$(item)铁锹$()稍强；但若嵌入足够充盈的$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()，你预见到它甚至能超越$(item)下界合金锹$()。"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "name": "树木",
+    "icon": "croptopia:apple_sapling",
+    "category": "croptopia:crops",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "世界中可发现各类生长着定制作物的树木。采收时需在树木完全成熟后对其右键点击"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "name": "恶魔意志灵气计",
+    "icon": "bloodmagic:demonwillgauge",
+    "category": "bloodmagic:demon_will/will_manipulation",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "当在玩家物品栏中时，$(item)恶魔意志灵气计$()会显示一个HUD元素，展示本地$(l:bloodmagic:demon_will/will_manipulation/aura)灵气$()中有多少$(raw)恶魔意志$()。$(br2)从上到下，测量的意志方面是:$(li)$(raw)原始$() $(li)$(corrosive)腐蚀$() $(li)$(steadfast)坚定$() $(li)$(destructive)毁灭$() $(li)$(vengeful)复仇$()"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "recipe": "bloodmagic:soulforge/demon_will_gauge",
+            "heading": "Demon Will Aura Gauge",
+            "text": "见反面以查看计量器的HUD元素图像。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/demon_will/demon_will_aura_gauge.png"
+            ],
+            "title": "灵气计HUD元素",
+            "border": true
+        },
+        {
+            "type": "patchouli:text",
+            "text": "这个计量器会出现在屏幕左上角。彩色条会给你一个良好的估计，显示当前区块中每个$(l:bloodmagic:demon_will/will_manipulation/aspected_will)意志方面$()的数量。$(br2)你可以按住[$(k:sneak)]来获取每个方面的数值，每个在1到100 $(raw)意志$()之间。100是区块中任何单一$(raw)意志$()方面的最大数量。"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "流体包装填充机",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:fluid_package_filler",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)流体封包填充器/$可制造装有流体的$(l:core/volume_package)容量包/$。$(p)这台机器需要供电。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:fluid_package_filler",
+      "link_recipe": true,
+      "title": "用法",
+      "text": "要使用$(item)流体封包填充器/$，请将其放置在流体容器旁边，并在机器内部放入一个流体容器模板。$(p)随后你可以指定生成的$(l:core/volume_package)容量包/$应包含多少流体。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法（续）",
+      "text": "最后，向机器施加红石信号以创建封包。$(p)生成的封包会被弹出到相邻容器中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packagedauto:fluid_package_filler",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 11
+}

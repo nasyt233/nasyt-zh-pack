@@ -1,0 +1,21 @@
+{
+    "name": "感应线圈",
+    "icon": "minecraft:gold_block",
+    "category": "bigreactors:turbine",
+    "read_by_default": true,
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "感应线圈是一个方块，通常是金属的，可以放置在转子轴周围，当启用时，会从中提取能量同时减慢其速度。$(br2)特定线圈可能比其他线圈更有效地从旋转的转子中提取能量，或者提取能量更快。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "通常，稀有方块或合成特别昂贵的方块比常见或便宜的方块有更好的属性。$(br2)Extreme Reactors默认注册一些原版和模组方块作为感应线圈。$(br2)其他模组或模组包可以添加自己的感应线圈或修改/移除默认的。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "只有有效的线圈可以放置在涡轮机内部，围绕其转子轴。无效方块会阻止涡轮机多方块结构形成。$(br2)可以用作感应线圈的方块标有特殊提示，如果你想剧透自己，可以查看，前提是你启用了Minecraft的$(italic)高级提示$()功能(F3 + H)。"
+        }
+    ]
+}

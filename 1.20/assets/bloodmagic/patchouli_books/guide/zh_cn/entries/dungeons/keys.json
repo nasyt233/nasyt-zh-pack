@@ -1,0 +1,36 @@
+{
+  "name": "地牢钥匙",
+  "icon": "bloodmagic:simplekey",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:mineentrancekey": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)钥匙$()是探索 $(thing)恐怖生物地牢$() 的初始方式。它们可以在 $(thing)恶魔领域$() 内地牢中的箱子里找到，也可以自行合成。最基础的一种是 $(item)铁钥匙$()，它们会在 $(thing)前厅$() 以及真正的 $(thing)恶魔领域$() 中距离最近的几层内生成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "最终，你在探索地牢时，可能会遇到一个 $(thing)空间扭曲$()。它们要么会将你引向一把独特且不可合成的钥匙，要么会将你引向一扇只有那把钥匙才能开启的门。空间扭曲只会在真正的恶魔领域中形成，你绝不会在前厅中找到它们。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:mineentrancekey",
+      "title": "钢铁史莱姆矿洞",
+      "text": "通往 $(thing)钢铁史莱姆矿洞$() 的入口只能用不可合成的 $(thing)领工钥匙$() 打开，而其后的其他所有门都可以用 $(thing)矿工钥匙$() 开启。矿洞中除了有一些更稀有的战利品外，还能让你获得 $(l:bloodmagic:dungeons/demonite)恶魔金属矿石$()，不过与之相对的挑战也同样严峻。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "铁钥匙",
+      "recipe": "bloodmagic:soulforge/simple_key",
+      "text": "$(italic)如果这事这么简单，那我们为什么不能直接把锁撬开呢？$()"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "矿工钥匙",
+      "recipe": "bloodmagic:soulforge/mine_key",
+      "text": "$(italic)我们上班去咯..！$()"
+    }
+  ]
+}

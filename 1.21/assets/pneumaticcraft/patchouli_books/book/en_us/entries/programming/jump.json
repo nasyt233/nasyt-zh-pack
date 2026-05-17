@@ -1,0 +1,23 @@
+{
+    "name": "跳转控件",
+    "icon": "pneumaticcraft:textures/progwidgets/jump_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "该控件专用于$(l:programming/flow_control)程序流程/$。当程序执行至$(thing)跳转/$控件时，将检索连接的$(l:programming/text)文本/$控件，并尝试跳转到同名$(l:programming/label)标签/$控件。若跳转失败，执行将返回$(l:programming/start)起始/$控件(此回退行为通常不应发生)。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)跳转/$控件可合并程序流中的多个$(italic)分支/$(通过两个以上跳转指向同一$(l:programming/label)标签/$)，或将程序模块化为独立'子程序'。实用技巧:勾选$(l:programming/programmer)编程器/$GUI左下角的$(bold)显示流程/$复选框，可展示同名$(thing)跳转/条件/标签/$控件间的连接线。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/jump_piece.png"
+            ],
+            "text": "$(italic)不妨/$"
+        }
+    ]
+}

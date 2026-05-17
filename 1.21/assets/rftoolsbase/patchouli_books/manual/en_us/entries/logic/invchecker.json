@@ -1,0 +1,21 @@
+{
+    "name": "库存检测器",
+    "icon": "rftoolsutility:invchecker",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)物品检测器$()会在其后方的容器中，指定槽位内的物品数量超过设定值时发出$(thing)红石信号$()。可通过GUI界面定义目标槽位、检测物品(可选$(thing)物品标签$())，并设置是否忽略物品耐久值。若留空物品字段，则检测该槽位内任意物品。"
+        },
+        {
+            "type": "text",
+            "text": "[待补充:物品检测器GUI界面截图]"
+        },
+        {
+            "type": "crafting",
+            "heading": "Digit",
+            "recipe": "rftoolsutility:invchecker",
+            "text": "注意:槽位计数从0开始！"
+        }
+    ]
+}

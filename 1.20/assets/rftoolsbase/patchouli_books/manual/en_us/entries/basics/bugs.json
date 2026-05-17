@@ -1,0 +1,16 @@
+{
+    "name": "发现错误？",
+    "icon": "minecraft:tnt",
+    "category": "rftoolsbase:category_basics",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "text",
+            "text": "如果您在我的模组中发现了一个错误，请通过这些链接之一报告！(除非您是在整合包中发现的——在这种情况下，您应该先向整合包制作者报告，以便他们确定是否是他们的错误。)"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(l:https://github.com/McJtyMods/DeepResonance/issues)深层共振$() $(li)$(l:https://github.com/McJtyMods/RFToolsBase/issues)RF工具基础$() $(li)$(l:https://github.com/McJtyMods/RFToolsBuilder/issues)RF工具建造者$() $(li)$(l:https://github.com/McJtyMods/RFToolsControl/issues)RF工具控制$() $(li)$(l:https://github.com/McJtyMods/RFToolsDimensions/issues)RF工具维度$() $(li)$(l:https://github.com/McJtyMods/RFToolsPower/issues)RF工具能源$() $(li)$(l:https://github.com/McJtyMods/RFToolsStorage/issues)RF工具存储$() $(li)$(l:https://github.com/McJtyMods/RFToolsUtility/issues)RF工具实用$() $(li)$(l:https://github.com/McJtyMods/XNet/issues)X网络$()"
+        }
+    ]
+}

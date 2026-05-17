@@ -1,0 +1,27 @@
+{
+    "name": "DHDs",
+    "icon": "sgjourney:milky_way_dhd",
+    "sortnum": 4,
+    "category": "sgjourney:getting_started",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "DHD是Dial Home Device(拨号归乡装置)的缩写。这是一种可以远程连接到星际之门并控制它的设备，同时还能无线为其提供能量。"
+        },
+        {
+            "title": "拨号",
+            "type": "patchouli:text",
+            "text": "待完成"
+        },
+        {
+            "title": "能量",
+            "type": "patchouli:text",
+            "text": "待完成"
+        },
+        {
+            "title": "水晶科技",
+            "type": "patchouli:text",
+            "text": "待完成"
+        }
+    ]
+}

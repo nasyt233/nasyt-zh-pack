@@ -1,0 +1,6 @@
+{
+    "name": "原版效果",
+    "description": "这些效果可通过标准$(item)酿造台$()复现，但效率显然远不及此",
+    "icon": "minecraft:brewing_stand",
+    "parent": "bloodmagic:alchemy_table/potion_flasks"
+}

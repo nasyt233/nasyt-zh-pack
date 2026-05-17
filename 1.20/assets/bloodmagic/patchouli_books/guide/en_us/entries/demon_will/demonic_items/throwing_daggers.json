@@ -1,0 +1,47 @@
+{
+    "name": "飞刀",
+    "icon": "bloodmagic:throwing_dagger",
+    "category": "bloodmagic:demon_will/demonic_items",
+    "extra_recipe_mappings": {
+        "bloodmagic:slate_ampoule": 3
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)弓$()与$(item)弩$()固然堪用，但老实说，筛$(item)沙砾$()取$(item)燧石$()、拔鸡毛取$(item)羽毛$()这类粗活未免有失身份。这些闪亮(且极其锋利)的$(item)飞刀$()还附带着些狡诈特效——若您允许我如此评价的话。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Iron Throwing Dagger",
+            "recipe": "bloodmagic:soulforge/throwing_dagger",
+            "anchor": "iron_throwing_dagger",
+            "text": "$(item)铁质飞刀$()可发动快速打击，造成10点伤害且冷却时间适中。不仅如此，若您携带$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()(无论原始形态或储存在$(l:bloodmagic:demon_will/will_manipulation/soul_gem)酒石宝石$()中)，它将如$(l:bloodmagic:demon_will/demonic_items/sentient_sword)活化剑$()般掉落$(raw)意志$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Syringe Throwing Dagger",
+            "recipe": "bloodmagic:soulforge/throwing_dagger_syringe",
+            "anchor": "syringe_throwing_dagger",
+            "text": "$(item)注射飞刀$()专为更渴求$(blood)生命源质$()而非$(raw)意志$()的血法师设计。虽然伤害略低，但造价显著低廉，且被此武器击杀的敌人有概率掉落$(item)板岩安瓿$()——若敌人足够强壮，掉落数量还会增加。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:slate_ampoule",
+            "title": "板岩安瓿",
+            "text": "这些可爱的小瓶可在靠近$(l:bloodmagic:altar/blood_altar)血之祭坛$()时捏碎，将$(blood)500点生命能量$()注入其中，此过程会消耗$(item)安瓿瓶$()。该增益不受任何已放置的$(item)符文$()影响。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Amethyst Throwing Dagger",
+            "recipe": "bloodmagic:soulforge/throwing_dagger_copper",
+            "anchor": "amethyst_throwing_dagger",
+            "text": "$(item)紫晶飞刀$()造成的伤害与$(item)铁制飞刀$()相当，但击杀生物不会掉落$(raw)意志$()。可将八把飞刀与$(l:bloodmagic:alchemy_table/potions)滞留炼金瓶$()在$(item)炼金反应室$()中合成，制成$(item)药效紫晶飞刀$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_arc",
+            "heading": "Tipped Throwing Dagger",
+            "recipe": "bloodmagic:arc/tipped_copper",
+            "text": "这些飞刀会将药效传递给击中的生物，效果如同生物走入$(item)滞留炼金瓶$()制造的药雾。尝试组合不同药效，打造最具削弱效果的致命飞刀！"
+        }
+    ]
+}

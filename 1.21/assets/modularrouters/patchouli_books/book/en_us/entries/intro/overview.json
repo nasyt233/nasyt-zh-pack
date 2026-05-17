@@ -1,0 +1,20 @@
+{
+    "name": "概述",
+    "icon": "minecraft:cake",
+    "category": "modularrouters:intro",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "text",
+            "text": "欢迎来到模块化路由器！$(p)这是一个高度灵活的模组，用于以各种方式在世界中移动物品。只需一个方块——$(thing)模块化路由器/$——和一个或多个插件$(thing)模块/$，你就可以从任何容器中拉取物品，将它们发送到远近的其他容器中，将物品放置为方块，破坏方块，将物品掉落进世界，分类物品，以及更多功能。"
+        },
+        {
+            "type": "image",
+            "text": "$(italic)把它想象成一个超级可配置的漏斗，效果增强版.../$",
+            "images": [
+                "modularrouters:textures/patchouli/modular_router.png"
+            ],
+            "border": "true"
+        }
+    ]
+}

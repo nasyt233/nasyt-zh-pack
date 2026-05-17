@@ -1,0 +1,58 @@
+{
+  "name": "灵域",
+  "icon": "bloodmagic:demoncrucible",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "正如我们已经$(l:bloodmagic:demon_will/will_manipulation/demon_will)确定$()的那样，$(raw)[原生]恶魔意志$()会在某些生物周围凝聚，并以邪恶的力量驱使它们。然而，这并不是$(raw)意志$()唯一能够存在的地方。通过在$(item)恶魔坩埚$()中燃烧$(raw)意志$()，可以将其释放到$(thing)灵气$()之中，从而产生强大而迷人的效果。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "恶魔坩埚",
+      "recipe": "bloodmagic:soulforge/demon_crucible",
+      "text": "将已充能的 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()、任意种类的 $(item)恶魔意志$() 或 $(item)恶魔水晶$() 放入其中，然后让它运行。当该区块的 $(raw)意志$() 低于 50 时，就会消耗 $(item)晶体$()；而 $(raw)恶魔意志$()（物品形式或来自 $(item)地狱魂石$()）则会在需要时逐步消耗。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/demon_crucible.png"
+      ],
+      "title": "恶魔坩埚",
+      "border": true,
+      "text": "$(item)恶魔坩埚$()，里面放着一颗 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "现在，大气中已经有了 $(raw)原生意志$()。很好，接下来呢？$(br2)有些 $(thing)仪式$() 会从 $(raw)原生意志$() 中 $(l:bloodmagic:rituals/ritual_tinkerer)受益$()，但它最主要的用途，是用来制作精炼的 $(item)恶魔意志结晶$()，然后再将 $(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)它们拆分$() 成各自的 $(l:bloodmagic:demon_will/will_manipulation/aspected_will)要素$()。$(br2)一旦你拥有了一些这样的 $(item)要素化意志结晶$()，你就可以再次在 $(item)坩埚$() 中将它们焚烧，把其中的力量释放到 $(thing)灵气$() 中，让你的仪式从中受益。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "需要特别提到的是，$(thing)灵气场$()是以区块为单位的。也就是说，你消耗的任何 $(raw)意志$() 都会填充你消耗它时所在的区块，每种类型的总上限为 100。你可以使用 $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)灵域测量仪$() 来测量这一点。$(br2)要移动恶魔意志，只需在任意相邻区块放置一个 $(item)恶魔导能塔$()，$(raw)意志$() 就会被牵引过去。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "恶魔导能塔",
+      "recipe": "bloodmagic:soulforge/demon_pylon",
+      "anchor": "pylon",
+      "text": "该塔会从所有相邻的区块中吸收各种类型的意志（不包括对角线相邻的区块）。多个塔可以连锁起来，以便在更远的距离上传输意志。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你将一个 $(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$() 放入 $(l:bloodmagic:demon_will/will_manipulation/soul_forge)狱火锻炉$() 中，它就会迅速吸收其所在区块中的 $(raw)意志$()。$(br2)如果该区块中的 $(raw)意志$() 带有某种属性，例如 $(raw)原始$() 或 $(corrosive)腐蚀$()，并且你有一颗空的 $(item)地狱魂石$()，就可以将该属性填充进这颗魂石中。$(br2)这能让你相应地改造你的 $(l:bloodmagic:demon_will/demonic_items/sentient_tools)活体工具$() 和 $(l:bloodmagic:demon_will/demonic_items/sentient_sword)剑$()。具体效果定义在 $(l:bloodmagic:demon_will/will_manipulation/aspected_will#sentient_aspects)此处$()。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "相关链接",
+      "entries": [
+        "bloodmagic:rituals/ritual_tinkerer",
+        "bloodmagic:demon_will/will_manipulation/crystallized_will",
+        "bloodmagic:demon_will/will_manipulation/aspected_will",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_split",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_catalyst",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_harvest"
+      ],
+      "text": "我还能做更多，我能感觉到……"
+    }
+  ]
+}

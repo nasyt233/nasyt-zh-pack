@@ -1,0 +1,7 @@
+{
+    "name": "符文",
+    "description": "$(item)符文$()是通过使用一个$(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)炼金法阵$()、某种形式的$(item)试剂$()和一块$(l:bloodmagic:altar/slates)石板$()形成的。它们从你的$(l:bloodmagic:altar/soul_network)灵魂网络$(/l)中抽取$(blood)生命点$()以执行各种有用的任务。",
+    "icon": "bloodmagic:divinationsigil",
+    "parent": "bloodmagic:alchemy_array",
+    "sortnum": 1
+}

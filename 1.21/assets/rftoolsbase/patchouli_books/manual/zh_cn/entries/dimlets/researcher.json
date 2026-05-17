@@ -1,0 +1,12 @@
+{
+  "name": "研究者",
+  "icon": "rftoolsdim:researcher",
+  "category": "rftoolsbase:category_rftoolsdimensions_dimlets",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "研究者用于查明你拥有什么类型的知识。你可以将它用于从末影人或箱子中掠夺获得的知识物品。研究者还可以研究维度卡、方块精华或生物群系精华物品。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "流体注入器",
+    "icon": "bigreactors:reprocessorfluidinjector",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorfluidinjector",
+            "link_recipe": true,
+            "title": "流体注入器",
+            "text": "流体注入器用于向回收处理器注入处理废料所需的流体。$(br2)不同废料类型可能需要不同流体。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Fluid Injector",
+            "crafting.recipe1": "bigreactors:reprocessor/fluidinjector",
+            "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "name": "太阳能压缩机",
+    "icon": "pneumaticcraft:solar_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)太阳能压缩机/$可利用$(thing)阳光/$产生$(l:base_concepts/pressure)压缩空气/$和$(l:base_concepts/heat)热能/$。它需要直接暴露在阳光下才能运作，这意味着在室内、夜间或暴风雨天气时无法工作。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成$(item)太阳能压缩机/$。",
+            "recipe": "pneumaticcraft:solar_compressor"
+        },
+        {
+            "type": "text",
+            "text": "$(item)太阳能压缩机/$产生压缩空气时，会同步生成与压缩空气量成正比的热能。必须进行合理的热管理才能发挥其最大效能:温度过低时压缩机几乎无法产生压缩空气，温度过高则会导致设备过热故障，需使用$(l:components/solar_cell)太阳能电池/$手动修复。"
+        },
+        {
+            "type": "text",
+            "text": "$(l:machines/heat_sink)散热器/$、$(l:machines/heat_pipe)热导管/$和$(l:tubes/air_grate_module)空气格栅模块/$是管理$(item)太阳能压缩机/$热能的最佳工具。$(l:machines/vortex_tube)涡流管/$也可用于热管理，通过制造额外热能实现最高效率。合理配置下，即使$(l:base_concepts/upgrades#speed)全速运转/$的$(item)太阳能压缩机/$也能在峰值效率下达到热平衡。"
+        },
+        {
+            "type": "text",
+            "text": "压缩机内置隔热衬垫，在无法产生压缩空气时自动激活，使其在休眠状态下保持恒温。$(br2)该压缩机在$(thing)350°C/$达到峰值效率，$(thing)425°C/$时过热。"
+        }
+    ]
+}

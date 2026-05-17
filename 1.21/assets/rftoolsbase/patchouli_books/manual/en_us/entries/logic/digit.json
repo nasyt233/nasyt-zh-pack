@@ -1,0 +1,16 @@
+{
+    "name": "数显器",
+    "icon": "rftoolsutility:digit",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此方块仅显示0至F(十六进制)的数字，对应输入信号的强度值。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Digit",
+            "recipe": "rftoolsutility:digit"
+        }
+    ]
+}

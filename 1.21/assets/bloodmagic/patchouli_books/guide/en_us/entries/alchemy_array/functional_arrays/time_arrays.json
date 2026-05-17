@@ -1,0 +1,20 @@
+{
+    "name": "昼夜阵列",
+    "icon": "minecraft:clock",
+    "category": "bloodmagic:alchemy_array/functional_array",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "基于时间的阵列是直截了当的阵列，控制一天中的时间。物品将在阵列开始改变时间时被消耗。这些配方是临时的，将来会改变。$(br2)日间阵列会将时间改变到下一个日出。夜间阵列会将时间改变到下一个日落。"
+        },
+        {
+            "type": "bloodmagic:2x_functional_array",
+            "a.heading": "New Dawn",
+            "a.recipe": "bloodmagic:array/day",
+            "a.image": "sunarray.png",
+            "b.heading": "True Twilight",
+            "b.recipe": "bloodmagic:array/night",
+            "b.image": "moonarray.png"
+        }
+    ]
+}

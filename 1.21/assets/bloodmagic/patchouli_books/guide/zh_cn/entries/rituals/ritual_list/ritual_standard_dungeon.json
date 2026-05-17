@@ -1,0 +1,24 @@
+{
+  "name": "永域之途",
+  "icon": "bloodmagic:ingot_hellforged",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "永域",
+      "multiblock_id": "bloodmagic:standard_dungeon",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner)仪式推测杖$(/l) 可更轻松地进行建造。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "standard_dungeon",
+      "text_overrides": [
+        [
+          "Demon Realm",
+          "thing"
+        ]
+      ],
+      "text": "小心，恶魔领域极其危险。做好准备再来！"
+    }
+  ]
+}

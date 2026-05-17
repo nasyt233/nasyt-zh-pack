@@ -1,0 +1,48 @@
+{
+  "name": "解包机",
+  "category": "packagedauto:core",
+  "icon": "packagedauto:unpackager",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)解包机/$会根据$(l:recipe)配方类型/$，将成组的$(l:core/package)配方包/$拆包到相邻容器或$(thing)封包合成机器/$中。$(p)这台机器需要供电。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packagedauto:unpackager",
+      "link_recipe": true,
+      "title": "用法",
+      "text": "要使用$(item)解包机/$，请将成组的$(l:core/package)配方包/$放入其中。封包会被插入$(thing)追踪器/$中，当追踪器填满后，封包将根据$(thing)配方类型/$被拆包到相邻容器或$(thing)封包合成机器/$中。你可以更改追踪器的数量。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法（续）",
+      "text": "对于处理配方，你可以启用$(thing)阻塞模式/$，以防止向已被占用的容器中进行解包。$(p)你可以从顶部面取出输入物。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "设置克隆",
+      "text": "使用$(l:core/settings_cloner)封包设定复制器/$，你可以复制并粘贴阻塞模式设置、追踪器数量设置以及当前可用配方。$(p)要粘贴配方，目标$(item)解包机/$不能已有配方，并且你的物品栏中必须有一个空的$(l:core/recipe_holder)封包配方存储器/$。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:ae2",
+      "title": "AE2集成",
+      "text": "$(item)解包机/$可以连接到$(thing)ME Network/$，并需要占用一个频道。$(p)它会从网络中提取所需电力，并提供作为自动合成的解包功能。$(p)在其中放入一个已编码的$(l:core/recipe_holder)封包配方存储器/$，即可为其中编码的配方提供解包自动合成。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "!mod:ae2",
+      "recipe": "packagedauto:unpackager",
+      "title": "合成"
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "mod:ae2",
+      "recipe": "packagedauto:unpackager_ae",
+      "title": "合成"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

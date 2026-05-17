@@ -1,0 +1,15 @@
+{
+    "name": "红石接收器",
+    "icon": "rftoolsutility:redstone_receiver",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此方块接收来自已链接红石发射器的信号。手持该方块右键点击发射器(或其他已链接接收器)可建立链接。启用'模拟模式'可完整保留传输端的信号强度等级。"
+        },
+        {
+            "type": "text",
+            "text": "使用$(l:rftoolsutility:logic/redstone_transmitter)红石发射器$(/l)或$(l:rftoolsutility:machines/screen)屏幕$(/l)中的按钮模块发送红石信号"
+        }
+    ]
+}

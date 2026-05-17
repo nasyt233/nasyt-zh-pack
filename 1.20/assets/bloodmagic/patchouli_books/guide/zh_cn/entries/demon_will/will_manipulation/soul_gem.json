@@ -1,0 +1,52 @@
+{
+  "name": "地狱魂石",
+  "icon": "bloodmagic:soulgemgreater",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()是一种非常有用的资源，但你目前获得的碎片显然缺乏力量。你需要的是一种储存物品；$(item)地狱魂石$()似乎正合适。更棒的是，它还能吸收你手头剩余的任何$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()。只需把它们丢到地上，你闪亮的新魂石就会将其吸收。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "微尘地狱魂石",
+      "recipe": "bloodmagic:soulforge/pettytartaricgem",
+      "text": "你的第一颗宝石最多可容纳 64 $(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。比以前紧凑得多！$(br2)如果你想将 $(raw)意志$() 从一颗宝石转移到另一颗，只需在手持你想清空的宝石时按住 [$(k:use)]，它就会将其中的意志转移到你物品栏中找到的第一颗有效宝石里。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你的 $(item)微尘地狱魂石$() 是个很有用的工具，但它显然缺乏足够的力量。通过将它与 $(item)钻石$()、$(item)青金石$() 和 $(item)红石$() 精心加工，你找到了一种将其存储能力提升到四倍的方法。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "细块地狱魂石",
+      "recipe": "bloodmagic:soulforge/lessertartaricgem",
+      "text": "这颗强化宝石最多可容纳 256 $(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。$(br2)注意：升级时你只需要一颗宝石——$(item)狱火锻炉$()会先从它正在加工的那颗宝石中抽取 $(raw)意志$()，然后才会尝试使用其宝石槽中的宝石内的意志。不用担心，新合成出的宝石会保留该过程中剩余的所有 $(raw)意志$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你的 $(item)细块地狱魂石$() 已经有了显著提升，但你再次因它的局限而感到受阻。想要进一步推进，就需要将重心放在你的 $(l:bloodmagic:altar/blood_altar)血之祭坛$() 上，因为你需要一块 $(l:bloodmagic:altar/slates)灌输石板$() 的力量。将这块石板与你的魂石结合，再用另一颗 $(item)钻石$() 和一块 $(item)金块$() 进一步精炼后，你发现了一种能再次将其存储能力提升至四倍的方法。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "普通地狱魂石",
+      "recipe": "bloodmagic:soulforge/commontartaricgem",
+      "text": "这颗精巧的宝石可容纳多达 1,024 $(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你显然已经在制作 $(item)普通地狱魂石$() 这件事上超越了自己，但你觉得自己还能做得更多。不过，想要进一步发挥这颗宝石的力量，就需要将你至今为止的所有成果汇于一处。你不仅需要一块 $(l:bloodmagic:altar/slates)恶魔石板$()，还需要一枚 $(l:bloodmagic:utility/alchemical_reaction_chamber#blood_shard)虚弱气血碎片$() $(o)以及$() 一颗 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)恶魔意志结晶$()。当然，这也会带来与之相称的回报，让你的 $(l:bloodmagic:demon_will/demonic_items/sentient_tools)感知工具$() 获得前所未见的强大力量……"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "大块地狱魂石",
+      "recipe": "bloodmagic:soulforge/greatertartaricgem",
+      "text": "这件工匠技艺的杰作可容纳惊人的 4,096 $(l:bloodmagic:demon_will/will_manipulation/demon_will)意志$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:curios",
+      "text": "由于你已安装 $(thing)Curios API$()，你可以将 $(item)地狱魂石$() 作为项链佩戴。若你想同时佩戴更多饰品，可以考虑使用 $(l:bloodmagic:alchemy_array/sigil/holding)集持印记$()，或为你的 $(l:bloodmagic:alchemy_array/living_equipment/living_basics)活动铠甲$() 使用 $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)镶孔升级$()。"
+    }
+  ]
+}

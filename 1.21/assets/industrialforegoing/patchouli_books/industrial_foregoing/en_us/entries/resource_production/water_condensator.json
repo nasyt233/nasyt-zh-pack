@@ -1,0 +1,17 @@
+{
+    "name": "冷凝制水机",
+    "icon": "industrialforegoing:water_condensator",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 11,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "从周围水源方块生成$(6)水$()的设备。$(br2)毗邻至少$(6)两个水源方块$()时启动工作。$(br)增加水源方块数量并供应$(6)每次操作1000RF$()能量可显著提升效率。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:water_condensator"
+        }
+    ]
+}

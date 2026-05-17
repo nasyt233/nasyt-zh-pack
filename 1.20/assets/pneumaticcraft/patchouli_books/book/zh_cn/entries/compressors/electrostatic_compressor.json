@@ -1,0 +1,47 @@
+{
+  "name": "静电压缩机",
+  "icon": "pneumaticcraft:electrostatic_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)静电压缩机/$是一台$(l:base_concepts/pressure_tiers)阶段2/$空气$(l:base_concepts/pressure)压缩机/$，利用$(thing)闪电/$作为能量来制造压缩空气。$(p)当它被闪电击中时，会立刻产出 200,000mL 的空气。看起来很多，但你有多久会看到一只闪电苦力怕偷偷溜达呢？你必须让它被闪电击中。"
+    },
+    {
+      "type": "text",
+      "text": "为了提高这种情况发生的几率，你可以将 $(item)铁栏杆/$ 连接到这台机器上，它们会作为闪电的导体。$(p)建议搭建一个由 $(thing)铁栏杆网格/$ 组成的大型结构：它们在水平方向上最远可离开 5 个方块（圆形半径），在垂直方向上最多可高出或低于 5 个方块，但它们都必须通过彼此连接到 $(item)静电压缩机/$。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/electrostatic_compressor.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "请注意，在左侧的图片中，只有中央的压力室压缩机周围有足够大的网格，因此能达到最高效率；其他压力室压缩机触发雷击的几率会更低（不过，这仍然比只在网格中央放置单个压力室压缩机更有效）。"
+    },
+    {
+      "type": "text",
+      "text": "将多个 $(item)静电压缩机/$ 放在同一个 $(thing)网格/$ 上时，一次雷击产生的空气会在它们之间平均分配。$(p)为了防止压缩机在雷击后压力过高而爆炸，你可以在压缩机底部连接 $(item)铁栏杆/$。这样一来，能量就会被导入地面耗散，而不是进入机器内部。"
+    },
+    {
+      "type": "text",
+      "text": "只有当压缩机达到危险压力时，才会发生这种逸散，不会更早。压缩机正下方（位于同一 Y 轴）的每根 $(item)铁棍/$ 都会 $(italic)直接/$ 消散 10,000mL 的多余空气。$(p)因此，如果 10 台压缩机共用同一个 $(thing)网格/$，$(ttcolor)$(t:200000 / 10 = 20000 air produced per compressor; 10000 x 2 = 20000 air dissipated)每台压缩机下方只需要 2 根铁棍/$。(你也可以给压缩机添加 $(l:base_concepts/upgrades#security)安全升级/$，但那样更贵，而且效果更差)"
+    },
+    {
+      "type": "text",
+      "text": "为了提高被雷击中的几率，你还可以在压缩机正$(italic)上方/$放置最多 10 个 $(item)铁栏杆/$，形成一个 $(thing)避雷针/$。每根铁栏杆都会略微提高被雷击中的几率。"
+    },
+    {
+      "type": "text",
+      "text": "$(bold)注意：/$与 $(pncr) 的旧版本不同，自然产生的落雷 $(italic)不会/$ 向压缩机中注入空气（这一点曾可通过其他模组制造闪电来被大量滥用）。取而代之的是，压缩机有极小的几率生成一道“假”落雷。在晴朗天气下，这个几率 $(italic)非常/$ 低，但在 $(thing)下雨时/$ 会有所提高，而在 $(thing)雷雨天气中/$ 则会大幅提升。"
+    },
+    {
+      "type": "crafting",
+      "text": "合成一个 $(item)静电压缩机/$",
+      "recipe": "pneumaticcraft:electrostatic_compressor"
+    }
+  ]
+}

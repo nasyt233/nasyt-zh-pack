@@ -1,0 +1,132 @@
+{
+  "name": "矿物处理",
+  "icon": "bloodmagic:basiccuttingfluid",
+  "category": "bloodmagic:utility",
+  "extra_recipe_mappings": {
+    "bloodmagic:copperfragment": 7,
+    "bloodmagic:goldfragment": 7,
+    "bloodmagic:fragment_netherite_scrap": 7,
+    "bloodmagic:coppergravel": 9,
+    "bloodmagic:goldgravel": 9,
+    "bloodmagic:gravel_netherite_scrap": 9,
+    "bloodmagic:coppersand": 7,
+    "bloodmagic:sand_netherite": 7
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:alchemy_table/alchemy_table)炼金术桌$()可用于多种用途，其中包括矿石翻倍；而$(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$()则能让你每份$(item)原矿$()获得 2.5 个锭，或每个$(item)矿物块$()获得 4.5 个锭。借助鲜血的力量，让你的采矿之旅收获更多矿石！"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "基础切削油",
+      "anchor": "cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/basic_cutting_fluid_sigil",
+      "text": "$(item)切削液$()是所有矿物处理中倒数第二步。它可以在 $(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$(/l) 中使用，将一个矿物块转化为 3 个矿沙，或将一个原矿转化为 1.5 个矿沙（平均而言）。虽然此演示中使用的是 $(l:bloodmagic:alchemy_array/sigil/water)水之印记$()，但也可以使用简单的 $(water)水瓶$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "中级切削液",
+      "anchor": "intermediate_cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/intermediate_cutting_fluid_sigil",
+      "text": "中级切削液是改良版，持续时间延长八倍，并使合成速度提高 50%。不过，你得去 $(l:bloodmagic:dungeons/lobby)探墓人$() 才能拿到 $(l:bloodmagic:dungeons/tau_fruit)血命油$()。"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "高级切削油",
+      "anchor": "advanced_cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/advance_cutting_fluid_sigil",
+      "text": "高级切削油的持续时间是原来的十六倍，能使制作速度翻倍，并使其所用于的任何配方获得额外产出的几率翻倍。你得深入进行一番 $(l:bloodmagic:dungeons/endless_realm)探墓人$()，才能拿到它所需的 $(l:bloodmagic:dungeons/demonite)狱锻矿砂$()。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "铁砂",
+      "a.recipe": "bloodmagic:alchemytable/sand_iron",
+      "b.heading": "金矿砂",
+      "b.recipe": "bloodmagic:alchemytable/sand_gold"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "矿石可产出 3 个金属沙",
+      "recipe": "bloodmagic:arc/dustsfrom_ore_iron",
+      "text": "一旦你可以使用 $(l:bloodmagic:utility/alchemical_reaction_chamber)炼金反应炉$(/l)，你每挖掘一块矿石就能获得 3 个沙子。"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "bloodmagic:smelting/ingot_iron",
+      "recipe2": "bloodmagic:smelting/ingot_gold"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "炸药粉",
+      "anchor": "ore_processing",
+      "recipe": "bloodmagic:alchemytable/explosive_powder",
+      "text": "$(item)炸药粉$()在 $(item)ARC$() 中可用于将 $(item)矿石$()平均转化为 4.5 个$(item)矿石碎片$()，或将 $(item)粗矿$()平均转化为 2.25 个矿石，或将 $(item)锭$()转化为其对应的$(item)沙子$()变种。它还可以将 $(fire)下界岩$()转化为 $(air)硫磺$()和 50mb 的$(fire)熔岩$()。它还有 2 个改良变种，见下页。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "强化爆炸单元",
+      "a.recipe": "bloodmagic:alchemytable/explosive_cell",
+      "b.heading": "狱锻爆炸单元",
+      "b.recipe": "bloodmagic:alchemytable/hellforged_explosive_cell",
+      "text": "加固爆炸单元和狱锻爆炸单元比基础版本持续时间更长，合成速度也更快。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "原矿到碎片",
+      "a.recipe": "bloodmagic:arc/fragmentsiron",
+      "b.heading": "矿石转碎片",
+      "b.recipe": "bloodmagic:arc/fragmentsfrom_ore_iron",
+      "c.heading": "硫磺和岩浆",
+      "c.recipe": "bloodmagic:arc/netherrack_to_sulfer",
+      "c.fluid_output": "minecraft:lava_bucket"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "共振仪",
+      "recipe": "bloodmagic:soulforge/resonator",
+      "anchor": "resonator",
+      "text": "$(item)共振仪$()用于将 $(item)矿石碎片$()转化为对应的 $(item)沙砾$()，以便继续进行矿石处理，并产生 $(item)腐化微尘$()。强化共鸣器的耐久度为 4 倍，狱锻共鸣器的耐久度为 16 倍，并且会使所有额外产出翻倍。"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "强化共鸣器",
+      "a.recipe": "bloodmagic:soulforge/primitive_resonator",
+      "b.heading": "狱锻共鸣器",
+      "b.recipe": "bloodmagic:soulforge/hellforged_resonator"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_arc",
+      "a.heading": "将碎片变成沙砾",
+      "a.recipe": "bloodmagic:arc/gravelsiron",
+      "b.heading": "沙砾变沙子",
+      "b.recipe": "bloodmagic:arc/dustsfrom_gravel_iron"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "腐化之尘",
+      "anchor": "corrupted_dust",
+      "recipe": "bloodmagic:corrupted_dust",
+      "text": "腐化微尘可以合成为 $(item)腐化之尘$()，可用于进一步提高其他矿石的产量。翻到背面可查看一些示例。"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "腐化煤炭",
+      "a.recipe": "bloodmagic:alchemytable/corrupted_coal",
+      "b.heading": "腐化铁",
+      "b.recipe": "bloodmagic:alchemytable/corrupted_iron",
+      "c.heading": "腐化残骸",
+      "c.recipe": "bloodmagic:alchemytable/corrupted_netherite"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "燃料单元 (熔炉)",
+      "recipe": "bloodmagic:primitive_furnace_cell",
+      "text": "$(item)ARC$() 也可用作 $(thing)熔炉$()，但它唯一接受的燃料来源是 $(item)原始燃料单元$() 或 $(l:bloodmagic:utility/lava_crystal)熔岩水晶$(/l)。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)原始燃料单元$()可单独使用 128 次。这比用于合成它的 $(item)煤炭块$()（60 个物品）更多，而且由于它只会在合成完成后才损失耐久，因此不会浪费燃料。"
+    }
+  ]
+}

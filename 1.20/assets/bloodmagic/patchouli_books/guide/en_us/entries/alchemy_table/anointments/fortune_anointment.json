@@ -1,0 +1,37 @@
+{
+    "name": "幸运提取物",
+    "icon": "bloodmagic:fortune_anointment",
+    "category": "bloodmagic:alchemy_table/anointments",
+    "pages": [
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Fortuna Extract",
+            "recipe": "bloodmagic:alchemytable/fortune_anointment",
+            "text": "增加某些收获方块的产量。同时与时运附魔叠加。$(br2)有效物品:工具、剑、装填物。$(br2)适用:幸运 I(256个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Fortuna Extract L",
+            "recipe": "bloodmagic:alchemytable/fortune_anointment_l",
+            "text": "此升级版附魔持续时间延长四倍。$(br2)适用:幸运 I(1024个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Fortuna Extract II",
+            "recipe": "bloodmagic:alchemytable/fortune_anointment_2",
+            "text": "此升级版附魔增加产量。$(br2)适用:幸运 II(256个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Fortuna Extract XL",
+            "recipe": "bloodmagic:alchemytable/fortune_anointment_xl",
+            "text": "此升级版附魔持续时间延长十六倍。$(br2)适用:幸运 I(4096个方块)"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Fortuna Extract III",
+            "recipe": "bloodmagic:alchemytable/fortune_anointment_3",
+            "text": "此升级版附魔增加产量。$(br2)适用:幸运 III(256个方块)"
+        }
+    ]
+}

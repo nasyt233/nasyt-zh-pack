@@ -1,0 +1,12 @@
+{
+  "name": "线缆",
+  "icon": "xnet:netcable_red",
+  "category": "rftoolsbase:category_xnet_simple",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "这里有四种不同颜色的线缆，它们彼此之间不会互相干扰。"
+    }
+  ]
+}

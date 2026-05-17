@@ -1,0 +1,17 @@
+{
+  "name": "灵智之剑",
+  "icon": "bloodmagic:soulsword",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)感知之剑$()比起$(l:bloodmagic:demon_will/will_manipulation/soul_snare)灵魂投网$()，是更高效的$(l:bloodmagic:demon_will/will_manipulation/demon_will)恶魔意志$()收集工具。它一开始看起来可能很弱，但它由你携带的意志提供力量，因此合成一个$(l:bloodmagic:demon_will/will_manipulation/soul_gem)地狱魂石$()是必不可少的。$(br2) 需要注意的是，这把剑和所有$(l:bloodmagic:demon_will/demonic_items/sentient_tools)感知工具$()一样，都可以在铁砧中使用$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)晶化意志$()进行修复。"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "灵智之剑",
+      "recipe": "bloodmagic:soulforge/sentientsword",
+      "text": "这把剑会很好地为你效力。$(br2)注意，当你装备着这把剑时，可以按下 [$(k:use)] 来更新它的属性——如果你最近获得了大量的 $(raw)意志$()，或者是第一次尝试某种新的意志刻面，那么这么做或许是个好主意。"
+    }
+  ]
+}

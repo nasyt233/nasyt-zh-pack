@@ -1,0 +1,15 @@
+{
+    "name": "强健双腿",
+    "icon": "minecraft:diamond_leggings",
+    "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "效果:增加跳跃高度并减少摔落伤害，最高额外增加7.5格和83%的摔落抗性。可以通过跳跃时按住[$(k:sneak)]来取消。$(br2)训练方式:四处跳跃。$(br2)最大等级:10"
+        },
+        {
+            "type": "bloodmagic:living_armour_upgrade_table",
+            "upgrade": "bloodmagic:jump"
+        }
+    ]
+}

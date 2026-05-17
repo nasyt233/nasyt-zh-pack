@@ -1,0 +1,6 @@
+{
+    "name": "能量缓存器",
+    "description": "能量缓存器是能存储巨量能源的多方块结构设备，其容量甚至可能超出您的产能需求！",
+    "icon": "bigreactors:energizerpowerport_fe",
+    "sortnum": 6
+}

@@ -1,0 +1,16 @@
+{
+    "name": "机车路线",
+    "icon": "littlelogistics:locomotive_route",
+    "category": "littlelogistics:items",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:locomotive_route",
+            "text": "此物品存储机车目的地/路径点。机车在当前循环中会始终驶向最近且尚未访问的目的地。需配合$(l:auto_switch_rails)自动切换轨道$()使用。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "右键点击轨道可添加/移除目的地。可在合成网格中复制或重置。"
+        }
+    ]
+}

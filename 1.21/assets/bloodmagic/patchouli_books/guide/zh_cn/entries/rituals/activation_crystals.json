@@ -1,0 +1,21 @@
+{
+  "name": "激活水晶",
+  "icon": "bloodmagic:activationcrystalweak",
+  "category": "bloodmagic:rituals",
+  "extra_recipe_mappings": {
+    "bloodmagic:activationcrystalcreative": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的仪式所需的不只是正确摆放方块和印记。你还需要付出意志，才能从你的灵魂网络向仪式开启一条通道，而 $(item)激活水晶$() 能让你足够集中精神，以激活你的仪式。"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "虚弱激活水晶",
+      "recipe": "bloodmagic:weak_activation_crystal",
+      "text": "只需手持已绑定的激活水晶，对着主仪式石按下 [$(k:use)] 即可激活它所属的仪式——当然，前提是仪式结构已正确搭建。",
+      "anchor": "weak"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "流体处理器",
+    "description": "流体处理器是能将固体燃料转化为流体，并混合现有燃料以合成新型燃料的多方块结构设备。",
+    "icon": "bigreactors:fluidizersolidinjector",
+    "sortnum": 5
+}

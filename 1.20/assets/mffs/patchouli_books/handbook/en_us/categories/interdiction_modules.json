@@ -1,0 +1,6 @@
+{
+    "name": "拦截模块",
+    "description": "可用于您的拦截矩阵的升级模块。",
+    "sortnum": 5,
+    "icon": "mffs:anti_hostile_module"
+}

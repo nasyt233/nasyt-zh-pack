@@ -1,0 +1,141 @@
+{
+    "name": "节日灯饰",
+    "icon": "minecraft:writable_book",
+    "category": "merrymaking:lights",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "用明亮喜庆的灯饰点亮你的世界。提供4种样式:$(li)经典(大灯泡)$(li)迷你(小灯泡)$(li)冰柱$(li)闪烁冰柱"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "所有灯饰均有纯白与多彩套装。经典款和迷你款含8种造型:$(li)水平$(li)对角(左)$(li)对角(右)$(li)垂直(左)$(li)垂直(右)$(li)垂直转角(左)$(li)垂直转角(右)$(li)顶饰(屋脊)"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "冰柱灯饰与闪烁冰柱灯饰含4种造型:$(li)水平$(li)对角(左)$(li)对角(右)$(li)顶饰(屋脊)"
+        },
+        {
+            "type": "spotlight",
+            "title": "水平灯饰",
+            "item": "merrymaking:classic_lights_horizontal",
+            "text": "水平灯饰可在转角内外连接，放置方式类似藤蔓。"
+        },
+        {
+            "type": "spotlight",
+            "title": "对角灯饰",
+            "item": "merrymaking:icicle_multi_diagonal_left",
+            "text": "冰柱/闪烁冰柱对角灯饰的放置方式较为特殊，会延伸到所附方块下方，以实现更流畅的连接效果。"
+        },
+        {
+            "type": "spotlight",
+            "title": "垂直灯饰",
+            "item": "merrymaking:classic_lights_vertical_right",
+            "text": "Vertical Lights will line up with the left or right side of a block."
+        },
+        {
+            "type": "spotlight",
+            "title": "垂直转角灯饰",
+            "item": "merrymaking:mini_corner_lights_vertical_left",
+            "text": "垂直转角灯饰会形成90度角的两段灯饰，分别对齐方块的左侧或右侧。"
+        },
+        {
+            "type": "spotlight",
+            "title": "顶饰灯饰",
+            "item": "merrymaking:icicle_lights_cap",
+            "text": "顶饰灯饰可用于填补屋脊方块数为奇数时产生的空隙。$(br2)继续阅读以查看配方..."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "制作灯饰需从导线开始:经典灯饰和迷你灯饰使用绿色导线，冰柱灯饰和闪烁冰柱灯饰使用白色导线。$(br2)两种导线配方如下:"
+        },
+        {
+            "type": "crafting",
+            "title": "导线",
+            "recipe": "merrymaking:green_wires",
+            "recipe2": "merrymaking:white_wires"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "接着用以下配方制作灯泡:"
+        },
+        {
+            "type": "crafting",
+            "title": "灯泡",
+            "recipe": "merrymaking:white_bulbs",
+            "recipe2": "merrymaking:multi_bulbs"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "现在制作基础灯饰类型，用于构建前文提及的放置造型。$(br2)每种灯饰风格(经典/迷你/冰柱/闪烁冰柱)均有专属基础类型。$(br2)特别提示:迷你基础类型也用于圣诞树装饰，故命名为树灯饰。"
+        },
+        {
+            "type": "crafting",
+            "title": "经典灯饰",
+            "recipe": "merrymaking:classic_lights_white",
+            "recipe2": "merrymaking:classic_lights_multi"
+        },
+        {
+            "type": "crafting",
+            "title": "迷你(树)灯饰",
+            "recipe": "merrymaking:tree_lights_white",
+            "recipe2": "merrymaking:tree_lights_multi"
+        },
+        {
+            "type": "crafting",
+            "title": "冰柱灯饰",
+            "recipe": "merrymaking:icicle_lights_white",
+            "recipe2": "merrymaking:icicle_lights_multi"
+        },
+        {
+            "type": "crafting",
+            "title": "闪烁冰柱灯饰",
+            "recipe": "merrymaking:twinkling_icicle_lights_white",
+            "recipe2": "merrymaking:twinkling_icicle_lights_multi"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "你已拥有基础光源，现在可以合成灯具方块了。$(br2)水平型和顶盖型灯具采用标准合成配方。标记为'左'或'右'的造型需使用模板合成。$(br2)合成模板灯具时，只需将3个基础光源与对应模板放入工作台。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "此处仅展示各类灯具的单一范例，所有灯具的合成造型规则相同。$(br2)例外情况是冰锥和闪烁冰锥，它们没有垂直或转角形态。"
+        },
+        {
+            "type": "crafting",
+            "title": "水平灯具",
+            "recipe": "merrymaking:classic_lights",
+            "recipe2": "merrymaking:mini_multi_lights"
+        },
+        {
+            "type": "crafting",
+            "title": "对角灯具",
+            "recipe": "merrymaking:icicle_lights_diag_left",
+            "recipe2": "merrymaking:twinkling_icicle_lights_diag_right"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直灯具(右向)",
+            "recipe": "merrymaking:classic_lights_vert_right",
+            "recipe2": "merrymaking:mini_multi_vert_right"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直转角(左向)",
+            "recipe": "merrymaking:classic_lights_vert_corner_left",
+            "recipe2": "merrymaking:mini_lights_vert_corner_left"
+        },
+        {
+            "type": "crafting",
+            "title": "垂直转角(右向)",
+            "recipe": "merrymaking:classic_multi_vert_corner_right",
+            "recipe2": "merrymaking:mini_lights_vert_corner_right"
+        },
+        {
+            "type": "crafting",
+            "title": "顶盖灯具",
+            "recipe": "merrymaking:icicle_multi_cap",
+            "recipe2": "merrymaking:mini_lights_cap"
+        }
+    ]
+}

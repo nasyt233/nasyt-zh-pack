@@ -1,0 +1,16 @@
+{
+  "name": "烈焰注能器",
+  "icon": "rftoolspower:blazing_infuser",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "text",
+      "text": "由$(l:rftoolspower:powergeneration/blazingagitator)烈焰激活器$(/l)产出的烈焰棒，还可以通过用一组特定的催化剂物品进行注魔来进一步强化。注意，一旦完成注魔，烈焰棒就不能再用于烈焰激活器来帮助强化其他烈焰棒了。"
+    },
+    {
+      "type": "text",
+      "text": "催化剂（整组提供的能量/时长增益）：$(br2)$(li)$(item)红石$() 能量提高 40%$(li)$(item)萤石$() 能量提高 10%，时长提高 30%$(li)$(item)石英$() 时长提高 40%$(li)$(item)次元裂片$() 能量提高 60%，时长提高 60%$(li)$(item)下界之星$() 能量提高 120%，时长提高 120%$(li)$(item)恶魂之泪$() 能量提高 80%，时长提高 80%"
+    }
+  ]
+}

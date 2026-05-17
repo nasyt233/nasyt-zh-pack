@@ -1,0 +1,17 @@
+{
+  "name": "机械诅咒之土",
+  "icon": "industrialforegoing:mechanical_dirt",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "蕴含着未知科技的这个方块在满足特定条件时，会以极快的速度生成$(6)生物$()。$(br2)首先，每次运作需要 $(6)1000$()RF 和 $(6)20mb$() 的 $(6)肉汤$()；其次，还必须满足普通的生物生成条件（也就是说，亮度等级必须为 $(6)7$() 或更低，并且该方块必须处于已加载状态）$(br2)"
+    },
+    {
+      "type": "text",
+      "text": "当其中一个方块获得 $(6)能量$() 或 $(6)肉汤$() 供应时，它会自动将其平均分配给所有相连的方块。"
+    }
+  ]
+}

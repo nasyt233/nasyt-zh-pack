@@ -1,0 +1,19 @@
+{
+    "name": "增强",
+    "icon": "modularrouters:augment_core",
+    "category": "modularrouters:intro",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)增强/$ 类似于 $(l:intro/upgrades)升级/$，但它们是插入到 $(l:intro/modules)模块/$ 中，而不是 $(l:intro/modular_router)模块化路由器/$ 中。每个模块有4个增强槽位(一些增强可以堆叠)。增强以各种方式增强或扩展模块的功能。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "modularrouters:textures/patchouli/augments.png"
+            ],
+            "text": "$(italic)一个带有6个范围提升增强和一个经验真空增强的真空模块/$",
+            "border": true
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "食材系统",
+    "icon": "sushigocrafting:cleaver_knife",
+    "category": "sushigocrafting:getting_started",
+    "sortnum": 1,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "食材是'通常'经过加工、可用于烹饪的半成品，多数食材具有重量值。您可在工作台或$(l:using_tools/cooler_box)冷藏箱$()中自动合并重量值。$(br2)若食材无法合并，可能是因总重量超出上限。"
+        },
+        {
+            "type": "text",
+            "text": "多数食材自带效果或效果修饰器，可调整/增强其他食材的效果。"
+        }
+    ]
+}

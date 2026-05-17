@@ -1,0 +1,16 @@
+{
+    "name": "熔岩结晶",
+    "icon": "bloodmagic:lavacrystal",
+    "category": "bloodmagic:utility",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)熔岩结晶$()蕴含炽热能量。其制作过程使用的$(fire)岩浆$()与$(l:bloodmagic:altar/soul_network)灵魂网络$()的力量相结合，确保它永不冷却。$(br2) 注视任意方块时按下[$(k:use)]键将消耗100点生命点数点燃该方块。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:lava_crystal",
+            "text": "$(br)若置于$(item)熔炉$()燃料槽，可成为永续$(thing)燃料源$():每消耗50点生命点数可持续燃烧10秒，恰好熔炼一个物品。"
+        }
+    ]
+}

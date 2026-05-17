@@ -1,0 +1,17 @@
+{
+    "name": "强化型",
+    "icon": "bigreactors:reinforced_reactorcasing",
+    "category": "bigreactors:turbine-variants",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "强化型变体支持建造最高256方块的巨型涡轮，产生巨量能源。$(br2)尺寸上限可通过配置文件由玩家/整合包作者/服务器管理员设定。$(br2)基础涡轮最高可消耗2000mB/t蒸汽驱动转子。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "强化涡轮机具备卓越的结构完整性，但合成成本较高且效率不及其他变体。不过其卓越的发电能力足以弥补这些缺陷。"
+        }
+    ]
+}

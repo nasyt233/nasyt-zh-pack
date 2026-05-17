@@ -1,0 +1,28 @@
+{
+    "name": "液体漏斗",
+    "icon": "pneumaticcraft:liquid_hopper",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)液体漏斗/$是用于传输流体的装置。与$(l:machines/omnidirectional_hopper)全向漏斗/$类似，其输入输出口可朝向任意方向，且遵循相同的放置与旋转规则。您可添加$(l:base_concepts/upgrades#speed)速度升级/$来提高传输速率。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:liquid_hopper",
+            "text": "$(item)液体漏斗/$还会尝试从其$(9)输入面/$前方吸取地面物品内的流体，并向其$(6)输出面/$前方的物品注入流体(例如水桶、熔岩桶或其他模组流体容器)。"
+        },
+        {
+            "type": "text",
+            "title": "发射器升级",
+            "flag": "pneumaticcraft:liquidHopperDispenser",
+            "text": "若在$(item)液体漏斗/$中安装$(l:base_concepts/upgrades#dispenser)发射器升级/$，该装置将在$(9)输入面/$吸取液态源方块(1000毫桶)，并在$(6)输出面/$排放1000毫桶存储的流体。此功能可用作抽水机等设备。"
+        },
+        {
+            "type": "crafting",
+            "text": "液体漏斗的合成配方",
+            "recipe": "pneumaticcraft:liquid_hopper"
+        }
+    ]
+}

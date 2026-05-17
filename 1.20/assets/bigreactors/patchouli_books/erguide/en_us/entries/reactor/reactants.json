@@ -1,0 +1,25 @@
+{
+    "name": "反应物",
+    "icon": "bigreactors:yellorium_ingot",
+    "category": "bigreactors:reactor",
+    "read_by_default": true,
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "反应物是维持核反应所需的化学物质。$(br2)反应物分为两类:$(li)$(bold)燃料:$() 即在$(l:bigreactors:reactor/part-fuelrod)燃料棒$(/l)内维持核链式反应的基础物质$(li)$(bold)废料:$() 燃料消耗后的反应副产物。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "极限反应堆默认注册四种反应物:燃料类黄铀矿、蓝铀矿及其对应废料蓝晶石、品红石。$(br2)每种反应物均有对应物品清单，例如通过$(l:bigreactors:reactor/part-solidaccessport)固体接入端口$(/l)输入可生成该反应物。$(br2)黄铀矿可从$(l:bigreactors:intro/ores)黄铀矿锭$(/l)获取。蓝晶石从反应堆排出时将转化为蓝晶石锭。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "部分反应物可通过$(l:bigreactors:reprocessor/reprocessing)再处理器$(/l)将废料转化为新燃料源获得。$(br2)每类燃料在反应堆内均具备独特属性与行为模式$(br2)其他模组或整合包可添加自定义反应物、燃料类型及来源，亦可修改/移除默认设定。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "用于生成燃料类反应物的物品带有特殊提示框，若您希望查看剧透信息且已启用Minecraft的$(italic)高级提示框$()功能(F3+H键)，即可查看此提示。"
+        }
+    ]
+}

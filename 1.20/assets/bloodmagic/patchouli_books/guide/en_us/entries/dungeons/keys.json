@@ -1,0 +1,36 @@
+{
+    "name": "地牢钥匙",
+    "icon": "bloodmagic:simplekey",
+    "category": "bloodmagic:dungeons",
+    "extra_recipe_mappings": {
+        "bloodmagic:mineentrancekey": 2
+    },
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)钥匙$()是导航$(thing)地牢$()的初始方式。它们可以在$(thing)恶魔领域$()内的地牢宝箱中找到，或者可以制作。最基本的类型是$(item)铁钥匙$()，它们生成在$(thing)前厅$()内以及$(thing)恶魔领域$()本体的最接近层级中。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "最终，在搜索地牢时，你可能会遇到一个$(thing)空间诡异$()。这些要么会引导你到一个独特的、不可制作的钥匙，要么到一个只有该钥匙能打开的门。空间诡异只在恶魔领域本体中形成，你永远不会在前厅中找到它们。"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:mineentrancekey",
+            "title": "矿井",
+            "text": "通往$(thing)矿井$()的入口只能用不可制作的$(thing)工头的钥匙$()打开，而之后的所有其他门可以用$(thing)矿工的钥匙$()打开。矿井将让你获得$(l:bloodmagic:dungeons/demonite)恶魔矿石$()以及一些更稀有的战利品，但伴随着相应的挑战。"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Iron Key",
+            "recipe": "bloodmagic:soulforge/simple_key",
+            "text": "$(italic)如果这么简单，为什么我们不能直接撬锁呢？$()"
+        },
+        {
+            "type": "bloodmagic:crafting_soulforge",
+            "heading": "Miner's Key",
+            "recipe": "bloodmagic:soulforge/mine_key",
+            "text": "$(italic)我们出发去工作吧..！$()"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "name": "能源接口",
+    "icon": "bigreactors:reinforced_reactorpowertapfe_active",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 7,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorpowertapfe_passive",
+            "link_recipe": true,
+            "title": "能源接口",
+            "text": "能源接口允许你从$(l:bigreactors/passive)被动冷却反应堆$(/l)中提取能量。此接口使用Forge Energy$(l:bigreactors/powersystem)能源系统$(/l)输出能量，意味着仅能连接兼容该系统的管道或机器。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "每个反应堆仅能使用一种$(l:bigreactors/powersystem)能源系统$(/l)，即单个反应堆结构中仅能使用一类能源接口。该接口提供$(l:bigreactors/passiveactiveparts)被动冷却与主动冷却$(/l)两种形态。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic (Passive)",
+            "recipe1": "bigreactors:reactor/basic/passivetap_fe",
+            "title2": "Reinforced (Passive)",
+            "recipe2": "bigreactors:reactor/reinforced/passivetap_fe"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic (Active)",
+            "recipe1": "bigreactors:reactor/basic/activetap_fe",
+            "title2": "Reinforced (Active)",
+            "recipe2": "bigreactors:reactor/reinforced/activetap_fe"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 否$(br)$(l)有效位置:$() 任意表面(非框架)$(br)$(l)变体:$() 全部$(br)$(l)图形界面:$() 无$(br)$(l)能源系统:$() Forge Energy"
+        }
+    ]
+}

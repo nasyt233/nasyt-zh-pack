@@ -1,0 +1,15 @@
+{
+    "name": "信息屏幕",
+    "icon": "rftoolsbase:information_screen",
+    "category": "rftoolsbase:category_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "信息屏幕是一个小屏幕，可以放置在机器旁边以显示一些信息。默认情况下，此屏幕会显示能量信息，但某些机器(如来自RFTools Power的PowerCells)有额外的查看选项"
+        },
+        {
+            "type": "text",
+            "text": "在信息屏幕上使用扳手将切换显示模式(如果连接的机器支持)"
+        }
+    ]
+}

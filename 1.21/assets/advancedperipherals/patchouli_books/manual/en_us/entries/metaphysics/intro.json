@@ -1,0 +1,12 @@
+{
+    "name": "引言",
+    "icon": "advancedperipherals:weak_automata_core",
+    "category": "advancedperipherals:metaphysics",
+    "priority": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个世界对你隐藏着诸多秘密。你意识到即便是简单的海龟机器人，只要注入某种真实存在之物——比如灵魂？——就能成为掌控现实的强大工具。"
+        }
+    ]
+}

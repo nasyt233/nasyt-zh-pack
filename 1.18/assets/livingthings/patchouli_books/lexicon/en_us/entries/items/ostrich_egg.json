@@ -1,0 +1,16 @@
+{
+    "name": "鸵鸟蛋",
+    "icon": "livingthings:ostrich_egg",
+    "category": "livingthings:item_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(br)$(bold)获取方式:$()$(br)若鸵鸟巢中有蛋，玩家右击可使其掉落$(br2)即将筑巢的鸵鸟也可能掉落"
+        },
+        {
+            "type": "spotlight",
+            "item": "livingthings:ostrich_egg",
+            "text": "$(br)$(bold)用途:$()$(br)可放入鸵鸟巢中孵化幼年鸵鸟"
+        }
+    ]
+}

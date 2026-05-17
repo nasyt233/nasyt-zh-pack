@@ -1,0 +1,7 @@
+{
+  "name": "库格尔闪电",
+  "description": "$(l)黑洞的力量。",
+  "icon": "nuclearcraft:chamber_terminal",
+  "parent": "nuclearcraft:multiblocks",
+  "sortnum": 0
+}

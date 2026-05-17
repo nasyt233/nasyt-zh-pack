@@ -1,0 +1,19 @@
+{
+    "name": "经验吸收增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:xp_vacuum_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此增强仅可添加至$(l:modules/vacuum)吸收模块/$。$(p)添加后，吸收模块将汲取经验球而非物品。经验球将以每瓶7点经验值的比例转化为$(item)附魔之瓶/$(此为打破附魔之瓶获得的平均经验值)。"
+        },
+        {
+            "type": "text",
+            "text": "根据安装的其他模组，经验球也可能转化为经验流体。此功能需在路由器缓存槽或毗邻位置放置流体容器。若采用后者，请确保在吸收模块界面中启用$(bold)弹出/$按钮。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:xp_vacuum_augment"
+        }
+    ]
+}

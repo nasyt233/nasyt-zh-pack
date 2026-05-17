@@ -1,0 +1,15 @@
+{
+    "name": "拉取模块 Mk1",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:puller_module_1",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此模块尝试从其$(l:intro/modules#direction)设定方向/$的相邻容器中将首个符合条件的物品拉入路由器缓存。若缓存已满或所含物品与容器内物品无法堆叠，则不会执行拉取。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:puller_module_1"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "屏幕",
+    "icon": "rftoolsutility:screen",
+    "category": "rftoolsbase:category_rftoolsutility_machines",
+    "pages": [
+        {
+            "type": "text",
+            "text": "屏幕是能显示各类信息的多功能方块，具体功能取决于安装的模块。屏幕需由附近的$(l:rftoolsutility:machines/screen_controller)屏幕控制器$(/l)远程供能。$(br2)$(5)空手右键点击$()可打开屏幕界面"
+        },
+        {
+            "type": "text",
+            "text": "在界面中可安装模块(也可手持模块右键点击屏幕安装)$(br2)多数模块(如能量模块)需设定监控目标。选定目标需先$(5)潜行右键点击$()待监控机器上的模块"
+        },
+        {
+            "type": "text",
+            "text": "模块安装后，可通过屏幕界面打开具体模块设置调整显示选项$(br2)该界面中可启用'全亮模式'，使用扳手可调整屏幕尺寸与透明度"
+        }
+    ]
+}

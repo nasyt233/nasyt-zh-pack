@@ -1,0 +1,11 @@
+{
+    "name": "电梯轨道",
+    "icon": "railcraft:elevator_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "这种轨道独特之处在于可以垂直放置。当充能时，它会为下方的所有轨道供能。充能的轨道会将矿车向上提升，未充能的轨道会将矿车向下降低。当矿车到达顶部时，它会被推到上方方块上的任何普通轨道上。这种轨道也兼作梯子。"
+        }
+    ]
+}

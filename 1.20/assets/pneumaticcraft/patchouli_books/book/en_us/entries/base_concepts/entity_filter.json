@@ -1,0 +1,59 @@
+{
+    "name": "实体过滤器",
+    "icon": "minecraft:player_head",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)实体过滤器/$ 在 $(pncr) 中多处使用，用于指定机器或工具应影响的 $(thing)实体/$。$(p)在多数可输入过滤器的界面，长按 $(thing)F1/$ 键可显示悬浮帮助"
+        },
+        {
+            "type": "text",
+            "text": "按实体类型匹配时，直接输入类型名称(如 $(#800)creeper/$ 匹配 $(thing)minecraft:creeper/$)。匹配自定义名称实体(含玩家)需加引号，例如 $(#800)'Minemaarten'/$ 或 $(#800)'desht'/$。$(p)指定特定实体$(italic)类别/$时(如动物、敌对生物、玩家)，需添加'@'前缀。完整示例及可用 $(thing)@限定符/$ 见下文"
+        },
+        {
+            "type": "text",
+            "title": "示例",
+            "text": "$(li)$(#800)@player/$ 匹配所有玩家$(li)$(#800)@mob/$ 匹配所有敌对生物$(li)$(#800)@animal/$ 匹配所有被动型生物(动物)$(li)$(#800)@animal(age=adult)/$ 匹配所有成年动物$(li)$(#800)@animal(age=baby)/$ 匹配所有幼年动物$(li)$(#800)@animal(breedable=yes)/$ 匹配所有可繁殖动物$(li)$(#800)sheep(shearable=yes)/$ 匹配所有可剪毛的绵羊"
+        },
+        {
+            "type": "text",
+            "title": "示例(续)",
+            "text": "$(li)$(#800)sheep(shearable=yes，color=black)/$ 匹配所有可剪毛的黑羊$(li)$(#800)wolf(color=blue)/$ 匹配所有蓝项圈的狼/狗$(li)$(#800)cat(color=white)/$ 匹配所有白项圈的猫$(li)$(#800)@minecart/$ 匹配矿车$(li)$(#800)@boat/$ 匹配船$(li)$(#800)@living/$ 匹配所有活体实体$(li)$(#800)@item/$ 匹配物品实体$(li)$(#800)@orb/$ 匹配经验球"
+        },
+        {
+            "type": "text",
+            "title": "示例(续)",
+            "text": "$(li)$(#800)@drone/$ 匹配 $(l:tools/drone)无人机/$$(li)$(#800)@mob(mod=minecraft)/$ 匹配生物，但仅限 $(thing)minecraft/$ 命名空间$(li)$(#800)Creeper/$ 匹配苦力怕$(li)$(#800)'MineMaarten'/$(或 $(#800)“Minemaarten“/$)匹配名为 'MineMaarten' 的实体$(li)$(#800)c*/$ 匹配所有以字母 'c' 开头的实体(如苦力怕或牛)$(li)$(#800)*pig*/$ 匹配名称中包含 'pig' 的实体(如猪或僵尸猪灵)"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(#800)@player(team=team1)/$ 匹配原版记分板队伍「team1」中的玩家$(li)$(#800)@player(holding=stick)/$ 匹配当前手持木棍的玩家$(li)$(#800)@player(holding=#minecraft:planks)/$ 匹配手持 $(thing)minecraft:planks/$ 物品标签中任意物品的玩家"
+        },
+        {
+            "type": "text",
+            "flag": "mod:ftbteams",
+            "text": "$(li)$(#800)@player(ftbteam=<uuid>|<shortname>)/$ 匹配属于指定UUID或简称的 $(l:https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)FTB Teams/$ 队伍的成员$(p)也可使用玩家修饰符 $(#800)ftbteam_officer/$、$(#800)ftbteam_owner/$ 和 $(#800)ftbteam_ally/$ 匹配队伍中(至少)为官员、所有者或盟友的玩家，用 $(#800)ftbteam_enemy/$ 匹配被标记为队伍敌人的玩家"
+        },
+        {
+            "type": "text",
+            "text": "所有匹配均不区分大小写，例如 $(#800)zombie/$ 和 $(#800)Zombie/$ 均可匹配僵尸$(p)可用分号 ';' 分隔符指定$(thing)序列/$过滤器——此为$(italic)任意匹配/$功能:$(li)$(#800)creeper;zombie/$ 同时匹配苦力怕$(italic)与/$僵尸"
+        },
+        {
+            "type": "text",
+            "text": "可在过滤器前添加 '!' 进行取反:$(li)$(#800)!@player/$ 匹配所有$(italic)非/$玩家实体$(li)$(#800)!Creeper;Zombie/$ 匹配既非苦力怕$(italic)亦非/$僵尸的实体$(li)$(#800)Creeper;!Zombie/$ $(#f00)无效/$:'!' 仅能置于过滤器开头/$$(p)$(bold)注意:/$在 $(l:tools/drone)无人机/$ 实体过滤器中若使用 $(l:programming/text)文本/$编程组件，则不支持 '!'；请按常规方式在左侧连接文本组件"
+        },
+        {
+            "type": "relations",
+            "entries": [
+                "pneumaticcraft:tools/micromissiles",
+                "pneumaticcraft:tubes/air_grate_module",
+                "pneumaticcraft:armor/pneumatic_helmet",
+                "pneumaticcraft:machines/sentry_turret",
+                "pneumaticcraft:machines/universal_sensor",
+                "pneumaticcraft:programming/text"
+            ],
+            "text": "$(italic)使用实体过滤的机械与工具/$"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "name": "紫外光刻机",
+    "icon": "pneumaticcraft:uv_light_box",
+    "category": "pneumaticcraft:manufacturing",
+    "advancement": "pneumaticcraft:pcb_blueprint",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)紫外光刻机/$可对$(l:components/pcb)印刷电路板/$进行紫外线曝光，曝光位置由置于电路板上方的$(l:components/pcb_blueprint)蓝图/$决定。$(p)曝光过程最多持续10分钟；安装$(l:base_concepts/upgrades#speed)速度升级/$可缩短耗时。"
+        },
+        {
+            "type": "text",
+            "text": "完成10分钟曝光后，$(item)印刷电路板/$在$(l:manufacturing/etching_acid)蚀刻酸/$中成功蚀刻的概率为100%。若缩短曝光时间，成功蚀刻概率将降低。$(p)注意:曝光进度在初始阶段较快，接近完成时逐渐减缓。"
+        },
+        {
+            "type": "text",
+            "title": "阈值自动化",
+            "text": "可通过GUI滑块手动调整完成阈值，也可通过红石信号设置:将红石模式设为$(thing)插值阈值/$。此模式下阈值固定为25%基础值+每信号等级5%(0信号将停机，实际范围为30%-100%)。$(p)此功能便于批量设置多个光刻机的阈值。"
+        },
+        {
+            "type": "crafting",
+            "text": "紫外光刻机合成配方",
+            "recipe": "pneumaticcraft:uv_light_box"
+        }
+    ]
+}

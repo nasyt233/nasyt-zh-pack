@@ -1,0 +1,21 @@
+{
+    "name": "无限锤",
+    "icon": "industrialforegoing:infinity_hammer",
+    "category": "industrialforegoing:tools",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "无限锤是一种可对区域内敌人造成伤害的工具。提升等级将解锁不同层级的$(6)斩首$()效果，使你能轻松获取生物头颅。"
+        },
+        {
+            "type": "text",
+            "text": "对地面右键点击时，将在使用者前方锥形区域内制造$(6)震地碎裂$()效果。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/infinity_hammer"
+        }
+    ]
+}

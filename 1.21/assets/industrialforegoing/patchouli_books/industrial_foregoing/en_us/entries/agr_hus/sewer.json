@@ -1,0 +1,17 @@
+{
+    "name": "污水收集机",
+    "icon": "industrialforegoing:sewer",
+    "category": "industrialforegoing:agriculture_husbandry",
+    "sortnum": 12,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于收集动物产生的$(l:agr_hus/sewage)污水$()并将经验转化为精华的机器。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:sewer"
+        }
+    ]
+}

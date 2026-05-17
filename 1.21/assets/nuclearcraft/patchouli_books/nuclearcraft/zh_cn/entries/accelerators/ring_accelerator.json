@@ -1,0 +1,72 @@
+{
+  "name": "同步加速器",
+  "icon": "nuclearcraft:ring_accelerator_controller",
+  "category": "nuclearcraft:accelerators",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "同步加速器能够将输入其中的粒子加速到远高于 $(l:multiblocks/accelerators/linear_accelerator)线性加速器$(/l) 的能量，但不能作为加速器系统的起点。系统前端必须是带有 $(l:multiblocks/accelerators/linear_accelerator#ion_source)离子源$(/l) 的线性加速器。$(bold)同步加速器有最低输入粒子能量要求$()，通常为 5 MeV，但可在配置中更改。"
+    },
+    {
+      "type": "diagram_high",
+      "image": "nuclearcraft:textures/gui/book_images/ring.png",
+      "text": "示例同步加速器。"
+    },
+    {
+      "anchor": "construction",
+      "title": "建造",
+      "type": "text",
+      "text": "同步加速器是由加速器外壳或玻璃构成的方形环面结构，其宽度必须为 5 格。和所有 $(l:multiblocks/accelerators/general#construction)加速器$(/l) 一样，它需要一个分别设为输入和输出模式的冷却剂出入口，以及一个能量端口。中心必须有一圈连续的加速器束流方块。任何束流端口都必须用加速器束流方块连接到中央束流环。示例见对页。"
+    },
+    {
+      "type": "diagram_high",
+      "image": "nuclearcraft:textures/gui/book_images/ring_beam.png",
+      "text": "在每个拐角和束流端口交汇处，都必须有一个$(l:multiblocks/accelerators/general#dipole)二极磁铁$(/l)。因此，同步加速器至少需要 4 个二极磁铁。上面的示例至少需要 5 个二极磁铁。"
+    },
+    {
+      "type": "diagram_low",
+      "image": "nuclearcraft:textures/gui/book_images/ring_cooler.png",
+      "text": "最后，加速器内侧的角落不能使用加速器外壳或透明加速器外壳。你可以在这些位置放置特定的冷却器！示例如下。"
+    },
+    {
+      "anchor": "operation",
+      "title": "操作",
+      "type": "text",
+      "text": "同步加速器的工作方式与其他任何$(l:multiblocks/accelerators/general#operation)加速器$(/l)相同，都需要电力和冷却剂。它需要先有一束粒子束以至少 5 MeV 的能量（默认值）通过管道输入。同步加速器可以有多个束流端口，但在任意时刻只能有一个设为输入端口和输出端口。$(l:multiblocks/accelerators/beam_diverter#switching)切换束流端口$(/l)可以通过红石或 OpenComputers 自动完成。"
+    },
+    {
+      "type": "text",
+      "title": "红石控制",
+      "text": "就像 $(l:multiblocks/accelerators/linear_accelerator#redstone)线性加速器$(/l) 一样，向控制器（或输入 $(l:multiblocks/accelerators/general#redstone)红石端口$(/l)）施加红石信号会将其开启，输出粒子能量将为 $(l)E=EₓSᵣ/15$()。$(br2)同样地，与线性加速器一样，输出粒子能量也可以通过开放式电脑进行控制，更多信息请参阅开放式电脑章节。"
+    },
+    {
+      "title": "粒子能量",
+      "type": "text",
+      "text": "与直线加速器相比，最终粒子能量的计算要复杂得多。能量受 2 个因素限制，其中较小的那个因素就是粒子的最大输出能量 $(l)Eₓ=$(o)min$()$(l)(Eᵩ,Eᵣ)$()。这两个因素分别来自偶极磁场强度和同步辐射损失。"
+    },
+    {
+      "anchor": "max_dipole",
+      "title": "由偶极强度决定的最大值",
+      "type": "text",
+      "text": "由偶极强度决定的最大能量（单位：GeV）为 $(l)Eᵩ=(qB₂R)²/(2m)$()，其中 $(l)q$() 是粒子的电荷，$(l)B₂$() 是偶极强度，即各个偶极磁铁强度之和，$(l)R$() 是同步加速器的半径，$(l)m$() 是粒子的质量，单位为 MeV/c^2。对于质子这类重粒子来说，这是主要的限制因素。"
+    },
+    {
+      "anchor": "max_radiation",
+      "title": "辐射上限",
+      "type": "text",
+      "text": "由辐射损失决定的最大能量（单位：GeV）为 $(l)Eᵣ=m(3VR/|q|)⁰˙²⁵$()，其中 $(l)V$() 是加速器的电压（单位：kV）。对于电子这类轻粒子来说，这是主要问题。"
+    },
+    {
+      "anchor": "synchrotron_Port",
+      "header": "同步端口",
+      "type": "diagram",
+      "image": "nuclearcraft:textures/gui/book_images/synch_port.png",
+      "text": "同步加速器可以安装一种特殊的端口：加速器同步端口。该端口会释放同步辐射（高能光子）。同步端口的位置规则与束流端口相同。只能安装一个。"
+    },
+    {
+      "type": "text",
+      "text": "产生的光子的 pu/t 数量等于通过同步加速器的粒子的 pu/t 数量，焦点也与通过同步加速器的粒子相同，而其能量（单位：MeV）为 $(l)Eᵧ=E³/(2πR(1000m)³)$()，其中 $(l)E$() 是同步加速器输出的粒子的能量（单位：MeV）。$(br2)由于能量与 $(l)1/m³$() 成正比，电子等轻粒子会产生高得多的能量。"
+    }
+  ]
+}

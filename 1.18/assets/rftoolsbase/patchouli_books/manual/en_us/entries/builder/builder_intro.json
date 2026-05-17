@@ -1,0 +1,12 @@
+{
+    "name": "概述",
+    "icon": "minecraft:experience_bottle",
+    "category": "rftoolsbase:category_rftoolsbuilder_builder",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "建造者是多功能方块，可进行采矿、建造、抽液、收集经验与物品等操作。使用形状卡片控制其具体行为。"
+        }
+    ]
+}

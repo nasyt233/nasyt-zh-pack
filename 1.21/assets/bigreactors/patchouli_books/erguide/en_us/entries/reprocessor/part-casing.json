@@ -1,0 +1,22 @@
+{
+    "name": "机械外壳",
+    "icon": "bigreactors:reprocessorcasing",
+    "category": "bigreactors:reprocessor-parts",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:reprocessorcasing",
+            "link_recipe": true,
+            "title": "机械外壳",
+            "text": "机械外壳是回收处理器的核心建筑材料。$(br2)它们对构建框架至关重要，也可用于合成其他部件。若您不希望使用玻璃，机械外壳还可用于填充回收处理器的外表面。"
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Casing",
+            "crafting.recipe1": "bigreactors:reprocessor/casing",
+            "usage.text": "$(l)Mandatory:$() they are required to build the frame$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no"
+        }
+    ]
+}

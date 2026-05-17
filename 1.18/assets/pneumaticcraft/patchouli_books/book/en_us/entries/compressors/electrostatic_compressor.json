@@ -1,0 +1,47 @@
+{
+    "name": "静电压缩机",
+    "icon": "pneumaticcraft:electrostatic_compressor",
+    "category": "pneumaticcraft:compressors",
+    "advancement": "pneumaticcraft:advanced_pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)静电压缩机/$ 是一个 $(l:base_concepts/pressure_tiers)二级/$ 空气 $(l:base_concepts/pressure)压缩机/$，它使用 $(thing)闪电/$ 作为能量来产生压缩空气。$(p)当它被闪电击中时，它会瞬间产生200，000毫升的空气。看起来很多，但你多久能看到一个闪电苦力怕在附近潜行？你必须让它被击中。"
+        },
+        {
+            "type": "text",
+            "text": "为了增加这种情况发生的几率，你可以将你的压缩机连接到一个 $(ttcolor)$(t:网格方块可以通过 'pneumaticraft:electrostatic_grid' 方块标签自定义)网格/$，由 $(item)铁栏杆/$ 或 $(item)避雷针/$ 组成，连接到这台机器，它们作为闪电的导体。$(p)更大的网格更好:网格方块可以在水平方向(圆形半径)上最多5格远，上下最多5格，但它们都必须通过彼此连接到 $(item)静电压缩机/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/electrostatic_compressor.png"
+            ]
+        },
+        {
+            "type": "text",
+            "text": "请注意，在左侧的图像中，只有中央的压缩机周围有足够大的网格以实现最大效率；其他压缩机触发闪电的几率较低(尽管这仍然比只在网格中间有一个压缩机更有效)。"
+        },
+        {
+            "type": "text",
+            "text": "当多个 $(item)静电压缩机/$ 在一个 $(thing)网格/$ 上时，来自一次闪电的空气被平均分配给它们。$(p)为了防止压缩机在闪电后压力过高而爆炸，你可以在压缩机的底部连接 $(item)铁栏杆/$。这样能量可以被消散到地面，而不是进入机器。"
+        },
+        {
+            "type": "text",
+            "text": "此消散仅在压缩机达到危险压力时发生，不会提前。压缩机正下方(同一Y轴)的每个$(item)铁锭/$ $(italic)直接/$可消散最多10，000毫升多余空气。$(p)因此，若10台压缩机共享一个$(thing)电网/$，$(ttcolor)$(t:200000 / 10 = 每台压缩机产出20000空气；10000 x 2 = 消散20000空气)每台压缩机下方仅需2个电网方块/$。(也可为压缩机添加$(l:base_concepts/upgrades#security)安全升级/$，但成本更高且效率更低)"
+        },
+        {
+            "type": "text",
+            "text": "为提高雷击概率，还可在压缩机正上方放置最多10个电网方块组成$(thing)引雷针/$。每个方块都会略微提升雷击几率。"
+        },
+        {
+            "type": "text",
+            "text": "$(bold)注意:/$ 与早期$(pncr)版本不同，自然闪电$(italic)不会/$为压缩机添加空气(此机制曾因可被其他模组滥造闪电而被利用)。取而代之的是压缩机有小概率生成“伪“闪电。晴朗天气下概率$(italic)极低/$，但$(thing)雨天/$会提升概率，$(thing)雷暴天气/$则大幅提升。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成$(item)静电压缩机/$",
+            "recipe": "pneumaticcraft:electrostatic_compressor"
+        }
+    ]
+}

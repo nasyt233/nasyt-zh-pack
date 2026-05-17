@@ -1,0 +1,16 @@
+{
+    "name": "列车长扳手",
+    "icon": "littlelogistics:conductors_wrench",
+    "category": "littlelogistics:items",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "littlelogistics:conductors_wrench",
+            "text": "手持时将显示已注册机车与拖船的实时位置。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "右击任意轨道可循环切换其形态变种。"
+        }
+    ]
+}

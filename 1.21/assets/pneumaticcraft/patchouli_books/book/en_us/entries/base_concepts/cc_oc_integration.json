@@ -1,0 +1,103 @@
+{
+    "name": "计算机集成",
+    "icon": "pneumaticcraft:textures/patchouli/computer.png",
+    "category": "pneumaticcraft:base_concepts",
+    "flag": "|mod:computercraft,mod:opencomputers",
+    "pages": [
+        {
+            "type": "text",
+            "text": "当安装了$(thing)ComputerCraft/$或$(thing)Open Computers/$时，你将能够与几乎所有$(pncr)机器以及$(l:machines/drone_interface)无人机/$交互。$(p)这里列出的任何机器都可以作为CC/OC外围设备进行交互。"
+        },
+        {
+            "type": "text",
+            "title": "电脑模组",
+            "text": "在Lua中，你可以运行$(thing)m = peripheral.wrap(<side>)/$，其中$(thing)<side>/$是外围设备连接到的计算机的侧面(上、下、左、右、后、前)。然后你可以使用任何以下函数，格式为$(thing)m.<functionName>/$。$(p)在以下函数中，任何出现'<side>'作为参数的地方，'up'、'down'、'north'、'south'、'east'、'west'都是有效的。",
+            "flag": "mod:computercraft"
+        },
+        {
+            "type": "text",
+            "title": "开放式电脑",
+            "text": "你需要使用一个$(item)适配器/$将你的计算机连接到$(pnc)机器；它们将作为OC组件出现，如果你在OC Lua环境中运行$(thing)=components.list()/$，它们会显示出来。然后可以使用任何以下函数，例如$(thing)p = components.air_compressor.getPressure()/$将检索连接的$(item)空气压缩机/$的当前压力。",
+            "flag": "mod:opencomputers"
+        },
+        {
+            "type": "text",
+            "title": "通用方法",
+            "text": "以下方法对所有$(italic)$(pncr)机器通用:$(li)$(#800)getPressure()， getPressure(<side>)/$:获取机器的压力。<side>是可选的，仅对$(l:machines/vacuum_pump)真空泵/$有用，因为它有侧面特定的压力。$(li)$(#800)getDangerPressure()/$:获取机器有爆炸风险的压力$(li)$(#800)getCriticalPressure()/$:获取机器必定爆炸的硬性最大压力"
+        },
+        {
+            "type": "text",
+            "title": "热相关方法",
+            "text": "以下方法适用于所有支持$(l:base_concepts/heat)热量/$概念的$(italic)所有/$ $(pncr)机器:$(li)$(#800)getTemperature()， getTemperature(<朝向>)/$:获取机器温度。<朝向>为可选参数，仅对$(l:machines/vortex_tube)涡流管/$有意义(其不同朝向温度不同)。"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "air_cannon",
+            "item": "pneumaticcraft:air_cannon",
+            "text": "$(li)$(#800)setExternalControl(<true/false>)/$:设为true时，将阻止通过常规方式旋转炮管(如插入GPS工具、范围升级模块调整等)。$(li)$(#800)setTargetLocation(<x>，<y>，<z>)/$:使炮管瞄准指定坐标位置，而非GPS工具中存储的位置。"
+        },
+        {
+            "type": "text",
+            "title": "空气炮(续)",
+            "text": "$(li)$(#800)setRotationAngle(<角度>)/$:将炮管水平旋转角设定至指定值。$(li)$(#800)setHeightAngle(<角度>)/$:将炮管俯仰角设定至指定值。$(li)$(#800)isDoneRotating()/$:炮管完成转向时返回true。$(li)$(#800)getMinWorkingPressure()/$:返回开炮所需最小压力值(即GUI中黄色转绿色的临界值)。"
+        },
+        {
+            "type": "text",
+            "title": "空气炮(续)",
+            "text": "$(li)$(#800)fire()/$:在压力充足且已装入弹药的条件下开炮。成功发射返回true。"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "elevator",
+            "item": "pneumaticcraft:elevator_base",
+            "title": "电梯",
+            "text": "$(li)$(#800)setExternalControl(<true/false>)/$:设为true时，将电梯的$(#f00)红石模式/$切换至'电梯呼叫器'模式(此模式支持计算机控制)。调用$(#800)setTargetHeight()/$方法前无需手动设置，该方法会自动启用外部控制。"
+        },
+        {
+            "type": "text",
+            "title": "电梯(续)",
+            "text": "$(li)$(#800)getMinWorkingPressure()/$:获取电梯伸展所需最小压力值(电梯下降无需消耗压力)。$(li)$(#800)setTargetHeight(<高度>)/$:设定电梯目标高度(单位:米/方块，浮点数)。$(li)$(#800)getTargetHeight()/$:获取电梯目标高度(单位:米/方块，浮点数)。$(li)$(#800)getCurrentHeight()/$:获取电梯当前高度(单位:米/方块，浮点数)。"
+        },
+        {
+            "type": "text",
+            "title": "电梯(续)",
+            "text": "$(li)$(#800)getVelocity()/$:获取电梯当前速度(单位:每游戏刻移动的方块数，1秒=20游戏刻)。负值表示电梯正在下降。"
+        },
+        {
+            "type": "spotlight",
+            "anchor": "universal_sensor",
+            "item": "pneumaticcraft:universal_sensor",
+            "text": "$(li)$(#800)getSensorNames()/$:返回所有已知传感器名称的列表。$(li)$(#800)getSensor()/$:返回当前选定传感器的名称。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "$(li)$(#800)setSensor(<传感器名称>)， setSensor(<索引>)， setSensor()/$:设置当前选定传感器。<传感器名称>需为$(#800)getSensorNames()/$返回的名称之一。<索引>对应$(#800)getSensorNames()/$返回列表的序号。使用无参$(#800)setSensor()/$时将取消选择(机器进入空闲状态且不消耗空气)。若当前插入的升级模块支持该传感器则返回true。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "$(li)$(#800)setTextField(<文本>)/$:部分传感器需通过文本字段指定附加选项(例如'范围内实体'传感器支持$(l:base_concepts/entity_filter)实体筛选器字符串/$)。可在此处输入目标文本。$(li)$(#800)getTextField()/$:返回当前存储在$(thing)通用传感器/$中的文本。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "$(li)$(#800)isSensorEventBased()/$:传感器分为事件驱动型与轮询型。事件驱动型等待特定事件发生(玩家攻击、拾取物品)；轮询型定期检测传感器状态(范围内实体、世界时间、降雨传感器)。若当前所选传感器为事件驱动型，则返回true。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "$(li)$(#800)getSensorValue()/$:若当前为轮询传感器，返回其将输出的(未反转的)红石信号。注意:设置传感器后立即获取输出不可靠——多数轮询传感器为性能考虑采用低频检测。此方法会触发拉取事件，需通过事件响应获取输出。若未选择轮询传感器，将抛出异常。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "$(li)$(#800)getMinWorkingPressure()/$:返回使通用传感器工作的最小压力值(即GUI中黄色至绿色的阈值)。$(li)$(#800)setGPSToolCoordinate(<槽位索引>，<x>，<y>，<z>)/$:将指定槽位(从1开始计数)的GPS工具存储位置设置为给定坐标。适用于需定位的传感器。"
+        },
+        {
+            "type": "text",
+            "title": "通用传感器(续)",
+            "text": "事件驱动型传感器(如玩家右键点击传感器)的数值获取基于事件。需通过$(#800)<参数> = os.pullEvent(“universalSensor“)/$获取事件。通常参数格式为<事件名称， 红石强度>。玩家右键点击传感器例外，其返回<事件名称， 红石强度， 交互坐标X， 交互坐标Y， 交互坐标Z>，可实现特殊功能..."
+        }
+    ]
+}

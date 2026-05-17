@@ -1,0 +1,31 @@
+{
+    "name": "控制器",
+    "icon": "bigreactors:reinforced_turbinecontroller",
+    "category": "bigreactors:turbine-parts",
+    "read_by_default": true,
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_turbinecontroller",
+            "link_recipe": true,
+            "title": "控制器",
+            "text": "控制器是你与涡轮机的主要接口。$(br2)右键点击控制器以打开其图形用户界面。从那里，你可以开启或关闭涡轮机，检查内部储罐中有多少蒸汽和冷却剂，查看$(l:bigreactors/rotor)转子$(/l)旋转的速度，并监控正在产生的能量。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "你还可以调节围绕$(l:bigreactors/rotor)转子$(/l)流动的蒸汽量，决定当蒸汽冷凝回原始冷却剂后如何处理它，以及接合或分离$(l:bigreactors/coils)感应线圈$(/l)。$(br2)如果你将鼠标悬停在界面中的控件上，将显示一个工具提示，提供该控件的额外信息或解释文本。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:turbine/basic/controller",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:turbine/reinforced/controller"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)必需:$() 至少需要一个$(br)$(l)有效位置:$() 任意面(不在框架上)$(br)$(l)变体:$() 所有$(br)$(l)图形界面:$() 是"
+        }
+    ]
+}

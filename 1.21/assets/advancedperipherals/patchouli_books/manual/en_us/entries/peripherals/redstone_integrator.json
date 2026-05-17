@@ -1,0 +1,30 @@
+{
+    "name": "红石整合器",
+    "icon": "advancedperipherals:redstone_integrator",
+    "category": "advancedperipherals:peripherals",
+    "pages": [
+        {
+            "type": "text",
+            "text": "红石整合器能够与红石交互。你可以在红石整合器上使用与计算机相同的代码。$(p)当你需要在比普通计算机提供的更多面上输出红石信号时，你可能需要这个外设。$(p)完整文档请参见 $(9)$(l:https://docs.intelligence-modding.de/peripherals/redstone_integrator/)官方维基页面$(/l)$()!"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:redstone_integrator"
+        },
+        {
+            "type": "multiblock",
+            "multiblock": {
+                "mapping": {
+                    "0": "computercraft:computer_advanced",
+                    "P": "advancedperipherals:redstone_integrator"
+                },
+                "pattern": [
+                    [
+                        "0P"
+                    ]
+                ]
+            },
+            "text": "将你的红石整合器连接到计算机以使用它！"
+        }
+    ]
+}

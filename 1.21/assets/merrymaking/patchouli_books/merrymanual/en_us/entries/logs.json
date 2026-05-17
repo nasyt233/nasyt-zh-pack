@@ -1,0 +1,17 @@
+{
+    "name": "壁炉原木",
+    "icon": "minecraft:flint_and_steel",
+    "category": "merrymaking:mantels",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "壁炉原木",
+            "item": "merrymaking:fireplace_logs",
+            "text": "壁炉木柴与欢乐壁炉架完美适配。它们具有方向性，可用打火石点燃，或用水桶扑灭。$(br2)壁炉木柴也可连接红石电路。$(br2)合成配方如下:"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:fireplace_logs"
+        }
+    ]
+}

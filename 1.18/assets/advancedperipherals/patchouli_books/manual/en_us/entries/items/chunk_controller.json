@@ -1,0 +1,15 @@
+{
+    "name": "区块控制器",
+    "icon": "advancedperipherals:chunk_controller",
+    "category": "advancedperipherals:items",
+    "pages": [
+        {
+            "type": "text",
+            "text": "区块控制器是用于合成区块海龟的合成材料。$(p)与海龟或高级海龟结合，使其具有区块加载功能！$(p)完整文档请参见 $(9)$(l:https://docs.advanced-peripherals.de/items/chunk_controller/)官方维基页面$(/l)$()！"
+        },
+        {
+            "type": "crafting",
+            "recipe": "advancedperipherals:chunk_controller"
+        }
+    ]
+}

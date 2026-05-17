@@ -1,0 +1,16 @@
+{
+  "name": "岩浆水晶",
+  "icon": "bloodmagic:lavacrystal",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)熔岩水晶$()是强大热量的源泉。它的制造过程中使用了$(fire)熔岩$()，再加上你的$(l:bloodmagic:altar/soul_network)灵魂网络$()之力，你确信它永远不会冷却。$(br2) 看向世界中的任意方块时按下 [$(k:use)]，即可将其点燃，消耗 100 LP。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:lava_crystal",
+      "text": "$(br)此外，如果将其放入$(item)熔炉$()的燃料槽中，它将作为一种永不耗尽的$(thing)燃料来源$()，每燃烧 10 秒消耗 50LP，或者足以冶炼一个物品。"
+    }
+  ]
+}

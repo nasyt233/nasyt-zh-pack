@@ -1,0 +1,16 @@
+{
+    "name": "野生蜂巢",
+    "icon": "productivebees:oak_wood_nest",
+    "category": "productivebees:hives",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "野生蜂巢散布于世界各地，每个容纳1只独居蜂。破坏蜂巢可直接获取内部蜜蜂(无需精准采集)。清空蜂巢内的蜜蜂与蜂卵只需将其与自身合成。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "放入至少一个蜂蜜甜点后，空蜂巢可吸引新蜜蜂。手持蜂蜜甜点右击以启动种群再生冷却。"
+        }
+    ]
+}

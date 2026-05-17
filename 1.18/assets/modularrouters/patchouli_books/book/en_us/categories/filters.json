@@ -1,0 +1,6 @@
+{
+    "name": "智能过滤器",
+    "description": "智能过滤器是可放置于任意模块过滤槽位的物品集合，替代常规物品提供更复杂的物品匹配功能。",
+    "icon": "modularrouters:bulk_item_filter",
+    "sortnum": 5
+}

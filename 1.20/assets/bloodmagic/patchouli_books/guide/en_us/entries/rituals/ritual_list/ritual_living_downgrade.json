@@ -1,0 +1,48 @@
+{
+    "name": "铅魂忏悔",
+    "icon": "bloodmagic:upgradescraps",
+    "category": "bloodmagic:rituals/ritual_list",
+    "extra_recipe_mappings": {
+        "bloodmagic:upgradescraps": 7
+    },
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "铅魂忏悔",
+            "multiblock_id": "bloodmagic:downgrade",
+            "text": "使用一个$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式占卜器[黄昏]$(/l)来更容易地构建。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "downgrade"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "downgrades",
+            "text": "这个仪式消耗多余的$(thing)升级点数$()(以$(item)典籍$()、$(item)碎片$()和$(item)合成升级点数$()的形式)，以及每个等级一个$(item)关键物品$()，以应用降级到你所穿戴的$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()上。关键物品对每个降级都不同，并在每个降级条目中图示。这些降级会严重限制你的能力，但会提供丰富的额外$(thing)升级点数$()供你使用，允许比之前更专业化的定制。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:synthetic_point",
+            "text": "如果你没有足够的点数可用，你可以制作合成升级点数。每个合成升级点数价值一个升级点数。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "要使用仪式，只需将你的典籍(或其他升级点数来源)和特定降级所需的物品放入附带的箱子中(见前一页)，同时穿戴你的活体护甲。仪式会消耗点数并将降级应用到你的护甲上。消耗顺序是$(item)活体护甲升级碎片$()，然后是$(item)活体护甲升级典籍$()，最后是$(item)合成升级点数$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "应用到护甲的降级取决于你放入箱子的物品。每个匹配特定降级的物品会增加所需降级的等级一级。这样，多个降级可以通过一次仪式激活同时应用。所以，如果你想要，比如说，战斗饥渴等级3，你会放入3个$(item)腐肉$()和价值35$(thing)升级点数$()的物品到箱子中，并在穿戴全套$(thing)活体护甲$()时激活仪式。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "仪式会尊重你在$(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)活体护甲训练手镯$()上配置的任何设置，所以如果你设置为'不允许其他升级'，那么仪式会失败，无法应用降级。如果有疑问，收起你的训练手镯！"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bloodmagic:upgradescraps",
+            "title": "活体护甲升级碎片",
+            "text": "多余点数将以$(item)活体护甲升级碎片$()形式返还，可用于后续仪式。"
+        }
+    ]
+}

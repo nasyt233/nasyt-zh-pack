@@ -1,0 +1,40 @@
+{
+  "name": "结晶共鸣",
+  "icon": "bloodmagic:vengefulcrystal",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "结晶共鸣",
+      "multiblock_id": "bloodmagic:crystal_split",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner#dusk)仪式推测杖【薄暮】$(/l) 可更轻松地进行搭建。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "crystal_split",
+      "text_overrides": [
+        [
+          "Raw crystal cluster",
+          "l:bloodmagic:demon_will/will_manipulation/crystallized_will"
+        ],
+        [
+          "aspected crystal clusters",
+          "l:bloodmagic:demon_will/will_manipulation/aspected_will"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此仪式会将位于$(item)主仪式石$()上方 2 格处、充分生长的（至少有 5 根晶柱）$(l:bloodmagic:demon_will/will_manipulation/crystallized_will)原生意志晶簇$(/l)，分裂为新的单根晶柱，并生成到 4 个元素仪式石正上方对应的各类 $(l:bloodmagic:demon_will/will_manipulation/aspected_will)Aspected Will$(/l) 晶簇上。这样的间距设计是为了能在 $(item)主仪式石$() 顶部放置一个 $(item)恶魔结晶坛$()。$(br2)有关恶魔意志水晶生长的信息，请参阅 $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)Crystallized Will$(/l)。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "仪式准备",
+      "images": [
+        "bloodmagic:images/entries/demon_will/will_splitting.png"
+      ],
+      "border": true,
+      "text": "结晶共鸣仪式的推荐布置。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "野生蜂",
+    "description": "野生蜂与独居蜂相似，栖息于世界各处的蜂巢中，但它们也乐于迁入人工蜂巢。野生蜂主要分布于下界与末地维度。",
+    "icon": "minecraft:lily_of_the_valley",
+    "parent": "productivebees:bees"
+}

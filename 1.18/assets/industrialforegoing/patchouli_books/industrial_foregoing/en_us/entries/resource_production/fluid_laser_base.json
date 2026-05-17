@@ -1,0 +1,17 @@
+{
+    "name": "流体激光基座",
+    "icon": "industrialforegoing:fluid_laser_base",
+    "category": "industrialforegoing:resource_production",
+    "sortnum": 15,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "由$(l:resource_production/laser_drill)激光钻机$()完全充能后，将生成特定流体。操作需配备非消耗型催化剂，且设备必须置于特定生物群系并钻探至指定深度。$(br2)部分流体需在设备下方存在实体才可产出。$(br2)具体数值请查阅JEI。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:fluid_laser_base"
+        }
+    ]
+}

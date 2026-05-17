@@ -1,0 +1,6 @@
+{
+    "name": "意志操控",
+    "description": "恶魔意志玄妙非常。未开发时似乎凝聚在实体周围，但可被引导、利用与控制。本章阐述恶魔意志操控的基础理论与高阶技巧",
+    "icon": "bloodmagic:basemonstersoul",
+    "parent": "bloodmagic:demon_will"
+}

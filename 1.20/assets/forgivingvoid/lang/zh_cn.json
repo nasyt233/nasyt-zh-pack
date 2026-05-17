@@ -1,0 +1,23 @@
+{
+  "config.forgivingvoid.title": "仁慈的虚空",
+  "config.forgivingvoid.triggerAtDistanceBelow": "在低于此距离时触发",
+  "config.forgivingvoid.triggerAtDistanceBelow.tooltip": "与最低 y 高度的距离达到此值时，仁慈的虚空将宽恕玩家并将其送向天空。",
+  "config.forgivingvoid.damageOnFall": "落地伤害",
+  "config.forgivingvoid.damageOnFall.tooltip": "玩家落地时受到的伤害量。",
+  "config.forgivingvoid.fallingHeight": "下落高度",
+  "config.forgivingvoid.fallingHeight.tooltip": "玩家穿过虚空后将从此高度开始下落。",
+  "config.forgivingvoid.preventDeath": "防止死亡",
+  "config.forgivingvoid.preventDeath.tooltip": "防止因坠入虚空而死亡（限制伤害，至少保留 0.5 颗心）",
+  "config.forgivingvoid.triggerInOverworld": "在主世界中触发",
+  "config.forgivingvoid.triggerInOverworld.tooltip": "设为 false 可使仁慈的虚空不在主世界的虚空中触发（维度 0）。",
+  "config.forgivingvoid.triggerInNether": "在下界中触发",
+  "config.forgivingvoid.triggerInNether.tooltip": "设为 false 可使仁慈的虚空不在下界的虚空中触发（维度 -1）。",
+  "config.forgivingvoid.triggerInEnd": "在末地中触发",
+  "config.forgivingvoid.triggerInEnd.tooltip": "设为 false 可使仁慈的虚空不在末地的虚空中触发（维度 1）。",
+  "config.forgivingvoid.disableVanillaAntiCheatWhileFalling": "下落时禁用原版反作弊",
+  "config.forgivingvoid.disableVanillaAntiCheatWhileFalling.tooltip": "如果玩家在穿过虚空下落时出现回弹，请设为 true。如果你在运营公共服务器，只有在已安装合适的反作弊时才应这样做。",
+  "config.forgivingvoid.dimensionAllowList": "维度白名单",
+  "config.forgivingvoid.dimensionAllowList.tooltip": "允许仁慈的虚空生效的维度 ID 列表。triggerInOverworld 等选项优先。",
+  "config.forgivingvoid.dimensionDenyList": "维度黑名单",
+  "config.forgivingvoid.dimensionDenyList.tooltip": "额外加入仁慈的虚空维度黑名单的维度 ID 列表。triggerInOverworld 等选项优先。如果设置了 dimensionAllowList，则此项会被忽略。"
+}

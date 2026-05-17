@@ -1,0 +1,25 @@
+{
+    "name": "生成器提取器",
+    "icon": "pneumaticcraft:spawner_extractor",
+    "category": "pneumaticcraft:spawning",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)生成器提取器/$是获取$(l:spawning/spawner_core)生成器核心/$的两种方式之一，若想使用$(l:spawning/pressurized_spawner)加压生成器/$则必备此物。$(p)将提取器置于原版$(item)刷怪笼/$顶部即可使用，刷怪笼需在世界中自行寻找。"
+        },
+        {
+            "type": "text",
+            "text": "随后向生成器提取器提供$(thing)-0.5巴/$或更低真空度，并准备战斗。刷怪笼$(italic)极度抗拒/$被提取精华，会大幅加速生成防御生物。关键要点:$(li)基础提取时间约60秒$(li)附近防御生物会延缓提取速度，数量过多将导致中断"
+        },
+        {
+            "type": "text",
+            "text": "$(li)附近至少需有一名玩家否则提取中断$(li)若$(thing)刷怪笼/$无法生成防御者(如光照不足、地面缺失等)，进程同样会减速直至中断$(p)提取完成后将弹出$(thing)生成器核心/$，原刷怪笼变为$(item)空生成器/$。此方块可(且应)拾取，用于制作$(l:spawning/pressurized_spawner)加压生成器/$。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成生成器提取器。",
+            "recipe": "pneumaticcraft:spawner_extractor"
+        }
+    ]
+}

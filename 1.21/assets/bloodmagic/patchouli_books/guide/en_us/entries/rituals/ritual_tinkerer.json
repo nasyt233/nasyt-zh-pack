@@ -1,0 +1,24 @@
+{
+    "name": "仪式调试器",
+    "icon": "bloodmagic:ritualtinkerer",
+    "category": "bloodmagic:rituals",
+    "priority": "true",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)仪式调试器$()是进阶血法师充分发掘$(thing)仪式$()潜能的必备工具。如后页所述，其具备三种主要模式，按[潜行键]+[使用键]可循环切换。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:ritual_reader"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)信息:描述$(thing)仪式$()的功能，类似于$(l:bloodmagic:rituals/ritual_diviner)仪式占卜器$()。 $(li)设置消耗意志:告诉$(thing)仪式$()要从$(l:bloodmagic:demon_will/will_manipulation/aura)灵气$()中消耗哪种$(raw)恶魔意志$()(如果有)。通过在快捷栏携带$(item)恶魔意志水晶$()来指定，每种你希望$(thing)仪式$()消耗的$(raw)意志$()各一个。更多关于$(raw)恶魔意志$()对$(thing)仪式$()影响的信息可以在本书中每个$(thing)仪式$()的相应页面找到。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)定义区域:指定$(thing)仪式$()应工作的区域，并显示当前区域。如果可指定多个区域，按下[$(k:sneak)]和[$(k:use)]在$(item)主仪式石$()上可以循环切换它们。一些$(thing)仪式$()可以扩展到远超其默认区域，但请注意，这将增加$(blood)LP$()消耗以匹配..."
+        }
+    ]
+}

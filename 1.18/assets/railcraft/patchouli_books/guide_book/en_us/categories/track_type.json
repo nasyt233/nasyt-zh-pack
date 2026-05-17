@@ -1,0 +1,5 @@
+{
+    "name": "轨道类型",
+    "description": "轨道类型由铁轨类型和轨床类型共同决定。每种组合具备不同特性，如速度、导电性、碰撞机制、悬空支撑能力、爆炸抗性等。",
+    "icon": "railcraft:reinforced_track"
+}

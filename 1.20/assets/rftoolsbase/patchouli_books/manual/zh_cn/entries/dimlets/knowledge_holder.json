@@ -1,0 +1,12 @@
+{
+  "name": "知识持有器",
+  "icon": "rftoolsdim:knowledge_holder",
+  "category": "rftoolsbase:category_rftoolsdimensions_dimlets",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "知识持有器是一种大型存储物品，只能存储知识。将该方块与维度卡工作台临近放置，这样你就可以制作与你所发现的知识相对应的维度卡。"
+    }
+  ]
+}

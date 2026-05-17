@@ -1,0 +1,17 @@
+{
+    "name": "生物燃料发电机",
+    "icon": "industrialforegoing:biofuel_generator",
+    "category": "industrialforegoing:generators",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "使用$(l:generators/biofuel)生物燃料$()发电的设备，产能$(6)160$()RF/游戏刻。$(br2)具有高效节能特性，内部缓存满载时将自动停止消耗燃料。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "industrialforegoing:biofuel_generator"
+        }
+    ]
+}

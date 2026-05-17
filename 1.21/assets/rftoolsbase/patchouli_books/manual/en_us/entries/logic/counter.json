@@ -1,0 +1,17 @@
+{
+    "name": "计数器",
+    "icon": "rftoolsutility:counter",
+    "category": "rftoolsbase:category_rftoolsutility_logic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "计数器是简易方块，可累计红石脉冲并在达到设定值时发射信号，随后重置计数。$(br2)其图形界面含两个数值——'计数上限'(可计数的最大值)与'当前值'(实时计数)。"
+        },
+        {
+            "type": "crafting",
+            "heading": "Counter",
+            "recipe": "rftoolsutility:counter",
+            "text": "当当前值等于计数上限时发射红石信号。再次接收脉冲将关闭信号并将计数器归零。"
+        }
+    ]
+}

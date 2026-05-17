@@ -1,0 +1,5 @@
+{
+    "name": "物品说明",
+    "description": "物品使用视频教程请访问$(l:https://littlelogistics.murad.dev)在线指南$()。",
+    "icon": "littlelogistics:tug_route"
+}

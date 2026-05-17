@@ -1,0 +1,26 @@
+{
+    "name": "标签工作台",
+    "icon": "pneumaticcraft:tag_workbench",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:logistics_frame",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)标签工作台/$用于制作$(item)标签过滤器/$，该过滤器通过物品的$(l:https://minecraft.gamepedia.com/Tag)物品标签/$进行筛选(例如将各类原木视为相同物品)。标签过滤器可置于$(l:logistics/frames)物流框架/$过滤器或无人机使用的$(l:programming/item_filter)物品过滤器/$编程组件中，可匹配任何含标签列表中指定标签的物品。"
+        },
+        {
+            "type": "text",
+            "title": "使用方法",
+            "text": "右键点击工作台打开GUI。$(li)将任意物品放入左侧槽位:若其含物品标签，标签将显示于下方列表中。$(li)双击标签(或点击'>'按钮)可选择一个或多个标签加入右侧列表。$(li)将纸张放入中间槽位。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)点击书与笔按钮写入选定标签。将消耗一张纸张，并在右侧槽位生成$(item)标签过滤器/$。$(p)纸张槽位也可放入已制作的标签过滤器，用于编辑现有过滤器的标签。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成标签工作台",
+            "recipe": "pneumaticcraft:tag_workbench"
+        }
+    ]
+}

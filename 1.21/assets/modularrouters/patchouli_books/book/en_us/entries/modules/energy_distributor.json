@@ -1,0 +1,19 @@
+{
+    "name": "能量分配器模块",
+    "category": "modularrouters:modules",
+    "icon": "modularrouters:energy_distributor_module",
+    "pages": [
+        {
+            "type": "text",
+            "text": "这个模块就像是$(l:modules/energy_output)能量输出/$和$(l:modules/distributor)分配器/$模块的组合，因为它可以无线分配FE(Forge Energy)到最多8个附近的能量接收方块。$(p)$(thing)潜行右键点击/$一个方块将其添加到能量分配器模块，再次$(thing)潜行右键点击/$该方块以移除它。"
+        },
+        {
+            "type": "text",
+            "text": "类似于$(l:modules/energy_output)能量输出模块/$，这个模块可以从路由器的内部能量缓冲区(如果安装了任何$(l:upgrades/energy)能量升级/$)或从路由器物品缓冲区中的能量物品中提取能量。优先使用内部能量缓冲区。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:energy_distributor_module"
+        }
+    ]
+}

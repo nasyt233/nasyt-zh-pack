@@ -1,0 +1,25 @@
+{
+    "name": "坠塔印记",
+    "icon": "minecraft:fire_charge",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "坠塔印记",
+            "multiblock_id": "bloodmagic:meteor",
+            "text": "使用$(l:bloodmagic:rituals/ritual_diviner#dusk)仪式测定杖[暮色]$(/l)可简化建造过程。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "meteor"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "运用掌控的浩瀚之力，最终结论昭然若揭:从外太空召唤陨石撞击世界实乃良策。$(br2)将合适祭品置于主仪式石顶部后，仪式将消耗该物品(外加大量LP，默认一百万LP)，并在地图建筑高度上限处召唤陨石。陨石撞击物体时将发生爆炸，留下大量可供开采加工的资源。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "陨石规模与所得资源因祭品而异。常规祭品包括:$(item)钻石$()、$(item)铁块$()、$(item)荧石粉$()及$(item)石头$()。$(br2)模组物品包括:冰与火$(item)龙骨$()、应用能源2$(item)赛特斯石英$()、机械动力$(item)安山合金$()、沉浸工程$(item)铜线圈$()、神秘农业$(item)繁荣碎片$()、热力膨胀$(item)射频线圈$()以及通用机械$(item)高级合金$()。"
+        }
+    ]
+}

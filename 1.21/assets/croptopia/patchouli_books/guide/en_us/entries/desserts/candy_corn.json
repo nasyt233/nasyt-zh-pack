@@ -1,0 +1,12 @@
+{
+    "name": "糖果玉米",
+    "icon": "croptopia:candy_corn",
+    "category": "croptopia:desserts",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:candy_corn",
+            "text": "糖果玉米配方"
+        }
+    ]
+}

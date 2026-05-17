@@ -1,0 +1,15 @@
+{
+    "name": "推进增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:pushing_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此增强仅可添加至$(l:modules/extruder_1)挤出模块型号1/$与$(l:modules/extruder_2)挤出模块型号2/$。$(p)可堆叠；每添加一个增强将提升模块挤出方块时推动实体的力度。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:pushing_augment"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "训练手镯",
+  "icon": "bloodmagic:upgradetrainer",
+  "category": "bloodmagic:alchemy_array/living_equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "这件新装备的帮助非常大，但它无方向性的成长有时也会让人……相当沮丧。为此，你设计出了一种$(item)训练手镯$()，来帮助你完成各种事务。合成后，只需按下 [$(k:use)] 即可打开它的菜单，让你指定应当着重关注哪些能力……或者避开哪些能力。"
+    },
+    {
+      "type": "bloodmagic:crafting_array",
+      "heading": "训练手镯",
+      "recipe": "bloodmagic:array/living_trainer",
+      "text": "$(italic)*此处插入洛奇训练蒙太奇*$()$(br2)这些手环一次只能有一个生效。副手 > 饰品栏（如果可用）> 主物品栏（包括主手）> 附加物品栏。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_array/living_equipment/training_bracelet.png"
+      ],
+      "title": "训练手镯 GUI",
+      "border": false,
+      "text": "训练手镯的菜单——它可以同时追踪多达 16 种不同的升级。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "手镯可以为任意指定的升级设置等级上限（前提是你手头有一本 $(item)宝典$()）。例如，你可以将“壮实双腿”限制到 3 级——一旦达到这个等级，壮实双腿将不再获得经验值。它还可以禁止或允许训练所有其他未单独指定的技能。如果你想允许除某一项之外的所有升级，可以在“允许其他”模式下将那一项添加到手镯中，并将其等级上限设为 0。"
+    }
+  ]
+}

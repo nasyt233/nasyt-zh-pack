@@ -1,0 +1,16 @@
+{
+    "name": "活体装备强化",
+    "icon": "bloodmagic:upgradetome",
+    "priority": true,
+    "category": "bloodmagic:alchemy_array/living_equipment",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "身着此新甲胄时，你感受到它在成长，试图通过观察你的行为提供协助。$(br2)虽具多元发展潜力，但其成长存在上限，贪求全能将徒劳无功。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "或许配置多套专精装备方为上策？当然，若想获得系统化增益而非零星且方向混乱的强化，需谨慎训练。$(br2)幸而你已设计出辅助训练的$(l:rituals/ritual_list/ritual_upgrade_remove)仪式$()，以及$(l:rituals/ritual_list/ritual_armour_evolve)另一仪式$()用于提升装备成长潜能。"
+        }
+    ]
+}

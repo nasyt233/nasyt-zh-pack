@@ -1,0 +1,5 @@
+{
+    "name": "RF工具能量",
+    "description": "$(thing)RF工具能量$()是一个关于能量生成和能量存储的模组。",
+    "icon": "rftoolspower:dimensionalcell"
+}

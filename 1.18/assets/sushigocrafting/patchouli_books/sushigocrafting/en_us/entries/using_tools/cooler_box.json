@@ -1,0 +1,17 @@
+{
+    "name": "冷藏箱",
+    "icon": "sushigocrafting:cooler_box",
+    "category": "sushigocrafting:using_tools",
+    "sortnum": 1,
+    "read_by_default": false,
+    "pages": [
+        {
+            "type": "text",
+            "text": "用于自动合并带重量值食材的便携装置，放入食材即可自动合并。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "sushigocrafting:cooler_box"
+        }
+    ]
+}

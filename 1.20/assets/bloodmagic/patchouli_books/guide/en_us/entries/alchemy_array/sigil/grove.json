@@ -1,0 +1,38 @@
+{
+    "name": "绿林符文",
+    "icon": "bloodmagic:growthsigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)绿林符文$()是一种具有多种用途的物品。在阵列中用$(item)生长试剂$()和$(item)强化石板$()合成后，该符文可以使用你的$(thing)灵魂网络$()的$(blood)生命点$()来滋养和促进附近植物的生长。"
+        },
+        {
+            "type": "bloodmagic:crafting_2-step_sigil",
+            "alchemy_table.heading": "Growth Reagent",
+            "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_growth",
+            "array.heading": "Sigil of the Green Grove",
+            "array.recipe": "bloodmagic:array/growthsigil"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/grove_sigil1.png",
+                "bloodmagic:images/entries/sigil/grove_sigil2.png",
+                "bloodmagic:images/entries/sigil/grove_sigil3.png"
+            ],
+            "title": "绿林符文阵列",
+            "border": true,
+            "text": "绿林符文的阵列及其主要用途。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "如果你在$(2)可生长$()的方块上按下[$(k:use)]，它会施加骨粉效果，同时消耗$(blood)150生命点$()。$(br2)然而，如果你按住[$(k:sneak)]和[$(k:use)]并瞄准空气，它会亮起表示已激活，并每5秒消耗$(blood)150生命点$()直到停用。以玩家为中心的7x7x5高体积内的每个方块都会获得生长刻。非常适合种植那些土豆！"
+        },
+        {
+            "type": "patchouli:text",
+            "flag": "mod:curios",
+            "text": "由于你安装了$(thing)饰品API$()，你可以将此$(item)符文$()作为饰品装备。如果你想同时佩戴更多饰品，考虑使用$(l:bloodmagic:alchemy_array/sigil/holding)持有符文$()，或为你的$(l:bloodmagic:alchemy_array/living_equipment/living_basics)活体护甲$()使用$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)插槽升级$()。"
+        }
+    ]
+}

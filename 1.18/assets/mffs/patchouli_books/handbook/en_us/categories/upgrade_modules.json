@@ -1,0 +1,6 @@
+{
+    "name": "升级模块",
+    "description": "可用于您的力场机器的通用升级模块。",
+    "sortnum": 2,
+    "icon": "mffs:scale_module"
+}

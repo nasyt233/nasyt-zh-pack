@@ -1,0 +1,5 @@
+{
+    "name": "方块",
+    "description": "共有两类功能方块:码头与导向轨。码头用于装卸载具；狭窄水道处应铺设导向轨，防止船舶卡滞。",
+    "icon": "littlelogistics:tug_dock"
+}

@@ -1,0 +1,105 @@
+{
+    "name": "甜点、糖果与饮品",
+    "icon": "merrymaking:fruitcake",
+    "category": "merrymaking:foods",
+    "pages": [
+        {
+            "type": "spotlight",
+            "title": "可放置饮品",
+            "item": "merrymaking:hot_cocoa",
+            "text": "热可可、薄荷可可和蛋奶酒均可作为装饰物放置。$(br2)潜行状态下点击可拾取，正常使用即可饮用。饮用后将返还空杯。"
+        },
+        {
+            "type": "crafting",
+            "title": "饮品",
+            "recipe": "merrymaking:mug",
+            "recipe2": "merrymaking:egg_nog"
+        },
+        {
+            "type": "smelting",
+            "title": "饮品",
+            "recipe": "merrymaking:hot_cocoa_smelting",
+            "text": "加热可可杯可制成热可可。"
+        },
+        {
+            "type": "crafting",
+            "title": "饮品",
+            "recipe": "merrymaking:mug_cocoa",
+            "recipe2": "merrymaking:peppermint_cocoa"
+        },
+        {
+            "type": "crafting",
+            "title": "原料配方",
+            "recipe": "merrymaking:ground_ginger",
+            "recipe2": "merrymaking:gingerbread_dough"
+        },
+        {
+            "type": "crafting",
+            "title": "原料配方",
+            "recipe": "merrymaking:cookie_dough",
+            "recipe2": "merrymaking:icing"
+        },
+        {
+            "type": "crafting",
+            "title": "原料配方",
+            "recipe": "merrymaking:mint_bottle",
+            "text": "制作薄荷精粹需将薄荷瓶置于水中。"
+        },
+        {
+            "type": "crafting",
+            "title": "饼干配方",
+            "recipe": "merrymaking:tree_cookie",
+            "recipe2": "merrymaking:stocking_cookie"
+        },
+        {
+            "type": "crafting",
+            "title": "原料配方",
+            "recipe": "merrymaking:mitten_cookie",
+            "recipe2": "merrymaking:gingerbread_cookie"
+        },
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:candy_cane"
+        },
+        {
+            "type": "crafting",
+            "title": "其他甜点",
+            "recipe": "merrymaking:fudge",
+            "recipe2": "merrymaking:fruitcake"
+        },
+        {
+            "type": "spotlight",
+            "item": "merrymaking:ham",
+            "text": "火腿是猪的新掉落物，可在熔炉或烟熏炉中烹制。$(br2)可直接食用，亦可制作成精致晚餐与周围玩家分享。"
+        },
+        {
+            "type": "patchouli:smelting",
+            "title": "熟火腿",
+            "recipe": "merrymaking:ham_smelting"
+        },
+        {
+            "type": "spotlight",
+            "title": "晚餐料理",
+            "item": "merrymaking:ham_dinner",
+            "text": "火腿晚餐与酿禽宴现为可食用装饰物。$(br2)食用方式同蛋糕，食尽后可取回餐盘供下次使用。"
+        },
+        {
+            "type": "spotlight",
+            "title": "食物托盘",
+            "item": "merrymaking:cookie_tray",
+            "text": "饼干托盘与丰收托盘现为可交互装饰物。$(br2)每次点击托盘将获得最顶层的物品。物品取尽后可回收托盘供下次使用。"
+        },
+        {
+            "type": "crafting",
+            "title": "食物托盘",
+            "recipe": "merrymaking:cookie_tray",
+            "recipe2": "merrymaking:harvest_tray"
+        },
+        {
+            "type": "crafting",
+            "title": "晚餐料理",
+            "recipe": "merrymaking:poultry_dinner",
+            "recipe2": "merrymaking:ham_dinner"
+        }
+    ]
+}

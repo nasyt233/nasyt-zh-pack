@@ -1,0 +1,25 @@
+{
+  "name": "坠星标位",
+  "icon": "minecraft:fire_charge",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "坠星标位",
+      "multiblock_id": "bloodmagic:meteor",
+      "text": "使用 $(l:bloodmagic:rituals/ritual_diviner#dusk)仪式推测杖【薄暮】$(/l) 可更轻松地进行搭建。"
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "meteor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "运用你所掌握的强大力量，最终得出的结论就是：从外太空召唤一颗陨石坠向这个世界，确实是个好主意。$(br2)将合适的祭品丢到 MRS 顶部后，仪式会消耗该物品（以及大量 LP，默认为一百万 LP），并在地图的建筑高度处召唤一颗陨石。陨石一旦撞到什么东西，就会爆炸，并留下大量可供开采和处理的资源。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "获得的大小和资源会根据所给的祭品而变化。普通祭品包括：$(item)钻石$()、$(item)铁块$()、$(item)荧石粉$()和$(item)石头$()。$(br2)模组物品包括：冰与火之歌的$(item)龙骨$()、应用能源的$(item)赛特斯石英$()、机械动力的$(item)安山合金$()、IE 的 $(item)铜质线圈$()、神秘农业的$(item)活化水晶碎片$()、热力膨胀的$(item)RF Coil$()以及通用机械的$(item)高级合金$()。"
+    }
+  ]
+}

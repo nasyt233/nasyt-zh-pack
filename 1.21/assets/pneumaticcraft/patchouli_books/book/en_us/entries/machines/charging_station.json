@@ -1,0 +1,60 @@
+{
+    "name": "充能站",
+    "icon": "pneumaticcraft:charging_station",
+    "category": "pneumaticcraft:machines",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)充能站/$是为$(l:base_concepts/pressure)气动物品/$充能(或放电)的机器。其与气动物品的交互机制同管道/机器间的交互:压力差会被均衡。这意味着需要保持$(item)充能站/$高压才能充满物品。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:charging_station",
+            "text": "多数充能物品最高承压10巴。无需担心爆炸:物品不会因过载爆炸，仅会在超过10巴时停止充能。$(p)$(thing)充能板/$可通过$(l:tools/camo_applicator)伪装施加器/$进行伪装。"
+        },
+        {
+            "type": "text",
+            "title": "充能板",
+            "text": "通过插入一个$(l:base_concepts/upgrades#dispenser)发射器升级/$，您可以将$(item)充电站/$转变为$(thing)充能板/$。这将使以下对象充/放电:$(li)放置在充电站顶部的掉落物$(li)站在充电站上的玩家携带的物品$(li)所有位于充电站正上方的$(l:tools/drone)无人机/$"
+        },
+        {
+            "type": "text",
+            "title": "升级管理",
+            "text": "$(item)充电站/$同时作为可接受$(l:base_concepts/upgrades)升级/$的物品管理系统。升级物品时，将其照常放入$(item)充电站/$，并点击物品槽位上方的$(thing)向上箭头按钮/$。这将打开一个新界面用于插入升级；该物品适用的所有升级均记录在界面侧边标签页中。"
+        },
+        {
+            "type": "relations",
+            "title": "可充电物品",
+            "entries": [
+                "pneumaticcraft:components/air_canister",
+                "pneumaticcraft:tools/pneumatic_wrench",
+                "pneumaticcraft:logistics/logistics_configurator",
+                "pneumaticcraft:tools/camo_applicator",
+                "pneumaticcraft:tools/vortex_cannon",
+                "pneumaticcraft:tools/minigun",
+                "pneumaticcraft:tools/manometer",
+                "pneumaticcraft:armor/pneumatic_helmet",
+                "pneumaticcraft:armor/pneumatic_chestplate",
+                "pneumaticcraft:armor/pneumatic_leggings",
+                "pneumaticcraft:armor/pneumatic_boots"
+            ]
+        },
+        {
+            "type": "relations",
+            "title": "可充电物品(续)",
+            "entries": [
+                "pneumaticcraft:tools/drone",
+                "pneumaticcraft:tools/collector_drone",
+                "pneumaticcraft:tools/guard_drone",
+                "pneumaticcraft:tools/harvesting_drone",
+                "pneumaticcraft:logistics/logistics_drone"
+            ]
+        },
+        {
+            "type": "crafting",
+            "text": "合成充电站",
+            "recipe": "pneumaticcraft:charging_station"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "存储检测器",
+  "icon": "rftoolsstorage:storage_scanner",
+  "category": "rftoolsbase:category_rftoolsstorage_scanner",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "存储检测器是一种功能强大的方块，可以搜索附近的容器并显示其中的物品。你还可以直接访问这些物品，并再次将它们存入"
+    }
+  ]
+}

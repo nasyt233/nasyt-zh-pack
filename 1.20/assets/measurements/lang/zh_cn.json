@@ -1,0 +1,17 @@
+{
+    "text.autoconfig.measurements.option.client": "客户端",
+    "_comment": "常规",
+    "measurements.configuration.lineWidthMax": "最大线条宽度",
+    "measurements.configuration.lineColor": "线条颜色",
+    "measurements.configuration.textSize": "文本大小",
+    "measurements.configuration.textColor": "文本颜色",
+    "text.autoconfig.measurements.option.client.lineWidthMax": "线条最大宽度",
+    "text.autoconfig.measurements.option.client.textColor": "文本颜色",
+    "item.measurements.tape_measure": "卷尺",
+    "measurements.configuration.client": "客户端",
+    "text.autoconfig.measurements.option.client.lineColor": "线条颜色",
+    "text.autoconfig.measurements.option.client.textSize": "字号",
+    "measurements.configuration.lineWidth": "线条宽度",
+    "text.autoconfig.measurements.title": "度量",
+    "text.autoconfig.measurements.option.client.lineWidth": "线条宽度"
+}

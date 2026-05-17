@@ -1,0 +1,21 @@
+{
+    "name": "无限背包",
+    "icon": "industrialforegoing:infinity_backpack",
+    "category": "industrialforegoing:tools",
+    "sortnum": 3,
+    "read_by_default": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "无限背包是可便携存储大量物品的工具。$(br2)可容纳3种特殊流体:驱动自动功能的$(6)生物燃料$()、拾取经验转化的$(6)精华液$()(启用自动拾取时)，以及自动补给玩家的$(6)肉汁$()。"
+        },
+        {
+            "type": "text",
+            "text": "启用$(6)磁吸模式$()时，可拾取物品将传送至玩家处。$(br2)启用$(6)自动拾取模式$()时，符合背包收纳条件的物品将自动存入。$(br2)每个槽位可设置为$(6)销毁$()溢出物或$(6)补充$()背包内未满堆叠。"
+        },
+        {
+            "type": "industrialforegoing:dissolution",
+            "recipe": "industrialforegoing:dissolution_chamber/infinity_backpack"
+        }
+    ]
+}

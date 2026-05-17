@@ -1,0 +1,18 @@
+{
+  "name": "流体提取机",
+  "icon": "industrialforegoing:fluid_extractor",
+  "category": "industrialforegoing:basics",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "流体提取机会从放置在机器前方的原木中提取$(l:basics/latex)胶乳$()。可以同时使用多个提取机从同一根原木中提取。$(br2)机器会开始消耗原木；当其被消耗后，会移除其树皮并将其替换为去皮变种，而当该变种也被消耗后，它就会消失。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:fluid_extractor",
+      "text": "$(br2)$(6)每种原木产出的胶乳量都不同，具体速率请查看 JEI。$(6)供电可选：提供能量会让机器工作得更快"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "name": "经典DHD",
+    "icon": "sgjourney:classic_dhd",
+    "sortnum": 8,
+    "category": "sgjourney:stargates",
+    "pages": [
+        {
+            "title": "经典DHD",
+            "type": "patchouli:crafting",
+            "recipe": "sgjourney:classic_dhd",
+            "text": "经典DHD是最简单且制作成本最低的拨号装置。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "经典DHD无法使用高级水晶，但仍可使用普通水晶。"
+        }
+    ]
+}

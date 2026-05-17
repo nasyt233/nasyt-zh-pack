@@ -1,0 +1,55 @@
+{
+  "name": "聚合装置",
+  "category": "packagedauto:recipe",
+  "icon": "packageddraconic:fusion_crafter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)聚合装置/$是一种合成配方类型，使用 $(item)聚合封包合成器/$ 来制作可在 $(item)聚合核心/$ 中进行的配方。"
+    },
+    {
+      "type": "packagedauto:spotlight2",
+      "item1": "packageddraconic:fusion_crafter",
+      "item2": "packageddraconic:marked_draconium_injector,packageddraconic:marked_wyvern_injector,packageddraconic:marked_draconic_injector,packageddraconic:marked_chaotic_injector",
+      "title": "用法",
+      "text": "要使用 $(item)聚合封包合成器/$，请在至少距离 3 格的位置放置足够数量且等级符合要求的 $(item)标记注入器/$，使其正对合成器、中间无遮挡，并接入电力。$(p)$(item)聚合封包合成器/$ 本身也需要一定的电力。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法（续）",
+      "text": "你可以手持空手，对闲置的 $(item)聚合封包合成祭坛/$ 使用 $(thing)$(k:sneak) + $(k:use)/$，以查看当前可用以及所需的 $(item)标记注入器/$ 的数量和等级。$(p)由 $(item)聚合封包合成器/$ 制作出的物品会被弹入相邻容器中。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:ae2",
+      "title": "AE2集成",
+      "text": "$(item)聚合封包合成器/$ 和 $(item)标记注入器/$ 可以连接到 $(thing)ME网络/$。$(p)合成器会从网络中提取所需电力，并且合成产物和剩余物品都会改为输出到网络中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packageddraconic:marked_draconium_injector",
+      "recipe2": "packageddraconic:marked_wyvern_injector",
+      "title": "合成"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "packageddraconic:marked_draconic_injector",
+      "recipe2": "packageddraconic:marked_chaotic_injector",
+      "title": "合成"
+    },
+    {
+      "type": "packagedauto:draconic/fusion_recipe",
+      "flag": "!mod:ae2",
+      "recipe": "packageddraconic:fusion_crafter",
+      "title": "聚合装置"
+    },
+    {
+      "type": "packagedauto:draconic/fusion_recipe",
+      "flag": "mod:ae2",
+      "recipe": "packageddraconic:fusion_crafter_ae",
+      "title": "聚合装置"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4001
+}

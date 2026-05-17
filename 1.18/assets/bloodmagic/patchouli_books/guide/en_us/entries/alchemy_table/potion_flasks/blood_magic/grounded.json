@@ -1,0 +1,20 @@
+{
+    "name": "接地",
+    "icon": "minecraft:string",
+    "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(thing)接地$() 阻止目标跳跃。然而，游泳不受影响。$(br2)它由一瓶 $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/jump_boost)跳跃提升$() 药水制成。"
+        },
+        {
+            "type": "bloodmagic:3x_crafting_flask",
+            "a.heading": "Grounded (3:00)",
+            "a.recipe": "bloodmagic:flask/jump_to_grounded",
+            "b.heading": "Grounded (8:00)",
+            "b.recipe": "bloodmagic:flask/length_grounded",
+            "c.heading": "Grounded (21:20)",
+            "c.recipe": "bloodmagic:flask/length_average_grounded"
+        }
+    ]
+}

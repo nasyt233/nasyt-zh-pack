@@ -1,0 +1,40 @@
+{
+  "name": "尚未实现",
+  "icon": "minecraft:barrier",
+  "category": "bloodmagic:utility",
+  "extra_recipe_mappings": {
+    "bloodmagic:lightritualstone": 0,
+    "bloodmagic:etherealslate": 0,
+    "bloodmagic:nether_soil": 0,
+    "bloodmagic:growing_doubt": 0,
+    "bloodmagic:doubt_bucket": 0,
+    "bloodmagic:activationcrystalawakened": 0,
+    "bloodmagic:will_power_anointment": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "好吧，说点题外话。$(blood)血魔法$() 目前还没有完全做完，你可能还记得的早期版本中的一些内容目前尚未实装。其中有些东西未来可能会回归，另一些则已经彻底尘埃落定了。（说的就是你，绑定盔甲和武器……）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)奥术粉末仪式。其中部分即将回归（敬请期待），目前请静候佳音。$(li)绑定仪式。该内容已于1.7.10版本移除，请勿再询问。$(li)不完美仪式（青金石等）——其中部分已作为奥术粉末阵列实装。$(li)弹性印记。$(li)元素印记。$(li)爪之印记。$(li)禁止仪式。$(li)牵制仪式。$(li)极寒火山。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)抑液仪式。 $(li)仪式拆解器。 $(li)仪式推测杖（黎明）。 $(li)[精制]地狱魂石。 $(li)光灵武器和工具。 $(li)移位印记。 $(li)绝影印记。 $(li)压缩印记。 $(li)影桥印记。 $(li)祭坛集结号。 $(li)永魂之泣。 $(li)虹吸圣曲。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)折域之门。 $(li)羽地仪式。 $(li)排斥仪式。 $(li)觉醒激活水晶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "随着该模组不断推进，其他内容也可能会出现或消失。$(br2)欲了解更多信息，请查看以下内容：$(li)$(l:https://github.com/WayofTime/BloodMagic)血魔法 Github$()、$(li)$(l:https://www.curseforge.com/minecraft/mc-mods/blood-magic)血魔法 CurseForge 页面$()、$(li)以及$(l:https://discord.gg/VtNrGrs)血魔法 Discord$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本手册由 Wrincewind 和 VT-14 编写，基于 Way 的原版手册，并得到了帕秋莉和 MinecraftGuides.net 的一些帮助。感谢游玩！ :)"
+    }
+  ]
+}

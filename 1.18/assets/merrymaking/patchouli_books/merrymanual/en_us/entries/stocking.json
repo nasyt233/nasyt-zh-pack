@@ -1,0 +1,12 @@
+{
+    "name": "圣诞袜",
+    "icon": "merrymaking:stocking",
+    "category": "merrymaking:mantels",
+    "pages": [
+        {
+            "type": "crafting",
+            "recipe": "merrymaking:stocking",
+            "text": "圣诞袜被精心悬挂在欢乐壁炉架上..."
+        }
+    ]
+}

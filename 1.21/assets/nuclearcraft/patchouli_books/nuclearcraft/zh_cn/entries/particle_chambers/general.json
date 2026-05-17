@@ -1,0 +1,49 @@
+{
+  "name": "粒子室",
+  "icon": "nuclearcraft:target_chamber_casing",
+  "category": "nuclearcraft:particle_chambers",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "text",
+      "text": "粒子室是你真正对粒子进行操作的多方块结构，例如用粒子轰击物品和流体、让粒子相互碰撞，以及创造新的粒子。它们是任何加速器系统中的第二个关键组成部分（第一个则是加速器本身）。"
+    },
+    {
+      "anchor": "construction",
+      "type": "text",
+      "title": "建造",
+      "text": "所有粒子室的外部（外壳）都由粒子室外壳或透明粒子室外壳构成。你需要在外壳上安装：$(li)粒子室的控制器$(li)至少一个粒子室能量端口。$(br2)粒子室内部有粒子室束流方块以及粒子室方块本身。"
+    },
+    {
+      "type": "diagram_low",
+      "image": "nuclearcraft:textures/gui/book_images/target_chamber_empty.png",
+      "text": "这些部件的布局取决于粒子室的类型。这些探测器周围可以放置。$(br2)下方是一个带有 3 个输出束流端口的靶室的典型布局。"
+    },
+    {
+      "anchor": "detectors",
+      "type": "text",
+      "title": "检测器",
+      "text": "检测器可放置在粒子室内部，以提高粒子室的效率。粒子室的效率会影响其运作方式。通常来说，效率越高，物品合成得越快，输出的粒子也越多。检测器有不同类型，每种都会提高粒子室的效率，并增加粒子室的能耗，具体数值会显示在它们的工具提示中。"
+    },
+    {
+      "type": "diagram_low",
+      "image": "nuclearcraft:textures/gui/book_images/target_chamber_full.png",
+      "text": "它们必须放置在距粒子室方块一定距离的位置才能工作，具体距离会显示在其提示文本中。$(br2)下方展示了一个带检测器的靶室的典型布局。"
+    },
+    {
+      "type": "text",
+      "text": "你可以使用 $(l:multiblocks/multitool)多功能工具$(/l) 空手潜行右击已成型的粒子室多方块的控制器，以检查检测器的位置是否有效。$(br2)$(l)注意：检测器会大幅增加粒子室的能量消耗！$()"
+    },
+    {
+      "anchor": "cross_section",
+      "type": "text",
+      "title": "横截面",
+      "text": "效率和截面是粒子室的 2 个重要数值。截面 $(l)σ$() 取决于所执行的配方（可在 JEI 中查看），可以将其理解为有多少百分比的粒子会发生反应。效率 $(l)η$() 取决于粒子室，并会修正截面。这个新的“有效”截面 $(l)Σ$() 最高只能达到 100%，这意味着所有粒子都会发生反应。"
+    },
+    {
+      "anchor": "cross section",
+      "type": "text",
+      "text": "因此，检测器只能将有效横截面积提升到这一水平，再增加检测器也不会有任何作用，实际上只是在浪费电力。"
+    }
+  ]
+}

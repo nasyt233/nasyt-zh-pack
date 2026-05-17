@@ -1,0 +1,11 @@
+{
+    "name": "控制轨道",
+    "icon": "railcraft:iron_control_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "这些轨道像弱助推器一样工作，只在一个方向上助推矿车。任何向相反方向行驶的矿车会逐渐减速。给它们充能会反转轨道的方向。它们制作便宜，并能向任一方向传播能量最多十六个方块。默认方向可以用撬棍改变。"
+        }
+    ]
+}

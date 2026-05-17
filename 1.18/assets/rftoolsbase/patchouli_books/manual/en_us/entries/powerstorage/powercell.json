@@ -1,0 +1,43 @@
+{
+    "name": "能量单元",
+    "icon": "rftoolspower:cell1",
+    "category": "rftoolsbase:category_rftoolspower_powerstorage",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)能量单元$()存储大量能量。它们可以单独放置，也可以彼此相邻放置以形成多方块结构。能量单元会自动在自身和相邻单元之间分配RF，并且无论等级如何，都会连接成一个多方块结构。"
+        },
+        {
+            "type": "text",
+            "text": "能量单元没有用户界面，但可以通过在$(thing)扳手模式$()下用$(l:rftoolsbase:tools/smartwrench)智能扳手$()点击所需面来配置为输入、输出或忽略能量。蓝色表示输入，黄色表示输出，空白面表示既不输入也不输出。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:power_core1",
+            "recipe2": "rftoolspower:cell1"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下，$(item)能量单元(低级)$()每个可存储500，000 RF。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:power_core2",
+            "recipe2": "rftoolspower:cell2"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下，$(item)能量单元(中级)$()每个可存储4，000，000 RF。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:power_core3",
+            "recipe2": "rftoolspower:cell3"
+        },
+        {
+            "type": "text",
+            "text": "默认情况下，$(item)能量单元(高级)$()每个可存储20，000，000 RF。这真是大量的RF！"
+        }
+    ]
+}

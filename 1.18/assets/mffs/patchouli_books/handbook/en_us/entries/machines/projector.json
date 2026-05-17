@@ -1,0 +1,36 @@
+{
+    "name": "力场发生器",
+    "icon": "mffs:projector",
+    "category": "mffs:machines",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:projector",
+            "link_recipe": true,
+            "text": "$(9)力场发生器$()是MFFS设备体系的核心组件，通过消耗弗洛顿能量在世界中投射不同形态与规模的力场。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:projector",
+            "text": "合成$(9)力场发生器$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "用途",
+            "text": "要创建力场，需将$(9)力场投影仪$()连接至附近的$(l:mffs:machines/fortron_capacitor)弗特隆电容$()以供应$(l:mffs:getting_started/fortron)弗特隆$()能源。可通过以下任一方式实现:$(li)右键点击$(9)力场投影仪$()并在其GUI界面输入匹配的频率编码$(li)手持$(l:mffs:tools/frequency_card)频率卡$()时按住潜行键右键点击投影仪"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "制作$(l:mffs:projector_modes)投影模式物品$()以确定力场形态。右键点击投影仪，将模式物品放入中央(红色)带外指箭头的槽位。制作若干$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()并放入$(9)力场投影仪$()GUI左侧矩阵槽位。每个在矩阵槽中使用的$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$()可使力场半径增加1方块。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "GUI底部数值表示维持指定尺寸力场所需的弗特隆量。通过红石信号激活投影仪。激活后$(9)力场投影仪$()将由红转蓝并开始投射力场(需确保有充足$(l:mffs:getting_started/fortron)弗特隆$())。$(p)穿越力场需使用$(l:mffs:machines/biometric_identifier)生物识别器$()。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "可升级性",
+            "text": "$(9)力场投影仪$()可装配多种模块，通用模块效果如下:$(li)$(l:mffs:upgrade_modules/scale_module)$(5)缩放模块$():调整力场形态$(li)$(l:mffs:upgrade_modules/speed_module)$(5)速度模块$():加速力场生成$(li)$(l:mffs:upgrade_modules/capacity_module)$(5)容量模块$():提升$(9)投影仪$()的$(l:mffs:getting_started/fortron)弗特隆$()存储上限$()"
+        }
+    ]
+}

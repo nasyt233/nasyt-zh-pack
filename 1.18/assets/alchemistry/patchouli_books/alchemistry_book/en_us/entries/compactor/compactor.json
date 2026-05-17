@@ -1,0 +1,15 @@
+{
+    "name": "化学压合器",
+    "icon": "alchemistry:compactor",
+    "category": "alchemistry:compactor_category",
+    "pages": [
+        {
+            "type": "text",
+            "text": "压合器是需供能的机器，可通过压缩成分制造基础物品。$(br2)$(o)摘自沃伦教授笔记:原子操控最基础的形式，就是将单元素或化合物组装成更便利的形态:诸如粉体等。更多活塞介入，万物皆可压合。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "alchemistry:compactor"
+        }
+    ]
+}

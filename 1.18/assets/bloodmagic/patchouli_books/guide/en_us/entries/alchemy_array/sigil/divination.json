@@ -1,0 +1,56 @@
+{
+    "name": "占卜符文",
+    "icon": "bloodmagic:divinationsigil",
+    "category": "bloodmagic:alchemy_array/sigil",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(item)占卜符文$()可能是你在血魔法中想要制作的众多符文中的第一个。要制作此符文，你需要创建一个$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)炼金阵列$(/l)，并使用$(item)红石粉$()和$(item)空白石板$()分别作为基底和催化剂物品。"
+        },
+        {
+            "type": "bloodmagic:crafting_array",
+            "heading": "Divination Sigil",
+            "recipe": "bloodmagic:array/divinationsigil",
+            "text": "$(italic)窥视灵魂。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/divination_sigil.png"
+            ],
+            "title": "占卜符文阵列",
+            "border": true,
+            "text": "占卜符文，旁边是其制作阵列。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "占卜符文有两个主要用途:$(br)$(li)当任何玩家手持绑定的符文瞄准空气时按下[$(k:use)]，它会显示所有者$(l:bloodmagic:altar/soul_network)灵魂网络$()中的$(blood)LP$()数量。$(/l)$(li)当在$(l:bloodmagic:altar/blood_altar)血祭坛$(/l)上按下[$(k:use)]时，它会告诉玩家祭坛的当前等级、存储的$(blood)生命精华$()数量以及当前最大容量。手头有一个$(item)占卜符文$()也对$(l:bloodmagic:utility/incense_altar)香炉祭坛$()有帮助。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/divination_sigil_info.png"
+            ],
+            "title": "占卜符文的显示",
+            "border": true,
+            "text": "当你看着血祭坛时，占卜符文会显示这个HUD。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "最后，当按住潜行键并按下[$(k:use)]时，会打开一个新界面，显示血魔法的所有可用HUD元素。通过点击并拖动元素，可以选择并移动元素。释放元素并点击“保存“将保存元素的新位置。$(br2)选择“默认“会将元素恢复到默认位置。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "bloodmagic:images/entries/sigil/gui_editing.png"
+            ],
+            "title": "GUI编辑",
+            "border": true,
+            "text": "血魔法的各种GUI元素。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "元素从上到下，然后从左到右依次为:$(li)$(l:bloodmagic:utility/incense_altar)香炉祭坛$()(淡灰色)$(li)$(l:bloodmagic:alchemy_array/sigil/seer)先知符文$()(紫色)$(li)$(item)占卜符文$()(薰衣草色)$(li)$(l:bloodmagic:demon_will/will_manipulation/aura_gauge)恶魔意志光环量表$()(橙色)$(li)$(l:bloodmagic:alchemy_array/sigil/holding)持有符文$()(绿色)"
+        }
+    ]
+}

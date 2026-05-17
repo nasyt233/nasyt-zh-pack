@@ -1,0 +1,16 @@
+{
+    "name": "基因索引器",
+    "icon": "productivebees:gene_indexer",
+    "category": "productivebees:blocks",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:gene_indexer",
+            "text": "是否淹没在基因样本中？是否因手动合成基因导致重复性劳损？此设备正是为您而生！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "将闲置基因填入超大容器，启动开关即可自动合成基因。虽效率有限...但胜在全自动！$(br2)需红石信号激活。"
+        }
+    ]
+}

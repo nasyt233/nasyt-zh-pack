@@ -1,0 +1,6 @@
+{
+    "name": "农作物",
+    "description": "关于在作物宝典中可寻获的农作物信息",
+    "icon": "croptopia:kiwi",
+    "sortnum": -100
+}

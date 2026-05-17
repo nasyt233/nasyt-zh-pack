@@ -1,0 +1,46 @@
+{
+    "name": "维度电池",
+    "icon": "rftoolspower:dimensionalcell",
+    "category": "rftoolsbase:category_rftoolspower_powerstorage",
+    "extra_recipe_mappings": {
+        "rftoolspower:dimensionalcell_creative": 0
+    },
+    "sortnum": 20,
+    "pages": [
+        {
+            "type": "text",
+            "text": "维度电池是跨维度能量存储装置。与$(l:rftoolspower:powerstorage/powercell)能量电池$()类似，可存储传输巨量能量。但不同于能量电池，维度电池无需相邻放置即可共享RF能量——它们通过$(l:rftoolspower:powerstorage/powercell)能量电池卡$()进行$(thing)链接$()。"
+        },
+        {
+            "type": "text",
+            "text": "[待补充:此处放置图形界面截图]"
+        },
+        {
+            "type": "text",
+            "text": "电池界面包含3个槽位:左上槽用于新建$(thing)链接$()，底部槽用于将能量电池卡编程至当前链接，右上槽用于放入需充能物品(如充能传送器)。$(br2)左侧进度条显示维度电池网络总储量，右侧设有四个按钮。"
+        },
+        {
+            "type": "text",
+            "text": "$(thing)统计$()按钮悬停时显示此方块存取RF总量。$(thing)禁用$()、$(thing)输入$()和$(thing)输出$()按钮分别设置方块各面为禁用/传输/接收RF模式。$(br2)使用$(l:rftoolsbase:tools/smartwrench)智能扳手$()切换至$(thing)扳手模式$()可单独配置维度电池各面:蓝色为输入，黄色为输出，空白面不进行交互。"
+        },
+        {
+            "type": "text",
+            "text": "但维度电池存在缺陷:设为$(thing)输出模式$()时，从远程电池提取RF会有少量损耗(通常仅几个百分点)。幸运的是，可通过$(l:rftoolsbase:machines/infusing)注能$()降低损耗。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:dimensionalcell_simple",
+            "text": "基础级维度电池容量250，000 RF，最大输入/输出速率1，250 RF/游戏刻。可通过$(l:rftoolsbase:machines/infusing)注能$()提升速率。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:dimensionalcell",
+            "text": "进阶级维度电池容量1，000，000 RF，最大输入/输出速率5，000 RF/游戏刻。可通过$(l:rftoolsbase:machines/infusing)注能$()提升速率。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "rftoolspower:dimensionalcell_advanced",
+            "text": "维度单元的最高等级可存储4，000，000 RF，并能输入或输出高达20，000 RF/Tick。此速度可通过$(l:rftoolsbase:machines/infusing)灌注$()提升。"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "待机组件",
+    "icon": "pneumaticcraft:textures/progwidgets/standby_piece.png",
+    "category": "pneumaticcraft:widget_flow",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "执行此组件时，$(l:tools/drone)无人机/$将关闭螺旋桨并坠落。该组件可节省$(l:base_concepts/pressure)空气/$消耗，因无人机待机状态下不消耗空气。$(p)但$(thing)无人机/$仍会执行其他组件；一旦执行实际作业组件，$(thing)无人机/$将重新启动螺旋桨。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/standby_piece.png"
+            ],
+            "text": "$(italic)睡美人/$"
+        }
+    ]
+}

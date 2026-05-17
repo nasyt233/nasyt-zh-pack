@@ -1,0 +1,19 @@
+{
+    "name": "注释部件",
+    "icon": "pneumaticcraft:textures/progwidgets/comment_piece.png",
+    "category": "pneumaticcraft:widget_other",
+    "advancement": "pneumaticcraft:programmer",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此部件允许向你的程序添加 $(thing)注释/$，并且没有功能效果。使用它不消耗任何 $(l:programming/puzzle_pieces)拼图碎片/$。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/progwidgets/comment_piece.png"
+            ],
+            "text": "$(italic)注释部件/$"
+        }
+    ]
+}

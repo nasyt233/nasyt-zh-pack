@@ -1,0 +1,27 @@
+{
+    "name": "压力系统",
+    "icon": "pneumaticcraft:pressure_tube",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "压缩空气是$(pncr)的$(thing)动力核心/$，基于现实压力机制:$(li)压缩空气由$(thing)压缩机/$(分多种类型)$(italic)生产/$。$(li)所有承压设备均有$(thing)容积/$(单位mL)，代表其在标准大气压($(ttcolor)$(t:本模组采用0 bar表示标准大气压，即表压)0 bar/$)下的储气量。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)机器或工具的$(thing)气压P/$可通过公式计算:$(p)  $(formula)P = (A / V) - 1/$$(p)其中$(formula)V/$表示$(thing)容积/$，$(formula)A/$表示机器当前存储的$(thing)气体量/$。例如:容积5000mL的机器存储20000mL气体时，气压为$(thing)3巴/$。$(li)多数机器的容积可通过$(l:base_concepts/upgrades#volume)容积升级组件/$增大，从而减少气体消耗时的气压下降。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)气体会从高压区块流向低压区块。未连接的$(l:tubes/pressure_tubes)管道/$或机器将导致严重$(thing)气体泄漏/$，造成气压损失！泄漏时会发出嘶嘶声，并有粒子流从方块逸出。$(li)气压会自主平衡。将小型机器连接至大型储气装置(如$(l:manufacturing/pressure_chamber)压力室/$)会导致机器内部气压累积。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)气压会对机器内壁或$(l:tubes/pressure_tubes)压力管道/$施加作用力。气压过高将引发$(thing)失控气体快速释放事件/$(即$(thing)爆炸/$)。机器界面气压表的红色区域显示爆炸临界值，但具体爆炸时机不可预测。"
+        },
+        {
+            "type": "text",
+            "text": "$(li)需重点理解:虽然多数机器需要$(thing)最低气压/$才能运作，但机器实际消耗的是$(thing)气体/$而非$(thing)气压/$；气压仅是存储气体量与容积的函数关系。"
+        }
+    ]
+}

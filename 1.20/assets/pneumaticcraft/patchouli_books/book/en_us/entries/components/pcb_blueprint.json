@@ -1,0 +1,17 @@
+{
+    "name": "电路板蓝图",
+    "icon": "pneumaticcraft:pcb_blueprint",
+    "category": "pneumaticcraft:components",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)电路板蓝图/$是制作$(l:manufacturing/uv_light_box)紫外线光箱/$所需的特殊组件。$(p)它无法常规合成，必须通过交易获取——通常使用$(l:tools/amadron_tablet)阿玛德隆平板/$，也可能通过$(l:base_concepts/villagers)机械村民/$交易。"
+        },
+        {
+            "type": "pneumaticcraft:amadron_trade",
+            "recipe": "pneumaticcraft:amadron/pcb_blueprint",
+            "text": "交易获取$(item)电路板蓝图/$。"
+        }
+    ]
+}

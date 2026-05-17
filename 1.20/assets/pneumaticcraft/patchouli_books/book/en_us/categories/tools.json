@@ -1,0 +1,6 @@
+{
+    "name": "工具",
+    "description": "各类手持物品——包括工具与武器——均具有实用功能。",
+    "icon": "pneumaticcraft:pneumatic_wrench[pneumaticcraft:air=30000]",
+    "sortnum": 6
+}

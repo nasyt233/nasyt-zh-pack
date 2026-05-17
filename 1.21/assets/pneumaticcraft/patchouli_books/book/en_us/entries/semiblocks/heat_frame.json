@@ -1,0 +1,25 @@
+{
+    "name": "热力框架",
+    "icon": "pneumaticcraft:heat_frame",
+    "category": "pneumaticcraft:semiblocks",
+    "advancement": "pneumaticcraft:root",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此物品可放置于任何$(thing)容器/$上。受相邻$(l:base_concepts/heat)热源/$加热时，会尝试熔炼容器内物品(冷却时则冻结物品)。仅当容器有空间容纳产物时才会成功。热量越高熔炼越快，最高达每秒1件；同理，冷却越强冻结越快。"
+        },
+        {
+            "type": "link",
+            "flag": "mod:crafttweaker",
+            "title": "CraftTweaker支持",
+            "text": "$(thing)热力框架/$支持通过$(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$修改冷却配方(熔炼使用常规$(item)熔炉/$配方):可增删配方。详见下方链接。",
+            "url": "https://crafttweaker.readthedocs.io/en/latest/#Mods/PneumaticCraft_Repressurized/Heat_Frame_Cooling/",
+            "link_text": "CraftTweaker Docs"
+        },
+        {
+            "type": "crafting",
+            "text": "合成热力框架",
+            "recipe": "pneumaticcraft:heat_frame"
+        }
+    ]
+}

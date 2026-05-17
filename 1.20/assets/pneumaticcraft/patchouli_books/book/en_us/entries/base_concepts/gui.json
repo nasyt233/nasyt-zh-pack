@@ -1,0 +1,27 @@
+{
+    "name": "界面概念",
+    "icon": "pneumaticcraft:textures/gui/icon/gui_mouse.png",
+    "category": "pneumaticcraft:base_concepts",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(pncr)中的大多数机器都配有包含多个$(thing)侧边选项卡/$的图形用户界面。部分选项卡为多数或全部机器共有，而另一些则为特定机器独有。以下是一些常见选项卡列表:"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(bold)红石行为/$:此处可选择机器对红石信号的响应方式及红石信号发射条件$(li)$(bold)信息/$:该选项卡显示关于机器用途的(静态)说明$(li)$(bold)升级/$:此处可查阅本机器支持的升级组件及其在机器运行环境中的作用"
+        },
+        {
+            "type": "text",
+            "text": "$(li)$(bold)压力状态/$:此处显示机器当前承受的压力值及机器容积$(li)$(bold)故障诊断/$:若机器运行异常，该选项卡将指引您定位问题根源"
+        },
+        {
+            "type": "image",
+            "text": "展示三个侧边选项卡的图形界面:压力状态、故障诊断(当前无异常)及机器专属的装配控制器状态",
+            "images": [
+                "pneumaticcraft:textures/patchouli/gui_tabs.png"
+            ],
+            "border": "false"
+        }
+    ]
+}

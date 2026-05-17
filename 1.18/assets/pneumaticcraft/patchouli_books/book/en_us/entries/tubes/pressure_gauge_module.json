@@ -1,0 +1,30 @@
+{
+    "name": "压力计模块",
+    "icon": "pneumaticcraft:pressure_gauge_module",
+    "category": "pneumaticcraft:tubes",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此管道模块显示其连接管道内的当前$(l:base_concepts/pressure)压力/$。同时会发出强度等于以下公式的(定向)$(#f00)红石信号/$:$(p)$(formula) 强度 = 2 × 压力/$$(p)例如:3.5 bar压力将产生强度为7的红石信号。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:module_expansion_card",
+            "text": "对压力计模块使用$(l:tubes/module_expansion_card)模块扩展卡/$可解锁图形界面(右键点击)，提供更精细的$(#f00)红石信号/$控制功能。默认可设置阈值:低于阈值时信号关闭，高于阈值时信号全开(或反之)。若在界面中启用$(bold)高级配置/$开关，将获得更精准的控制(见下文)。"
+        },
+        {
+            "type": "image",
+            "images": [
+                "pneumaticcraft:textures/patchouli/pressure_gauge_gui.png"
+            ],
+            "text": "$(italic)<10 bar = 0级红石，>20 bar = 15级红石，10-20 bar = 线性插值(例如12 bar = 3级红石)/$",
+            "anchor": "img"
+        },
+        {
+            "type": "crafting",
+            "text": "压力计模块合成配方",
+            "recipe": "pneumaticcraft:pressure_gauge_module"
+        }
+    ]
+}

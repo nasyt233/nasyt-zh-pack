@@ -1,0 +1,127 @@
+{
+    "name": "下界小夜曲",
+    "icon": "minecraft:lava_bucket",
+    "category": "bloodmagic:rituals/ritual_list",
+    "pages": [
+        {
+            "type": "multiblock",
+            "name": "下界小夜曲",
+            "multiblock_id": "bloodmagic:lava",
+            "text": "使用一个$(l:bloodmagic:rituals/ritual_diviner)仪式占卜器$(/l)来更容易地构建。"
+        },
+        {
+            "type": "bloodmagic:ritual_info",
+            "ritual": "lava",
+            "text_overrides": [
+                [
+                    "master ritual stone",
+                    "l:bloodmagic:rituals/ritual_stones"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "raw",
+            "text_overrides": [
+                [
+                    "LP",
+                    "blood"
+                ],
+                [
+                    "tank",
+                    "item"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "corrosive",
+            "text": "特别适用于对抗下界居民。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "vengeful",
+            "text_overrides": [
+                [
+                    "Fire Fuse",
+                    "thing"
+                ]
+            ],
+            "text": "当负面效果结束时，它们会做出一个精彩的烟花印象。"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "destructive",
+            "text_overrides": [
+                [
+                    "Destructive Will",
+                    "destructive"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "steadfast",
+            "text_overrides": [
+                [
+                    "Fire Resistance",
+                    "thing"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "lavaRange"
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "fireDamage",
+            "text_overrides": [
+                [
+                    "Corrosive Will",
+                    "corrosive"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "fireFuse",
+            "text_overrides": [
+                [
+                    "Fire Fuse",
+                    "thing"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "fireResist",
+            "text_overrides": [
+                [
+                    "Fire Resistance",
+                    "thing"
+                ]
+            ]
+        },
+        {
+            "type": "bloodmagic:ritual_data",
+            "ritual": "lava",
+            "page_type": "lavaTank",
+            "text_overrides": [
+                [
+                    "tank",
+                    "item"
+                ]
+            ]
+        }
+    ]
+}

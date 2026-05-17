@@ -1,0 +1,12 @@
+{
+    "name": "阿吉瓦尔酱",
+    "icon": "croptopia:ajvar",
+    "category": "croptopia:ingredients",
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "croptopia:shaped_ajvar",
+            "text": "阿吉瓦尔酱的食谱。"
+        }
+    ]
+}

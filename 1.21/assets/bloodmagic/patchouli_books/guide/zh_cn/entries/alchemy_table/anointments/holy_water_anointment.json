@@ -1,0 +1,37 @@
+{
+  "name": "圣水",
+  "icon": "bloodmagic:holy_water_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "圣水",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment",
+      "text": "暂时使对亡灵生物造成的近战伤害提高 +5。$(br2)有效物品：工具、剑。$(br2)适用：圣光 I（256 次攻击）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "圣水 L",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_l",
+      "text": "这一升级版的涂覆强化持续时间延长了四倍。$(br2)应用于：神圣之光 I（1024次命中）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "圣水 II",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_2",
+      "text": "该涂覆强化的升级版会使对亡灵怪物造成的近战伤害提高 +10。$(br2)适用：神圣之光 II (256 次攻击)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "圣水 XL",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_xl",
+      "text": "该涂覆强化的升级版本持续时间延长了十六倍。$(br2)赋予：神圣之光 I（4096次命中）"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "圣水 III",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_3",
+      "text": "这个升级版的物品涂覆强化会使对亡灵怪物造成的近战伤害提高 +15。$(br2)适用：神圣之光 III（256次攻击）"
+    }
+  ]
+}

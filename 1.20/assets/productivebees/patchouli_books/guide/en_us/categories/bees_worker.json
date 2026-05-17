@@ -1,0 +1,6 @@
+{
+    "name": "功能蜂",
+    "description": "除资源生产蜂外，还存在具备特殊职能的蜂种。",
+    "icon": "minecraft:wooden_hoe",
+    "parent": "productivebees:bees"
+}

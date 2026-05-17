@@ -1,0 +1,15 @@
+{
+    "name": "三开道岔",
+    "icon": "railcraft:iron_wye_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "三开道岔是调整矿车行进方向的有效方案。$(br2)在柔性轨道上右键点击道钉锤放置，通过循环切换选择类型。默认情况下，三开道岔套件是继道岔套件后的第二种可选类型。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "可通过道岔执行器控制:手动(控制杆)、红石(电机)或路由(路由表)。$(br2)玩家破坏道岔套件时不会掉落物品，仅变回柔性轨道。"
+        }
+    ]
+}

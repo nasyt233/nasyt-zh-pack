@@ -1,0 +1,16 @@
+{
+    "name": "范围缩减增强",
+    "category": "modularrouters:augments",
+    "icon": "modularrouters:range_down_augment",
+    "pages": [
+        {
+            "type": "text",
+            "text": "此增强可添加至所有具备作用范围的模块(发送器$(l:modules/sender_1)型号1/$/$(l:modules/sender_2)型号2/$、拉取器$(l:modules/puller_1)型号1/$/$(l:modules/puller_2)型号2/$、挤出器$(l:modules/extruder_1)型号1/$/$(l:modules/extruder_2)型号2/$、$(l:modules/fluid_2)流体型号2/$、$(l:modules/vacuum)真空/$)。$(p)可堆叠；每添加一个增强将使模块作用范围缩减一格。$(p)通常配合$(l:modules/vacuum)真空模块/$使用，以控制其扫描物品的范围。"
+        },
+        {
+            "type": "crafting",
+            "recipe": "modularrouters:range_down_augment",
+            "recipe2": "modularrouters:range_down_from_up"
+        }
+    ]
+}

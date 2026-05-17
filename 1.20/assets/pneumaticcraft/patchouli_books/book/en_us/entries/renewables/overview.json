@@ -1,0 +1,38 @@
+{
+    "name": "生物柴油概述",
+    "icon": "minecraft:book",
+    "category": "pneumaticcraft:renewables",
+    "priority": "true",
+    "advancement": "pneumaticcraft:tp_plant",
+    "pages": [
+        {
+            "type": "text",
+            "text": "本指南将快速讲解可再生$(thing)生物柴油/$的生产流程。遵循以下步骤操作，具体环节的详细说明请查阅本节其他页面(部分页面可能受进度锁定，完成前置步骤后即可解锁)。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:yeast_culture_bucket",
+            "text": "步骤1a:制备$(thing)酵母培养液/$:采集蘑菇与水，在$(l:manufacturing/thermopneumatic_processing_plant)热力气压处理厂/$中混合。需确保处理厂温度维持在30°C至60°C之间——具体操作难度取决于您所处生物群系与海拔高度。"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:sugar",
+            "text": "步骤1b(可选):获得至少一桶酵母培养液后，可将其倾倒入露天水池，撒入糖粉，并在培养液相邻区块倾倒一桶水；培养液将自我复制到您倒出的水体中实现快速增殖。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:ethanol_bucket",
+            "text": "步骤2:在$(l:manufacturing/thermopneumatic_processing_plant)热力气压处理厂/$中加入$(thing)酵母培养液/$与$(thing)糖/$以制备$(thing)乙醇/$。此步骤的温度控制要求与步骤1a高度相似。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:vegetable_oil_bucket",
+            "text": "步骤3:在$(l:manufacturing/thermopneumatic_processing_plant)热力气压处理厂/$中，对$(thing)种子/$或$(thing)农作物/$施加微量压力榨取$(thing)植物油/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:biodiesel_bucket",
+            "text": "步骤4:在$(l:manufacturing/fluid_mixer)流体混合器/$中混合$(thing)乙醇/$与$(thing)植物油/$。恭喜！您已成功制备可再生燃料！"
+        }
+    ]
+}

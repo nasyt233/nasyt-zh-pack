@@ -1,0 +1,6 @@
+{
+    "name": "物流系统",
+    "description": "物流系统能高效运输物品与流体，并保持容器和储罐的库存充盈。",
+    "icon": "pneumaticcraft:logistics_drone[pneumaticcraft:air=120000]",
+    "sortnum": 8
+}

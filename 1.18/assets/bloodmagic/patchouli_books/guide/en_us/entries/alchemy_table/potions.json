@@ -1,0 +1,109 @@
+{
+    "name": "药水酿造",
+    "icon": "bloodmagic:alchemy_flask",
+    "category": "bloodmagic:alchemy_table",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "药水酿造的基础知识在这片土地上人尽皆知。即便是普通的牧师和女巫也深谙酿造之道——取一把半稀有材料，按正确比例混合，然后饮用成品(必要时捏住鼻子)，或将其掷向敌人。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "然而，通过融入$(blood)生命精华$()与精妙的血魔法技艺，你已能大幅强化此道。$(br2)将力量灌注于普通$(item)玻璃瓶$()后，容器便可承载远超一口之量的药液；借助各类$(item)催化剂$()，你更掌握了将多重效果融于单瓶的技艺，且药效互不干扰。"
+        },
+        {
+            "type": "bloodmagic:crafting_altar",
+            "heading": "Alchemy Flask",
+            "recipe": "bloodmagic:altar/alchemy_flask",
+            "text": "坚固的药水瓶，容量远超普通玻璃瓶！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "当然，再先进的瓶子若无内容物填充也形同虚设。$(br2)除常见$(thing)效果$()如$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/water_breathing)水下呼吸$()、$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/regeneration)再生$()或$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)夜视$()外，我们还完善了多种特殊配方:$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)飞行$()、$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/obsidian_cloak)黑曜石披风$()，乃至$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/passive)被动效果$()。本书后续章节将详载这些药剂配方。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bloodmagic:alchemy_flask",
+            "text": "任何炼金药瓶耗尽后，仅需注水清洗即可焕然一新以待使用。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "药水瓶同样具备$(thing)喷溅型$()与$(thing)滞留型$()变体(详见下页)。$(br2)$(thing)滞留药水$()可与8枚$(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)紫晶飞刀$()在$(item)炼金反应室$()中合成$(item)附魔紫晶飞刀$()。被此飞刀击中的生物将继承药水效果。"
+        },
+        {
+            "type": "bloodmagic:2x_crafting_flask",
+            "a.heading": "Splash Alchemy Flask",
+            "a.recipe": "bloodmagic:flask/flask_splash",
+            "b.heading": "Lingering Alchemy Flask",
+            "b.recipe": "bloodmagic:flask/flask_lingering"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "你应记得我曾提及在单支$(item)药水瓶$()中融合多重$(thing)效果$()的技艺。此过程极为简易:先酿造基础药水，再将成品药瓶作为原料投入二次酿造。例如:若先制得$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)弹跳$()药瓶，再以其为原料酿造$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)夜视$()药水，最终将得到8剂量的复合药瓶——每次饮用皆可同时获得$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)弹跳$()与$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)夜视$()效果！"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "接下来，我们有$(item)催化剂$()。有几种不同的催化剂，具有不同的效果，所以让我们从最简单的三种开始 - $(item)简易催化剂$()、$(item)小型力量催化剂$()和$(item)小型延长催化剂$()。其中，第一种是最直接的 - 它为几乎每一种炼金药水提供基础，就像$(item)地狱疣$()为标准药水所做的那样。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Simple Catalyst",
+            "recipe": "bloodmagic:alchemytable/simple_catalyst",
+            "text": "一个适用于几乎所有效果的良好基础。囤积起来，你会需要很多这些。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Small Power Catalyst",
+            "recipe": "bloodmagic:alchemytable/mundane_power",
+            "text": "力量催化剂增加烧瓶内最上层效果的效力，同时减少效果的持续时间。它大致类似于更标准药水中的$(item)荧石$()。如果最近应用的效果无法接受催化剂，它将尝试增强第二最上层效果，依此类推。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Small Lengthening Catalyst",
+            "recipe": "bloodmagic:alchemytable/mundane_lengthening",
+            "text": "延长催化剂增加烧瓶内最上层效果的持续时间。它大致类似于更标准药水中的$(item)红石$()。如果最近应用的效果无法接受催化剂，它将尝试增强第二最上层效果，依此类推。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Combinational Catalyst",
+            "recipe": "bloodmagic:alchemytable/combinational",
+            "text": "$(item)组合催化剂$()稍微更专业一些 - 它们取两个定义的效果，并从它们合成第三个相关效果。例如，一个含有$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)悬浮$()和$(l:bloodmagic:alchemy_table/potion_flasks/vanilla/levitation)漂浮$()的烧瓶，当用此催化剂酿造时，会产生一个$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)飞行$()烧瓶。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Weak Filling Agent",
+            "recipe": "bloodmagic:alchemytable/weak_filling",
+            "text": "填充剂可用于刷新烧瓶的内容，代价是失去一些效果 - 弱效填充剂只能保留烧瓶上的最上层效果。如果你想保留不同的效果，考虑使用$(item)简易循环催化剂$()。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Simple Cycling Catalyst",
+            "recipe": "bloodmagic:alchemytable/cycling_catalyst",
+            "text": "循环催化剂可用于改变烧瓶内效果的顺序，从而改变哪个效果被另一个催化剂或剂改变。"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "药水酿造 201",
+            "anchor": "average_potions",
+            "text": "如果你目前制作的药水还不够用，那么或许你需要做一些探索？用一些$(item)发光浆果$()、一些$(item)深板岩圆石$()和一点$(l:bloodmagic:dungeons/demonite)地狱锻造沙$()，你可以显著提升烧瓶的持续时间和力量。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Strengthened Catalyst",
+            "recipe": "bloodmagic:alchemytable/strengthened_catalyst",
+            "text": "一个更强大的基础，用于更强大的催化剂。"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Standard Lengthening",
+            "recipe": "bloodmagic:alchemytable/average_lengthening",
+            "text": "标准延长催化剂会将最上层效果的持续时间从3:00增加到21:20。乘以每个烧瓶提供的8剂，那可是一段超长的时间！"
+        },
+        {
+            "type": "bloodmagic:crafting_alchemy_table",
+            "heading": "Standard Power Catalyst",
+            "recipe": "bloodmagic:alchemytable/average_power",
+            "text": "标准力量催化剂是小型力量催化剂的增强版，允许你在烧瓶中获得最高III级药水效果，同时将持续时间减少到每剂仅45秒。"
+        }
+    ]
+}

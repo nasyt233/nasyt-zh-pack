@@ -1,0 +1,27 @@
+{
+  "name": "升级秘典",
+  "icon": "bloodmagic:upgradetome",
+  "priority": true,
+  "category": "bloodmagic:alchemy_array/living_equipment",
+  "extra_recipe_mappings": {
+    "bloodmagic:upgradetome": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "激活 $(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)净灵之音$() 后，一系列魔法 $(item)秘典$() 会在你周围显现。$(br2)手持其中一本时，按下 [$(k:use)] 可将这项技能的一级“传授”给你的胸甲（前提是它还有足够的剩余点数来学习）。按住 [$(k:sneak)] 和 [$(k:use)] 则会尽可能多地消耗秘典中的 XP。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这样做会消耗$(item)宝典$()，并将其中的所有经验全部应用到你的胸甲上——除非可用的$(thing)升级点数$()不足。$(br2)在这种情况下，宝典会尽可能多地应用经验，并将剩余部分储存起来——除非剩余经验连 1 级所需都不到，此时宝典将被摧毁。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这是一个绝佳的方法，可以让训练更专注于你希望更常出现的能力，同时方便地遗忘那些你觉得没那么有用的能力。$(br2)或者，你也可以让不同的胸甲学习不同的技能，这样你就可以准备一件用于挖掘的胸甲、一件用于战斗的胸甲，以及另一件用于探索世界的胸甲。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "为了更好地管理这些$(item)秘典$()，你可以将两个或更多相同升级或降级的秘典放入合成网格中，以合并它们所储存的经验值。"
+    }
+  ]
+}

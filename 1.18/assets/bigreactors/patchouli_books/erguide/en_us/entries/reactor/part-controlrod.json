@@ -1,0 +1,31 @@
+{
+    "name": "控制棒",
+    "icon": "bigreactors:reinforced_reactorcontrolrod",
+    "category": "bigreactors:reactor-parts",
+    "read_by_default": true,
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "bigreactors:reinforced_reactorcontrolrod",
+            "link_recipe": true,
+            "title": "控制棒",
+            "text": "控制棒可插入对应的$(l:bigreactors/part-fuelrod)燃料棒$(/l)堆中。其材质可吸收中子辐射，防止辐射冲击$(l:bigreactors/part-fuelrod)燃料棒$(/l)内储存的反应物，从而减缓或停止燃料消耗、热量及废料产生。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "右键点击控制棒可打开其图形用户界面。$(br2)在界面中，您可为控制棒命名，该名称可在使用$(l:bigreactors/part-computerport)计算机端口$(/l)管理反应堆时引用特定控制棒。$(br2)插入百分比参数指定控制棒插入$(l:bigreactors/part-fuelrod)燃料棒堆$(/l)的深度。您可单独调整此控制棒或统一调整所有控制棒的数值。"
+        },
+        {
+            "type": "bigreactors:crafting1x",
+            "title1": "Basic",
+            "recipe1": "bigreactors:reactor/basic/controlrod",
+            "title2": "Reinforced",
+            "recipe2": "bigreactors:reactor/reinforced/controlrod"
+        },
+        {
+            "type": "bigreactors:part_usage",
+            "text": "$(l)是否必需:$() 是$(br)$(l)有效位置:$() 单面排列，紧邻燃料棒$(br)$(l)变体类型:$() 全部$(br)$(l)图形界面:$() 有"
+        }
+    ]
+}

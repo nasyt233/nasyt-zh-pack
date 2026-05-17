@@ -1,0 +1,53 @@
+{
+    "name": "生物特征识别器",
+    "icon": "mffs:biometric_identifier",
+    "category": "mffs:machines",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "mffs:biometric_identifier",
+            "link_recipe": true,
+            "text": "$(9)生物特征识别器$()是MFFS设备家族的成员。它通过识别玩家散发的生物特征信号，控制玩家在操作力场和MFFS设备时的权限。例如:允许玩家穿过激活的力场，或使其免受$(l:mffs:machines/interdiction_matrix)反入侵矩阵$()的影响。"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mffs:biometric_identifier",
+            "text": "$(9)生物特征识别器$()合成配方"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "使用指南",
+            "text": "配置$(9)生物特征识别器$()识别玩家时，需打开其操作界面并将$(l:mffs:tools/id_card)身份识别卡$()放入左上角标有$(2)权限$()的物品槽。若识别卡未绑定，可手持时按住潜行键右键点击自身绑定，或按住潜行键右键点击其他玩家为其绑定。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "通过右侧开关按钮设置玩家权限:$(li)$(bold)力场穿透$():允许玩家通过潜行穿越力场屏障。$(li)$(bold)方块操作$():准许玩家在$(l:mffs:machines/interdiction_matrix)反入侵矩阵$()保护区域内放置/破坏方块。$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(bold)设备交互$():允许玩家在矩阵作用范围内操作任何设备的控制界面。$(li)$(bold)配置权限$():授予玩家配置生物特征识别器及修改用户权限的权限。$(li)$(bold)防御豁免$():准许玩家绕过$(l:mffs:machines/interdiction_matrix)反入侵矩阵$()的防御限制。$(li)$(bold)没收豁免$():使玩家免受反入侵矩阵的物品没收效果影响。$()"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)$(bold)远程操控$():允许玩家对连接设备使用远程控制器。$(p)完成权限设置后，将身份识别卡移至界面底部9个槽位中的任意位置。若要将自己设为$(9)生物特征识别器$()的主控用户，需将绑定的$(l:mffs:tools/id_card)身份识别卡$()放入标有$(2)主控$()的物品槽。"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(9)生物特征识别器$()的主控用户将$(4)自动获得全部权限$()。通过红石信号激活设备，或点击界面左上角的红石火把按钮启用功能。激活后设备将亮起并生效。"
+        },
+        {
+            "type": "patchouli:image",
+            "images": [
+                "mffs:textures/gui/handbook/biometric_identifier.png"
+            ],
+            "border": true,
+            "title": "外观展示",
+            "text": "运行中的$(9)生物特征识别器$()"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "注意事项",
+            "text": "$(li)穿越力场时必须保持潜行状态直至完全脱离屏障，否则玩家会死亡。$(li)设备运行时无法取出其中的$(l:mffs:tools/id_card)身份识别卡$()。$(li)穿越力场可能导致短暂的反胃IV效果。$(li)创造模式玩家始终可穿透力场。$()"
+        }
+    ]
+}

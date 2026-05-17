@@ -1,0 +1,30 @@
+{
+    "name": "刷怪笼核心",
+    "icon": "pneumaticcraft:spawner_core",
+    "category": "pneumaticcraft:spawning",
+    "advancement": "pneumaticcraft:pressure_tube",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(item)生成器核心/$是原版$(item)刷怪笼/$的心脏，其中蕴含着待生成生物的精华。$(p)可使用$(l:spawning/spawner_extractor)生成器提取器/$强行从刷怪笼中提取，也能自行制作并用于更强大的$(l:spawning/pressurized_spawner)加压生成器/$。"
+        },
+        {
+            "type": "spotlight",
+            "item": "pneumaticcraft:spawner_core",
+            "text": "获取生成器核心有两种方式:$(li)用$(l:spawning/spawner_extractor)生成器提取器/$从刷怪笼强行提取(准备战斗！)此类核心100%充盈着该刷怪笼生物的精华。$(li)自制生成器核心，并用$(l:spawning/vacuum_trap)真空陷阱/$捕获生物精华进行填充。"
+        },
+        {
+            "type": "text",
+            "text": "注意:经$(item)真空陷阱/$填充的生成器核心可能含有多种生物精华，此特性利弊参半。$(p)可通过$(thing)右键点击/$随机释放核心内生物，但成功率不稳定。用$(thing)真空陷阱/$制作100%纯度的核心需谨慎操作，并非易事。"
+        },
+        {
+            "type": "crafting",
+            "text": "合成生成器核心外壳。用于制作实体$(item)生成器核心/$。",
+            "recipe": "pneumaticcraft:spawner_core_shell"
+        },
+        {
+            "type": "pneumaticcraft:thermo_plant",
+            "recipe": "pneumaticcraft:thermo_plant/spawner_core"
+        }
+    ]
+}

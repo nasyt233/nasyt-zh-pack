@@ -1,0 +1,22 @@
+{
+  "name": "霜冻能源炉",
+  "icon": "thermal_extra:dynamo_frost",
+  "category": "thermal:dynamos",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "霜冻能源炉使用冰或雪等寒冷物品来产生 RF。"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal_extra:crafting/dynamo_frost",
+      "title": "霜冻能源炉"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "拓展兼容性",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)整合套件$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)扩展储罐结构$(/l)$(li)$(l:thermal:technology/augments/dynamo_output)辅助反应室$(/l)$(li)$(l:thermal:technology/augments/dynamo_fuel)多环泵注器$(/l)"
+    }
+  ]
+}
